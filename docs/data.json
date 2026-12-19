@@ -1,6 +1,6 @@
 {
- "asOf": "20/12/2026 00:12",
- "updatedMs": 1797700347937,
+ "asOf": "20/12/2026 00:34",
+ "updatedMs": 1797701659763,
  "context": [
   {
    "key": "fed",
@@ -333,6 +333,14 @@
  ],
  "news": [
   {
+   "timeVN": "19/12 23:50",
+   "ts": 1797699000.0,
+   "title": "Joby Aviation Has $2.2 Billion in Cash and a Stock Price Under $4. Is It the Safest Bet in Flying Taxis? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDhUalotaFNadTdnMHo5cnIyelE2WktETjducU9kZklPcHQ2TDZid0J5RUhOajZveEFMVThnWDRMNzFXRzF0UTFTUzVPMnZGckszbUxWQWo2RW5FbGYzREdVQndHelRzdXJhMTljQzJiN1hrNzIxX3RkM0tkR3luZld1WHJWWDUzbWVxT05oVmlsUGtZSk9WaEFrbWRTYmpsXzFJOTNFdDRvZGlTaGVKNUJkQV9DWjA?oc=5"
+  },
+  {
    "timeVN": "19/12 23:35",
    "ts": 1797698100.0,
    "title": "Warren Buffett's Most Timeless Investing Rule Points Straight to These 3 Stocks - Nasdaq",
@@ -387,14 +395,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CaWk5Y1pabnVES0pGdTA4RXFFZXFOUU1ndy1PTW9PS3dCYmY4RWRqRmtSZHFhVG8zYW4tdVQ2a0ljcVNMMjFRUTdzWG5tNG9YOEY4THUxZjlnZUpIS3VWUXBxYUppTGVKQjVYNlF5VHdUS01BaldhMXlwSmdiQQ?oc=5"
-  },
-  {
-   "timeVN": "19/12 22:33",
-   "ts": 1797694380.0,
-   "title": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMG92eHVZc0J2VEZVNzNxU3ZOcGhHd2dfNmRoWUtZb3ROZnpwRk1zTk16MXlWekZMcm1QeURjT25TdElBRk0tODZWVkZrXzZvV1BMV3hYUldXc3pxUjU2QVE5X0JzSHJuMXJzcEVKSGI1cXVIZ0ZjRnpULWIxWnFIdDhQNk9NcDBPbXRFcmR5WTlVY0F5WkFqUFdKdVhoT0gyWW9mM0F5c19tZzBKOXA5MWlxdUMzb3dycmdFdw?oc=5"
   }
  ],
  "trendInfo": {
@@ -443,12 +443,28 @@
   ],
   "news": [
    {
+    "timeVN": "20/12 00:23",
+    "ts": 1797700996.0,
+    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5"
+   },
+   {
     "timeVN": "20/12 00:04",
     "ts": 1797699899.0,
     "title": "Gold price drops by Tk 3,149 a bhari - New Age BD",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRxOHdqTWItYVNVaks5ampDYjJPSTJCZ0Z5YjJSek9ZMk9HakdIOUxOQUhYb0NBRGNQZHlCZUZXaEpEVHBMbWdqcXdzNUtqbHh1X2swMElpQWtDczdXNTFNZkhwT1VTalJGeHRWN2l0VUdKckpQWmlUak1aSTlvNFBldjB6N0o4T1NhTUh5WkFkWUVFelhF?oc=5"
+   },
+   {
+    "timeVN": "19/12 23:52",
+    "ts": 1797699175.0,
+    "title": "Gold Rate Today in Bangalore (19 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
    },
    {
     "timeVN": "19/12 23:48",
@@ -483,28 +499,12 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjdDVk5Pc0xzWmp4OEFUZ3QzSXo0MUFxRUh3MzlodUpfWENQZFpzRlB0S1J4Tmp3VXFpck5sMTFoTmRwWDRSWmpjMEg4YS1YbWJKTHBuUjZRbFBfaVVvc0JpSTB3MXJyNFI2blRyWHJ3b0hYcF82VGFiQ2Z4aDc2akRiWQ?oc=5"
    },
    {
-    "timeVN": "19/12 21:28",
-    "ts": 1797690480.0,
-    "title": "Gold Rate Today in Bangalore (19 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
-   },
-   {
     "timeVN": "19/12 20:06",
     "ts": 1797685567.0,
     "title": "Gold price cut to Tk 203,653 per bhori in Bangladesh - bdglobaltimes.com",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeklFVHJpNHRoalBxXzdyNm9iNmQta3BVVFdjUDFkblJTY3BiOXVJN0pTMUJOMWw0c1owbmdBMnJreDlnQWticFpMRVNicDRVS1YxcGlEaXF4aEVwN2V5b2c3VUtrUFRHVHRPaFk3TGhGdFViekp3M1pscVRqdkJOYkVfU2pIbGNk?oc=5"
-   },
-   {
-    "timeVN": "19/12 20:06",
-    "ts": 1797685562.0,
-    "title": "Gold Fell 30% From Its Peak This Year. 3 Lessons Every Investor Should Learn From 2026 - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczUwVjQycDNYc015T1dmZXpSdmxKbm1sLUw0T0hyMjlDMFI2cTBHaW8weVRNVlFFRDdGOGVRZ1RSTlhKTmtEZjQzTmE5SGRIX0xaOU0tOUhEUEF2UE5lTjlMeDBGX09aZDJ6djdGczB4R0NvM21QQndjTWNzRFR1MjBQREMyVE5iazk5azNTZHU2dU1nZUNRMGdkS1VHUUsyV0FEYUZWdDBySzRZbTVlbTZ4N1J4Z0NMQ2s0LXVtZFc2T29NamVn0gHPAUFVX3lxTE5SMjdBUGF5c21TQm5UQ1M2akQxcW9IT01WN2dzeHpHSFF0dGJKbDZHM21TdFB3cnFxMHg3aDhCdUhVZkZDbS1ZMkRBZTVqMTV4WDJqSVZkbG5hXzJETi05M2dCTDJCNGVIdVNPT3RIdE1hQ0lieEl4N09HdEs5UVVlZHlIUEJFRTVab2ZRUXhWWHpROTdpY3JGOWZaRVA3WTBsZjVMQ195em9BQlBmeGZsdE55eEN1LWRGRkRFSXN2ZUx3QUtFQXZVVmVMMFAwNA?oc=5"
    }
   ],
   "trendInfo": {
@@ -525,7 +525,10 @@
    "gold": -5
   }
  ],
- "log": [],
+ "log": [
+  "<lambda>(): HTTP Error 429: Too Many Requests",
+  "<lambda>(): HTTP Error 404: Not Found"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
