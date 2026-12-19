@@ -1,6 +1,6 @@
 {
  "asOf": "20/12/2026 00:12",
- "updatedMs": 1797700327868,
+ "updatedMs": 1797700347937,
  "context": [
   {
    "key": "fed",
@@ -46,9 +46,9 @@
    "name": "NFP tháng 11",
    "note": "Giảm bất ngờ, chưa có số chi tiết",
    "time": "20:30",
+   "actual": -6,
    "previous": null,
    "forecast": null,
-   "actual": -6,
    "manual": null
   },
   {
