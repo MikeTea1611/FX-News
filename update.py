@@ -9,7 +9,7 @@ Nguồn:
   - Google News RSS: tiêu đề tin, chấm tác động bằng từ khóa.
 Ghi kết quả vào docs/data.json để trang web đọc.
 """
-import csv, io, json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
+import csv, io, json, os, re, sys, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone, date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -18,10 +18,30 @@ VN = timezone(timedelta(hours=7))
 UA = {"User-Agent": "Mozilla/5.0 (fx-news; personal use)"}
 
 # ---------- tải dữ liệu ----------
-def get(url, timeout=30):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+import socket, threading, time
+socket.setdefaulttimeout(15)
+
+def get(url, timeout=15, deadline=25):
+    """Tải URL với giới hạn cứng `deadline` giây, kể cả khi server trả rất chậm."""
+    box = {}
+    def run():
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                box["v"] = r.read().decode("utf-8", "replace")
+        except Exception as e:
+            box["e"] = e
+    t0 = time.time()
+    th = threading.Thread(target=run, daemon=True); th.start(); th.join(deadline)
+    host = url.split("/")[2]
+    if th.is_alive():
+        print(f"  chậm quá {deadline}s, bỏ qua: {host}", flush=True)
+        raise TimeoutError(f"{host} quá {deadline}s")
+    if "e" in box:
+        print(f"  lỗi {host}: {box['e']}", flush=True)
+        raise box["e"]
+    print(f"  ok {host} {time.time()-t0:.1f}s", flush=True)
+    return box["v"]
 
 def fred(series):
     """Trả về danh sách (date, value) đã bỏ ô trống."""
@@ -39,7 +59,7 @@ def fred(series):
 
 def yahoo(sym):
     """Giá đóng cửa ngày từ Yahoo Finance (2 năm)."""
-    js = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=2y&interval=1d"))
+    js = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=2y&interval=1d"))
     r = js["chart"]["result"][0]
     out = []
     for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]):
@@ -325,10 +345,20 @@ def main():
     sched = json.load(open(os.path.join(ROOT, "schedule.json"), encoding="utf-8"))
 
     F = {}
-    for s in ["DFEDTARU", "DGS10", "CPILFESL", "CPIAUCSL", "PAYEMS", "UNRATE", "PPIFIS", "RSAFS", "JTSJOL",
-              "A191RL1Q225SBEA", "PCEPILFE", "ECIALLCIV", "ICSA", "NASDAQ100", "SP500", "DCOILWTICO"]:
-        v = safe(fred, s, log=log)
-        if v: F[s] = v
+    names = ["DFEDTARU", "DGS10", "CPILFESL", "CPIAUCSL", "PAYEMS", "UNRATE", "PPIFIS", "RSAFS", "JTSJOL",
+             "A191RL1Q225SBEA", "PCEPILFE", "ECIALLCIV", "ICSA", "NASDAQ100", "SP500", "DCOILWTICO"]
+    print("Tải FRED song song...", flush=True)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:
+        for s_, v in zip(names, ex.map(lambda n: safe(fred, n, log=log), names)):
+            if v: F[s_] = v
+    print(f"FRED: {len(F)}/{len(names)} chuỗi", flush=True)
+    # FRED hay chặn máy chủ GitHub: số thị trường lấy dự phòng từ Yahoo
+    for k, sym in [("DGS10", "^TNX"), ("NASDAQ100", "^NDX"), ("SP500", "^GSPC"), ("DCOILWTICO", "CL=F")]:
+        if k not in F:
+            v = safe(yahoo, sym, log=log)
+            if v: F[k] = v
+    print(f"Sau dự phòng Yahoo: {len(F)} chuỗi", flush=True)
 
     oldctx = {c["key"]: c for c in old.get("context", [])}
     trend, tinfo = ctx_trend(F.get("NASDAQ100", []))
@@ -400,3 +430,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    sys.stdout.flush()
+    os._exit(0)   # không chờ các luồng tải bị treo

@@ -5,17 +5,20 @@ on:
   workflow_dispatch: {}   # cho phép bấm chạy tay trong tab Actions
 permissions:
   contents: write
-concurrency: update
+concurrency:
+  group: update
+  cancel-in-progress: true
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Lay so lieu va cham diem
-        run: python update.py
+        run: python -u update.py
       - name: Luu ket qua
         run: |
           git config user.name "nas-bot"
