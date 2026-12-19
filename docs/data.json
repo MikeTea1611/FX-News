@@ -1,5 +1,6 @@
 {
- "asOf": "19/12/2026 23:00",
+ "asOf": "20/12/2026 00:00",
+ "updatedMs": 1797699622467,
  "context": [
   {
    "key": "fed",
@@ -40,345 +41,363 @@
  ],
  "events": [
   {
-   "actual": null,
    "date": "2026-12-05",
-   "forecast": null,
    "key": "NFP",
-   "manual": null,
    "name": "NFP tháng 11",
    "note": "Giảm bất ngờ, chưa có số chi tiết",
+   "time": "20:30",
    "previous": null,
-   "time": "20:30"
+   "forecast": null,
+   "actual": null,
+   "manual": null
   },
   {
    "actual": 25,
    "date": "2026-12-10",
    "forecast": 25,
    "key": "FED",
-   "manual": null,
    "name": "Fed quyết định lãi suất (bp)",
    "note": "Đúng dự báo",
    "previous": 0,
-   "time": "02:00"
+   "time": "02:00",
+   "manual": null
   },
   {
    "actual": 0.2,
    "date": "2026-12-10",
    "forecast": 0.2,
    "key": "CPI_CORE_MM",
-   "manual": null,
    "name": "CPI lõi m/m tháng 11 (%)",
-   "note": "",
    "previous": 0.3,
-   "time": "20:30"
+   "time": "20:30",
+   "manual": null,
+   "note": ""
   },
   {
    "actual": 3.7,
    "date": "2026-12-10",
    "forecast": 3.7,
    "key": "CPI_YY",
-   "manual": null,
    "name": "CPI tổng y/y tháng 11 (%)",
-   "note": "",
    "previous": 3.7,
-   "time": "20:30"
+   "time": "20:30",
+   "manual": null,
+   "note": ""
   },
   {
-   "actual": null,
    "date": "2026-12-15",
-   "forecast": -0.2,
+   "forecast": -0.1,
    "key": "PPI",
-   "manual": null,
-   "name": "PPI m/m tháng 11 (%)",
-   "note": "",
+   "name": "PPI m/m (%)",
    "previous": 0.3,
-   "time": "20:30"
+   "time": "20:30",
+   "actual": null,
+   "manual": null,
+   "note": "",
+   "src": "ff"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "20:30",
+   "key": "OTHER",
+   "name": "Core PPI m/m",
+   "previous": 0.3,
+   "forecast": 0.2,
+   "src": "ff",
+   "actual": null,
+   "manual": null,
+   "note": ""
   },
   {
    "actual": 0,
    "date": "2026-12-16",
-   "forecast": null,
    "key": "RETAIL",
-   "manual": null,
-   "name": "Bán lẻ m/m tháng 11 (%)",
-   "note": "",
-   "previous": 0.3,
-   "time": "20:30"
-  },
-  {
-   "actual": null,
-   "date": "2026-12-23",
-   "forecast": null,
-   "key": "PCE_CORE",
-   "manual": null,
-   "name": "PCE lõi m/m (%)",
-   "note": "",
-   "previous": 0.3,
-   "time": "20:30"
-  },
-  {
-   "actual": null,
-   "date": "2026-12-23",
-   "forecast": null,
-   "key": "GDP",
-   "manual": null,
-   "name": "GDP quý 3, ước tính lần 3 (%)",
-   "note": "",
-   "previous": null,
-   "time": "20:30"
-  },
-  {
-   "actual": null,
-   "date": "2027-01-04",
-   "forecast": null,
-   "key": "ISM_M",
-   "manual": null,
-   "name": "ISM sản xuất tháng 12",
-   "note": "ngày dự kiến",
-   "previous": null,
-   "time": "22:00"
-  },
-  {
-   "actual": null,
-   "date": "2027-01-05",
-   "forecast": null,
-   "key": "JOLTS",
-   "manual": null,
-   "name": "JOLTS tháng 11 (triệu)",
-   "note": "",
-   "previous": null,
-   "time": "22:00"
-  },
-  {
-   "actual": null,
-   "date": "2027-01-06",
-   "forecast": null,
-   "key": "ISM_S",
-   "manual": null,
-   "name": "ISM dịch vụ tháng 12",
-   "note": "ngày dự kiến",
-   "previous": null,
-   "time": "22:00"
-  },
-  {
-   "actual": null,
-   "date": "2027-01-08",
-   "forecast": null,
-   "key": "NFP",
-   "manual": null,
-   "name": "NFP tháng 12 (nghìn)",
-   "note": "",
-   "previous": null,
-   "time": "20:30"
-  },
-  {
-   "actual": null,
-   "date": "2027-01-08",
-   "forecast": null,
-   "key": "UNEMP",
-   "manual": null,
-   "name": "Tỷ lệ thất nghiệp tháng 12 (%)",
-   "note": "",
-   "previous": null,
-   "time": "20:30"
-  },
-  {
-   "actual": null,
-   "date": "2027-01-13",
-   "forecast": null,
-   "key": "CPI_CORE_MM",
-   "manual": null,
-   "name": "CPI lõi m/m tháng 12 (%)",
-   "note": "",
+   "name": "Bán lẻ m/m (%)",
    "previous": 0.2,
-   "time": "20:30"
+   "time": "20:30",
+   "forecast": 0.0,
+   "manual": null,
+   "note": "",
+   "src": "ff"
   },
   {
+   "date": "2026-12-16",
+   "time": "20:30",
+   "key": "OTHER",
+   "name": "Core Retail Sales m/m",
+   "previous": 0.6,
+   "forecast": -0.1,
+   "src": "ff",
    "actual": null,
-   "date": "2027-01-13",
-   "forecast": null,
-   "key": "CPI_YY",
    "manual": null,
-   "name": "CPI tổng y/y tháng 12 (%)",
-   "note": "",
-   "previous": 3.7,
-   "time": "20:30"
+   "note": ""
   },
   {
-   "actual": null,
-   "date": "2027-01-14",
+   "date": "2026-12-23",
+   "key": "PCE_CORE",
+   "name": "PCE lõi m/m (%)",
+   "previous": 0.3,
+   "time": "20:30",
    "forecast": null,
-   "key": "PPI",
+   "actual": null,
    "manual": null,
-   "name": "PPI m/m tháng 12 (%)",
-   "note": "",
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "key": "GDP",
+   "name": "GDP (% năm hóa)",
+   "time": "20:30",
    "previous": null,
-   "time": "20:30"
-  },
-  {
-   "actual": null,
-   "date": "2027-01-15",
    "forecast": null,
-   "key": "RETAIL",
+   "actual": null,
    "manual": null,
-   "name": "Bán lẻ m/m tháng 12 (%)",
-   "note": "",
-   "previous": 0,
-   "time": "20:30"
+   "note": "Quý 3, ước tính lần 3"
   },
   {
+   "date": "2027-01-04",
+   "key": "ISM_M",
+   "name": "ISM sản xuất",
+   "note": "ngày dự kiến",
+   "time": "22:00",
+   "previous": null,
+   "forecast": null,
    "actual": null,
+   "manual": null
+  },
+  {
+   "date": "2027-01-05",
+   "key": "JOLTS",
+   "name": "JOLTS (triệu việc làm trống)",
+   "time": "22:00",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
+   "date": "2027-01-06",
+   "key": "ISM_S",
+   "name": "ISM dịch vụ",
+   "note": "ngày dự kiến",
+   "time": "22:00",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null
+  },
+  {
+   "date": "2027-01-08",
+   "key": "NFP",
+   "name": "NFP (nghìn việc làm)",
+   "time": "20:30",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
+   "date": "2027-01-08",
+   "key": "UNEMP",
+   "name": "Tỷ lệ thất nghiệp (%)",
+   "time": "20:30",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
+   "date": "2027-01-13",
+   "key": "CPI_CORE_MM",
+   "name": "CPI lõi m/m (%)",
+   "previous": 0.2,
+   "time": "20:30",
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
+   "date": "2027-01-13",
+   "key": "CPI_YY",
+   "name": "CPI tổng y/y (%)",
+   "previous": 3.7,
+   "time": "20:30",
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
+   "date": "2027-01-14",
+   "key": "PPI",
+   "name": "PPI m/m (%)",
+   "time": "20:30",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
+   "date": "2027-01-15",
+   "key": "RETAIL",
+   "name": "Bán lẻ m/m (%)",
+   "previous": 0,
+   "time": "20:30",
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
    "date": "2027-01-28",
    "forecast": 25,
    "key": "FED",
-   "manual": null,
    "name": "Fed quyết định lãi suất (bp)",
    "note": "Họp 26–27/1",
    "previous": 25,
-   "time": "02:00"
+   "time": "02:00",
+   "actual": null,
+   "manual": null
   },
   {
-   "actual": null,
    "date": "2027-01-28",
-   "forecast": null,
    "key": "FED_TONE",
-   "manual": null,
-   "name": "Họp báo Warsh, dot plot",
-   "note": "",
+   "name": "Họp báo Fed",
+   "time": "02:30",
    "previous": null,
-   "time": "02:30"
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
   },
   {
-   "actual": null,
    "date": "2027-01-28",
-   "forecast": null,
    "key": "EARNINGS",
-   "manual": null,
    "name": "KQKD Microsoft, Meta, Tesla",
-   "note": "ngày dự kiến",
+   "note": "ngày dự kiến, sau giờ đóng cửa",
+   "time": "04:05",
    "previous": null,
-   "time": "04:00"
+   "forecast": null,
+   "actual": null,
+   "manual": null
   },
   {
-   "actual": null,
    "date": "2027-01-28",
-   "forecast": null,
    "key": "GDP",
-   "manual": null,
-   "name": "GDP quý 4 sơ bộ (%)",
-   "note": "",
+   "name": "GDP (% năm hóa)",
+   "time": "20:30",
    "previous": null,
-   "time": "20:30"
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": "Quý 4, sơ bộ"
   },
   {
-   "actual": null,
    "date": "2027-01-28",
-   "forecast": null,
    "key": "PCE_CORE",
-   "manual": null,
-   "name": "PCE lõi m/m tháng 12 (%)",
-   "note": "",
+   "name": "PCE lõi m/m (%)",
+   "time": "20:30",
    "previous": null,
-   "time": "20:30"
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
   },
   {
-   "actual": null,
    "date": "2027-01-29",
-   "forecast": null,
    "key": "EARNINGS",
-   "manual": null,
    "name": "KQKD Apple",
-   "note": "ngày dự kiến",
+   "note": "ngày dự kiến, sau giờ đóng cửa",
+   "time": "04:05",
    "previous": null,
-   "time": "04:00"
+   "forecast": null,
+   "actual": null,
+   "manual": null
   },
   {
-   "actual": null,
    "date": "2027-01-29",
-   "forecast": null,
    "key": "ECI",
-   "manual": null,
-   "name": "ECI quý 4 (%)",
-   "note": "",
+   "name": "ECI – chi phí lao động (%)",
+   "time": "20:30",
    "previous": null,
-   "time": "20:30"
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": "Quý 4"
   }
  ],
  "news": [
   {
-   "impact": 1,
-   "timeVN": "17/12",
-   "title": "Micron tăng khoảng 5.5% sau hợp tác chip nhớ với Apple, quỹ chip SMH +3.7%",
-   "why": "Cổ phiếu chip hồi, kéo NAS lên trên EMA200 H4"
-  },
-  {
-   "impact": -1,
-   "timeVN": "16/12",
-   "title": "Dow và Nasdaq xóa sạch mức tăng từ đầu năm 2026",
-   "why": "Fed diều hâu va chạm với nỗi lo AI"
-  },
-  {
+   "timeVN": "19/12 23:35",
+   "ts": 1797698100.0,
+   "title": "Warren Buffett's Most Timeless Investing Rule Points Straight to These 3 Stocks - Nasdaq",
    "impact": 0,
-   "timeVN": "10/12",
-   "title": "CPI tháng 11 đúng dự báo: 3.7% y/y, lõi 2.9%",
-   "why": "Không bất ngờ, nhưng lõi vẫn nhích lên"
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU01mSFJ5NHNwNkptcUh0S0ZrUWpObUd6UzRZcG1LdW5hd3hSSjZ0SWUyUEhLb0wtTjZWdV80QVNyblNscHpJeFNzM2QzQk5kM3hZUDVIMFVmLUZKSjdqbXRZYVFwbGVkLTlEeXNCVmRVbUN0YmZpLUNhaW13WGg0Y1FEOHowUEhlcnluY0VybDRJWU55UUlyV0ZoU0wwR2ZwY1RzWEtoaVNJQnc?oc=5"
   },
   {
-   "impact": -1,
-   "timeVN": "10/12 02:00",
-   "title": "Fed tăng 25bp lên 4.00–4.25%, báo hiệu thêm 2 lần tăng năm 2027",
-   "why": "Lãi suất cao lâu hơn, bất lợi cho cổ phiếu công nghệ"
+   "timeVN": "19/12 23:20",
+   "ts": 1797697200.0,
+   "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWhnaEFiRVVJY3ZJbm9QU3huQ20yQlUzbjF3Nk15aEx0X19VZEVSMkpnU0pkcHVvdk94QmY2WW9oR0R1SjhEbXZKVFdKVnZHY2J6Z0tGaDQ0UWtHcGtfTDVUODIxMWwtclRLcnlDX2FDUjFRVnMwaERydXBGM0dhaThBUVZjUjh0MUVGdUd0SUt0UDZubk9UUjBBek1ER0tj?oc=5"
   },
   {
-   "impact": -1,
-   "timeVN": "05/12",
-   "title": "Nvidia giảm 7.8% vì có thể nộp báo cáo 10-Q chậm, chỉ số chip −6.4%",
-   "why": "Khơi lại nỗi lo về nhóm AI"
+   "timeVN": "19/12 23:20",
+   "ts": 1797697200.0,
+   "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1ptbTJlWl9YVXdGWWJzeEVWZ2ItNDlDWXdGTU5BaFZjYWx6eXJxV3NPZ0huamtjbWdlZk5xWk1vVUF0V0JMRW9feUEzc1lBd1dzZWpVNFlEWl9wNC04eXdfSGJfczlQUnVJNy1nRWFxS2V4Z1B2NGNZUlFtS2dlaUNSSk13Z3BuczUzZVAtLTZiRnJUYS1VY0J1cWtjQ3hsMDVadndFYk9MajNsZVJfd3REUy1qMzNK?oc=5"
+  },
+  {
+   "timeVN": "19/12 23:20",
+   "ts": 1797697200.0,
+   "title": "Palo Alto Networks vs. Atlassian: Which Stock Is a Better Buy for 2027? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWlua2lxRHM4RlZiQlBHQ2h0UDdFcFhLcm1hT1ozdnpsVTY2WHJzalNIQUhyQTR0emd1Z01OcjlOS2NKSjl0M0MwR3UzV044VWZTWWs1QTI2aTlQLUFTbF9ZZlhNZ1A2QmNKbl9zaGdxMWFYbUZkLV9xMDV5WUFqVU9BY1l6cjdCeUM4d2FteGlneWJPa0E?oc=5"
+  },
+  {
+   "timeVN": "19/12 23:10",
+   "ts": 1797696600.0,
+   "title": "The Top Stocks to Double Up on for 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xNHJZSjAtcXRaclY5YWNPTXQ2VDZMUVhJMVRtdllUQkR6SlJvN0FJbXE3WFlrdkFxUGNlcm93SjVXaXBlNkt1REViTzhXdEFuNV90WWhLd2JONWxRX3Rxa3dKem4?oc=5"
+  },
+  {
+   "timeVN": "19/12 22:47",
+   "ts": 1797695220.0,
+   "title": "If Wall Street Is Right, Here's What Robinhood Stock Will Be Worth at the End of 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXJZczZzeWUyOVZZMWxfcVloVFd4ZmxSTmhVRnpGc29DcFN1Q1pJbEItQWVrbXhNZTBSY1E1Ykh1bTdVRTI5Y0ZoVi02a3NOUHFiRmkyOTI2N0dZRmFqTERpTE5ESHg3bGpSNUY3Rzk4S1ZMSG4wdFlXWHFrSERYYUNrc2R0UlVEY2g3MFAzb0R5b082UUhYX3BxMjNiMTNVZzZPUA?oc=5"
+  },
+  {
+   "timeVN": "19/12 22:45",
+   "ts": 1797695100.0,
+   "title": "Mirum: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CaWk5Y1pabnVES0pGdTA4RXFFZXFOUU1ndy1PTW9PS3dCYmY4RWRqRmtSZHFhVG8zYW4tdVQ2a0ljcVNMMjFRUTdzWG5tNG9YOEY4THUxZjlnZUpIS3VWUXBxYUppTGVKQjVYNlF5VHdUS01BaldhMXlwSmdiQQ?oc=5"
+  },
+  {
+   "timeVN": "19/12 22:33",
+   "ts": 1797694380.0,
+   "title": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMG92eHVZc0J2VEZVNzNxU3ZOcGhHd2dfNmRoWUtZb3ROZnpwRk1zTk16MXlWekZMcm1QeURjT25TdElBRk0tODZWVkZrXzZvV1BMV3hYUldXc3pxUjU2QVE5X0JzSHJuMXJzcEVKSGI1cXVIZ0ZjRnpULWIxWnFIdDhQNk9NcDBPbXRFcmR5WTlVY0F5WkFqUFdKdVhoT0gyWW9mM0F5c19tZzBKOXA5MWlxdUMzb3dycmdFdw?oc=5"
   }
  ],
- "sources": [
-  {
-   "title": "Benzinga: Micron hợp tác Apple, chip hồi",
-   "url": "https://www.benzinga.com/node/64219449"
-  },
-  {
-   "title": "FXStreet: Dow và Nasdaq âm từ đầu năm",
-   "url": "https://www.fxstreet.com/analysis/wall-street-gives-back-all-of-2026-return-dow-and-nasdaq-turn-negative-as-the-fed-and-the-ai-trade-collide-202612161515"
-  },
-  {
-   "title": "TheStreet: CPI lõi tháng 11",
-   "url": "https://pro.thestreet.com/market-commentary/core-cpi-fails-warshs-test"
-  },
-  {
-   "title": "Benzinga: Fed tăng lãi lần 2 năm 2026",
-   "url": "https://www.benzinga.com/node/64028873"
-  },
-  {
-   "title": "Business Today: Nvidia và nỗi lo AI",
-   "url": "https://businesstoday.com.my/2026/12/05/wall-street-slides-as-nvidia-fuels-fresh-ai-concerns"
-  },
-  {
-   "title": "BLS: lịch công bố 2027",
-   "url": "https://www.bls.gov/schedule/2027/home.htm"
-  },
-  {
-   "title": "BEA: lịch công bố 2027",
-   "url": "https://www.bea.gov/news/schedule/next-year"
-  },
-  {
-   "title": "Census: lịch bán lẻ",
-   "url": "https://census.gov/retail/release_schedule.html"
-  }
- ],
- "updatedMs": 1797696000000,
- "history": [
-  {
-   "date": "2026-12-19",
-   "ctx": -4,
-   "gold": -6
-  }
- ],
- "log": [],
+ "trendInfo": null,
  "gold": {
   "context": [
    {
@@ -402,14 +421,14 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "DXY khoảng 105,9 (14/12), tăng 7 tuần liền, cao nhất 21 tháng. Một tháng tăng khoảng 2,5–3%",
-    "why": "USD mạnh lên là bất lợi cho vàng. Số điền tay, lần chạy đầu sẽ tính lại từ Yahoo"
+    "status": "Chỉ số USD 106.29, 1 tháng +2.3% (số ngày 18/12)",
+    "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
-    "score": -1,
-    "status": "Vàng quanh 3.658 USD (19/12), dưới EMA200 H4 khoảng 3.810, giảm từ đỉnh 4.700 cuối tháng 8",
-    "why": "Xu hướng giảm, chờ lần chạy đầu tính lại theo EMA200 ngày"
+    "score": -2,
+    "status": "Vàng 3,678 USD, lệch EMA200 ngày -11.3%, EMA dốc xuống",
+    "why": "Giá đóng cửa 18/12"
    },
    {
     "key": "other",
@@ -418,7 +437,124 @@
     "why": "Chế độ Fed THẮT CHẶT (tăng lãi 9/12): dầu tăng là xấu cho vàng. Dầu đang giảm nên lực ép lên vàng yếu dần"
    }
   ],
-  "news": [],
-  "trendInfo": null
- }
+  "news": [
+   {
+    "timeVN": "19/12 22:59",
+    "ts": 1797695969.0,
+    "title": "Gold prices today, December 20, 2026, fell below the $3,700 support level as Wall Street saw a massive sell-off, putting gold's resilience to a new test. - Vietnam.vn",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLS1oR3VvSmJaRHhQQTItNU5OcmZ3R2k0d3VoZHFzMHE1Z0tkWXk1ZWIycUVGcF9tQmluQnoxZHREd0IwQ3MyUGJJZEFXOGtwR29Ca2NpcjFpbG9LTkU2VWRfc0xIZUlFdWFSSHJyWkREb1lQSThLZUtkSFotY1BEMkNlSXV3Q2Z5WldnMTk2ZEhSZzYzQUlmYmxsc2YzT21aWFRFZk0yVXpCQVNWX3dCRnk0OGo5X3hjYTdzR2FrczR2Z3NGUzhNaFNSbTlNSXU1Wl9TbS1BblF2SlY2OVE1dXdsb1l5LUVr?oc=5"
+   },
+   {
+    "timeVN": "19/12 21:31",
+    "ts": 1797690685.0,
+    "title": "The latest scenario for gold prices during Christmas week. - Vietnam.vn",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjdDVk5Pc0xzWmp4OEFUZ3QzSXo0MUFxRUh3MzlodUpfWENQZFpzRlB0S1J4Tmp3VXFpck5sMTFoTmRwWDRSWmpjMEg4YS1YbWJKTHBuUjZRbFBfaVVvc0JpSTB3MXJyNFI2blRyWHJ3b0hYcF82VGFiQ2Z4aDc2akRiWQ?oc=5"
+   },
+   {
+    "timeVN": "19/12 21:28",
+    "ts": 1797690480.0,
+    "title": "Gold Rate Today in Bangalore (19 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
+   },
+   {
+    "timeVN": "19/12 20:06",
+    "ts": 1797685567.0,
+    "title": "Gold price cut to Tk 203,653 per bhori in Bangladesh - bdglobaltimes.com",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeklFVHJpNHRoalBxXzdyNm9iNmQta3BVVFdjUDFkblJTY3BiOXVJN0pTMUJOMWw0c1owbmdBMnJreDlnQWticFpMRVNicDRVS1YxcGlEaXF4aEVwN2V5b2c3VUtrUFRHVHRPaFk3TGhGdFViekp3M1pscVRqdkJOYkVfU2pIbGNk?oc=5"
+   },
+   {
+    "timeVN": "19/12 20:06",
+    "ts": 1797685562.0,
+    "title": "Gold Fell 30% From Its Peak This Year. 3 Lessons Every Investor Should Learn From 2026 - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczUwVjQycDNYc015T1dmZXpSdmxKbm1sLUw0T0hyMjlDMFI2cTBHaW8weVRNVlFFRDdGOGVRZ1RSTlhKTmtEZjQzTmE5SGRIX0xaOU0tOUhEUEF2UE5lTjlMeDBGX09aZDJ6djdGczB4R0NvM21QQndjTWNzRFR1MjBQREMyVE5iazk5azNTZHU2dU1nZUNRMGdkS1VHUUsyV0FEYUZWdDBySzRZbTVlbTZ4N1J4Z0NMQ2s0LXVtZFc2T29NamVn0gHPAUFVX3lxTE5SMjdBUGF5c21TQm5UQ1M2akQxcW9IT01WN2dzeHpHSFF0dGJKbDZHM21TdFB3cnFxMHg3aDhCdUhVZkZDbS1ZMkRBZTVqMTV4WDJqSVZkbG5hXzJETi05M2dCTDJCNGVIdVNPT3RIdE1hQ0lieEl4N09HdEs5UVVlZHlIUEJFRTVab2ZRUXhWWHpROTdpY3JGOWZaRVA3WTBsZjVMQ195em9BQlBmeGZsdE55eEN1LWRGRkRFSXN2ZUx3QUtFQXZVVmVMMFAwNA?oc=5"
+   },
+   {
+    "timeVN": "19/12 20:05",
+    "ts": 1797685500.0,
+    "title": "Gold and silver prices remain stable for a week - myRepublica",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVU82UDJnSWt4WWx3MzhaSVR2aW1lZzlJekJTc2R0ZVkzdlp4QVpRM2VmSjN4YnpjdjlCX0lnUEtlOW9iRW5td0trTjM4TGNDTGljc1hXZDc5M1J5NXdtYWI4RzRVbzBjWW93NEVQNmlQS1JvdW93WENnVERScUpfd1c3ZWdYQVBaOHVkZzBPV240VHZBZ1FQQjVKOXByWkZDMjRjOA?oc=5"
+   },
+   {
+    "timeVN": "19/12 19:19",
+    "ts": 1797682764.0,
+    "title": "Gold Rate Today in India, 19 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5"
+   },
+   {
+    "timeVN": "19/12 19:18",
+    "ts": 1797682683.0,
+    "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics - Livemint",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYlhYdmI3a25VSWE4eWVwYXp0UVdoeU8wWkRXMXUxa2hEalJZOGgtejZuRm10Q243dG1sdVVId1VZM3dhazJnUWkzdjFqNHVMZzJVc1UtdldsR0YydUJuYl8zdEdFSFkxaUR2Sy1qNGxla29mZFA2LUZMUlBxWlFiZl92TzFHYkRER2VrTGNRaURVSUNmX19aclY0Z3oyYmJLQTJ5MFdRT25kUFlwWFdLNkFsLWNhTUJGck9kZlYxMGdNUFlTTXVVc3JBd0dLSnhtdzZBMlpHcF9SeE5wZVdGX3ZYaUNCSFM5VVhUMGZsQjdmdWVQOXZWNXg5SGNXWWvSAYQCQVVfeXFMT1VxSksxTEI0YXBwcFJxd3RMcGtTeGFqZkJjT0FvV3dOTDZ3dkNjNVp3OUFHY1hiWmJ6Q2FMUG9KVEhoUzBsT0otbWtvOEJTRkFuUTZpN2FDY1ZWd2diMDVmN1p6NVRjVEp0VDhRc2hJWEJMQVE4RE9jWV81MVlSY0RNMUxoZ2lncjE4M3hMWGRMTFJUY1V3dlgwZ0dSY0ZKZm11Y1JYWngxa0d1dnJLR1RLY2VXVFFlV0FKOTIyMVNVbUgtM2dBelV0N3ZHdGozanB4VkdfaXlQdUVlMnJ1SW4xemVZdVU1V1JQYXd3a1Vfb1lFRlBoa00xS2M2OUhQVzNPams?oc=5"
+   }
+  ],
+  "trendInfo": {
+   "dev": -11.33,
+   "slope": -43.5,
+   "asof": "2026-12-18"
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-19",
+   "ctx": -4,
+   "gold": -6
+  },
+  {
+   "date": "2026-12-20",
+   "ctx": -4,
+   "gold": -8
+  }
+ ],
+ "log": [
+  "fred('DFEDTARU',): The read operation timed out",
+  "fred('DGS10',): The read operation timed out",
+  "fred('CPILFESL',): The read operation timed out",
+  "fred('CPIAUCSL',): The read operation timed out",
+  "fred('PAYEMS',): The read operation timed out",
+  "fred('UNRATE',): The read operation timed out",
+  "fred('PPIFIS',): The read operation timed out",
+  "fred('RSAFS',): The read operation timed out",
+  "fred('JTSJOL',): The read operation timed out",
+  "fred('A191RL1Q225SBEA',): The read operation timed out",
+  "fred('PCEPILFE',): The read operation timed out",
+  "fred('ECIALLCIV',): The read operation timed out",
+  "fred('ICSA',): The read operation timed out",
+  "fred('NASDAQ100',): The read operation timed out",
+  "fred('SP500',): The read operation timed out",
+  "fred('DCOILWTICO',): The read operation timed out"
+ ],
+ "sources": [
+  {
+   "title": "Forex Factory – lịch tin tuần này",
+   "url": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "title": "FRED – dữ liệu kinh tế Fed St. Louis",
+   "url": "https://fred.stlouisfed.org/"
+  },
+  {
+   "title": "Google News – tin Nasdaq",
+   "url": "https://news.google.com/search?q=Nasdaq%20stocks"
+  },
+  {
+   "title": "Yahoo Finance – giá vàng (GC=F) và chỉ số USD",
+   "url": "https://finance.yahoo.com/quote/GC=F/"
+  }
+ ]
 }
