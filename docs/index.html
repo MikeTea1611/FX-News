@@ -203,7 +203,7 @@ function render(){
     return `<div class="cx"><h3><span>${lab}</span><span class="sc ${s<0?'neg':s>0?'pos':''}">${fmt(s)}</span></h3><div class="dots">${dots}</div><p>${esc(c.status||'Chưa có')}</p><p class="why">${esc(c.why||'')}</p></div>`}).join('');
   const pf=v=>(v>0?'+':'')+v.toFixed(1)+'%';
   const winCell=(e,c)=>{
-    if(!c[3]||e.key==='FED_TONE'||e.key==='EARNINGS')return c[3]?'<span class="lg">Tin mạnh, không mở cửa sổ</span><span class="sm" hidden>–</span>':'<span class="lg">Tin nhỏ</span><span class="sm" hidden>nhỏ</span>';
+    if(!c[3]||e.key==='FED_TONE'||e.key==='EARNINGS')return c[3]?(e.key==='FED_TONE'?'Tính chung cửa sổ với quyết định Fed (ra trước 30 phút)':'Kết quả kinh doanh: chưa backtest, không mở cửa sổ'):'<span class="lg">Tin nhỏ</span><span class="sm" hidden>nhỏ</span>';
     const mv=e.move&&e.move[asset];
     if(mv)return `<span class="lg"><b>${asset==='gold'?'Vàng':'NAS'}: lên ${pf(mv.up)} / xuống ${pf(mv.dn)}</b>, ròng ${pf(mv.net)}</span><span class="sm" hidden><b>${pf(mv.up)}/${pf(mv.dn)}</b></span>`;
     if(!/^\d\d:\d\d$/.test(e.time||''))return '<span class="lg">Chưa có giờ</span><span class="sm" hidden>?</span>';
