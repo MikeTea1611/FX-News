@@ -375,7 +375,7 @@
   {
    "date": "2026-12-19",
    "ctx": -4,
-   "gold": -4
+   "gold": -6
   }
  ],
  "log": [],
@@ -401,9 +401,9 @@
    },
    {
     "key": "usd",
-    "score": 0,
-    "status": "Chưa có dữ liệu, chờ lần chạy đầu",
-    "why": ""
+    "score": -2,
+    "status": "DXY khoảng 105,9 (14/12), tăng 7 tuần liền, cao nhất 21 tháng. Một tháng tăng khoảng 2,5–3%",
+    "why": "USD mạnh lên là bất lợi cho vàng. Số điền tay, lần chạy đầu sẽ tính lại từ Yahoo"
    },
    {
     "key": "trend",
