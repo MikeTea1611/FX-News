@@ -90,6 +90,7 @@ th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:6px 
 td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 tr.hot td:first-child{box-shadow:inset 4px 0 0 var(--claret)}tr.hot .nm{font-weight:800}
 tr.past td{color:var(--mute)}
+tr.grp td{font-weight:800;font-size:16px;padding:18px 8px 6px;border-bottom:2px solid var(--ink);background:transparent}
 .sc{font-weight:800;white-space:nowrap}.neg{color:var(--claret)}.pos{color:var(--teal)}
 </style>
 <section class="band" style="padding-top:0"><div class="wrap">
@@ -159,8 +160,15 @@ function render(){
   $('ctx').innerHTML=CTX.map(([k,lab])=>{const c=ctx.find(x=>x.key===k)||{};const s=num(c.score);
     const dots=[-2,-1,0,1,2].map(v=>`<i class="${s!==null&&v===s?'on '+(v<0?'n':v>0?'p':'z'):''}"></i>`).join('');
     return `<div class="cx"><h3><span>${lab}</span><span class="sc ${s<0?'neg':s>0?'pos':''}">${fmt(s)}</span></h3><div class="dots">${dots}</div><p>${esc(c.status||'Chưa có')}</p><p class="why">${esc(c.why||'')}</p></div>`}).join('');
-  $('cal').tBodies[0].innerHTML=evs.length?evs.map(e=>{const c=EV[e.key]||EV.OTHER;const s=e._s;
-    return `<tr class="${c[3]?'hot':''} ${e.date<today?'past':''}"><td>${dmy(e.date)}</td><td>${esc(e.time)}</td><td class="nm">${esc(e.name)}${e.note?`<div class="muted">${esc(e.note)}</div>`:''}</td><td>${esc(e.previous??'')}</td><td>${esc(e.forecast??'')}</td><td>${esc(e.actual??'')}</td><td class="sc ${s<0?'neg':s>0?'pos':''}">${s===null?'':fmt(s)}</td><td class="muted">${c[3]&&e.date>=today?'Giữ qua tin hoặc vào sau tin':(e.date>=today?'Tin nhỏ, ít khi kéo giá xa':'')}</td></tr>`}).join(''):'<tr><td colspan="8" class="muted">Chưa có lịch.</td></tr>';
+  // chia nhóm theo tuần (thứ Hai đến Chủ nhật, giờ VN)
+  const mon=(o=0)=>{const d=new Date();const w=(d.getDay()+6)%7;d.setDate(d.getDate()-w+o*7);return todayStr(d)};
+  const w0=mon(0),w1=mon(1),w2=mon(2);
+  const grp=e=>e.date<w0?'Đã qua':e.date<w1?'Tuần này':e.date<w2?'Tuần sau':'Sau đó';
+  const rng=(a,b)=>{const d=new Date(b+'T00:00');d.setDate(d.getDate()-1);return `${dmy(a)} – ${dmy(todayStr(d))}`};
+  const lab={'Đã qua':'Đã qua','Tuần này':`Tuần này (${rng(w0,w1)})`,'Tuần sau':`Tuần sau (${rng(w1,w2)})`,'Sau đó':'Các tuần sau đó'};
+  let lastG='';
+  $('cal').tBodies[0].innerHTML=evs.length?evs.map(e=>{const g=grp(e);const hd=g!==lastG?`<tr class="grp"><td colspan="8">${lab[g]}</td></tr>`:'';lastG=g;return hd+(()=>{const c=EV[e.key]||EV.OTHER;const s=e._s;
+    return `<tr class="${c[3]?'hot':''} ${e.date<today?'past':''}"><td>${dmy(e.date)}</td><td>${esc(e.time)}</td><td class="nm">${esc(e.name)}${e.note?`<div class="muted">${esc(e.note)}</div>`:''}</td><td>${esc(e.previous??'')}</td><td>${esc(e.forecast??'')}</td><td>${esc(e.actual??'')}</td><td class="sc ${s<0?'neg':s>0?'pos':''}">${s===null?'':fmt(s)}</td><td class="muted">${c[3]&&e.date>=today?'Giữ qua tin hoặc vào sau tin':(e.date>=today?'Tin nhỏ, ít khi kéo giá xa':'')}</td></tr>`})()}).join(''):'<tr><td colspan="8" class="muted">Chưa có lịch.</td></tr>';
   const nw=(A.news||[]).slice(0,8);
   $('news').innerHTML=nw.length?nw.map(n=>{const i=num(n.impact)||0;return `<li><span class="imp ${i<0?'neg':i>0?'pos':''}">${i<0?'▼':i>0?'▲':'•'}</span><span class="t">${/^https:\/\//.test(n.url||"")?`<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)}</span><span class="w">${esc(n.timeVN||'')} · ${esc(n.why||'')}</span></li>`}).join(''):'<li class="muted">Chưa có tin.</li>';
   const src=(data.sources||[]).filter(s=>/^https:\/\//.test(s.url||'')).slice(0,15);
