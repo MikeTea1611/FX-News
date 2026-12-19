@@ -53,7 +53,12 @@ body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bot
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}
 .fig{border-top:2px solid var(--ink);padding-top:8px}.fig b{display:block;font-size:34px;font-weight:800;line-height:1.1}
 #msg{margin-top:12px;font-weight:600;color:var(--claret)}
-.hold{margin-top:22px;border-radius:10px;padding:14px 18px;background:var(--card);border-left:6px solid #8f8581}
+.timers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.tm{background:var(--card);border-radius:10px;padding:12px 16px}.tm small{display:block;font-size:13px;color:var(--mute)}
+.tm b{display:block;font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.5px;margin:2px 0}
+.tm span{font-size:13px}.tm.win b{color:var(--claret)}
+@media(max-width:560px){.tm b{font-size:24px}}
+.hold{margin-top:12px;border-radius:10px;padding:14px 18px;background:var(--card);border-left:6px solid #8f8581}
 .hold.go{border-left-color:var(--claret)}.hold b{font-size:19px;display:block;margin-bottom:4px}.hold p{margin:4px 0 0;font-size:15px}
 </style>
 <section class="band"><div class="wrap">
@@ -75,6 +80,10 @@ body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bot
     <div class="fig"><span class="muted">Điểm bối cảnh</span><b id="fCtx">–</b></div>
     <div class="fig"><span class="muted">Điểm tin 14 ngày qua</span><b id="fEv">–</b></div>
     <div class="fig"><span class="muted">Tin mạnh sắp tới</span><b id="fNext">–</b></div>
+  </div>
+  <div class="timers">
+    <div class="tm"><small>Đếm ngược tới tin mạnh</small><b id="cdNext">–</b><span id="cdNextL" class="muted"></span></div>
+    <div class="tm"><small>Đã qua kể từ tin mạnh gần nhất</small><b id="cdLast">–</b><span id="cdLastL" class="muted"></span></div>
   </div>
   <div id="hold" class="hold"></div>
   <div id="msg" role="status"></div>
@@ -171,6 +180,8 @@ function render(){
   const open=strong.filter(e=>now>=tVN(e)+4*36e5&&now<=tVN(e)+48*36e5).sort((a,b)=>tVN(b)-tVN(a))[0];
   const wait=strong.filter(e=>now>=tVN(e)&&now<tVN(e)+4*36e5)[0];
   const nxt=strong.filter(e=>tVN(e)>now).sort((a,b)=>tVN(a)-tVN(b))[0];
+  const lastEv=strong.filter(e=>tVN(e)<=now).sort((a,b)=>tVN(b)-tVN(a))[0];
+  TIMER={next:nxt?{t:tVN(nxt),name:nxt.name}:null,last:lastEv?{t:tVN(lastEv),name:lastEv.name}:null};tick();
   const rule='<p class="muted">Luật: chỉ vào lệnh từ giờ thứ 4 đến giờ thứ 48 sau CPI, NFP, Fed, PCE lõi hoặc sự kiện ⚡. Ưu tiên NAS; vàng chỉ vào khi không có lệnh NAS đang mở. Ngoài cửa sổ: không vào lệnh mới.</p>';
   if(open){const end=tVN(open)+48*36e5;H.className='hold go';H.innerHTML=`<b>ĐANG MỞ cửa sổ giao dịch sau ${esc(open.name)}</b><p>Từ ${hhmm(tVN(open)+4*36e5)} đến ${hhmm(end)}, còn khoảng ${Math.max(1,Math.round((end-now)/36e5))} giờ.</p>${rule}`}
   else if(wait){const st=tVN(wait)+4*36e5;H.className='hold';H.innerHTML=`<b>Đang chờ 4 giờ sau ${esc(wait.name)}: chưa vào lệnh</b><p>Cửa sổ mở lúc ${hhmm(st)} (còn khoảng ${Math.max(1,Math.round((st-now)/36e5))} giờ). Nến đầu sau tin hay đảo chiều.</p>${rule}`}
@@ -217,7 +228,20 @@ function drawHist(){
 }
 addEventListener('hashchange',()=>{asset=location.hash==='#vang'?'gold':'nas';render();drawHist()});
 $('upd').addEventListener('click',load);
-render();load();setInterval(load,10*60*1000);
+let TIMER={next:null,last:null},STATE='';
+function dur(ms){ms=Math.max(0,ms);const s=Math.floor(ms/1000),d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60),ss=s%60;
+  const p=n=>String(n).padStart(2,'0');return (d?d+' ngày ':'')+`${p(hh)}:${p(mm)}:${p(ss)}`}
+function tick(){const now=Date.now();
+  const n=TIMER.next,l=TIMER.last;
+  if(n){$('cdNext').textContent=dur(n.t-now);$('cdNextL').textContent=n.name}else{$('cdNext').textContent='–';$('cdNextL').textContent='Chưa có tin mạnh trong lịch'}
+  if(l){const h=(now-l.t)/36e5;$('cdLast').textContent=dur(now-l.t);
+    $('cdLastL').textContent=l.name+(h<4?' · đang chờ đủ 4 giờ':h<=48?' · TRONG cửa sổ giao dịch':' · đã đóng cửa sổ');
+    $('cdLast').parentElement.classList.toggle('win',h>=4&&h<=48)}
+  else{$('cdLast').textContent='–';$('cdLastL').textContent=''}
+  // khi qua mốc (tin ra, đủ 4 giờ, hết 48 giờ) thì vẽ lại ô cửa sổ
+  const st=[n&&n.t<=now,l&&now-l.t>=4*36e5,l&&now-l.t>48*36e5].join();
+  if(STATE&&st!==STATE)render();STATE=st}
+render();load();setInterval(load,10*60*1000);setInterval(tick,1000);
 }
 </script>
 </body>
