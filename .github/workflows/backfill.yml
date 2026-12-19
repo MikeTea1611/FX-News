@@ -1,0 +1,33 @@
+name: Tong hop theo thang
+on:
+  push:
+    paths: ["backfill.py", ".github/workflows/backfill.yml"]
+  schedule:
+    - cron: "23 1 1,2 * *"   # đầu mỗi tháng, tính lại tháng vừa xong
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: backfill
+  cancel-in-progress: true
+jobs:
+  monthly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tinh theo thang
+        env:
+          FRED_KEY: ${{ secrets.FRED_KEY }}
+        run: python -u backfill.py
+      - name: Luu ket qua
+        run: |
+          git config user.name "nas-bot"
+          git config user.email "nas-bot@users.noreply.github.com"
+          git add docs/monthly.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Tong hop theo thang $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
