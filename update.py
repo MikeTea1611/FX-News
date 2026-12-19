@@ -369,6 +369,38 @@ def news(q="Nasdaq+stocks"):
     return out
 
 # ---------- chạy ----------
+def zone_alerts(ffev, span):
+    """So lịch Forex Factory (tuần này + tuần sau) với lịch ghi cứng trong indicator NEWS ZONE (zone_schedule.json).
+    Trả về danh sách tin bị dời giờ/ngày hoặc không thấy trên lịch (có thể bị hoãn). None nếu không so được."""
+    try:
+        Z = json.load(open(os.path.join(ROOT, "zone_schedule.json"), encoding="utf-8"))["events"]
+    except Exception as ex:
+        print("zone_schedule.json lỗi:", ex, flush=True); return None
+    if not ffev or not span:
+        return None
+    MAPK = {"CPI_CORE_MM": "CPI", "CPI_YY": "CPI", "NFP": "NFP", "FED": "FED"}
+    ff = set()
+    for e in ffev:
+        if e["key"] in MAPK and re.match(r"^\d\d:\d\d$", e.get("time") or ""):
+            ff.add((MAPK[e["key"]], datetime.fromisoformat(f'{e["date"]}T{e["time"]}').replace(tzinfo=VN).astimezone(timezone.utc)))
+    z = [(x["k"], datetime.fromisoformat(x["utc"]).replace(tzinfo=timezone.utc)) for x in Z]
+    fmt = lambda t: t.astimezone(VN).strftime("%H:%M %d/%m/%Y") if t else None
+    NAME = {"CPI": "CPI", "FED": "Fed quyết định lãi suất", "NFP": "NFP"}
+    same = lambda k, t, k2, t2: k == k2 and abs((t - t2).total_seconds()) <= 3600
+    out = []
+    for k, t in sorted(ff, key=lambda x: x[1]):
+        if any(same(k, t, zk, zt) for zk, zt in z):
+            continue
+        near = min([zt for zk, zt in z if zk == k and abs((zt - t).days) <= 20], key=lambda zt: abs(zt - t), default=None)
+        out.append({"kind": NAME[k], "old": fmt(near), "new": fmt(t),
+                    "msg": (f"Indicator ghi {fmt(near)}, lịch mới {fmt(t)}" if near else f"Lịch mới {fmt(t)}, indicator không có tin này")})
+    lo, hi = span
+    for zk, zt in z:
+        if lo <= zt <= hi and not any(same(k, t, zk, zt) for k, t in ff) and not any(a["old"] == fmt(zt) for a in out):
+            out.append({"kind": NAME[zk], "old": fmt(zt), "new": None,
+                        "msg": f"Indicator ghi {fmt(zt)}, nhưng không thấy trên lịch Forex Factory – có thể bị hoãn"})
+    return out
+
 def main():
     log = []
     old = {}
@@ -423,10 +455,17 @@ def main():
         ev[k] = merged
     for e in old.get("events", []): put(e)
     for e in sched: put({**{"previous": None, "forecast": None, "actual": None, "manual": None, "note": ""}, **e})
+    ffev, span = [], None
     for wk in ("thisweek", "nextweek"):   # tuần này và tuần sau, tự có mà không cần sửa lịch tay
         js = safe(lambda: json.loads(get(f"https://nfs.faireconomy.media/ff_calendar_{wk}.json")), log=log)
         if js:
-            for e in parse_ff(js): put(e)
+            pe = parse_ff(js); ffev += pe
+            for e in pe: put(e)
+            ds = [datetime.fromisoformat(x["date"]).astimezone(timezone.utc) for x in js if x.get("date")]
+            if ds:
+                a, b = min(ds), max(ds)
+                span = (min(span[0], a), max(span[1], b)) if span else (a, b)
+    za = zone_alerts(ffev, span)
 
     now = datetime.now(VN)
     for e in ev.values():
@@ -474,6 +513,7 @@ def main():
     data = {"asOf": now.strftime("%d/%m/%Y %H:%M"), "updatedMs": int(now.timestamp() * 1000),
             "context": context, "events": events, "news": nw, "trendInfo": tinfo,
             "gold": {"context": gctx, "news": gnews, "trendInfo": ginfo}, "history": hist[-400:],
+            "zoneAlerts": za if za is not None else old.get("zoneAlerts", []),
             "log": log[-20:], "sources": [
                 {"title": "Forex Factory – lịch tin tuần này", "url": "https://www.forexfactory.com/calendar"},
                 {"title": "FRED – dữ liệu kinh tế Fed St. Louis", "url": "https://fred.stlouisfed.org/"},
