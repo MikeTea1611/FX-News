@@ -1,5 +1,5 @@
 // © NEWS ZONE – Vùng 4 giờ sau tin (Fed, CPI, sự kiện đặc biệt). Dùng khung M15.
-// Luật đã backtest trên USTEC và US500 (2021–2026):
+// Luật đã backtest trên USTEC và US500 (2021–2026). Cửa sổ 48 giờ mặc định tính theo giờ giao dịch (bỏ cuối tuần):
 //   • Vùng = đỉnh/đáy 4 giờ đầu sau giờ ra tin. NFP có thể bật để xem, nhưng backtest NFP chưa có lợi thế.
 //   • S0: nến M15 đầu tiên ĐÓNG ngoài vùng (trong 4–48 giờ sau tin) → vào ở giá mở nến kế tiếp.
 //   • S1: sau khi phá vùng, đặt lệnh chờ ở rìa vùng vừa bị phá, chờ giá hồi về khớp (còn hiệu lực đến hết 48 giờ).
@@ -36,6 +36,7 @@ cNfp     = input.color(#757575, "Màu nhãn NFP", group=gT)
 g2 = "Thời gian"
 zoneH = input.int(4,  "Số giờ tạo vùng sau tin", minval=1, maxval=12, group=g2)
 winH  = input.int(48, "Cửa sổ giao dịch (giờ sau tin)", minval=6, maxval=120, group=g2)
+tradeHrs = input.bool(true, "Tính cửa sổ theo giờ giao dịch (bỏ qua cuối tuần)", group=g2)
 g3 = "Sự kiện đặc biệt thêm (chọn giờ theo múi giờ biểu đồ)"
 x1on = input.bool(false, "Bật sự kiện thêm 1", group=g3, inline="x1")
 x1t  = input.time(1798761600000, "", group=g3, inline="x1")
@@ -84,6 +85,7 @@ type Zone
     int   phase = 1        // 1 đang tạo vùng · 2 chờ phá · 3 đã phá · 4 hết cửa sổ, không phá
     int   dir = 0
     int   tBrk = 0
+    int   tEnd = 0
     box   bx
     bool  needEnt = false
     int   s0 = 0           // 0 chưa · 1 đang mở · 2 đã đóng
@@ -102,6 +104,25 @@ type Zone
     line  lt1
 
 kindOn(int k) => k == 1 ? showCPI : k == 2 ? showFED : k == 3 ? showSPC : showNFP
+
+// thị trường đóng cửa cuối tuần: từ 21:00 UTC thứ Sáu đến 22:00 UTC Chủ nhật
+mktClosed(int t) =>
+    d = dayofweek(t, "UTC")
+    h = hour(t, "UTC")
+    d == dayofweek.saturday or (d == dayofweek.friday and h >= 21) or (d == dayofweek.sunday and h < 22)
+
+// thời điểm hết cửa sổ: cộng đủ số giờ giao dịch, không tính lúc thị trường đóng cửa cuối tuần
+winEnd(int t0) =>
+    int e = t0 + winMs
+    if tradeHrs
+        int tt = t0
+        int left = winH * 4
+        while left > 0
+            tt += 900000
+            if not mktClosed(tt)
+                left -= 1
+        e := tt
+    e
 
 tagName(k) => k == 1 ? "CPI" : k == 2 ? "Fed" : k == 4 ? "NFP" : "Sự kiện đặc biệt"
 
@@ -359,6 +380,7 @@ while ptr < array.size(evT)
     t0 = array.get(evT, ptr)
     if ptr >= nStart and time < t0 + zoneMs and kindOn(array.get(evK, ptr))
         z = Zone.new(t0, array.get(evK, ptr), high, low, na)
+        z.tEnd := winEnd(t0)
         if showBox
             z.bx := box.new(t0, high, t0 + zoneMs, low, xloc=xloc.bar_time, bgcolor=cZone, border_color=color.new(cEdge, 60), border_width=wEdge, border_style=sEdge)
         if showTag
@@ -383,11 +405,11 @@ if array.size(zones) > 0
                 z.phase := 2
                 z.mid := (z.hi + z.lo) / 2
                 if showFrm
-                    box.new(z.t0, z.hi, z.t0 + winMs, z.lo, xloc=xloc.bar_time, bgcolor=cFrm, border_color=cEdge, border_width=wEdge, border_style=sEdge)
+                    box.new(z.t0, z.hi, z.tEnd, z.lo, xloc=xloc.bar_time, bgcolor=cFrm, border_color=cEdge, border_width=wEdge, border_style=sEdge)
                 if showMid
-                    line.new(z.t0, z.mid, z.t0 + winMs, z.mid, xloc=xloc.bar_time, color=cMid, style=sMid, width=wMid)
+                    line.new(z.t0, z.mid, z.tEnd, z.mid, xloc=xloc.bar_time, color=cMid, style=sMid, width=wMid)
                     if showMidT
-                        label.new(z.t0 + winMs, z.mid, "50%", xloc=xloc.bar_time, style=label.style_label_left, color=color.new(color.black, 100), textcolor=cMid, size=tSz)
+                        label.new(z.tEnd, z.mid, "50%", xloc=xloc.bar_time, style=label.style_label_left, color=color.new(color.black, 100), textcolor=cMid, size=tSz)
         // 2) vào lệnh S0 ở giá mở nến ngay sau nến phá vùng
         if z.needEnt and time > z.tBrk
             z.needEnt := false
@@ -401,7 +423,7 @@ if array.size(zones) > 0
                 z.lt0 := line.new(time, z.tp0, time, z.tp0, xloc=xloc.bar_time, color=cTP, width=wS0)
         // 3) chờ nến đóng ngoài vùng
         if z.phase == 2
-            if time < z.t0 + winMs
+            if time < z.tEnd
                 if close > z.hi or close < z.lo
                     z.dir := close > z.hi ? 1 : -1
                     z.phase := 3, z.tBrk := time, z.needEnt := true
@@ -410,9 +432,9 @@ if array.size(zones) > 0
                     if showS1
                         z.lim := z.dir > 0 ? z.hi : z.lo
                         z.s1 := 0
-                        z.le1 := line.new(time, z.lim, z.t0 + winMs, z.lim, xloc=xloc.bar_time, color=color.new(cEnt, 40), width=wS1, style=sPend)
+                        z.le1 := line.new(time, z.lim, z.tEnd, z.lim, xloc=xloc.bar_time, color=color.new(cEnt, 40), width=wS1, style=sPend)
                         if showS1T
-                            label.new(z.t0 + winMs, z.lim, "Lệnh chờ ở rìa", xloc=xloc.bar_time, style=label.style_none, textcolor=cEnt, size=tSz)
+                            label.new(z.tEnd, z.lim, "Lệnh chờ ở rìa", xloc=xloc.bar_time, style=label.style_none, textcolor=cEnt, size=tSz)
             else
                 z.phase := 4
         // 4) theo dõi lệnh S0
@@ -426,7 +448,7 @@ if array.size(zones) > 0
                 z.s0 := 2, closeTrade(z.tp0, true, z.dir)
         // 5) lệnh chờ S1 ở rìa vùng
         if z.s1 == 0 and time > z.tBrk
-            if time >= z.t0 + winMs
+            if time >= z.tEnd
                 z.s1 := -1
                 line.set_color(z.le1, color.new(cEnt, 80))
             else if z.dir > 0 ? low <= z.lim : high >= z.lim
@@ -453,7 +475,7 @@ if array.size(zones) > 0
             else if hitTP
                 z.s1 := 2, closeTrade(z.tp1, true, z.dir)
         // dọn vùng đã xong
-        if time >= z.t0 + winMs and z.s0 != 1 and z.s1 != 1 and z.phase != 1 and not z.needEnt
+        if time >= z.tEnd and z.s0 != 1 and z.s1 != 1 and z.phase != 1 and not z.needEnt
             array.remove(zones, i)
 
 // bảng tin kế tiếp
