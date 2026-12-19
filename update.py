@@ -79,6 +79,25 @@ def yahoo(sym):
             out.append((datetime.fromtimestamp(t, timezone.utc).date(), float(c)))
     return out
 
+def yahoo_1h(sym):
+    """Nến 1 giờ 60 ngày gần nhất (UTC): [(datetime, high, low, close)]."""
+    js = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=60d&interval=60m"))
+    r = js["chart"]["result"][0]; q = r["indicators"]["quote"][0]
+    return [(datetime.fromtimestamp(t, timezone.utc), float(h), float(l), float(c))
+            for t, h, l, c in zip(r["timestamp"], q["high"], q["low"], q["close"]) if None not in (h, l, c)]
+
+STRONG = {"CPI_CORE_MM", "NFP", "FED", "SPECIAL", "PCE_CORE"}
+
+def move48(bars, t_utc):
+    """Kiểm định tin: giá đi xa nhất lên/xuống và ròng (%) trong 48 giờ sau tin."""
+    before = [b for b in bars if b[0] <= t_utc - timedelta(hours=1)]
+    after = [b for b in bars if t_utc - timedelta(hours=1) < b[0] <= t_utc + timedelta(hours=47)]
+    if not before or len(after) < 30:
+        return None   # chưa đủ 48 giờ
+    p0 = before[-1][3]
+    return {"up": round(pct(max(b[1] for b in after), p0), 2), "dn": round(pct(min(b[2] for b in after), p0), 2),
+            "net": round(pct(after[-1][3], p0), 2)}
+
 def stooq(sym):
     txt = get(f"https://stooq.com/q/d/l/?s={sym}&i=d")
     out = []
@@ -416,6 +435,21 @@ def main():
         if released and e.get("actual") is None and e["key"] not in ("FED_TONE", "EARNINGS", "OTHER"):
             a = actual_from_fred(e["key"], rel, F)
             if a is not None: e["actual"] = a
+
+    # kiểm định tin mạnh: NAS (hợp đồng tương lai NQ) và vàng (GC) chạy bao nhiêu trong 48 giờ sau tin
+    bars = {"nas": safe(yahoo_1h, "NQ=F", log=log) or [], "gold": safe(yahoo_1h, "GC=F", log=log) or []}
+    for e in ev.values():
+        if e["key"] not in STRONG or e.get("move", {}).get("done"):
+            continue
+        tm = e.get("time") or ""
+        if not re.match(r"^\d\d:\d\d$", tm):
+            continue
+        t_utc = datetime.fromisoformat(f'{e["date"]}T{tm}').replace(tzinfo=VN).astimezone(timezone.utc)
+        if t_utc > datetime.now(timezone.utc) - timedelta(hours=48):
+            continue
+        mv = {a: move48(b, t_utc) for a, b in bars.items() if b}
+        if mv and all(mv.get(a) for a in ("nas", "gold")):
+            e["move"] = {**mv, "done": True}
 
     lo, hi = (now - timedelta(days=21)).strftime("%Y-%m-%d"), (now + timedelta(days=45)).strftime("%Y-%m-%d")
     events = sorted([e for e in ev.values() if lo <= e["date"] <= hi], key=lambda e: (e["date"], e.get("time") or ""))

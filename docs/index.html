@@ -108,7 +108,7 @@ tr.cur td{background:rgba(13,118,128,.08)}
 <section class="band" style="padding-top:0"><div class="wrap">
   <h2>Lịch tin (giờ Việt Nam)</h2>
   <p class="muted" style="margin-top:-8px">Vạch đỏ bên trái là tin dễ làm giá chạy mạnh. Điểm chỉ có khi đã có số thực tế.</p>
-  <div class="scroll"><table class="stack" id="cal"><thead><tr><th>Ngày</th><th>Giờ</th><th>Tin</th><th>Kỳ trước</th><th>Dự báo</th><th>Thực tế</th><th>Điểm</th><th>Giữ lệnh</th></tr></thead><tbody><tr><td colspan="8" class="muted">Chưa có lịch.</td></tr></tbody></table></div>
+  <div class="scroll"><table class="stack" id="cal"><thead><tr><th>Ngày</th><th>Giờ</th><th>Tin</th><th>Kỳ trước</th><th>Dự báo</th><th>Thực tế</th><th>Điểm</th><th>Cửa sổ / Kiểm định 48 giờ</th></tr></thead><tbody><tr><td colspan="8" class="muted">Chưa có lịch.</td></tr></tbody></table></div>
 </div></section>
 
 <style>
@@ -126,7 +126,7 @@ tr.cur td{background:rgba(13,118,128,.08)}
   <h2 style="margin-top:28px;font-size:18px">Nguồn</h2>
   <ul id="src" class="muted" style="padding-left:18px"></ul>
   <details style="margin-top:20px"><summary style="cursor:pointer;font-weight:600;min-height:44px">Cách chấm điểm</summary>
-    <p class="muted">Mỗi yếu tố bối cảnh −2 đến +2, cộng lại từ −12 đến +12. Tin có số: (thực tế − dự báo) ÷ ngưỡng, giới hạn ±2, nhân hướng và trọng số. Hướng −1 nghĩa là số cao hơn dự báo là xấu (lạm phát nóng, việc làm mạnh khi Fed đang tăng lãi). Với vàng, tin tăng trưởng (GDP, ISM) đổi dấu: kinh tế khỏe làm USD mạnh, bất lợi cho vàng. Bối cảnh vàng thay cổ phiếu AI bằng đồng USD (1 tháng), xu hướng theo EMA200 ngày của vàng, và chấm giá dầu đổi chiều theo Fed: Fed có tăng lãi trong 6 tháng thì dầu tăng là xấu cho vàng (lạm phát, lãi suất cao như 2026); Fed có cắt lãi thì dầu tăng, chiến sự là tốt cho vàng (tin trú ẩn như 2025); Fed đứng yên thì không chấm. Với NAS, dầu tăng luôn là xấu. Bối cảnh được chấm tự động bằng luật cố định từ dữ liệu FRED: Fed theo số lần tăng/cắt 6 tháng; lợi suất theo mức và thay đổi 1 tháng; lạm phát theo CPI lõi m/m; AI/chip theo chênh lệch Nasdaq 100 với S&P 500 trong 1 tháng; xu hướng theo EMA200 ngày; rủi ro khác theo giá dầu 1 tháng. Fed giọng điệu và kết quả kinh doanh không có số nên không chấm tự động. Tin tức chấm theo từ khóa trong tiêu đề, chỉ để tham khảo. Tổng = bối cảnh + tin 14 ngày qua. Từ −5 đến −3 ưu tiên sell, −2 đến +2 trung tính, +3 đến +5 ưu tiên buy. Cách chấm này chưa được backtest: chỉ dùng làm thiên hướng, vào lệnh vẫn theo luật kỹ thuật. Số thực tế lấy từ FRED, thường có sau giờ công bố vài giờ. Dự báo lấy từ Forex Factory, chỉ có cho tuần hiện tại. Kiểm tra lại con số trước khi trade. Ô giữ lệnh dưới phổ điểm: nếu có tin mạnh (Fed, CPI lõi, NFP, PCE lõi, kết quả kinh doanh lớn) trong 48 giờ tới thì lệnh ở vùng cản có khả năng đi xa, nên giữ qua tin với khối lượng nhỏ hơn hoặc vào sau tin. Nếu không có thì chốt sớm ở vùng kế tiếp. Quy luật rút từ NAS tháng 10–12/2026, chưa backtest.</p>
+    <p class="muted">Mỗi yếu tố bối cảnh −2 đến +2, cộng lại từ −12 đến +12. Tin có số: (thực tế − dự báo) ÷ ngưỡng, giới hạn ±2, nhân hướng và trọng số. Hướng −1 nghĩa là số cao hơn dự báo là xấu (lạm phát nóng, việc làm mạnh khi Fed đang tăng lãi). Với vàng, tin tăng trưởng (GDP, ISM) đổi dấu: kinh tế khỏe làm USD mạnh, bất lợi cho vàng. Bối cảnh vàng thay cổ phiếu AI bằng đồng USD (1 tháng), xu hướng theo EMA200 ngày của vàng, và chấm giá dầu đổi chiều theo Fed: Fed có tăng lãi trong 6 tháng thì dầu tăng là xấu cho vàng (lạm phát, lãi suất cao như 2026); Fed có cắt lãi thì dầu tăng, chiến sự là tốt cho vàng (tin trú ẩn như 2025); Fed đứng yên thì không chấm. Với NAS, dầu tăng luôn là xấu. Bối cảnh được chấm tự động bằng luật cố định từ dữ liệu FRED: Fed theo số lần tăng/cắt 6 tháng; lợi suất theo mức và thay đổi 1 tháng; lạm phát theo CPI lõi m/m; AI/chip theo chênh lệch Nasdaq 100 với S&P 500 trong 1 tháng; xu hướng theo EMA200 ngày; rủi ro khác theo giá dầu 1 tháng. Fed giọng điệu và kết quả kinh doanh không có số nên không chấm tự động. Tin tức chấm theo từ khóa trong tiêu đề, chỉ để tham khảo. Tổng = bối cảnh + tin 14 ngày qua. Từ −5 đến −3 ưu tiên sell, −2 đến +2 trung tính, +3 đến +5 ưu tiên buy. Cách chấm này chưa được backtest: chỉ dùng làm thiên hướng, vào lệnh vẫn theo luật kỹ thuật. Số thực tế lấy từ FRED, thường có sau giờ công bố vài giờ. Dự báo lấy từ Forex Factory, chỉ có cho tuần hiện tại. Kiểm tra lại con số trước khi trade. Ô cửa sổ giao dịch dưới phổ điểm: theo backtest 2021–2026 trên USTEC và XAUUSD M15, lệnh vào từ giờ thứ 4 đến giờ thứ 48 sau CPI, NFP, Fed và sự kiện đặc biệt cho kết quả tốt hơn hẳn lúc bình thường (vàng lúc bình thường chỉ hòa vốn). Cột kiểm định 48 giờ ghi giá đi xa nhất lên, xuống và ròng trong 48 giờ sau mỗi tin mạnh (NAS theo hợp đồng tương lai NQ, vàng theo GC, nến 1 giờ từ Yahoo), để đối chiếu tin có làm giá chạy hay không. Sự kiện đặc biệt (⚡) sửa trong file special.json.</p>
   </details>
 </div></section>
 
@@ -163,15 +163,29 @@ function render(){
   $('fCtx').textContent=fmt(ctxSum);$('fEv').textContent=fmt(evSum);
   const nx=evs.find(e=>e.date>=today&&(EV[e.key]||EV.OTHER)[3]&&num(e.actual)===null&&num(e.manual)===null);
   $('fNext').textContent=nx?`${dmy(nx.date)} ${nx.time||''}`:'–';
-  // Gợi ý giữ lệnh: có tin mạnh trong 48 giờ tới hay không (giờ VN = UTC+7)
+  // Cửa sổ giao dịch: từ giờ thứ 4 đến giờ thứ 48 sau tin mạnh (giờ VN = UTC+7)
   const tVN=e=>Date.parse(`${e.date}T${e.time&&/^\d\d:\d\d$/.test(e.time)?e.time:'12:00'}:00+07:00`);
-  const now=Date.now();const up=evs.filter(e=>(EV[e.key]||EV.OTHER)[3]&&tVN(e)>now&&num(e.actual)===null).sort((a,b)=>tVN(a)-tVN(b));
-  const n0=up[0];const hrs=n0?(tVN(n0)-now)/36e5:null;const H=$('hold');
-  if(n0&&hrs<=48){H.className='hold go';H.innerHTML=`<b>Có tin mạnh trong ${Math.max(1,Math.round(hrs))} giờ tới: ${esc(n0.name)} (${dmy(n0.date)} ${esc(n0.time||'')})</b><p>Lệnh ở vùng cản hoặc EMA200 H4 lúc này có khả năng đi xa. Giữ lệnh qua tin với khối lượng nhỏ hơn, dời SL về hòa vốn trước giờ tin, hoặc chờ tin ra rồi mới vào theo nến M15.</p><p class="muted">Tháng 10–12/2026 trên NAS, các cú giảm thật đều trùng tin Fed, kết quả kinh doanh Big Tech hoặc bầu cử. Quy luật này chưa backtest.</p>`}
-  else{H.className='hold';H.innerHTML=`<b>Không có tin mạnh trong 48 giờ tới${n0?`. Tin mạnh kế tiếp: ${esc(n0.name)}, ${dmy(n0.date)} ${esc(n0.time||'')} (còn khoảng ${Math.round(hrs/24)} ngày)`:''}</b><p>Kỳ vọng thấp: giá dễ chỉ chạy giữa hai vùng. Chốt lời sớm ở vùng hỗ trợ hoặc kháng cự kế tiếp, không ôm lệnh chờ đi xa.</p><p class="muted">Quy luật rút từ NAS tháng 10–12/2026, chưa backtest.</p>`}
+  const hhmm=ms=>{const d=new Date(ms+7*36e5);return `${String(d.getUTCDate()).padStart(2,'0')}/${String(d.getUTCMonth()+1).padStart(2,'0')} ${String(d.getUTCHours()).padStart(2,'0')}:${String(d.getUTCMinutes()).padStart(2,'0')}`};
+  const strong=evs.filter(e=>(EV[e.key]||EV.OTHER)[3]&&e.key!=='FED_TONE'&&e.key!=='EARNINGS'&&/^\d\d:\d\d$/.test(e.time||''));
+  const now=Date.now();const H=$('hold');
+  const open=strong.filter(e=>now>=tVN(e)+4*36e5&&now<=tVN(e)+48*36e5).sort((a,b)=>tVN(b)-tVN(a))[0];
+  const wait=strong.filter(e=>now>=tVN(e)&&now<tVN(e)+4*36e5)[0];
+  const nxt=strong.filter(e=>tVN(e)>now).sort((a,b)=>tVN(a)-tVN(b))[0];
+  const rule='<p class="muted">Luật: chỉ vào lệnh từ giờ thứ 4 đến giờ thứ 48 sau CPI, NFP, Fed, PCE lõi hoặc sự kiện ⚡. Ưu tiên NAS; vàng chỉ vào khi không có lệnh NAS đang mở. Ngoài cửa sổ: không vào lệnh mới.</p>';
+  if(open){const end=tVN(open)+48*36e5;H.className='hold go';H.innerHTML=`<b>ĐANG MỞ cửa sổ giao dịch sau ${esc(open.name)}</b><p>Từ ${hhmm(tVN(open)+4*36e5)} đến ${hhmm(end)}, còn khoảng ${Math.max(1,Math.round((end-now)/36e5))} giờ.</p>${rule}`}
+  else if(wait){const st=tVN(wait)+4*36e5;H.className='hold';H.innerHTML=`<b>Đang chờ 4 giờ sau ${esc(wait.name)}: chưa vào lệnh</b><p>Cửa sổ mở lúc ${hhmm(st)} (còn khoảng ${Math.max(1,Math.round((st-now)/36e5))} giờ). Nến đầu sau tin hay đảo chiều.</p>${rule}`}
+  else{H.className='hold';H.innerHTML=`<b>Ngoài cửa sổ giao dịch${nxt?`. Tin mạnh kế tiếp: ${esc(nxt.name)}, ${hhmm(tVN(nxt))}`:''}</b>${nxt?`<p>Cửa sổ sẽ mở từ ${hhmm(tVN(nxt)+4*36e5)} đến ${hhmm(tVN(nxt)+48*36e5)}${(tVN(nxt)-now)/864e5>=1?` (còn khoảng ${Math.round((tVN(nxt)-now)/864e5)} ngày)`:` (còn khoảng ${Math.max(1,Math.round((tVN(nxt)-now)/36e5))} giờ)`}.</p>`:''}${rule}`}
   $('ctx').innerHTML=CTX.map(([k,lab])=>{const c=ctx.find(x=>x.key===k)||{};const s=num(c.score);
     const dots=[-2,-1,0,1,2].map(v=>`<i class="${s!==null&&v===s?'on '+(v<0?'n':v>0?'p':'z'):''}"></i>`).join('');
     return `<div class="cx"><h3><span>${lab}</span><span class="sc ${s<0?'neg':s>0?'pos':''}">${fmt(s)}</span></h3><div class="dots">${dots}</div><p>${esc(c.status||'Chưa có')}</p><p class="why">${esc(c.why||'')}</p></div>`}).join('');
+  const pf=v=>(v>0?'+':'')+v.toFixed(1)+'%';
+  const winCell=(e,c)=>{
+    if(!c[3]||e.key==='FED_TONE'||e.key==='EARNINGS')return c[3]?'Tin mạnh, không mở cửa sổ':'Tin nhỏ';
+    const mv=e.move&&e.move[asset];
+    if(mv)return `<b>${asset==='gold'?'Vàng':'NAS'}: lên ${pf(mv.up)} / xuống ${pf(mv.dn)}</b>, ròng ${pf(mv.net)}`;
+    if(!/^\d\d:\d\d$/.test(e.time||''))return 'Chưa có giờ';
+    const t=tVN(e);if(now<t+48*36e5)return `Vào từ ${hhmm(t+4*36e5)} đến ${hhmm(t+48*36e5)}`;
+    return 'Chưa có số kiểm định';};
   // chia nhóm theo tuần (thứ Hai đến Chủ nhật, giờ VN)
   const mon=(o=0)=>{const d=new Date();const w=(d.getDay()+6)%7;d.setDate(d.getDate()-w+o*7);return todayStr(d)};
   const w0=mon(0),w1=mon(1),w2=mon(2);
@@ -180,7 +194,7 @@ function render(){
   const lab={'Đã qua':'Đã qua','Tuần này':`Tuần này (${rng(w0,w1)})`,'Tuần sau':`Tuần sau (${rng(w1,w2)})`,'Sau đó':'Các tuần sau đó'};
   let lastG='';
   $('cal').tBodies[0].innerHTML=evs.length?evs.map(e=>{const g=grp(e);const hd=g!==lastG?`<tr class="grp${g==='Tuần này'?' now':''}"><td colspan="8">${g==='Tuần này'?'● ':''}${lab[g]}</td></tr>`:'';lastG=g;return hd+(()=>{const c=EV[e.key]||EV.OTHER;const s=e._s;
-    return `<tr class="${c[3]?'hot':''} ${e.date<today?'past':''} ${g==='Tuần này'?'cur':''}"><td>${dmy(e.date)}</td><td>${esc(e.time)}</td><td class="nm">${esc(e.name)}${e.note?`<div class="muted">${esc(e.note)}</div>`:''}</td><td>${esc(e.previous??'')}</td><td>${esc(e.forecast??'')}</td><td>${esc(e.actual??'')}</td><td class="sc ${s<0?'neg':s>0?'pos':''}">${s===null?'':fmt(s)}</td><td class="muted">${c[3]?'Giữ qua tin hoặc vào sau tin':'Tin nhỏ, ít khi kéo giá xa'}</td></tr>`})()}).join(''):'<tr><td colspan="8" class="muted">Chưa có lịch.</td></tr>';
+    return `<tr class="${c[3]?'hot':''} ${e.date<today?'past':''} ${g==='Tuần này'?'cur':''}"><td>${dmy(e.date)}</td><td>${esc(e.time)}</td><td class="nm">${esc(e.name)}${e.note?`<div class="muted">${esc(e.note)}</div>`:''}</td><td>${esc(e.previous??'')}</td><td>${esc(e.forecast??'')}</td><td>${esc(e.actual??'')}</td><td class="sc ${s<0?'neg':s>0?'pos':''}">${s===null?'':fmt(s)}</td><td class="muted">${winCell(e,c)}</td></tr>`})()}).join(''):'<tr><td colspan="8" class="muted">Chưa có lịch.</td></tr>';
   const nw=(A.news||[]).slice(0,8);
   $('news').innerHTML=nw.length?nw.map(n=>{const i=num(n.impact)||0;return `<li><span class="imp ${i<0?'neg':i>0?'pos':''}">${i<0?'▼':i>0?'▲':'•'}</span><span class="t">${/^https:\/\//.test(n.url||"")?`<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)}</span><span class="w">${esc(n.timeVN||'')} · ${esc(n.why||'')}</span></li>`}).join(''):'<li class="muted">Chưa có tin.</li>';
   const src=(data.sources||[]).filter(s=>/^https:\/\//.test(s.url||'')).slice(0,15);
