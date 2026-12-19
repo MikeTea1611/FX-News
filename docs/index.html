@@ -51,13 +51,14 @@ body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bot
 #mark{position:absolute;top:-30px;transform:translateX(-50%);text-align:center;font-weight:800;font-size:20px;transition:left .6s}
 #mark::after{content:"";display:block;width:4px;height:calc(clamp(64px,9vw,96px) + 12px);background:var(--ink);margin:2px auto 0;border-radius:2px}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}
-.fig{border-top:2px solid var(--ink);padding-top:8px}.fig b{display:block;font-size:34px;font-weight:800;line-height:1.1}
+.fig{border-top:2px solid var(--ink);padding-top:8px;min-width:0}.fig b{display:block;font-size:34px;font-weight:800;line-height:1.1;white-space:nowrap}
+@media(max-width:600px){.figs{grid-template-columns:1fr 1fr;gap:10px 14px}.figs .fig:nth-child(3){grid-column:1/-1}.fig b{font-size:28px}}
 #msg{margin-top:12px;font-weight:600;color:var(--claret)}
 .timers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
 .tm{background:var(--card);border-radius:10px;padding:12px 16px}.tm small{display:block;font-size:13px;color:var(--mute)}
 .tm b{display:block;font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.5px;margin:2px 0}
 .tm span{font-size:13px}.tm.win b{color:var(--claret)}
-@media(max-width:560px){.tm b{font-size:24px}}
+@media(max-width:560px){.timers{grid-template-columns:1fr;gap:8px}.tm{padding:10px 14px}.tm b{font-size:26px;white-space:nowrap}}
 .hold{margin-top:12px;border-radius:10px;padding:14px 18px;background:var(--card);border-left:6px solid #8f8581}
 .hold.go{border-left-color:var(--claret)}.hold b{font-size:19px;display:block;margin-bottom:4px}.hold p{margin:4px 0 0;font-size:15px}
 </style>
@@ -116,20 +117,19 @@ tr.cur td{background:rgba(13,118,128,.08)}
 .wtabs button{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:7px 14px;min-height:36px;cursor:pointer}
 .wtabs button.on{background:var(--ink);color:var(--bg,#ffe3dc)}.wtabs button.now{border-color:var(--teal);color:var(--teal)}
 .wtabs button.now.on{background:var(--teal);color:#fff}.wtabs button small{font-weight:400;opacity:.75;margin-left:4px}
-.sm{display:none}
+.sm{display:none}.scrollhint{display:none;font-size:12px;color:var(--mute);margin:-4px 0 6px}
 @media(max-width:600px){
- #cal{table-layout:fixed;font-size:12.5px}#cal td,#cal th{padding:7px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
- #cal .c-p,#cal .c-s,#cal td:nth-child(4),#cal td:nth-child(7){display:none}
- #cal .c-d{width:44px}#cal .c-t{width:44px}#cal .c-n{width:38px}#cal .c-w{width:78px}
+ .scroll{-webkit-overflow-scrolling:touch;margin-inline:-4px;padding-bottom:6px}
+ #cal{min-width:760px;font-size:13px}#cal td,#cal th{padding:7px 8px;white-space:nowrap}
+ #cal td.nm{white-space:normal;min-width:190px;max-width:240px}
  .wtabs{flex-wrap:nowrap;gap:5px}.wtabs button{font-size:13px;padding:6px 9px;min-height:34px;white-space:nowrap}.wtabs button small{margin-left:2px}
- #cal td.nm .muted{display:none}#cal tr.open td{white-space:normal}#cal tr.open td.nm .muted{display:block}
- .lg{display:none}.sm{display:inline}}
+ .scrollhint{display:block}}
 .sc{font-weight:800;white-space:nowrap}.neg{color:var(--claret)}.pos{color:var(--teal)}
 </style>
 <section class="band" style="padding-top:0"><div class="wrap">
   <h2>Lịch tin (giờ Việt Nam)</h2>
   <p class="muted" style="margin-top:-8px">Vạch đỏ bên trái là tin dễ làm giá chạy mạnh. Điểm chỉ có khi đã có số thực tế.</p>
-  <div class="wtabs" id="wtabs" role="tablist"></div><div class="scroll"><table id="cal"><thead><tr><th class="c-d">Ngày</th><th class="c-t">Giờ</th><th>Tin</th><th class="c-p">Kỳ trước</th><th class="c-n"><span class="lg">Dự báo</span><span class="sm">DB</span></th><th class="c-n"><span class="lg">Thực tế</span><span class="sm">TT</span></th><th class="c-s">Điểm</th><th class="c-w"><span class="lg">Cửa sổ / Kiểm định 48 giờ</span><span class="sm">48 giờ</span></th></tr></thead><tbody><tr><td colspan="8" class="muted">Chưa có lịch.</td></tr></tbody></table></div>
+  <div class="wtabs" id="wtabs" role="tablist"></div><div class="scrollhint">Vuốt ngang bảng để xem đủ các cột →</div><div class="scroll"><table id="cal"><thead><tr><th class="c-d">Ngày</th><th class="c-t">Giờ</th><th>Tin</th><th class="c-p">Kỳ trước</th><th class="c-n"><span class="lg">Dự báo</span><span class="sm" hidden>DB</span></th><th class="c-n"><span class="lg">Thực tế</span><span class="sm" hidden>TT</span></th><th class="c-s">Điểm</th><th class="c-w"><span class="lg">Cửa sổ / Kiểm định 48 giờ</span><span class="sm" hidden>48 giờ</span></th></tr></thead><tbody><tr><td colspan="8" class="muted">Chưa có lịch.</td></tr></tbody></table></div>
 </div></section>
 
 <style>
@@ -203,12 +203,12 @@ function render(){
     return `<div class="cx"><h3><span>${lab}</span><span class="sc ${s<0?'neg':s>0?'pos':''}">${fmt(s)}</span></h3><div class="dots">${dots}</div><p>${esc(c.status||'Chưa có')}</p><p class="why">${esc(c.why||'')}</p></div>`}).join('');
   const pf=v=>(v>0?'+':'')+v.toFixed(1)+'%';
   const winCell=(e,c)=>{
-    if(!c[3]||e.key==='FED_TONE'||e.key==='EARNINGS')return c[3]?'<span class="lg">Tin mạnh, không mở cửa sổ</span><span class="sm">–</span>':'<span class="lg">Tin nhỏ</span><span class="sm">nhỏ</span>';
+    if(!c[3]||e.key==='FED_TONE'||e.key==='EARNINGS')return c[3]?'<span class="lg">Tin mạnh, không mở cửa sổ</span><span class="sm" hidden>–</span>':'<span class="lg">Tin nhỏ</span><span class="sm" hidden>nhỏ</span>';
     const mv=e.move&&e.move[asset];
-    if(mv)return `<span class="lg"><b>${asset==='gold'?'Vàng':'NAS'}: lên ${pf(mv.up)} / xuống ${pf(mv.dn)}</b>, ròng ${pf(mv.net)}</span><span class="sm"><b>${pf(mv.up)}/${pf(mv.dn)}</b></span>`;
-    if(!/^\d\d:\d\d$/.test(e.time||''))return '<span class="lg">Chưa có giờ</span><span class="sm">?</span>';
-    const t=tVN(e);if(now<t+48*36e5)return `<span class="lg">Vào từ ${hhmm(t+4*36e5)} đến ${hhmm(t+48*36e5)}</span><span class="sm">${hhmm(t+4*36e5)}</span>`;
-    return '<span class="lg">Chưa có số kiểm định</span><span class="sm">chờ số</span>';};
+    if(mv)return `<span class="lg"><b>${asset==='gold'?'Vàng':'NAS'}: lên ${pf(mv.up)} / xuống ${pf(mv.dn)}</b>, ròng ${pf(mv.net)}</span><span class="sm" hidden><b>${pf(mv.up)}/${pf(mv.dn)}</b></span>`;
+    if(!/^\d\d:\d\d$/.test(e.time||''))return '<span class="lg">Chưa có giờ</span><span class="sm" hidden>?</span>';
+    const t=tVN(e);if(now<t+48*36e5)return `<span class="lg">Vào từ ${hhmm(t+4*36e5)} đến ${hhmm(t+48*36e5)}</span><span class="sm" hidden>${hhmm(t+4*36e5)}</span>`;
+    return '<span class="lg">Chưa có số kiểm định</span><span class="sm" hidden>chờ số</span>';};
   // chia nhóm theo tuần (thứ Hai đến Chủ nhật, giờ VN)
   const mon=(o=0)=>{const d=new Date();const w=(d.getDay()+6)%7;d.setDate(d.getDate()-w+o*7);return todayStr(d)};
   const w0=mon(0),w1=mon(1),w2=mon(2);
