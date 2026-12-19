@@ -357,6 +357,14 @@ def main():
         try: old = json.load(open(OUT, encoding="utf-8"))
         except Exception: old = {}
     sched = json.load(open(os.path.join(ROOT, "schedule.json"), encoding="utf-8"))
+    # sự kiện đặc biệt mày tự thêm (bầu cử, chiến tranh, Jackson Hole...) trong special.json
+    try:
+        for e in json.load(open(os.path.join(ROOT, "special.json"), encoding="utf-8")):
+            if e.get("date") and e.get("name"):
+                sched.append({"date": e["date"], "time": e.get("time", ""), "key": "SPECIAL",
+                              "name": "⚡ " + e["name"], "note": e.get("note", "Sự kiện đặc biệt")})
+    except Exception as ex:
+        print("special.json lỗi:", ex, flush=True)
 
     F = {}
     names = ["DFEDTARU", "DGS10", "CPILFESL", "CPIAUCSL", "PAYEMS", "UNRATE", "PPIFIS", "RSAFS", "JTSJOL",
@@ -388,7 +396,7 @@ def main():
     # gộp lịch: cũ + lịch chính thức + Forex Factory tuần này
     ev = {}
     def put(e):
-        k = (e["key"], e["date"]) if e["key"] != "OTHER" else (e["name"], e["date"])
+        k = (e["key"], e["date"]) if e["key"] not in ("OTHER", "SPECIAL") else (e["name"], e["date"])
         cur = ev.get(k, {})
         merged = {**cur, **{x: y for x, y in e.items() if y not in (None, "")}}
         for x in ("previous", "forecast", "actual", "manual", "note"):
