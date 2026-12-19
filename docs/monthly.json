@@ -1,5 +1,5 @@
 {
- "generated": "20/12/2026 02:34",
+ "generated": "20/12/2026 02:38",
  "rows": [
   {
    "month": "2026-01",
@@ -51,6 +51,60 @@
     "ret": 9.31,
     "range": 22.84,
     "hit": true
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 3,
+      "side": 1,
+      "ret": 0.11,
+      "fav": 2.51,
+      "adv": 2.23,
+      "dirOK": true
+     },
+     "B": {
+      "score": 1,
+      "side": 0,
+      "ret": 0.11,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": 1,
+      "side": 0,
+      "ret": 0.11,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    },
+    "gold": {
+     "A": {
+      "score": 4,
+      "side": 1,
+      "ret": 9.33,
+      "fav": 28.71,
+      "adv": 0.47,
+      "dirOK": true
+     },
+     "B": {
+      "score": 2,
+      "side": 0,
+      "ret": 9.33,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": 2,
+      "side": 0,
+      "ret": 9.33,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    }
    }
   },
   {
@@ -103,6 +157,60 @@
     "ret": 10.6,
     "range": 12.79,
     "hit": true
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 3,
+      "side": 1,
+      "ret": -2.09,
+      "fav": 1.37,
+      "adv": 4.33,
+      "dirOK": false
+     },
+     "B": {
+      "score": 1,
+      "side": 0,
+      "ret": -2.09,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": 1,
+      "side": 0,
+      "ret": -2.09,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    },
+    "gold": {
+     "A": {
+      "score": 6,
+      "side": 1,
+      "ret": 8.97,
+      "fav": 10.03,
+      "adv": 8.16,
+      "dirOK": true
+     },
+     "B": {
+      "score": 4,
+      "side": 1,
+      "ret": 8.97,
+      "fav": 10.03,
+      "adv": 8.16,
+      "dirOK": true
+     },
+     "C": {
+      "score": 5,
+      "side": 1,
+      "ret": 8.97,
+      "fav": 10.03,
+      "adv": 8.16,
+      "dirOK": true
+     }
+    }
    }
   },
   {
@@ -155,6 +263,60 @@
     "ret": -11.44,
     "range": 21.37,
     "hit": false
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 3,
+      "side": 1,
+      "ret": -3.49,
+      "fav": 2.4,
+      "adv": 7.15,
+      "dirOK": false
+     },
+     "B": {
+      "score": 2,
+      "side": 0,
+      "ret": -3.49,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": -1,
+      "side": 0,
+      "ret": -3.49,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    },
+    "gold": {
+     "A": {
+      "score": 3,
+      "side": 1,
+      "ret": -13.29,
+      "fav": 1.38,
+      "adv": 23.51,
+      "dirOK": false
+     },
+     "B": {
+      "score": 2,
+      "side": 0,
+      "ret": -13.29,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": 2,
+      "side": 0,
+      "ret": -13.29,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    }
    }
   },
   {
@@ -207,6 +369,60 @@
     "ret": -0.39,
     "range": 6.97,
     "hit": false
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 0,
+      "side": 0,
+      "ret": 14.94,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "B": {
+      "score": -4,
+      "side": -1,
+      "ret": 14.94,
+      "fav": 1.55,
+      "adv": 15.09,
+      "dirOK": false
+     },
+     "C": {
+      "score": -5,
+      "side": -1,
+      "ret": 14.94,
+      "fav": 1.55,
+      "adv": 15.09,
+      "dirOK": false
+     }
+    },
+    "gold": {
+     "A": {
+      "score": 5,
+      "side": 1,
+      "ret": -1.46,
+      "fav": 4.67,
+      "adv": 3.75,
+      "dirOK": false
+     },
+     "B": {
+      "score": 1,
+      "side": 0,
+      "ret": -1.46,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": -2,
+      "side": 0,
+      "ret": -1.46,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    }
    }
   },
   {
@@ -259,6 +475,60 @@
     "ret": -0.79,
     "range": 6.35,
     "hit": null
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 4,
+      "side": 1,
+      "ret": 10.27,
+      "fav": 10.77,
+      "adv": 0.03,
+      "dirOK": true
+     },
+     "B": {
+      "score": 3,
+      "side": 1,
+      "ret": 10.27,
+      "fav": 10.77,
+      "adv": 0.03,
+      "dirOK": true
+     },
+     "C": {
+      "score": 3,
+      "side": 1,
+      "ret": 10.27,
+      "fav": 10.77,
+      "adv": 0.03,
+      "dirOK": true
+     }
+    },
+    "gold": {
+     "A": {
+      "score": 2,
+      "side": 0,
+      "ret": -0.95,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "B": {
+      "score": 1,
+      "side": 0,
+      "ret": -0.95,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": -1,
+      "side": 0,
+      "ret": -0.95,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    }
    }
   },
   {
@@ -311,6 +581,60 @@
     "ret": -12.07,
     "range": 12.75,
     "hit": null
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 5,
+      "side": 1,
+      "ret": -0.06,
+      "fav": 1.54,
+      "adv": 6.93,
+      "dirOK": false
+     },
+     "B": {
+      "score": 4,
+      "side": 1,
+      "ret": -0.06,
+      "fav": 1.54,
+      "adv": 6.93,
+      "dirOK": false
+     },
+     "C": {
+      "score": 4,
+      "side": 1,
+      "ret": -0.06,
+      "fav": 1.54,
+      "adv": 6.93,
+      "dirOK": false
+     }
+    },
+    "gold": {
+     "A": {
+      "score": -2,
+      "side": 0,
+      "ret": -11.73,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "B": {
+      "score": -3,
+      "side": -1,
+      "ret": -11.73,
+      "fav": 13.55,
+      "adv": 0.05,
+      "dirOK": true
+     },
+     "C": {
+      "score": -5,
+      "side": -1,
+      "ret": -11.73,
+      "fav": 13.55,
+      "adv": 0.05,
+      "dirOK": true
+     }
+    }
    }
   },
   {
@@ -363,6 +687,60 @@
     "ret": 1.7,
     "range": 4.39,
     "hit": false
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 2,
+      "side": 0,
+      "ret": -5.48,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "B": {
+      "score": 1,
+      "side": 0,
+      "ret": -5.48,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": 1,
+      "side": 0,
+      "ret": -5.48,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    },
+    "gold": {
+     "A": {
+      "score": -5,
+      "side": -1,
+      "ret": 2.04,
+      "fav": 1.54,
+      "adv": 4.73,
+      "dirOK": false
+     },
+     "B": {
+      "score": -6,
+      "side": -1,
+      "ret": 2.04,
+      "fav": 1.54,
+      "adv": 4.73,
+      "dirOK": false
+     },
+     "C": {
+      "score": -6,
+      "side": -1,
+      "ret": 2.04,
+      "fav": 1.54,
+      "adv": 4.73,
+      "dirOK": false
+     }
+    }
    }
   },
   {
@@ -415,6 +793,60 @@
     "ret": 9.12,
     "range": 14.85,
     "hit": null
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": -4,
+      "side": -1,
+      "ret": 4.17,
+      "fav": 0.29,
+      "adv": 6.78,
+      "dirOK": false
+     },
+     "B": {
+      "score": -5,
+      "side": -1,
+      "ret": 4.17,
+      "fav": 0.29,
+      "adv": 6.78,
+      "dirOK": false
+     },
+     "C": {
+      "score": -8,
+      "side": -1,
+      "ret": 4.17,
+      "fav": 0.29,
+      "adv": 6.78,
+      "dirOK": false
+     }
+    },
+    "gold": {
+     "A": {
+      "score": -1,
+      "side": 0,
+      "ret": 8.37,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "B": {
+      "score": -2,
+      "side": 0,
+      "ret": 8.37,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": -2,
+      "side": 0,
+      "ret": 8.37,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    }
    }
   },
   {
@@ -467,6 +899,60 @@
     "ret": -6.58,
     "range": 8.91,
     "hit": null
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": 3,
+      "side": 1,
+      "ret": 4.65,
+      "fav": 5.9,
+      "adv": 1.04,
+      "dirOK": true
+     },
+     "B": {
+      "score": 3,
+      "side": 1,
+      "ret": 4.65,
+      "fav": 5.9,
+      "adv": 1.04,
+      "dirOK": true
+     },
+     "C": {
+      "score": 4,
+      "side": 1,
+      "ret": 4.65,
+      "fav": 5.9,
+      "adv": 1.04,
+      "dirOK": true
+     }
+    },
+    "gold": {
+     "A": {
+      "score": 2,
+      "side": 0,
+      "ret": -6.94,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "B": {
+      "score": 2,
+      "side": 0,
+      "ret": -6.94,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": 3,
+      "side": 1,
+      "ret": -6.94,
+      "fav": 1.33,
+      "adv": 7.9,
+      "dirOK": false
+     }
+    }
    }
   },
   {
@@ -519,6 +1005,60 @@
     "ret": -6.87,
     "range": 8.14,
     "hit": true
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": -3,
+      "side": -1,
+      "ret": -7.04,
+      "fav": 7.99,
+      "adv": 2.71,
+      "dirOK": true
+     },
+     "B": {
+      "score": -4,
+      "side": -1,
+      "ret": -7.04,
+      "fav": 7.99,
+      "adv": 2.71,
+      "dirOK": true
+     },
+     "C": {
+      "score": -3,
+      "side": -1,
+      "ret": -7.04,
+      "fav": 7.99,
+      "adv": 2.71,
+      "dirOK": true
+     }
+    },
+    "gold": {
+     "A": {
+      "score": -8,
+      "side": -1,
+      "ret": -6.95,
+      "fav": 7.42,
+      "adv": 1.64,
+      "dirOK": true
+     },
+     "B": {
+      "score": -9,
+      "side": -1,
+      "ret": -6.95,
+      "fav": 7.42,
+      "adv": 1.64,
+      "dirOK": true
+     },
+     "C": {
+      "score": -10,
+      "side": -1,
+      "ret": -6.95,
+      "fav": 7.42,
+      "adv": 1.64,
+      "dirOK": true
+     }
+    }
    }
   },
   {
@@ -571,6 +1111,60 @@
     "ret": -5.98,
     "range": 17.04,
     "hit": true
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": -3,
+      "side": -1,
+      "ret": -5.24,
+      "fav": 12.78,
+      "adv": 0.94,
+      "dirOK": true
+     },
+     "B": {
+      "score": 0,
+      "side": 0,
+      "ret": -5.24,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": -3,
+      "side": -1,
+      "ret": -5.24,
+      "fav": 12.78,
+      "adv": 0.94,
+      "dirOK": true
+     }
+    },
+    "gold": {
+     "A": {
+      "score": -4,
+      "side": -1,
+      "ret": -5.76,
+      "fav": 11.95,
+      "adv": 6.88,
+      "dirOK": true
+     },
+     "B": {
+      "score": -1,
+      "side": 0,
+      "ret": -5.76,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     },
+     "C": {
+      "score": -1,
+      "side": 0,
+      "ret": -5.76,
+      "fav": null,
+      "adv": null,
+      "dirOK": null
+     }
+    }
    }
   },
   {
@@ -623,6 +1217,60 @@
     "ret": 0.33,
     "range": 4.8,
     "hit": false
+   },
+   "test": {
+    "nas": {
+     "A": {
+      "score": -3,
+      "side": -1,
+      "ret": 2.29,
+      "fav": 5.43,
+      "adv": 2.33,
+      "dirOK": false
+     },
+     "B": {
+      "score": -3,
+      "side": -1,
+      "ret": 2.29,
+      "fav": 5.43,
+      "adv": 2.33,
+      "dirOK": false
+     },
+     "C": {
+      "score": -4,
+      "side": -1,
+      "ret": 2.29,
+      "fav": 5.43,
+      "adv": 2.33,
+      "dirOK": false
+     }
+    },
+    "gold": {
+     "A": {
+      "score": -5,
+      "side": -1,
+      "ret": 0.68,
+      "fav": 1.59,
+      "adv": 6.25,
+      "dirOK": false
+     },
+     "B": {
+      "score": -5,
+      "side": -1,
+      "ret": 0.68,
+      "fav": 1.59,
+      "adv": 6.25,
+      "dirOK": false
+     },
+     "C": {
+      "score": -5,
+      "side": -1,
+      "ret": 0.68,
+      "fav": 1.59,
+      "adv": 6.25,
+      "dirOK": false
+     }
+    }
    }
   }
  ],
