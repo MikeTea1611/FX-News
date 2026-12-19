@@ -20,6 +20,33 @@ def yahoo5(sym):
     return out
 
 
+def yahoo_hl(sym):
+    js = json.loads(U.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{U.urllib.parse.quote(sym)}?range=5y&interval=1d"))
+    r = js["chart"]["result"][0]; q = r["indicators"]["quote"][0]
+    out = []
+    for t, o, h, l, c in zip(r["timestamp"], q["open"], q["high"], q["low"], q["close"]):
+        if None not in (o, h, l, c):
+            out.append((U.datetime.fromtimestamp(t, U.timezone.utc).date(), o, h, l, c))
+    return out
+
+
+def fed2(s):
+    """Fed theo kỳ vọng thị trường: lợi suất 2 năm thay đổi trong 1 tháng."""
+    if len(s) < 30: return None
+    ch = s[-1][1] - [v for x, v in s if x <= s[-1][0] - timedelta(days=30)][-1]
+    sc = -2 if ch >= 0.25 else -1 if ch >= 0.10 else 2 if ch <= -0.25 else 1 if ch <= -0.10 else 0
+    return {"score": sc}
+
+
+def trend50(px):
+    """Xu hướng nhanh: giá so với EMA50 ngày và mức tăng giảm 1 tháng."""
+    if len(px) < 80: return None
+    c = [v for _, v in px]; e = U.ema(c, 50)[-1]; m1 = U.pct(c[-1], c[-22])
+    if c[-1] < e: sc = -2 if m1 < -3 else -1
+    else: sc = 2 if m1 > 3 else 1
+    return {"score": sc}
+
+
 def upto(s, d, lag=0):
     """Phần chuỗi có sẵn tại ngày d (bỏ quan sát công bố sau d)."""
     return [(x, v) for x, v in s if x + timedelta(days=lag) < d]
@@ -56,13 +83,20 @@ def ctx_at(S, d):
     gold["trend"] = U.ctx_gold_trend(upto(S["gold"], d))[0]
     gold["other"] = U.ctx_gold_risk(upto(S["oil"], d), fedc)
     pack = lambda m: {k: score(v) for k, v in m.items()}
-    return pack(nas), pack(gold)
+    # bản B: Fed theo lợi suất 2 năm; bản C: B + xu hướng EMA50
+    f2 = score(fed2(upto(S["y2"], d)))
+    nB = {**pack(nas), "fed": f2}; gB = {**pack(gold), "fed": f2}
+    nC = {**nB, "trend": score(trend50(upto(S["ndx"], d)))}; gC = {**gB, "trend": score(trend50(upto(S["gold"], d)))}
+    return pack(nas), pack(gold), {"B": (nB, gB), "C": (nC, gC)}
 
 
 def main():
     log = []
     S = {}
     S["fed"] = U.safe(U.fred, "DFEDTARU", log=log) or []
+    S["y2"] = U.safe(U.fred, "DGS2", log=log) or []
+    S["ndxhl"] = U.safe(yahoo_hl, "^NDX", log=log) or []
+    S["goldhl"] = U.safe(yahoo_hl, "GC=F", log=log) or []
     S["y10"] = U.safe(U.fred, "DGS10", log=log) or U.safe(yahoo5, "^TNX", log=log) or []
     S["core"] = U.safe(U.fred, "CPILFESL", log=log) or []
     S["head"] = U.safe(U.fred, "CPIAUCSL", log=log) or []
@@ -80,8 +114,8 @@ def main():
         if d0 > today:
             break
         d1 = date(2026 + (m == 12), m % 12 + 1, 1)
-        n0, g0 = ctx_at(S, d0)
-        n1, g1 = ctx_at(S, min(d1, today + timedelta(days=1)))
+        n0, g0, var0 = ctx_at(S, d0)
+        n1, g1, _ = ctx_at(S, min(d1, today + timedelta(days=1)))
         row = {"month": f"2026-{m:02d}", "partial": d1 > today}
         for key, a0, a1, px in (("nas", n0, n1, S["ndx"]), ("gold", g0, g1, S["gold"])):
             p0 = close_on(px, d0); p1 = close_on(px, min(d1, today + timedelta(days=1)))
@@ -95,6 +129,23 @@ def main():
             row[key] = {"start": t0, "end": t1, "startLevel": level(t0), "factorsStart": a0, "factorsEnd": a1,
                         "ret": round(ret, 2) if ret is not None else None,
                         "range": round(rng, 2) if rng is not None else None, "hit": hit}
+        # kiểm tra từng bản chấm: giá có đi đúng hướng, và có đi đủ xa không
+        row["test"] = {}
+        for key, hl in (("nas", S["ndxhl"]), ("gold", S["goldhl"])):
+            bars = [b for b in hl if d0 <= b[0] < d1]
+            if not bars: continue
+            o = bars[0][1]
+            up = U.pct(max(b[2] for b in bars), o); dn = -U.pct(min(b[3] for b in bars), o)
+            ret = U.pct(bars[-1][4], o)
+            for name, tot in (("A", sum((n0 if key == "nas" else g0).values())),
+                              ("B", sum(var0["B"][0 if key == "nas" else 1].values())),
+                              ("C", sum(var0["C"][0 if key == "nas" else 1].values()))):
+                side = 1 if tot >= 3 else -1 if tot <= -3 else 0
+                fav = up if side > 0 else dn if side < 0 else None
+                adv = dn if side > 0 else up if side < 0 else None
+                row["test"].setdefault(key, {})[name] = {"score": tot, "side": side, "ret": round(ret, 2),
+                    "fav": None if fav is None else round(fav, 2), "adv": None if adv is None else round(adv, 2),
+                    "dirOK": None if not side else (ret > 0) == (side > 0)}
         rows.append(row)
         print(row["month"], "NAS", row["nas"]["start"], row["nas"]["ret"], "| GOLD", row["gold"]["start"], row["gold"]["ret"], flush=True)
 
