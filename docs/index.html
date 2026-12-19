@@ -172,6 +172,19 @@ function evScore(e){const c0=EV[e.key]||EV.OTHER;const c=asset==='gold'&&GOLD_FL
   const a=num(e.actual),f=num(e.forecast);if(a===null||f===null||!c[2])return null;return Math.max(-2,Math.min(2,(a-f)/c[2]))*c[1]*c[0]}
 let data=null,db=null,sample=null,busy=false,timer=null;
 
+function nzSeen(){try{return localStorage.getItem('nzver')||'2026-12-20'}catch(e){return '2026-12-20'}}
+function renderZone(){
+  const Z=data.zone||{},seen=nzSeen(),ch=(Z.changes||[]).filter(c=>c.version>seen),pd=Z.pending||[],box=$('zalert');
+  box.hidden=!ch.length&&!pd.length;if(box.hidden)return;
+  let h='';
+  if(ch.length)h+=`<b>⚠ Lịch tin đã thay đổi, GitHub đã tự sửa indicator NEWS ZONE (phiên bản ${esc(Z.version)})</b><ul>`+ch.map(c=>`<li>${esc(c.msg)} <small>(phát hiện ${esc(c.at)})</small></li>`).join('')+`</ul>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"><button id="nzCopy">Sao chép code mới</button><a class="ghost" href="NEWS_ZONE.pine" download style="padding:8px 12px;border-radius:8px">Tải file .pine</a><button id="nzDone" class="ghost">Tao đã dán xong</button></div>
+  <small>TradingView → Pine Editor → xóa code cũ → dán → Save → biểu đồ tự vẽ lại. Bảng góc phải của indicator sẽ ghi “Lịch phiên bản ${esc(Z.version)}”.</small>`;
+  if(pd.length)h+=(h?'<hr style="border:0;border-top:1px solid var(--line);margin:10px 0">':'')+'<b>Đang theo dõi</b><ul>'+pd.map(z=>`<li><b>${esc(z.kind)}</b>: ${esc(z.msg)}</li>`).join('')+'</ul>';
+  box.innerHTML=h;
+  const cp=$('nzCopy');if(cp)cp.onclick=async()=>{try{const t=await (await fetch('NEWS_ZONE.pine?'+Date.now(),{cache:'no-store'})).text();await navigator.clipboard.writeText(t);cp.textContent='Đã sao chép ✓'}catch(e){cp.textContent='Không sao chép được, dùng nút Tải file'}};
+  const dn=$('nzDone');if(dn)dn.onclick=()=>{try{localStorage.setItem('nzver',Z.version)}catch(e){}renderZone()};
+}
 function render(){
   if(!data){$('head').textContent='Chưa có dữ liệu';$('sub').textContent='Bấm Cập nhật ngay để Claude dò tin.';return}
   const A=asset==='gold'?(data.gold||{}):data;const ctx=A.context||[];const CTX=CTXS[asset];
@@ -182,8 +195,7 @@ function render(){
   const total=ctxSum+evSum;
   $('head').textContent=`${level(total)} · ${fmt(total)}`;
   $('sub').textContent=`Cập nhật lúc ${data.asOf||'?'} (giờ VN)`;
-  const za=data.zoneAlerts||[];$('zalert').hidden=!za.length;
-  if(za.length)$('zalert').innerHTML='<b>⚠ Lịch tin thay đổi so với indicator NEWS ZONE trên TradingView</b><ul>'+za.map(z=>`<li><b>${esc(z.kind)}</b>: ${esc(z.msg)}</li>`).join('')+'</ul><small>Giờ VN. Indicator sẽ vẽ vùng theo giờ cũ: bật ô “Sự kiện thêm” trong Settings với giờ mới, hoặc báo Claude cập nhật indicator.</small>';
+  renderZone();
   $('mark').style.left=(Math.max(-12,Math.min(12,total))+12)/24*100+'%';$('mark').textContent=fmt(total);
   $('fCtx').textContent=fmt(ctxSum);$('fEv').textContent=fmt(evSum);
   const nx=evs.find(e=>e.date>=today&&(EV[e.key]||EV.OTHER)[3]&&num(e.actual)===null&&num(e.manual)===null);

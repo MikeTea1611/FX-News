@@ -1,0 +1,472 @@
+// © NEWS ZONE – Vùng 4 giờ sau tin (Fed, CPI, sự kiện đặc biệt). Dùng khung M15.
+// Luật đã backtest trên USTEC và US500 (2021–2026):
+//   • Vùng = đỉnh/đáy 4 giờ đầu sau giờ ra tin. NFP có thể bật để xem, nhưng backtest NFP chưa có lợi thế.
+//   • S0: nến M15 đầu tiên ĐÓNG ngoài vùng (trong 4–48 giờ sau tin) → vào ở giá mở nến kế tiếp.
+//   • S1: sau khi phá vùng, đặt lệnh chờ ở rìa vùng vừa bị phá, chờ giá hồi về khớp (còn hiệu lực đến hết 48 giờ).
+//   • SL ở giữa vùng (50%), TP = 2R. Không trail, không lọc xu hướng.
+// Phiên bản lịch: 2026-12-20 (tự tạo từ zone_schedule.json trong repo FX-News, đừng sửa tay danh sách tin)
+//@version=5
+indicator("NEWS ZONE", shorttitle="NEWS ZONE", overlay=true, max_boxes_count=500, max_lines_count=500, max_labels_count=500)
+
+gE = "Loại tin"
+showFED = input.bool(true, "Fed (quyết định lãi suất)", group=gE)
+showCPI = input.bool(true, "CPI", group=gE)
+showSPC = input.bool(true, "Sự kiện đặc biệt (gồm sự kiện thêm 1, 2)", group=gE)
+showNFP = input.bool(true, "NFP (backtest: chưa có lợi thế)", group=gE)
+
+g1 = "Hiển thị"
+showFrm  = input.bool(true,  "Khung vùng (đỉnh → đáy, hết cửa sổ 48 giờ)", group=g1)
+showMid  = input.bool(true,  "Đường 50% vùng", group=g1)
+showBox  = input.bool(false, "Hộp 4 giờ đầu (lúc đang tạo vùng)", group=g1)
+showS0   = input.bool(true,  "Lệnh phá vùng vào ngay (S0)", group=g1)
+showS1   = input.bool(true,  "Lệnh chờ ở rìa vùng (S1)", group=g1)
+showNext = input.bool(true,  "Bảng tin kế tiếp", group=g1)
+maxBack  = input.int(40, "Số tin gần nhất được vẽ", minval=1, maxval=60, group=g1)
+
+gT = "Chữ"
+showTag  = input.bool(true, "Nhãn tin (Fed, CPI… + giờ VN)", group=gT)
+showMidT = input.bool(true, "Chữ \"50%\"", group=gT)
+showBrk  = input.bool(true, "Nhãn ▲▼ Phá vùng", group=gT)
+showS1T  = input.bool(true, "Chữ \"Lệnh chờ ở rìa\" / \"Khớp lệnh chờ\"", group=gT)
+showRes  = input.bool(true, "Kết quả +2R / −1R", group=gT)
+txtSzS   = input.string("Nhỏ", "Cỡ chữ", options=["Rất nhỏ", "Nhỏ", "Vừa", "Lớn"], group=gT)
+cTag     = input.color(#7e57c2, "Màu nhãn tin", group=gT)
+cNfp     = input.color(#757575, "Màu nhãn NFP", group=gT)
+
+g2 = "Thời gian"
+zoneH = input.int(4,  "Số giờ tạo vùng sau tin", minval=1, maxval=12, group=g2)
+winH  = input.int(48, "Cửa sổ giao dịch (giờ sau tin)", minval=6, maxval=120, group=g2)
+g3 = "Sự kiện đặc biệt thêm (chọn giờ theo múi giờ biểu đồ)"
+x1on = input.bool(false, "Bật sự kiện thêm 1", group=g3, inline="x1")
+x1t  = input.time(1798761600000, "", group=g3, inline="x1")
+x2on = input.bool(false, "Bật sự kiện thêm 2", group=g3, inline="x2")
+x2t  = input.time(1798761600000, "", group=g3, inline="x2")
+
+gF = "Khung vùng"
+cFrm  = input.color(color.new(#00bcd4, 85), "Màu nền", group=gF)
+cEdge = input.color(#00bcd4, "Màu viền", group=gF)
+wEdge = input.int(1, "Độ dày viền", minval=0, maxval=4, group=gF)
+sEdgeS = input.string("Liền", "Kiểu viền", options=["Liền", "Đứt", "Chấm"], group=gF)
+cZone = input.color(color.new(#ffb300, 85), "Màu hộp 4 giờ đầu", group=gF)
+
+gM = "Đường 50%"
+cMid  = input.color(#9e9e9e, "Màu", group=gM)
+wMid  = input.int(1, "Độ dày", minval=1, maxval=4, group=gM)
+sMidS = input.string("Chấm", "Kiểu", options=["Liền", "Đứt", "Chấm"], group=gM)
+
+gL = "Đường lệnh"
+cEnt  = input.color(#1e88e5, "Giá vào", group=gL)
+cSL   = input.color(#e53935, "SL", group=gL)
+cTP   = input.color(#43a047, "TP", group=gL)
+wS0   = input.int(2, "Độ dày đường lệnh S0", minval=1, maxval=4, group=gL)
+wS1   = input.int(1, "Độ dày đường lệnh S1", minval=1, maxval=4, group=gL)
+sPendS = input.string("Đứt", "Kiểu đường lệnh chờ (chưa khớp)", options=["Liền", "Đứt", "Chấm"], group=gL)
+
+lineStyle(string v) => v == "Liền" ? line.style_solid : v == "Đứt" ? line.style_dashed : line.style_dotted
+txtSize(string v) => v == "Rất nhỏ" ? size.tiny : v == "Nhỏ" ? size.small : v == "Vừa" ? size.normal : size.large
+sEdge = lineStyle(sEdgeS)
+sMid  = lineStyle(sMidS)
+sPend = lineStyle(sPendS)
+tSz   = txtSize(txtSzS)
+
+HR = 3600000
+// buộc indicator dùng chung thang giá với nến (không hiện gì trên biểu đồ)
+plot(close, "Giữ thang giá", color=color.new(color.white, 100), display=display.pane, editable=false)
+zoneMs = zoneH * HR
+winMs  = winH * HR
+
+type Zone
+    int   t0
+    int   tag
+    float hi
+    float lo
+    float mid
+    int   phase = 1        // 1 đang tạo vùng · 2 chờ phá · 3 đã phá · 4 hết cửa sổ, không phá
+    int   dir = 0
+    int   tBrk = 0
+    box   bx
+    bool  needEnt = false
+    int   s0 = 0           // 0 chưa · 1 đang mở · 2 đã đóng
+    float e0
+    float sl0
+    float tp0
+    line  le0
+    line  ls0
+    line  lt0
+    int   s1 = -1          // -1 không có · 0 chờ khớp · 1 đang mở · 2 đã đóng
+    float lim
+    float e1
+    float tp1
+    line  le1
+    line  ls1
+    line  lt1
+
+kindOn(int k) => k == 1 ? showCPI : k == 2 ? showFED : k == 3 ? showSPC : showNFP
+
+tagName(k) => k == 1 ? "CPI" : k == 2 ? "Fed" : k == 4 ? "NFP" : "Sự kiện đặc biệt"
+
+var evT = array.new_int()
+var evK = array.new_int()
+if barstate.isfirst
+    array.push(evT, timestamp("UTC", 2021, 9, 3, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2021, 9, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2021, 9, 22, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2021, 10, 8, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2021, 10, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2021, 11, 3, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2021, 11, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2021, 11, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2021, 12, 3, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2021, 12, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2021, 12, 15, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 1, 7, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 1, 12, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 1, 26, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 2, 4, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 2, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 2, 24, 3, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2022, 3, 4, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 3, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 3, 16, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 4, 1, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 4, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 5, 4, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 5, 6, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 5, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 6, 3, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 6, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 6, 15, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 7, 8, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 7, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 7, 27, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 8, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 8, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 8, 26, 14, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2022, 9, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 9, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 9, 21, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 10, 7, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 10, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 11, 2, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2022, 11, 4, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 11, 9, 1, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2022, 11, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 12, 2, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2022, 12, 13, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2022, 12, 14, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 1, 6, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 1, 12, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 2, 1, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 2, 3, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 2, 14, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 3, 10, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 3, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 3, 22, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 4, 7, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 4, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 5, 3, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 5, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 5, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 6, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 6, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 6, 14, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 7, 7, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 7, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 7, 26, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 8, 4, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 8, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 8, 25, 14, 5)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2023, 9, 1, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 9, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 9, 20, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 10, 6, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 10, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 11, 1, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2023, 11, 3, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 11, 14, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 12, 8, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2023, 12, 12, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2023, 12, 13, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 1, 5, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 1, 10, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 1, 11, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 1, 31, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 2, 2, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 2, 13, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 3, 8, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 3, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 3, 20, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 4, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 4, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 5, 1, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 5, 3, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 5, 15, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 6, 7, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 6, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 6, 12, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 7, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 7, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 7, 31, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 8, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 8, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 8, 23, 14, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2024, 9, 6, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 9, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 9, 18, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 10, 4, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 10, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 11, 1, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 11, 6, 1, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2024, 11, 7, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2024, 11, 13, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 12, 6, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2024, 12, 11, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2024, 12, 18, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 1, 10, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 1, 15, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 1, 29, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 2, 7, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 2, 12, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 3, 7, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 3, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 3, 19, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 4, 2, 20, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2025, 4, 4, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 4, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 5, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 5, 7, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 5, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 6, 6, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 6, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 6, 18, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 7, 3, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 7, 15, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 7, 30, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 8, 1, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 8, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 8, 22, 14, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2025, 9, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 9, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 9, 17, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 10, 24, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2025, 10, 29, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 11, 20, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 12, 10, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2025, 12, 16, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2025, 12, 18, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 1, 9, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 1, 13, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 1, 28, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 2, 11, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 2, 13, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 3, 1, 23, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2026, 3, 6, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 3, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 3, 18, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 4, 3, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 4, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 4, 29, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 5, 8, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 5, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 6, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 6, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 6, 17, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 7, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 7, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 7, 29, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 8, 7, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 8, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 8, 28, 14, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2026, 9, 4, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 9, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 9, 16, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 10, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 10, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 10, 28, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 11, 4, 1, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2026, 11, 6, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 11, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2026, 12, 4, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2026, 12, 9, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2026, 12, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 1, 8, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 1, 13, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 1, 27, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2027, 2, 5, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 2, 11, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 3, 5, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 3, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 3, 17, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2027, 4, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 4, 13, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 4, 28, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2027, 5, 7, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 5, 12, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 6, 4, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 6, 9, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2027, 6, 10, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 7, 2, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 7, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 7, 28, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2027, 8, 6, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 8, 11, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 8, 26, 14, 0)), array.push(evK, 3)
+    array.push(evT, timestamp("UTC", 2027, 9, 3, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 9, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 9, 15, 18, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2027, 10, 8, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 10, 14, 12, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 11, 5, 12, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 11, 10, 13, 30)), array.push(evK, 1)
+    array.push(evT, timestamp("UTC", 2027, 11, 17, 19, 0)), array.push(evK, 2)
+    array.push(evT, timestamp("UTC", 2027, 12, 3, 13, 30)), array.push(evK, 4)
+    array.push(evT, timestamp("UTC", 2027, 12, 10, 13, 30)), array.push(evK, 1)
+    if x1on
+        array.push(evT, x1t), array.push(evK, 3)
+    if x2on
+        array.push(evT, x2t), array.push(evK, 3)
+    // sắp xếp lại theo thời gian (phòng khi sự kiện thêm nằm giữa danh sách)
+    n = array.size(evT)
+    for i = 1 to math.max(n - 1, 1)
+        if i >= n
+            break
+        j = i
+        while j > 0
+            if array.get(evT, j - 1) <= array.get(evT, j)
+                break
+            tt = array.get(evT, j), array.set(evT, j, array.get(evT, j - 1)), array.set(evT, j - 1, tt)
+            kk = array.get(evK, j), array.set(evK, j, array.get(evK, j - 1)), array.set(evK, j - 1, kk)
+            j -= 1
+
+var int nStart = 0
+if barstate.isfirst
+    // lùi từ tin gần nhất về trước, đếm đủ maxBack tin thuộc các loại đang bật
+    cnt = 0
+    for i = array.size(evT) - 1 to 0
+        if array.get(evT, i) <= timenow and kindOn(array.get(evK, i))
+            cnt += 1
+            nStart := i
+            if cnt >= maxBack
+                break
+
+var int ptr = 0
+var zones = array.new<Zone>()
+
+// mở vùng mới khi tới giờ ra tin
+while ptr < array.size(evT)
+    if time < array.get(evT, ptr)
+        break
+    t0 = array.get(evT, ptr)
+    if ptr >= nStart and time < t0 + zoneMs and kindOn(array.get(evK, ptr))
+        z = Zone.new(t0, array.get(evK, ptr), high, low, na)
+        if showBox
+            z.bx := box.new(t0, high, t0 + zoneMs, low, xloc=xloc.bar_time, bgcolor=cZone, border_color=color.new(cEdge, 60), border_width=wEdge, border_style=sEdge)
+        if showTag
+            label.new(t0, high, tagName(z.tag) + "\n" + str.format_time(t0, "HH:mm dd/MM", "GMT+7") + " VN", xloc=xloc.bar_time, style=label.style_label_down, color=z.tag == 4 ? cNfp : cTag, textcolor=color.white, size=tSz)
+        array.push(zones, z)
+    ptr += 1
+
+closeTrade(float price, bool win, int dir) =>
+    if showRes
+        label.new(time, price, win ? "+2R" : "−1R", xloc=xloc.bar_time, style=(win == (dir > 0)) ? label.style_label_down : label.style_label_up, color=win ? cTP : cSL, textcolor=color.white, size=tSz)
+
+if array.size(zones) > 0
+    for i = array.size(zones) - 1 to 0
+        z = array.get(zones, i)
+        // 1) đang tạo vùng
+        if z.phase == 1
+            if time < z.t0 + zoneMs
+                z.hi := math.max(z.hi, high), z.lo := math.min(z.lo, low)
+                if not na(z.bx)
+                    box.set_top(z.bx, z.hi), box.set_bottom(z.bx, z.lo)
+            else
+                z.phase := 2
+                z.mid := (z.hi + z.lo) / 2
+                if showFrm
+                    box.new(z.t0, z.hi, z.t0 + winMs, z.lo, xloc=xloc.bar_time, bgcolor=cFrm, border_color=cEdge, border_width=wEdge, border_style=sEdge)
+                if showMid
+                    line.new(z.t0, z.mid, z.t0 + winMs, z.mid, xloc=xloc.bar_time, color=cMid, style=sMid, width=wMid)
+                    if showMidT
+                        label.new(z.t0 + winMs, z.mid, "50%", xloc=xloc.bar_time, style=label.style_label_left, color=color.new(color.black, 100), textcolor=cMid, size=tSz)
+        // 2) vào lệnh S0 ở giá mở nến ngay sau nến phá vùng
+        if z.needEnt and time > z.tBrk
+            z.needEnt := false
+            z.e0 := open, z.sl0 := z.mid
+            risk = math.abs(z.e0 - z.sl0)
+            if showS0 and risk > 0 and (z.e0 - z.sl0) * z.dir > 0
+                z.tp0 := z.e0 + 2 * risk * z.dir
+                z.s0 := 1
+                z.le0 := line.new(time, z.e0, time, z.e0, xloc=xloc.bar_time, color=cEnt, width=wS0)
+                z.ls0 := line.new(time, z.sl0, time, z.sl0, xloc=xloc.bar_time, color=cSL, width=wS0)
+                z.lt0 := line.new(time, z.tp0, time, z.tp0, xloc=xloc.bar_time, color=cTP, width=wS0)
+        // 3) chờ nến đóng ngoài vùng
+        if z.phase == 2
+            if time < z.t0 + winMs
+                if close > z.hi or close < z.lo
+                    z.dir := close > z.hi ? 1 : -1
+                    z.phase := 3, z.tBrk := time, z.needEnt := true
+                    if showBrk
+                        label.new(time, close, z.dir > 0 ? "▲ Phá vùng" : "▼ Phá vùng", xloc=xloc.bar_time, style=z.dir > 0 ? label.style_label_up : label.style_label_down, color=cEnt, textcolor=color.white, size=tSz, yloc=z.dir > 0 ? yloc.belowbar : yloc.abovebar)
+                    if showS1
+                        z.lim := z.dir > 0 ? z.hi : z.lo
+                        z.s1 := 0
+                        z.le1 := line.new(time, z.lim, z.t0 + winMs, z.lim, xloc=xloc.bar_time, color=color.new(cEnt, 40), width=wS1, style=sPend)
+                        if showS1T
+                            label.new(z.t0 + winMs, z.lim, "Lệnh chờ ở rìa", xloc=xloc.bar_time, style=label.style_none, textcolor=cEnt, size=tSz)
+            else
+                z.phase := 4
+        // 4) theo dõi lệnh S0
+        if z.s0 == 1
+            line.set_x2(z.le0, time), line.set_x2(z.ls0, time), line.set_x2(z.lt0, time)
+            hitSL = z.dir > 0 ? low <= z.sl0 : high >= z.sl0
+            hitTP = z.dir > 0 ? high >= z.tp0 : low <= z.tp0
+            if hitSL
+                z.s0 := 2, closeTrade(z.sl0, false, z.dir)
+            else if hitTP
+                z.s0 := 2, closeTrade(z.tp0, true, z.dir)
+        // 5) lệnh chờ S1 ở rìa vùng
+        if z.s1 == 0 and time > z.tBrk
+            if time >= z.t0 + winMs
+                z.s1 := -1
+                line.set_color(z.le1, color.new(cEnt, 80))
+            else if z.dir > 0 ? low <= z.lim : high >= z.lim
+                z.e1 := z.dir > 0 ? math.min(z.lim, open) : math.max(z.lim, open)
+                risk = math.abs(z.e1 - z.mid)
+                if risk > 0 and (z.e1 - z.mid) * z.dir > 0
+                    z.tp1 := z.e1 + 2 * risk * z.dir
+                    z.s1 := 1
+                    line.set_x2(z.le1, time), line.set_style(z.le1, line.style_solid), line.set_width(z.le1, wS1)
+                    z.ls1 := line.new(time, z.mid, time, z.mid, xloc=xloc.bar_time, color=color.new(cSL, 30), width=wS1)
+                    z.lt1 := line.new(time, z.tp1, time, z.tp1, xloc=xloc.bar_time, color=color.new(cTP, 30), width=wS1)
+                    if showS1T
+                        label.new(time, z.e1, "Khớp lệnh chờ", xloc=xloc.bar_time, style=label.style_label_left, color=color.new(cEnt, 30), textcolor=color.white, size=tSz)
+                    if z.dir > 0 ? low <= z.mid : high >= z.mid
+                        z.s1 := 2, closeTrade(z.mid, false, z.dir)
+                else
+                    z.s1 := -1
+        else if z.s1 == 1
+            line.set_x2(z.ls1, time), line.set_x2(z.lt1, time)
+            hitSL = z.dir > 0 ? low <= z.mid : high >= z.mid
+            hitTP = z.dir > 0 ? high >= z.tp1 : low <= z.tp1
+            if hitSL
+                z.s1 := 2, closeTrade(z.mid, false, z.dir)
+            else if hitTP
+                z.s1 := 2, closeTrade(z.tp1, true, z.dir)
+        // dọn vùng đã xong
+        if time >= z.t0 + winMs and z.s0 != 1 and z.s1 != 1 and z.phase != 1 and not z.needEnt
+            array.remove(zones, i)
+
+// bảng tin kế tiếp
+var table tb = table.new(position.top_right, 1, 4, bgcolor=color.new(color.black, 20), border_width=1)
+if barstate.islast and showNext
+    nxt = -1
+    for i = 0 to array.size(evT) - 1
+        if array.get(evT, i) > timenow and kindOn(array.get(evK, i))
+            nxt := i
+            break
+    txt = nxt >= 0 ? "Tin kế tiếp: " + tagName(array.get(evK, nxt)) + "  " + str.format_time(array.get(evT, nxt), "HH:mm dd/MM/yyyy", "GMT+7") + " (giờ VN)" : "Hết lịch tin trong code"
+    table.cell(tb, 0, 0, txt, text_color=color.white, text_size=size.small)
+    table.cell(tb, 0, 1, "Vùng " + str.tostring(zoneH) + "h · cửa sổ " + str.tostring(winH) + "h · SL 50% · TP 2R", text_color=color.silver, text_size=tSz)
+    table.cell(tb, 0, 3, "Lịch phiên bản 2026-12-20", text_color=color.gray, text_size=size.tiny)
+    if timeframe.in_seconds() != 900
+        table.cell(tb, 0, 2, "⚠ Luật đã kiểm định trên khung M15", text_color=color.orange, text_size=tSz)

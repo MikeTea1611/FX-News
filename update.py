@@ -369,37 +369,84 @@ def news(q="Nasdaq+stocks"):
     return out
 
 # ---------- chạy ----------
-def zone_alerts(ffev, span):
-    """So lịch Forex Factory (tuần này + tuần sau) với lịch ghi cứng trong indicator NEWS ZONE (zone_schedule.json).
-    Trả về danh sách tin bị dời giờ/ngày hoặc không thấy trên lịch (có thể bị hoãn). None nếu không so được."""
+def zone_sync(ffev, span, specials):
+    """Giữ lịch của indicator NEWS ZONE (zone_schedule.json) khớp với Forex Factory.
+    - Tin Fed/CPI/NFP trên FF lệch giờ/ngày so với lịch cũ (trong vòng 20 ngày) -> tự dời.
+    - Tin mới chưa có (vd lịch năm sau) -> tự thêm.
+    - Tin trong lịch mà FF không còn (bị hoãn) -> đếm, vắng 6 lần cập nhật liên tiếp thì bỏ.
+    - Sự kiện đặc biệt trong special.json -> tự thêm.
+    Có thay đổi thì tạo lại docs/NEWS_ZONE.pine."""
+    path = os.path.join(ROOT, "zone_schedule.json")
     try:
-        Z = json.load(open(os.path.join(ROOT, "zone_schedule.json"), encoding="utf-8"))["events"]
+        Z = json.load(open(path, encoding="utf-8"))
     except Exception as ex:
         print("zone_schedule.json lỗi:", ex, flush=True); return None
-    if not ffev or not span:
-        return None
+    ev, miss, changes = Z["events"], Z.setdefault("miss", {}), Z.setdefault("changes", [])
+    NAME = {"CPI": "CPI", "FED": "Fed quyết định lãi suất", "NFP": "NFP", "SPECIAL": "Sự kiện đặc biệt"}
     MAPK = {"CPI_CORE_MM": "CPI", "CPI_YY": "CPI", "NFP": "NFP", "FED": "FED"}
-    ff = set()
-    for e in ffev:
-        if e["key"] in MAPK and re.match(r"^\d\d:\d\d$", e.get("time") or ""):
-            ff.add((MAPK[e["key"]], datetime.fromisoformat(f'{e["date"]}T{e["time"]}').replace(tzinfo=VN).astimezone(timezone.utc)))
-    z = [(x["k"], datetime.fromisoformat(x["utc"]).replace(tzinfo=timezone.utc)) for x in Z]
-    fmt = lambda t: t.astimezone(VN).strftime("%H:%M %d/%m/%Y") if t else None
-    NAME = {"CPI": "CPI", "FED": "Fed quyết định lãi suất", "NFP": "NFP"}
-    same = lambda k, t, k2, t2: k == k2 and abs((t - t2).total_seconds()) <= 3600
-    out = []
-    for k, t in sorted(ff, key=lambda x: x[1]):
-        if any(same(k, t, zk, zt) for zk, zt in z):
+    U = lambda e: datetime.fromisoformat(e["utc"]).replace(tzinfo=timezone.utc)
+    iso = lambda t: t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+    vn = lambda t: t.astimezone(VN).strftime("%H:%M %d/%m/%Y")
+    near1h = lambda a, b: abs((a - b).total_seconds()) <= 3600
+    now = datetime.now(VN); log_ = []
+    pending = []
+    if ffev and span:
+        ff = set()
+        for e in ffev:
+            if e["key"] in MAPK and re.match(r"^\d\d:\d\d$", e.get("time") or ""):
+                ff.add((MAPK[e["key"]], datetime.fromisoformat(f'{e["date"]}T{e["time"]}').replace(tzinfo=VN).astimezone(timezone.utc)))
+        matched = set()
+        for k, t in ff:
+            for n, e in enumerate(ev):
+                if e["k"] == k and near1h(U(e), t): matched.add(n)
+        for k, t in sorted(ff, key=lambda x: x[1]):
+            if any(e["k"] == k and near1h(U(e), t) for e in ev):
+                continue
+            cand = [n for n, e in enumerate(ev) if e["k"] == k and n not in matched and abs((U(e) - t).days) <= 20]
+            if cand:
+                n = min(cand, key=lambda n: abs(U(ev[n]) - t))
+                log_.append(f"{NAME[k]}: dời từ {vn(U(ev[n]))} sang {vn(t)}")
+                ev[n]["utc"] = iso(t); matched.add(n)
+            else:
+                ev.append({"utc": iso(t), "k": k}); matched.add(len(ev) - 1)
+                log_.append(f"{NAME[k]}: thêm tin mới {vn(t)}")
+        lo, hi = span
+        keep = []
+        for n, e in enumerate(ev):
+            t = U(e)
+            if e["k"] != "SPECIAL" and lo <= t <= hi and n not in matched and t > datetime.now(timezone.utc):
+                c = miss.get(e["utc"], 0) + 1
+                if c >= 6:
+                    log_.append(f"{NAME[e['k']]}: bỏ tin {vn(t)} (không còn trên lịch Forex Factory, có thể bị hoãn)")
+                    miss.pop(e["utc"], None); continue
+                miss[e["utc"]] = c
+                pending.append({"kind": NAME[e["k"]], "msg": f"Tin {vn(t)} không thấy trên lịch Forex Factory ({c}/6 lần kiểm tra). Nếu vẫn vắng sẽ tự bỏ khỏi indicator."})
+            else:
+                miss.pop(e["utc"], None)
+            keep.append(e)
+        ev[:] = keep
+    for sp in specials or []:
+        try:
+            t = datetime.fromisoformat(f'{sp["date"]}T{sp.get("time") or "00:00"}').replace(tzinfo=VN)
+        except Exception:
             continue
-        near = min([zt for zk, zt in z if zk == k and abs((zt - t).days) <= 20], key=lambda zt: abs(zt - t), default=None)
-        out.append({"kind": NAME[k], "old": fmt(near), "new": fmt(t),
-                    "msg": (f"Indicator ghi {fmt(near)}, lịch mới {fmt(t)}" if near else f"Lịch mới {fmt(t)}, indicator không có tin này")})
-    lo, hi = span
-    for zk, zt in z:
-        if lo <= zt <= hi and not any(same(k, t, zk, zt) for k, t in ff) and not any(a["old"] == fmt(zt) for a in out):
-            out.append({"kind": NAME[zk], "old": fmt(zt), "new": None,
-                        "msg": f"Indicator ghi {fmt(zt)}, nhưng không thấy trên lịch Forex Factory – có thể bị hoãn"})
-    return out
+        if t > now and not any(e["k"] == "SPECIAL" and abs((U(e) - t).total_seconds()) <= 3 * 3600 for e in ev):
+            ev.append({"utc": iso(t), "k": "SPECIAL"}); log_.append(f"Sự kiện đặc biệt: thêm {sp['name']} {vn(t)}")
+    if log_:
+        ev.sort(key=lambda e: e["utc"])
+        Z["version"] = now.strftime("%Y-%m-%d %H:%M")
+        changes += [{"at": now.strftime("%d/%m/%Y %H:%M"), "version": Z["version"], "msg": m} for m in log_]
+        Z["changes"] = changes[-30:]
+        try:
+            import build_pine; build_pine_ok = True
+        except Exception as ex:
+            build_pine_ok = False; print("build_pine lỗi:", ex, flush=True)
+        json.dump(Z, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        if build_pine_ok: build_pine.build()
+        for m in log_: print("  NEWS ZONE:", m, flush=True)
+    else:
+        json.dump(Z, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return {"version": Z["version"], "changes": Z["changes"][-10:], "pending": pending}
 
 def main():
     log = []
@@ -465,7 +512,9 @@ def main():
             if ds:
                 a, b = min(ds), max(ds)
                 span = (min(span[0], a), max(span[1], b)) if span else (a, b)
-    za = zone_alerts(ffev, span)
+    try: spc = json.load(open(os.path.join(ROOT, "special.json"), encoding="utf-8"))
+    except Exception: spc = []
+    za = zone_sync(ffev, span, spc)
 
     now = datetime.now(VN)
     for e in ev.values():
@@ -513,7 +562,7 @@ def main():
     data = {"asOf": now.strftime("%d/%m/%Y %H:%M"), "updatedMs": int(now.timestamp() * 1000),
             "context": context, "events": events, "news": nw, "trendInfo": tinfo,
             "gold": {"context": gctx, "news": gnews, "trendInfo": ginfo}, "history": hist[-400:],
-            "zoneAlerts": za if za is not None else old.get("zoneAlerts", []),
+            "zone": za if za is not None else old.get("zone", {}),
             "log": log[-20:], "sources": [
                 {"title": "Forex Factory – lịch tin tuần này", "url": "https://www.forexfactory.com/calendar"},
                 {"title": "FRED – dữ liệu kinh tế Fed St. Louis", "url": "https://fred.stlouisfed.org/"},
