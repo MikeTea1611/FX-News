@@ -18,6 +18,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Lay so lieu va cham diem
+        env:
+          FRED_KEY: ${{ secrets.FRED_KEY }}
         run: python -u update.py
       - name: Luu ket qua
         run: |

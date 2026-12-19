@@ -43,8 +43,20 @@ def get(url, timeout=15, deadline=25):
     print(f"  ok {host} {time.time()-t0:.1f}s", flush=True)
     return box["v"]
 
+FRED_KEY = os.environ.get("FRED_KEY", "").strip()
+
 def fred(series):
-    """Trả về danh sách (date, value) đã bỏ ô trống."""
+    """Trả về danh sách (date, value) đã bỏ ô trống.
+    Có FRED_KEY (GitHub Secret) thì dùng API chính thức api.stlouisfed.org, không thì tải CSV."""
+    if FRED_KEY:
+        start = (date.today() - timedelta(days=900)).isoformat()
+        js = json.loads(get(f"https://api.stlouisfed.org/fred/series/observations?series_id={series}"
+                            f"&api_key={FRED_KEY}&file_type=json&observation_start={start}"))
+        out = []
+        for o in js.get("observations", []):
+            try: out.append((date.fromisoformat(o["date"]), float(o["value"])))
+            except (ValueError, KeyError): pass
+        return out
     txt = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}")
     rows = list(csv.reader(io.StringIO(txt)))
     out = []
@@ -87,7 +99,9 @@ def safe(fn, *a, default=None, log=None):
         return fn(*a)
     except Exception as e:  # nguồn lỗi thì giữ dữ liệu cũ
         if log is not None:
-            log.append(f"{fn.__name__}{a}: {e}")
+            msg = f"{fn.__name__}{a}: {e}"
+            k = os.environ.get("FRED_KEY", "")
+            log.append(msg.replace(k, "***") if k else msg)   # không để lộ key trong data.json
         return default
 
 # ---------- luật chấm điểm bối cảnh (giống sheet) ----------
