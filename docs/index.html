@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FX News</title>
+<meta name="description" content="Trang theo dõi tin tức ảnh hưởng tới chỉ số Nasdaq 100 và giá vàng, mỗi thứ một tab. Tự lấy số liệu từ nguồn công khai mỗi giờ, chấm điểm bối cảnh và từng tin kinh tế Mỹ theo thang −2 đến +2, cộng lại thành một thanh phổ từ giảm mạnh đến tăng mạnh. Có lịch tin sắp tới theo giờ Việt Nam và danh sách tin mới nhất kèm nguồn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f3e9e4);--mute:light-dark(#5f5450,#b9aaa3);--line:light-dark(#e9c3b8,#3a2c27);--card:light-dark(#fff4f0,#261c18);--teal:light-dark(#0d7680,#3fb8c2);--claret:light-dark(#990f3d,#e0507e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,4vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{line-height:1.05;margin:0}h2{font-size:24px;font-weight:800;margin-bottom:14px}
+button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}button:disabled{opacity:.5;cursor:wait}button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.scroll{overflow-x:auto}.muted{color:var(--mute);font-size:14px}a{color:var(--teal)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.tabs{display:flex;gap:6px}.tabs a{min-height:44px;display:flex;align-items:center;padding:0 18px;border-radius:8px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:800}.tabs a.on{background:var(--ink);color:var(--bg)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ctl label{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
+.ctl input{width:20px;height:20px;accent-color:var(--teal)}
+#head{font-size:clamp(32px,6vw,52px);font-weight:800;margin:6px 0 4px}
+#sub{color:var(--mute);margin:0 0 22px}
+.spec{position:relative;margin:34px 0 8px}
+.bar{display:grid;grid-template-columns:7fr 3fr 5fr 3fr 7fr;height:clamp(64px,9vw,96px);border-radius:10px;overflow:hidden}
+.bar div{display:flex;align-items:flex-end;padding:8px 10px;font-weight:600;font-size:14px;color:#fff}
+.z1{background:#990f3d}.z2{background:#d46a86}.z3{background:#8f8581}.z4{background:#5aaab1}.z5{background:#0d7680}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+#mark{position:absolute;top:-30px;transform:translateX(-50%);text-align:center;font-weight:800;font-size:20px;transition:left .6s}
+#mark::after{content:"";display:block;width:4px;height:calc(clamp(64px,9vw,96px) + 12px);background:var(--ink);margin:2px auto 0;border-radius:2px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}
+.fig{border-top:2px solid var(--ink);padding-top:8px}.fig b{display:block;font-size:34px;font-weight:800;line-height:1.1}
+#msg{margin-top:12px;font-weight:600;color:var(--claret)}
+.hold{margin-top:22px;border-radius:10px;padding:14px 18px;background:var(--card);border-left:6px solid #8f8581}
+.hold.go{border-left-color:var(--claret)}.hold b{font-size:19px;display:block;margin-bottom:4px}.hold p{margin:4px 0 0;font-size:15px}
+</style>
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div style="display:flex;align-items:center;gap:16px"><b style="font-size:20px;letter-spacing:.5px">FX News</b><nav class="tabs" aria-label="Chọn mã"><a href="#nas" id="tNas">NAS</a><a href="#vang" id="tGold">Vàng</a></nav></div>
+    <div class="ctl">
+      <span class="muted">Tự cập nhật mỗi giờ, miễn phí</span>
+      <button id="upd" class="ghost">Tải lại</button>
+    </div>
+  </div>
+  <h1 id="head">Đang tải…</h1>
+  <p id="sub">Chưa có dữ liệu</p>
+  <div class="spec" aria-label="Phổ tổng điểm từ −12 đến +12">
+    <div id="mark" style="left:50%">0</div>
+    <div class="bar"><div class="z1">Giảm mạnh</div><div class="z2">Nghiêng giảm</div><div class="z3">Trung tính</div><div class="z4">Nghiêng tăng</div><div class="z5">Tăng mạnh</div></div>
+    <div class="ticks"><span>−12</span><span>−6</span><span>−3</span><span>0</span><span>+3</span><span>+6</span><span>+12</span></div>
+  </div>
+  <div class="figs">
+    <div class="fig"><span class="muted">Điểm bối cảnh</span><b id="fCtx">–</b></div>
+    <div class="fig"><span class="muted">Điểm tin 14 ngày qua</span><b id="fEv">–</b></div>
+    <div class="fig"><span class="muted">Tin mạnh sắp tới</span><b id="fNext">–</b></div>
+  </div>
+  <div id="hold" class="hold"></div>
+  <div id="msg" role="status"></div>
+</div></section>
+
+<style>
+#ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.cx{background:var(--card);border-radius:10px;padding:14px 16px}
+.cx h3{margin:0 0 6px;font-size:17px;display:flex;justify-content:space-between;gap:10px}
+.dots{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:6px 0 8px}
+.dots i{height:10px;border-radius:3px;background:var(--line)}
+.dots i.on.n{background:var(--claret)}.dots i.on.z{background:#8f8581}.dots i.on.p{background:var(--teal)}
+.cx p{margin:0;font-size:15px}.cx .why{color:var(--mute);font-size:14px;margin-top:4px}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Bối cảnh: 6 yếu tố <span id="assetName" class="muted" style="font-weight:600"></span></h2>
+  <div id="ctx"><p class="muted">Chưa có dữ liệu bối cảnh.</p></div>
+</div></section>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:6px 8px;border-bottom:2px solid var(--ink)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.hot td:first-child{box-shadow:inset 4px 0 0 var(--claret)}tr.hot .nm{font-weight:800}
+tr.past td{color:var(--mute)}
+.sc{font-weight:800;white-space:nowrap}.neg{color:var(--claret)}.pos{color:var(--teal)}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Lịch tin (giờ Việt Nam)</h2>
+  <p class="muted" style="margin-top:-8px">Vạch đỏ bên trái là tin dễ làm giá chạy mạnh. Điểm chỉ có khi đã có số thực tế.</p>
+  <div class="scroll"><table class="stack" id="cal"><thead><tr><th>Ngày</th><th>Giờ</th><th>Tin</th><th>Kỳ trước</th><th>Dự báo</th><th>Thực tế</th><th>Điểm</th><th>Giữ lệnh</th></tr></thead><tbody><tr><td colspan="8" class="muted">Chưa có lịch.</td></tr></tbody></table></div>
+</div></section>
+
+<style>
+#news{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+#news li{background:var(--card);border-radius:10px;padding:12px 16px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+#news .imp{font-weight:800;font-size:20px;grid-row:span 2}
+#news .t{font-weight:600}#news .w{color:var(--mute);font-size:14px}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="newsH">Tin mới ảnh hưởng NAS</h2>
+  <ul id="news"><li class="muted">Chưa có tin.</li></ul>
+  <h2 style="margin-top:28px;font-size:18px">Điểm bối cảnh theo ngày</h2>
+  <div id="hist" style="display:flex;align-items:center;gap:2px;height:80px;margin-bottom:8px"></div>
+  <p class="muted" id="histNote"></p>
+  <h2 style="margin-top:28px;font-size:18px">Nguồn</h2>
+  <ul id="src" class="muted" style="padding-left:18px"></ul>
+  <details style="margin-top:20px"><summary style="cursor:pointer;font-weight:600;min-height:44px">Cách chấm điểm</summary>
+    <p class="muted">Mỗi yếu tố bối cảnh −2 đến +2, cộng lại từ −12 đến +12. Tin có số: (thực tế − dự báo) ÷ ngưỡng, giới hạn ±2, nhân hướng và trọng số. Hướng −1 nghĩa là số cao hơn dự báo là xấu (lạm phát nóng, việc làm mạnh khi Fed đang tăng lãi). Với vàng, tin tăng trưởng (GDP, ISM) đổi dấu: kinh tế khỏe làm USD mạnh, bất lợi cho vàng. Bối cảnh vàng thay cổ phiếu AI bằng đồng USD (1 tháng), xu hướng theo EMA200 ngày của vàng, và chấm giá dầu đổi chiều theo Fed: Fed có tăng lãi trong 6 tháng thì dầu tăng là xấu cho vàng (lạm phát, lãi suất cao như 2026); Fed có cắt lãi thì dầu tăng, chiến sự là tốt cho vàng (tin trú ẩn như 2025); Fed đứng yên thì không chấm. Với NAS, dầu tăng luôn là xấu. Bối cảnh được chấm tự động bằng luật cố định từ dữ liệu FRED: Fed theo số lần tăng/cắt 6 tháng; lợi suất theo mức và thay đổi 1 tháng; lạm phát theo CPI lõi m/m; AI/chip theo chênh lệch Nasdaq 100 với S&P 500 trong 1 tháng; xu hướng theo EMA200 ngày; rủi ro khác theo giá dầu 1 tháng. Fed giọng điệu và kết quả kinh doanh không có số nên không chấm tự động. Tin tức chấm theo từ khóa trong tiêu đề, chỉ để tham khảo. Tổng = bối cảnh + tin 14 ngày qua. Từ −5 đến −3 ưu tiên sell, −2 đến +2 trung tính, +3 đến +5 ưu tiên buy. Cách chấm này chưa được backtest: chỉ dùng làm thiên hướng, vào lệnh vẫn theo luật kỹ thuật. Số thực tế lấy từ FRED, thường có sau giờ công bố vài giờ. Dự báo lấy từ Forex Factory, chỉ có cho tuần hiện tại. Kiểm tra lại con số trước khi trade. Ô giữ lệnh dưới phổ điểm: nếu có tin mạnh (Fed, CPI lõi, NFP, PCE lõi, kết quả kinh doanh lớn) trong 48 giờ tới thì lệnh ở vùng cản có khả năng đi xa, nên giữ qua tin với khối lượng nhỏ hơn hoặc vào sau tin. Nếu không có thì chốt sớm ở vùng kế tiếp. Quy luật rút từ NAS tháng 10–12/2026, chưa backtest.</p>
+  </details>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>(v===null||v===undefined||v===''||isNaN(+v))?null:+v;
+const fmt=v=>v===null?'–':(v>0?'+':'')+(Math.round(v*10)/10).toString().replace('-','−');
+const EV={CPI_CORE_MM:[3,-1,.1,1],CPI_YY:[1,-1,.1,0],NFP:[2,-1,50,1],UNEMP:[1,1,.1,0],PPI:[1,-1,.2,0],RETAIL:[1,-1,.3,0],JOLTS:[1,-1,.3,0],ISM_M:[1,1,1.5,0],ISM_S:[1,1,1.5,0],GDP:[1,1,.5,0],PCE_CORE:[2,-1,.1,1],ECI:[1,-1,.1,0],CLAIMS:[.5,1,15,0],FED:[3,-1,25,1],FED_TONE:[2,0,0,1],EARNINGS:[2,0,0,1],OTHER:[1,0,0,0]};
+const CTXS={nas:[['fed','Fed'],['yields','Lợi suất 10 năm'],['inflation','Lạm phát'],['ai','Cổ phiếu AI / chip'],['trend','Xu hướng NAS khung D1'],['other','Giá dầu / rủi ro khác']],
+ gold:[['fed','Fed'],['yields','Lợi suất 10 năm'],['inflation','Lạm phát'],['usd','Đồng USD'],['trend','Xu hướng vàng khung D1'],['other','Giá dầu (đổi chiều theo Fed)']]};
+const GOLD_FLIP={GDP:-1,ISM_M:-1,ISM_S:-1};
+let asset=location.hash==='#vang'?'gold':'nas';
+const level=t=>t<=-6?'Giảm mạnh':t<=-3?'Nghiêng giảm':t<=2?'Trung tính':t<=5?'Nghiêng tăng':'Tăng mạnh';
+const todayStr=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const addDays=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return todayStr(d)};
+const dmy=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');return m?`${m[3]}/${m[2]}`:esc(s)};
+function evScore(e){const c0=EV[e.key]||EV.OTHER;const c=asset==='gold'&&GOLD_FLIP[e.key]?[c0[0],GOLD_FLIP[e.key],c0[2],c0[3]]:c0;const m=num(e.manual);if(m!==null)return Math.max(-2,Math.min(2,m))*c[0];
+  const a=num(e.actual),f=num(e.forecast);if(a===null||f===null||!c[2])return null;return Math.max(-2,Math.min(2,(a-f)/c[2]))*c[1]*c[0]}
+let data=null,db=null,sample=null,busy=false,timer=null;
+
+function render(){
+  if(!data){$('head').textContent='Chưa có dữ liệu';$('sub').textContent='Bấm Cập nhật ngay để Claude dò tin.';return}
+  const A=asset==='gold'?(data.gold||{}):data;const ctx=A.context||[];const CTX=CTXS[asset];
+  $('tNas').classList.toggle('on',asset==='nas');$('tGold').classList.toggle('on',asset==='gold');$('assetName').textContent=asset==='gold'?'(vàng)':'(NAS)';$('newsH').textContent=asset==='gold'?'Tin mới ảnh hưởng vàng':'Tin mới ảnh hưởng NAS';document.title=asset==='gold'?'FX News · Vàng':'FX News · NAS';const ctxSum=ctx.reduce((s,c)=>s+(num(c.score)||0),0);
+  const from=addDays(-14),today=todayStr();
+  const evs=(data.events||[]).slice().sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+  let evSum=0;evs.forEach(e=>{e._s=evScore(e);if(e._s!==null&&e.date>=from&&e.date<=today)evSum+=e._s});
+  const total=ctxSum+evSum;
+  $('head').textContent=`${level(total)} · ${fmt(total)}`;
+  $('sub').textContent=`Cập nhật lúc ${data.asOf||'?'} (giờ VN)`;
+  $('mark').style.left=(Math.max(-12,Math.min(12,total))+12)/24*100+'%';$('mark').textContent=fmt(total);
+  $('fCtx').textContent=fmt(ctxSum);$('fEv').textContent=fmt(evSum);
+  const nx=evs.find(e=>e.date>=today&&(EV[e.key]||EV.OTHER)[3]&&num(e.actual)===null&&num(e.manual)===null);
+  $('fNext').textContent=nx?`${dmy(nx.date)} ${nx.time||''}`:'–';
+  // Gợi ý giữ lệnh: có tin mạnh trong 48 giờ tới hay không (giờ VN = UTC+7)
+  const tVN=e=>Date.parse(`${e.date}T${e.time&&/^\d\d:\d\d$/.test(e.time)?e.time:'12:00'}:00+07:00`);
+  const now=Date.now();const up=evs.filter(e=>(EV[e.key]||EV.OTHER)[3]&&tVN(e)>now&&num(e.actual)===null).sort((a,b)=>tVN(a)-tVN(b));
+  const n0=up[0];const hrs=n0?(tVN(n0)-now)/36e5:null;const H=$('hold');
+  if(n0&&hrs<=48){H.className='hold go';H.innerHTML=`<b>Có tin mạnh trong ${Math.max(1,Math.round(hrs))} giờ tới: ${esc(n0.name)} (${dmy(n0.date)} ${esc(n0.time||'')})</b><p>Lệnh ở vùng cản hoặc EMA200 H4 lúc này có khả năng đi xa. Giữ lệnh qua tin với khối lượng nhỏ hơn, dời SL về hòa vốn trước giờ tin, hoặc chờ tin ra rồi mới vào theo nến M15.</p><p class="muted">Tháng 10–12/2026 trên NAS, các cú giảm thật đều trùng tin Fed, kết quả kinh doanh Big Tech hoặc bầu cử. Quy luật này chưa backtest.</p>`}
+  else{H.className='hold';H.innerHTML=`<b>Không có tin mạnh trong 48 giờ tới${n0?`. Tin mạnh kế tiếp: ${esc(n0.name)}, ${dmy(n0.date)} ${esc(n0.time||'')} (còn khoảng ${Math.round(hrs/24)} ngày)`:''}</b><p>Kỳ vọng thấp: giá dễ chỉ chạy giữa hai vùng. Chốt lời sớm ở vùng hỗ trợ hoặc kháng cự kế tiếp, không ôm lệnh chờ đi xa.</p><p class="muted">Quy luật rút từ NAS tháng 10–12/2026, chưa backtest.</p>`}
+  $('ctx').innerHTML=CTX.map(([k,lab])=>{const c=ctx.find(x=>x.key===k)||{};const s=num(c.score);
+    const dots=[-2,-1,0,1,2].map(v=>`<i class="${s!==null&&v===s?'on '+(v<0?'n':v>0?'p':'z'):''}"></i>`).join('');
+    return `<div class="cx"><h3><span>${lab}</span><span class="sc ${s<0?'neg':s>0?'pos':''}">${fmt(s)}</span></h3><div class="dots">${dots}</div><p>${esc(c.status||'Chưa có')}</p><p class="why">${esc(c.why||'')}</p></div>`}).join('');
+  $('cal').tBodies[0].innerHTML=evs.length?evs.map(e=>{const c=EV[e.key]||EV.OTHER;const s=e._s;
+    return `<tr class="${c[3]?'hot':''} ${e.date<today?'past':''}"><td>${dmy(e.date)}</td><td>${esc(e.time)}</td><td class="nm">${esc(e.name)}${e.note?`<div class="muted">${esc(e.note)}</div>`:''}</td><td>${esc(e.previous??'')}</td><td>${esc(e.forecast??'')}</td><td>${esc(e.actual??'')}</td><td class="sc ${s<0?'neg':s>0?'pos':''}">${s===null?'':fmt(s)}</td><td class="muted">${c[3]&&e.date>=today?'Giữ qua tin hoặc vào sau tin':(e.date>=today?'Tin nhỏ, ít khi kéo giá xa':'')}</td></tr>`}).join(''):'<tr><td colspan="8" class="muted">Chưa có lịch.</td></tr>';
+  const nw=(A.news||[]).slice(0,8);
+  $('news').innerHTML=nw.length?nw.map(n=>{const i=num(n.impact)||0;return `<li><span class="imp ${i<0?'neg':i>0?'pos':''}">${i<0?'▼':i>0?'▲':'•'}</span><span class="t">${/^https:\/\//.test(n.url||"")?`<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)}</span><span class="w">${esc(n.timeVN||'')} · ${esc(n.why||'')}</span></li>`}).join(''):'<li class="muted">Chưa có tin.</li>';
+  const src=(data.sources||[]).filter(s=>/^https:\/\//.test(s.url||'')).slice(0,15);
+  $('src').innerHTML=src.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join('')||'<li>Chưa có.</li>';
+}
+
+
+async function load(){
+  $('upd').disabled=true;
+  try{const r=await fetch('data.json?t='+Date.now());if(!r.ok)throw new Error(r.status);data=await r.json();render();
+    $('msg').textContent=(Date.now()-(data.updatedMs||0)>3*3600*1000)?'Dữ liệu đã cũ hơn 3 giờ: kiểm tra tab Actions trên GitHub.':'';
+    drawHist();
+  }catch(e){$('msg').textContent='Không tải được data.json: '+e.message}
+  finally{$('upd').disabled=false}
+}
+function drawHist(){
+    const h=((data&&data.history)||[]).slice(-90);const f=asset==='gold'?'gold':'ctx';
+    $('hist').innerHTML=h.map(x=>{const v=+x[f]||0;const ht=Math.abs(v)/12*40+2;return `<div title="${esc(x.date)}: ${fmt(v)}" style="flex:1;height:${ht}px;background:${v<0?'var(--claret)':v>0?'var(--teal)':'#8f8581'};align-self:${v<0?'flex-start':'flex-end'};margin-top:${v<0?'40px':'0'};margin-bottom:${v<0?'0':'40px'};border-radius:2px"></div>`}).join('');
+    $('histNote').textContent=h.length?`${h.length} ngày, từ ${h[0].date} đến ${h[h.length-1].date}. Cột đỏ là âm, xanh là dương.`:'';
+}
+addEventListener('hashchange',()=>{asset=location.hash==='#vang'?'gold':'nas';render();drawHist()});
+$('upd').addEventListener('click',load);
+render();load();setInterval(load,10*60*1000);
+}
+</script>
+</body>
+</html>

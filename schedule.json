@@ -1,0 +1,611 @@
+[
+ {
+  "date": "2026-12-23",
+  "time": "20:30",
+  "key": "PCE_CORE",
+  "name": "PCE lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2026-12-23",
+  "time": "20:30",
+  "key": "GDP",
+  "name": "GDP (% năm hóa)",
+  "note": "Quý 3, ước tính lần 3"
+ },
+ {
+  "date": "2027-01-04",
+  "time": "22:00",
+  "key": "ISM_M",
+  "name": "ISM sản xuất",
+  "note": "ngày dự kiến"
+ },
+ {
+  "date": "2027-01-05",
+  "time": "22:00",
+  "key": "JOLTS",
+  "name": "JOLTS (triệu việc làm trống)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-06",
+  "time": "22:00",
+  "key": "ISM_S",
+  "name": "ISM dịch vụ",
+  "note": "ngày dự kiến"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "20:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-08",
+  "time": "20:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-13",
+  "time": "20:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-13",
+  "time": "20:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-14",
+  "time": "20:30",
+  "key": "PPI",
+  "name": "PPI m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-15",
+  "time": "20:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-28",
+  "time": "02:00",
+  "key": "FED",
+  "name": "Fed quyết định lãi suất (bp)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-28",
+  "time": "02:30",
+  "key": "FED_TONE",
+  "name": "Họp báo Fed",
+  "note": ""
+ },
+ {
+  "date": "2027-01-28",
+  "time": "04:05",
+  "key": "EARNINGS",
+  "name": "KQKD Microsoft, Meta, Tesla",
+  "note": "ngày dự kiến, sau giờ đóng cửa"
+ },
+ {
+  "date": "2027-01-28",
+  "time": "20:30",
+  "key": "GDP",
+  "name": "GDP (% năm hóa)",
+  "note": "Quý 4, sơ bộ"
+ },
+ {
+  "date": "2027-01-28",
+  "time": "20:30",
+  "key": "PCE_CORE",
+  "name": "PCE lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-01-29",
+  "time": "04:05",
+  "key": "EARNINGS",
+  "name": "KQKD Apple",
+  "note": "ngày dự kiến, sau giờ đóng cửa"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "20:30",
+  "key": "ECI",
+  "name": "ECI – chi phí lao động (%)",
+  "note": "Quý 4"
+ },
+ {
+  "date": "2027-02-05",
+  "time": "20:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-02-05",
+  "time": "20:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-02-11",
+  "time": "20:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-02-11",
+  "time": "20:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-02-17",
+  "time": "20:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-02-25",
+  "time": "20:30",
+  "key": "GDP",
+  "name": "GDP (% năm hóa)",
+  "note": "Quý 4, lần 2"
+ },
+ {
+  "date": "2027-02-25",
+  "time": "20:30",
+  "key": "PCE_CORE",
+  "name": "PCE lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-03-05",
+  "time": "20:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-03-05",
+  "time": "20:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-03-10",
+  "time": "20:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-03-10",
+  "time": "20:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-03-16",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-03-18",
+  "time": "01:00",
+  "key": "FED",
+  "name": "Fed quyết định lãi suất (bp)",
+  "note": ""
+ },
+ {
+  "date": "2027-03-18",
+  "time": "01:30",
+  "key": "FED_TONE",
+  "name": "Họp báo Fed",
+  "note": ""
+ },
+ {
+  "date": "2027-04-02",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-04-02",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-04-13",
+  "time": "19:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-04-13",
+  "time": "19:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-04-16",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-04-29",
+  "time": "01:00",
+  "key": "FED",
+  "name": "Fed quyết định lãi suất (bp)",
+  "note": ""
+ },
+ {
+  "date": "2027-04-29",
+  "time": "01:30",
+  "key": "FED_TONE",
+  "name": "Họp báo Fed",
+  "note": ""
+ },
+ {
+  "date": "2027-05-07",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-05-07",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-05-12",
+  "time": "19:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-05-12",
+  "time": "19:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-05-14",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-06-04",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-06-04",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-06-10",
+  "time": "01:00",
+  "key": "FED",
+  "name": "Fed quyết định lãi suất (bp)",
+  "note": ""
+ },
+ {
+  "date": "2027-06-10",
+  "time": "01:30",
+  "key": "FED_TONE",
+  "name": "Họp báo Fed",
+  "note": ""
+ },
+ {
+  "date": "2027-06-10",
+  "time": "19:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-06-10",
+  "time": "19:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-06-16",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-07-02",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-07-02",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-07-14",
+  "time": "19:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-07-14",
+  "time": "19:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-07-16",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-07-29",
+  "time": "01:00",
+  "key": "FED",
+  "name": "Fed quyết định lãi suất (bp)",
+  "note": ""
+ },
+ {
+  "date": "2027-07-29",
+  "time": "01:30",
+  "key": "FED_TONE",
+  "name": "Họp báo Fed",
+  "note": ""
+ },
+ {
+  "date": "2027-08-06",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-08-06",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-08-11",
+  "time": "19:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-08-11",
+  "time": "19:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-08-16",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-09-03",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-09-03",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-09-14",
+  "time": "19:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-09-14",
+  "time": "19:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-09-16",
+  "time": "01:00",
+  "key": "FED",
+  "name": "Fed quyết định lãi suất (bp)",
+  "note": ""
+ },
+ {
+  "date": "2027-09-16",
+  "time": "01:30",
+  "key": "FED_TONE",
+  "name": "Họp báo Fed",
+  "note": ""
+ },
+ {
+  "date": "2027-09-16",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-10-08",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-10-08",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-10-14",
+  "time": "19:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-10-14",
+  "time": "19:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-10-15",
+  "time": "19:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-11-05",
+  "time": "19:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-11-05",
+  "time": "19:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-11-10",
+  "time": "20:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-11-10",
+  "time": "20:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-11-16",
+  "time": "20:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-11-18",
+  "time": "02:00",
+  "key": "FED",
+  "name": "Fed quyết định lãi suất (bp)",
+  "note": ""
+ },
+ {
+  "date": "2027-11-18",
+  "time": "02:30",
+  "key": "FED_TONE",
+  "name": "Họp báo Fed",
+  "note": ""
+ },
+ {
+  "date": "2027-12-03",
+  "time": "20:30",
+  "key": "NFP",
+  "name": "NFP (nghìn việc làm)",
+  "note": ""
+ },
+ {
+  "date": "2027-12-03",
+  "time": "20:30",
+  "key": "UNEMP",
+  "name": "Tỷ lệ thất nghiệp (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-12-10",
+  "time": "20:30",
+  "key": "CPI_CORE_MM",
+  "name": "CPI lõi m/m (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-12-10",
+  "time": "20:30",
+  "key": "CPI_YY",
+  "name": "CPI tổng y/y (%)",
+  "note": ""
+ },
+ {
+  "date": "2027-12-15",
+  "time": "20:30",
+  "key": "RETAIL",
+  "name": "Bán lẻ m/m (%)",
+  "note": ""
+ }
+]

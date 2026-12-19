@@ -1,0 +1,424 @@
+{
+ "asOf": "19/12/2026 23:00",
+ "context": [
+  {
+   "key": "fed",
+   "score": -1,
+   "status": "Tăng lãi 9/12 lên 4.00–4.25%, dot plot báo thêm 2 lần tăng 2027",
+   "why": "Đang tăng, thị trường định giá khoảng 70% tăng tiếp tháng 1"
+  },
+  {
+   "key": "yields",
+   "score": -1,
+   "status": "Lợi suất 10 năm quanh 4.9–5%",
+   "why": "Trong khoảng 4.8–5.2%"
+  },
+  {
+   "key": "inflation",
+   "score": -1,
+   "status": "CPI T11 3.7% y/y, lõi 2.9% và nhích lên từ 2.6%",
+   "why": "Lõi y/y đang tăng"
+  },
+  {
+   "key": "ai",
+   "score": 0,
+   "status": "Bán tháo cuối T11–giữa T12, hồi mạnh 16–18/12 nhờ Micron",
+   "why": "Tín hiệu lẫn lộn"
+  },
+  {
+   "key": "trend",
+   "score": -1,
+   "status": "NAS khoảng 27.755 (18/12), dưới EMA200 D ~28.065, EMA dốc xuống",
+   "why": "Dưới đường trung bình 200 ngày đang dốc xuống"
+  },
+  {
+   "key": "other",
+   "score": 0,
+   "status": "Chưa có sự kiện sốc mới",
+   "why": "Bình thường"
+  }
+ ],
+ "events": [
+  {
+   "actual": null,
+   "date": "2026-12-05",
+   "forecast": null,
+   "key": "NFP",
+   "manual": null,
+   "name": "NFP tháng 11",
+   "note": "Giảm bất ngờ, chưa có số chi tiết",
+   "previous": null,
+   "time": "20:30"
+  },
+  {
+   "actual": 25,
+   "date": "2026-12-10",
+   "forecast": 25,
+   "key": "FED",
+   "manual": null,
+   "name": "Fed quyết định lãi suất (bp)",
+   "note": "Đúng dự báo",
+   "previous": 0,
+   "time": "02:00"
+  },
+  {
+   "actual": 0.2,
+   "date": "2026-12-10",
+   "forecast": 0.2,
+   "key": "CPI_CORE_MM",
+   "manual": null,
+   "name": "CPI lõi m/m tháng 11 (%)",
+   "note": "",
+   "previous": 0.3,
+   "time": "20:30"
+  },
+  {
+   "actual": 3.7,
+   "date": "2026-12-10",
+   "forecast": 3.7,
+   "key": "CPI_YY",
+   "manual": null,
+   "name": "CPI tổng y/y tháng 11 (%)",
+   "note": "",
+   "previous": 3.7,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2026-12-15",
+   "forecast": -0.2,
+   "key": "PPI",
+   "manual": null,
+   "name": "PPI m/m tháng 11 (%)",
+   "note": "",
+   "previous": 0.3,
+   "time": "20:30"
+  },
+  {
+   "actual": 0,
+   "date": "2026-12-16",
+   "forecast": null,
+   "key": "RETAIL",
+   "manual": null,
+   "name": "Bán lẻ m/m tháng 11 (%)",
+   "note": "",
+   "previous": 0.3,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2026-12-23",
+   "forecast": null,
+   "key": "PCE_CORE",
+   "manual": null,
+   "name": "PCE lõi m/m (%)",
+   "note": "",
+   "previous": 0.3,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2026-12-23",
+   "forecast": null,
+   "key": "GDP",
+   "manual": null,
+   "name": "GDP quý 3, ước tính lần 3 (%)",
+   "note": "",
+   "previous": null,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-04",
+   "forecast": null,
+   "key": "ISM_M",
+   "manual": null,
+   "name": "ISM sản xuất tháng 12",
+   "note": "ngày dự kiến",
+   "previous": null,
+   "time": "22:00"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-05",
+   "forecast": null,
+   "key": "JOLTS",
+   "manual": null,
+   "name": "JOLTS tháng 11 (triệu)",
+   "note": "",
+   "previous": null,
+   "time": "22:00"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-06",
+   "forecast": null,
+   "key": "ISM_S",
+   "manual": null,
+   "name": "ISM dịch vụ tháng 12",
+   "note": "ngày dự kiến",
+   "previous": null,
+   "time": "22:00"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-08",
+   "forecast": null,
+   "key": "NFP",
+   "manual": null,
+   "name": "NFP tháng 12 (nghìn)",
+   "note": "",
+   "previous": null,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-08",
+   "forecast": null,
+   "key": "UNEMP",
+   "manual": null,
+   "name": "Tỷ lệ thất nghiệp tháng 12 (%)",
+   "note": "",
+   "previous": null,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-13",
+   "forecast": null,
+   "key": "CPI_CORE_MM",
+   "manual": null,
+   "name": "CPI lõi m/m tháng 12 (%)",
+   "note": "",
+   "previous": 0.2,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-13",
+   "forecast": null,
+   "key": "CPI_YY",
+   "manual": null,
+   "name": "CPI tổng y/y tháng 12 (%)",
+   "note": "",
+   "previous": 3.7,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-14",
+   "forecast": null,
+   "key": "PPI",
+   "manual": null,
+   "name": "PPI m/m tháng 12 (%)",
+   "note": "",
+   "previous": null,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-15",
+   "forecast": null,
+   "key": "RETAIL",
+   "manual": null,
+   "name": "Bán lẻ m/m tháng 12 (%)",
+   "note": "",
+   "previous": 0,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-28",
+   "forecast": 25,
+   "key": "FED",
+   "manual": null,
+   "name": "Fed quyết định lãi suất (bp)",
+   "note": "Họp 26–27/1",
+   "previous": 25,
+   "time": "02:00"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-28",
+   "forecast": null,
+   "key": "FED_TONE",
+   "manual": null,
+   "name": "Họp báo Warsh, dot plot",
+   "note": "",
+   "previous": null,
+   "time": "02:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-28",
+   "forecast": null,
+   "key": "EARNINGS",
+   "manual": null,
+   "name": "KQKD Microsoft, Meta, Tesla",
+   "note": "ngày dự kiến",
+   "previous": null,
+   "time": "04:00"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-28",
+   "forecast": null,
+   "key": "GDP",
+   "manual": null,
+   "name": "GDP quý 4 sơ bộ (%)",
+   "note": "",
+   "previous": null,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-28",
+   "forecast": null,
+   "key": "PCE_CORE",
+   "manual": null,
+   "name": "PCE lõi m/m tháng 12 (%)",
+   "note": "",
+   "previous": null,
+   "time": "20:30"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-29",
+   "forecast": null,
+   "key": "EARNINGS",
+   "manual": null,
+   "name": "KQKD Apple",
+   "note": "ngày dự kiến",
+   "previous": null,
+   "time": "04:00"
+  },
+  {
+   "actual": null,
+   "date": "2027-01-29",
+   "forecast": null,
+   "key": "ECI",
+   "manual": null,
+   "name": "ECI quý 4 (%)",
+   "note": "",
+   "previous": null,
+   "time": "20:30"
+  }
+ ],
+ "news": [
+  {
+   "impact": 1,
+   "timeVN": "17/12",
+   "title": "Micron tăng khoảng 5.5% sau hợp tác chip nhớ với Apple, quỹ chip SMH +3.7%",
+   "why": "Cổ phiếu chip hồi, kéo NAS lên trên EMA200 H4"
+  },
+  {
+   "impact": -1,
+   "timeVN": "16/12",
+   "title": "Dow và Nasdaq xóa sạch mức tăng từ đầu năm 2026",
+   "why": "Fed diều hâu va chạm với nỗi lo AI"
+  },
+  {
+   "impact": 0,
+   "timeVN": "10/12",
+   "title": "CPI tháng 11 đúng dự báo: 3.7% y/y, lõi 2.9%",
+   "why": "Không bất ngờ, nhưng lõi vẫn nhích lên"
+  },
+  {
+   "impact": -1,
+   "timeVN": "10/12 02:00",
+   "title": "Fed tăng 25bp lên 4.00–4.25%, báo hiệu thêm 2 lần tăng năm 2027",
+   "why": "Lãi suất cao lâu hơn, bất lợi cho cổ phiếu công nghệ"
+  },
+  {
+   "impact": -1,
+   "timeVN": "05/12",
+   "title": "Nvidia giảm 7.8% vì có thể nộp báo cáo 10-Q chậm, chỉ số chip −6.4%",
+   "why": "Khơi lại nỗi lo về nhóm AI"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Benzinga: Micron hợp tác Apple, chip hồi",
+   "url": "https://www.benzinga.com/node/64219449"
+  },
+  {
+   "title": "FXStreet: Dow và Nasdaq âm từ đầu năm",
+   "url": "https://www.fxstreet.com/analysis/wall-street-gives-back-all-of-2026-return-dow-and-nasdaq-turn-negative-as-the-fed-and-the-ai-trade-collide-202612161515"
+  },
+  {
+   "title": "TheStreet: CPI lõi tháng 11",
+   "url": "https://pro.thestreet.com/market-commentary/core-cpi-fails-warshs-test"
+  },
+  {
+   "title": "Benzinga: Fed tăng lãi lần 2 năm 2026",
+   "url": "https://www.benzinga.com/node/64028873"
+  },
+  {
+   "title": "Business Today: Nvidia và nỗi lo AI",
+   "url": "https://businesstoday.com.my/2026/12/05/wall-street-slides-as-nvidia-fuels-fresh-ai-concerns"
+  },
+  {
+   "title": "BLS: lịch công bố 2027",
+   "url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "title": "BEA: lịch công bố 2027",
+   "url": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+   "title": "Census: lịch bán lẻ",
+   "url": "https://census.gov/retail/release_schedule.html"
+  }
+ ],
+ "updatedMs": 1797696000000,
+ "history": [
+  {
+   "date": "2026-12-19",
+   "ctx": -4,
+   "gold": -4
+  }
+ ],
+ "log": [],
+ "gold": {
+  "context": [
+   {
+    "key": "fed",
+    "score": -1,
+    "status": "Tăng lãi 9/12 lên 4.00–4.25%, dot plot báo thêm 2 lần tăng 2027",
+    "why": "Đang tăng, thị trường định giá khoảng 70% tăng tiếp tháng 1"
+   },
+   {
+    "key": "yields",
+    "score": -1,
+    "status": "Lợi suất 10 năm quanh 4.9–5%",
+    "why": "Trong khoảng 4.8–5.2%"
+   },
+   {
+    "key": "inflation",
+    "score": -1,
+    "status": "CPI T11 3.7% y/y, lõi 2.9% và nhích lên từ 2.6%",
+    "why": "Lõi y/y đang tăng"
+   },
+   {
+    "key": "usd",
+    "score": 0,
+    "status": "Chưa có dữ liệu, chờ lần chạy đầu",
+    "why": ""
+   },
+   {
+    "key": "trend",
+    "score": -1,
+    "status": "Vàng quanh 3.658 USD (19/12), dưới EMA200 H4 khoảng 3.810, giảm từ đỉnh 4.700 cuối tháng 8",
+    "why": "Xu hướng giảm, chờ lần chạy đầu tính lại theo EMA200 ngày"
+   },
+   {
+    "key": "other",
+    "score": -1,
+    "status": "WTI khoảng 78 USD (16/12), thấp nhất 4 tháng, từ đỉnh khoảng 104 cuối tháng 10",
+    "why": "Chế độ Fed THẮT CHẶT (tăng lãi 9/12): dầu tăng là xấu cho vàng. Dầu đang giảm nên lực ép lên vàng yếu dần"
+   }
+  ],
+  "news": [],
+  "trendInfo": null
+ }
+}
