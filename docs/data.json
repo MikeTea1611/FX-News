@@ -1,6 +1,6 @@
 {
- "asOf": "20/12/2026 00:34",
- "updatedMs": 1797701659763,
+ "asOf": "20/12/2026 01:42",
+ "updatedMs": 1797705757209,
  "context": [
   {
    "key": "fed",
@@ -333,6 +333,22 @@
  ],
  "news": [
   {
+   "timeVN": "20/12 00:53",
+   "ts": 1797702780.0,
+   "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1d1cEhnMXdVYmhydVBDU0xuY3hZaVdSdjk0UkoxbHVTbFowSWZYZEljdE5BR0c2UW9ZZWtZdU5ESWlfcWxsYmNPdldHNDZPQUZIUS1FWmw2NWpuTm5jZUJOZ2VNOHNQSFN0TFdFY0l6aUpRSWs1VlF3U1lDRFFEMjRVZ21oVW1Lb1g5OU9n?oc=5"
+  },
+  {
+   "timeVN": "20/12 00:35",
+   "ts": 1797701700.0,
+   "title": "Should You Buy Vanguard Total International Stock ETF (VXUS) in December With $2,000? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkFkT3JNN0xWdmtfV1lPRnM0cnBheDhIOUkyRnRUOGJ2MkZubjNfSDNRaXdPTV9nZDZHWEJVczJ3TGtqTzVyRFc1bW1sbFFpZTdOWGI3VHRseUtfNlhhLU43Z3duUzNNWXczemVybGNKNUZoV21xdDY3STRBQ1JCbXZOc3czZHVOMXp5eGFLQ3FNSzZRQXV6NFFjQmJ0RnRyVnNtbFNmTQ?oc=5"
+  },
+  {
    "timeVN": "19/12 23:50",
    "ts": 1797699000.0,
    "title": "Joby Aviation Has $2.2 Billion in Cash and a Stock Price Under $4. Is It the Safest Bet in Flying Taxis? - Nasdaq",
@@ -379,22 +395,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xNHJZSjAtcXRaclY5YWNPTXQ2VDZMUVhJMVRtdllUQkR6SlJvN0FJbXE3WFlrdkFxUGNlcm93SjVXaXBlNkt1REViTzhXdEFuNV90WWhLd2JONWxRX3Rxa3dKem4?oc=5"
-  },
-  {
-   "timeVN": "19/12 22:47",
-   "ts": 1797695220.0,
-   "title": "If Wall Street Is Right, Here's What Robinhood Stock Will Be Worth at the End of 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXJZczZzeWUyOVZZMWxfcVloVFd4ZmxSTmhVRnpGc29DcFN1Q1pJbEItQWVrbXhNZTBSY1E1Ykh1bTdVRTI5Y0ZoVi02a3NOUHFiRmkyOTI2N0dZRmFqTERpTE5ESHg3bGpSNUY3Rzk4S1ZMSG4wdFlXWHFrSERYYUNrc2R0UlVEY2g3MFAzb0R5b082UUhYX3BxMjNiMTNVZzZPUA?oc=5"
-  },
-  {
-   "timeVN": "19/12 22:45",
-   "ts": 1797695100.0,
-   "title": "Mirum: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CaWk5Y1pabnVES0pGdTA4RXFFZXFOUU1ndy1PTW9PS3dCYmY4RWRqRmtSZHFhVG8zYW4tdVQ2a0ljcVNMMjFRUTdzWG5tNG9YOEY4THUxZjlnZUpIS3VWUXBxYUppTGVKQjVYNlF5VHdUS01BaldhMXlwSmdiQQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -442,6 +442,14 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "20/12 00:57",
+    "ts": 1797703071.0,
+    "title": "‘Packed 11 years into 4 suitcases’: Founder shares college friend’s H-1B exit after 5-minute US layoff call - Livemint",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVEpXdFVnVV9FU3ZucVAxMmNybVBScmMwMHdFUVFnZDZObENqSTBZUC1JMzF6bXhqOHVQcDlHVEVfTkw2Q01PcXJhWG9KOFliM3hZUlBJQnpMSkNzU1pYR2R6NURkR0FZZzRQUGdPOG1sMHRyYkp6a0tDQ3NsVFNJN0F1czVaazJmZFVVX2xKQ3Vac3ZfbExTVFZCNDR3N2ZHNkdiMzFaZTEtLVp3VWRmZjI2ekVrelZKT2tjSHljMjkzbW9GU2RxRVctd013U0xSUU1Uckl2THcybDV6R0FvdVdWczdiY01nT3BfYzlmQWthVmwyUWxTd9IB-AFBVV95cUxNVEpXdFVnVV9FU3ZucVAxMmNybVBScmMwMHdFUVFnZDZObENqSTBZUC1JMzF6bXhqOHVQcDlHVEVfTkw2Q01PcXJhWG9KOFliM3hZUlBJQnpMSkNzU1pYR2R6NURkR0FZZzRQUGdPOG1sMHRyYkp6a0tDQ3NsVFNJN0F1czVaazJmZFVVX2xKQ3Vac3ZfbExTVFZCNDR3N2ZHNkdiMzFaZTEtLVp3VWRmZjI2ekVrelZKT2tjSHljMjkzbW9GU2RxRVctd013U0xSUU1Uckl2THcybDV6R0FvdVdWczdiY01nT3BfYzlmQWthVmwyUWxTdw?oc=5"
+   },
    {
     "timeVN": "20/12 00:23",
     "ts": 1797700996.0,
@@ -497,14 +505,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjdDVk5Pc0xzWmp4OEFUZ3QzSXo0MUFxRUh3MzlodUpfWENQZFpzRlB0S1J4Tmp3VXFpck5sMTFoTmRwWDRSWmpjMEg4YS1YbWJKTHBuUjZRbFBfaVVvc0JpSTB3MXJyNFI2blRyWHJ3b0hYcF82VGFiQ2Z4aDc2akRiWQ?oc=5"
-   },
-   {
-    "timeVN": "19/12 20:06",
-    "ts": 1797685567.0,
-    "title": "Gold price cut to Tk 203,653 per bhori in Bangladesh - bdglobaltimes.com",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeklFVHJpNHRoalBxXzdyNm9iNmQta3BVVFdjUDFkblJTY3BiOXVJN0pTMUJOMWw0c1owbmdBMnJreDlnQWticFpMRVNicDRVS1YxcGlEaXF4aEVwN2V5b2c3VUtrUFRHVHRPaFk3TGhGdFViekp3M1pscVRqdkJOYkVfU2pIbGNk?oc=5"
    }
   ],
   "trendInfo": {
@@ -526,7 +526,6 @@
   }
  ],
  "log": [
-  "<lambda>(): HTTP Error 429: Too Many Requests",
   "<lambda>(): HTTP Error 404: Not Found"
  ],
  "sources": [
