@@ -396,9 +396,10 @@ def main():
         ev[k] = merged
     for e in old.get("events", []): put(e)
     for e in sched: put({**{"previous": None, "forecast": None, "actual": None, "manual": None, "note": ""}, **e})
-    js = safe(lambda: json.loads(get("https://nfs.faireconomy.media/ff_calendar_thisweek.json")), log=log)
-    if js:
-        for e in parse_ff(js): put(e)
+    for wk in ("thisweek", "nextweek"):   # tuần này và tuần sau, tự có mà không cần sửa lịch tay
+        js = safe(lambda: json.loads(get(f"https://nfs.faireconomy.media/ff_calendar_{wk}.json")), log=log)
+        if js:
+            for e in parse_ff(js): put(e)
 
     now = datetime.now(VN)
     for e in ev.values():
