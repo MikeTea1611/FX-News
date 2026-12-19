@@ -1,0 +1,654 @@
+{
+ "generated": "20/12/2026 02:34",
+ "rows": [
+  {
+   "month": "2026-01",
+   "partial": false,
+   "nas": {
+    "start": 3,
+    "end": 3,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": -1,
+     "ai": 0,
+     "trend": 1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "ai": 0,
+     "trend": 1,
+     "other": -1
+    },
+    "ret": 1.2,
+    "range": 4.14,
+    "hit": true
+   },
+   "gold": {
+    "start": 4,
+    "end": 6,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": -1,
+     "usd": 1,
+     "trend": 1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "usd": 1,
+     "trend": 1,
+     "other": 1
+    },
+    "ret": 9.31,
+    "range": 22.84,
+    "hit": true
+   }
+  },
+  {
+   "month": "2026-02",
+   "partial": false,
+   "nas": {
+    "start": 3,
+    "end": 3,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "ai": 0,
+     "trend": 1,
+     "other": -1
+    },
+    "factorsEnd": {
+     "fed": 2,
+     "yields": 2,
+     "inflation": -1,
+     "ai": -1,
+     "trend": 1,
+     "other": 0
+    },
+    "ret": -2.32,
+    "range": 4.85,
+    "hit": false
+   },
+   "gold": {
+    "start": 6,
+    "end": 3,
+    "startLevel": "Tăng mạnh",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "usd": 1,
+     "trend": 1,
+     "other": 1
+    },
+    "factorsEnd": {
+     "fed": 2,
+     "yields": 2,
+     "inflation": -1,
+     "usd": -1,
+     "trend": 1,
+     "other": 0
+    },
+    "ret": 10.6,
+    "range": 12.79,
+    "hit": true
+   }
+  },
+  {
+   "month": "2026-03",
+   "partial": false,
+   "nas": {
+    "start": 3,
+    "end": 0,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 2,
+     "inflation": -1,
+     "ai": -1,
+     "trend": 1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "ai": 0,
+     "trend": -1,
+     "other": -2
+    },
+    "ret": -4.89,
+    "range": 9.32,
+    "hit": false
+   },
+   "gold": {
+    "start": 3,
+    "end": 5,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 2,
+     "inflation": -1,
+     "usd": -1,
+     "trend": 1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "usd": -1,
+     "trend": 1,
+     "other": 2
+    },
+    "ret": -11.44,
+    "range": 21.37,
+    "hit": false
+   }
+  },
+  {
+   "month": "2026-04",
+   "partial": false,
+   "nas": {
+    "start": 0,
+    "end": 4,
+    "startLevel": "Trung tính",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "ai": 0,
+     "trend": -1,
+     "other": -2
+    },
+    "factorsEnd": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -1,
+     "ai": 2,
+     "trend": 2,
+     "other": 0
+    },
+    "ret": 15.64,
+    "range": 14.29,
+    "hit": null
+   },
+   "gold": {
+    "start": 5,
+    "end": 2,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 2,
+     "yields": 1,
+     "inflation": 0,
+     "usd": -1,
+     "trend": 1,
+     "other": 2
+    },
+    "factorsEnd": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -1,
+     "usd": 1,
+     "trend": 1,
+     "other": 0
+    },
+    "ret": -0.39,
+    "range": 6.97,
+    "hit": false
+   }
+  },
+  {
+   "month": "2026-05",
+   "partial": false,
+   "nas": {
+    "start": 4,
+    "end": 5,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -1,
+     "ai": 2,
+     "trend": 2,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -2,
+     "ai": 2,
+     "trend": 2,
+     "other": 2
+    },
+    "ret": 10.49,
+    "range": 9.7,
+    "hit": true
+   },
+   "gold": {
+    "start": 2,
+    "end": -2,
+    "startLevel": "Trung tính",
+    "factorsStart": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -1,
+     "usd": 1,
+     "trend": 1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -2,
+     "usd": 0,
+     "trend": 1,
+     "other": -2
+    },
+    "ret": -0.79,
+    "range": 6.35,
+    "hit": null
+   }
+  },
+  {
+   "month": "2026-06",
+   "partial": false,
+   "nas": {
+    "start": 5,
+    "end": 2,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -2,
+     "ai": 2,
+     "trend": 2,
+     "other": 2
+    },
+    "factorsEnd": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "ai": 0,
+     "trend": 1,
+     "other": 2
+    },
+    "ret": -0.19,
+    "range": 7.55,
+    "hit": false
+   },
+   "gold": {
+    "start": -2,
+    "end": -5,
+    "startLevel": "Trung tính",
+    "factorsStart": {
+     "fed": 1,
+     "yields": 0,
+     "inflation": -2,
+     "usd": 0,
+     "trend": 1,
+     "other": -2
+    },
+    "factorsEnd": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "usd": -2,
+     "trend": -2,
+     "other": 0
+    },
+    "ret": -12.07,
+    "range": 12.75,
+    "hit": null
+   }
+  },
+  {
+   "month": "2026-07",
+   "partial": false,
+   "nas": {
+    "start": 2,
+    "end": -4,
+    "startLevel": "Trung tính",
+    "factorsStart": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "ai": 0,
+     "trend": 1,
+     "other": 2
+    },
+    "factorsEnd": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "ai": -2,
+     "trend": 1,
+     "other": -2
+    },
+    "ret": -6.61,
+    "range": 9.68,
+    "hit": null
+   },
+   "gold": {
+    "start": -5,
+    "end": -1,
+    "startLevel": "Nghiêng giảm",
+    "factorsStart": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "usd": -2,
+     "trend": -2,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "usd": 1,
+     "trend": -1,
+     "other": 0
+    },
+    "ret": 1.7,
+    "range": 4.39,
+    "hit": false
+   }
+  },
+  {
+   "month": "2026-08",
+   "partial": false,
+   "nas": {
+    "start": -4,
+    "end": 3,
+    "startLevel": "Nghiêng giảm",
+    "factorsStart": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "ai": -2,
+     "trend": 1,
+     "other": -2
+    },
+    "factorsEnd": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": 1,
+     "ai": 1,
+     "trend": 1,
+     "other": 0
+    },
+    "ret": 4.18,
+    "range": 4.54,
+    "hit": false
+   },
+   "gold": {
+    "start": -1,
+    "end": 2,
+    "startLevel": "Trung tính",
+    "factorsStart": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": -1,
+     "usd": 1,
+     "trend": -1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": 1,
+     "usd": 0,
+     "trend": 1,
+     "other": 0
+    },
+    "ret": 9.12,
+    "range": 14.85,
+    "hit": null
+   }
+  },
+  {
+   "month": "2026-09",
+   "partial": false,
+   "nas": {
+    "start": 3,
+    "end": -3,
+    "startLevel": "Nghiêng tăng",
+    "factorsStart": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": 1,
+     "ai": 1,
+     "trend": 1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": -1,
+     "yields": -2,
+     "inflation": -1,
+     "ai": 1,
+     "trend": 1,
+     "other": -1
+    },
+    "ret": 3.23,
+    "range": 6.2,
+    "hit": true
+   },
+   "gold": {
+    "start": 2,
+    "end": -8,
+    "startLevel": "Trung tính",
+    "factorsStart": {
+     "fed": 0,
+     "yields": 0,
+     "inflation": 1,
+     "usd": 0,
+     "trend": 1,
+     "other": 0
+    },
+    "factorsEnd": {
+     "fed": -1,
+     "yields": -2,
+     "inflation": -1,
+     "usd": -2,
+     "trend": -1,
+     "other": -1
+    },
+    "ret": -6.58,
+    "range": 8.91,
+    "hit": null
+   }
+  },
+  {
+   "month": "2026-10",
+   "partial": false,
+   "nas": {
+    "start": -3,
+    "end": -3,
+    "startLevel": "Nghiêng giảm",
+    "factorsStart": {
+     "fed": -1,
+     "yields": -2,
+     "inflation": -1,
+     "ai": 1,
+     "trend": 1,
+     "other": -1
+    },
+    "factorsEnd": {
+     "fed": -1,
+     "yields": 1,
+     "inflation": -1,
+     "ai": -2,
+     "trend": 1,
+     "other": -1
+    },
+    "ret": -6.65,
+    "range": 10.0,
+    "hit": true
+   },
+   "gold": {
+    "start": -8,
+    "end": -4,
+    "startLevel": "Giảm mạnh",
+    "factorsStart": {
+     "fed": -1,
+     "yields": -2,
+     "inflation": -1,
+     "usd": -2,
+     "trend": -1,
+     "other": -1
+    },
+    "factorsEnd": {
+     "fed": -1,
+     "yields": 1,
+     "inflation": -1,
+     "usd": 0,
+     "trend": -2,
+     "other": -1
+    },
+    "ret": -6.87,
+    "range": 8.14,
+    "hit": true
+   }
+  },
+  {
+   "month": "2026-11",
+   "partial": false,
+   "nas": {
+    "start": -3,
+    "end": -3,
+    "startLevel": "Nghiêng giảm",
+    "factorsStart": {
+     "fed": -1,
+     "yields": 1,
+     "inflation": -1,
+     "ai": -2,
+     "trend": 1,
+     "other": -1
+    },
+    "factorsEnd": {
+     "fed": -1,
+     "yields": -1,
+     "inflation": -1,
+     "ai": -1,
+     "trend": -1,
+     "other": 2
+    },
+    "ret": -4.65,
+    "range": 13.62,
+    "hit": true
+   },
+   "gold": {
+    "start": -4,
+    "end": -5,
+    "startLevel": "Nghiêng giảm",
+    "factorsStart": {
+     "fed": -1,
+     "yields": 1,
+     "inflation": -1,
+     "usd": 0,
+     "trend": -2,
+     "other": -1
+    },
+    "factorsEnd": {
+     "fed": -1,
+     "yields": -1,
+     "inflation": -1,
+     "usd": -2,
+     "trend": -2,
+     "other": 2
+    },
+    "ret": -5.98,
+    "range": 17.04,
+    "hit": true
+   }
+  },
+  {
+   "month": "2026-12",
+   "partial": true,
+   "nas": {
+    "start": -3,
+    "end": 0,
+    "startLevel": "Nghiêng giảm",
+    "factorsStart": {
+     "fed": -1,
+     "yields": -1,
+     "inflation": -1,
+     "ai": -1,
+     "trend": -1,
+     "other": 2
+    },
+    "factorsEnd": {
+     "fed": -2,
+     "yields": -1,
+     "inflation": 0,
+     "ai": 1,
+     "trend": 0,
+     "other": 2
+    },
+    "ret": 2.81,
+    "range": 8.16,
+    "hit": false
+   },
+   "gold": {
+    "start": -5,
+    "end": -5,
+    "startLevel": "Nghiêng giảm",
+    "factorsStart": {
+     "fed": -1,
+     "yields": -1,
+     "inflation": -1,
+     "usd": -2,
+     "trend": -2,
+     "other": 2
+    },
+    "factorsEnd": {
+     "fed": -2,
+     "yields": -1,
+     "inflation": 0,
+     "usd": -2,
+     "trend": -2,
+     "other": 2
+    },
+    "ret": 0.33,
+    "range": 4.8,
+    "hit": false
+   }
+  }
+ ],
+ "summary": {
+  "nas": {
+   "months": 11,
+   "signals": 9,
+   "hits": 5,
+   "avgRetBear": -2.37,
+   "nBear": 3,
+   "avgRetNeutral": 4.52,
+   "nNeutral": 2,
+   "avgRetBull": 1.25,
+   "nBull": 6
+  },
+  "gold": {
+   "months": 11,
+   "signals": 7,
+   "hits": 4,
+   "avgRetBear": -3.72,
+   "nBear": 3,
+   "avgRetNeutral": -2.58,
+   "nNeutral": 4,
+   "avgRetBull": 2.02,
+   "nBull": 4
+  }
+ },
+ "log": []
+}
