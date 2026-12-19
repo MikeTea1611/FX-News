@@ -1,42 +1,42 @@
 {
- "asOf": "20/12/2026 00:00",
- "updatedMs": 1797699622467,
+ "asOf": "20/12/2026 00:12",
+ "updatedMs": 1797700327868,
  "context": [
   {
    "key": "fed",
-   "score": -1,
-   "status": "Tăng lãi 9/12 lên 4.00–4.25%, dot plot báo thêm 2 lần tăng 2027",
-   "why": "Đang tăng, thị trường định giá khoảng 70% tăng tiếp tháng 1"
+   "score": -2,
+   "status": "Đã tăng lãi 2 lần trong 6 tháng, trần 4.25%",
+   "why": "Theo số lần tăng/cắt 6 tháng gần nhất (không tính kỳ vọng thị trường)"
   },
   {
    "key": "yields",
    "score": -1,
-   "status": "Lợi suất 10 năm quanh 4.9–5%",
-   "why": "Trong khoảng 4.8–5.2%"
+   "status": "10 năm 4.99%, 1 tháng -0.11 điểm %",
+   "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
   },
   {
    "key": "inflation",
-   "score": -1,
-   "status": "CPI T11 3.7% y/y, lõi 2.9% và nhích lên từ 2.6%",
-   "why": "Lõi y/y đang tăng"
+   "score": 0,
+   "status": "CPI lõi m/m 0.2%, CPI y/y 3.7% (3 tháng trước 3.7%)",
+   "why": "Số tháng 11/2026"
   },
   {
    "key": "ai",
-   "score": 0,
-   "status": "Bán tháo cuối T11–giữa T12, hồi mạnh 16–18/12 nhờ Micron",
-   "why": "Tín hiệu lẫn lộn"
+   "score": 1,
+   "status": "Nasdaq 100 so với S&P 500 trong 1 tháng: +3.5 điểm %",
+   "why": "Đo sức mạnh nhóm công nghệ/AI bằng chênh lệch hiệu suất"
   },
   {
    "key": "trend",
-   "score": -1,
-   "status": "NAS khoảng 27.755 (18/12), dưới EMA200 D ~28.065, EMA dốc xuống",
-   "why": "Dưới đường trung bình 200 ngày đang dốc xuống"
+   "score": 0,
+   "status": "Nasdaq 100 lệch EMA200 ngày +0.0%, EMA dốc xuống",
+   "why": "Giá đóng cửa 18/12"
   },
   {
    "key": "other",
-   "score": 0,
-   "status": "Chưa có sự kiện sốc mới",
-   "why": "Bình thường"
+   "score": 2,
+   "status": "Dầu WTI 77.7 USD, 1 tháng -15.5%",
+   "why": "Dầu tăng mạnh đẩy lạm phát, Fed khó nới lỏng, bất lợi cho NAS"
   }
  ],
  "events": [
@@ -48,7 +48,7 @@
    "time": "20:30",
    "previous": null,
    "forecast": null,
-   "actual": null,
+   "actual": -6,
    "manual": null
   },
   {
@@ -91,10 +91,10 @@
    "name": "PPI m/m (%)",
    "previous": 0.3,
    "time": "20:30",
-   "actual": null,
+   "src": "ff",
+   "actual": -0.1,
    "manual": null,
-   "note": "",
-   "src": "ff"
+   "note": ""
   },
   {
    "date": "2026-12-15",
@@ -116,9 +116,9 @@
    "previous": 0.2,
    "time": "20:30",
    "forecast": 0.0,
+   "src": "ff",
    "manual": null,
-   "note": "",
-   "src": "ff"
+   "note": ""
   },
   {
    "date": "2026-12-16",
@@ -148,11 +148,11 @@
    "key": "GDP",
    "name": "GDP (% năm hóa)",
    "time": "20:30",
+   "note": "Quý 3, ước tính lần 3",
    "previous": null,
    "forecast": null,
    "actual": null,
-   "manual": null,
-   "note": "Quý 3, ước tính lần 3"
+   "manual": null
   },
   {
    "date": "2027-01-04",
@@ -291,11 +291,11 @@
    "key": "GDP",
    "name": "GDP (% năm hóa)",
    "time": "20:30",
+   "note": "Quý 4, sơ bộ",
    "previous": null,
    "forecast": null,
    "actual": null,
-   "manual": null,
-   "note": "Quý 4, sơ bộ"
+   "manual": null
   },
   {
    "date": "2027-01-28",
@@ -324,11 +324,11 @@
    "key": "ECI",
    "name": "ECI – chi phí lao động (%)",
    "time": "20:30",
+   "note": "Quý 4",
    "previous": null,
    "forecast": null,
    "actual": null,
-   "manual": null,
-   "note": "Quý 4"
+   "manual": null
   }
  ],
  "news": [
@@ -397,26 +397,30 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMG92eHVZc0J2VEZVNzNxU3ZOcGhHd2dfNmRoWUtZb3ROZnpwRk1zTk16MXlWekZMcm1QeURjT25TdElBRk0tODZWVkZrXzZvV1BMV3hYUldXc3pxUjU2QVE5X0JzSHJuMXJzcEVKSGI1cXVIZ0ZjRnpULWIxWnFIdDhQNk9NcDBPbXRFcmR5WTlVY0F5WkFqUFdKdVhoT0gyWW9mM0F5c19tZzBKOXA5MWlxdUMzb3dycmdFdw?oc=5"
   }
  ],
- "trendInfo": null,
+ "trendInfo": {
+  "dev": 0.01,
+  "slope": -133.7,
+  "asof": "2026-12-18"
+ },
  "gold": {
   "context": [
    {
     "key": "fed",
-    "score": -1,
-    "status": "Tăng lãi 9/12 lên 4.00–4.25%, dot plot báo thêm 2 lần tăng 2027",
-    "why": "Đang tăng, thị trường định giá khoảng 70% tăng tiếp tháng 1"
+    "score": -2,
+    "status": "Đã tăng lãi 2 lần trong 6 tháng, trần 4.25%",
+    "why": "Theo số lần tăng/cắt 6 tháng gần nhất (không tính kỳ vọng thị trường)"
    },
    {
     "key": "yields",
     "score": -1,
-    "status": "Lợi suất 10 năm quanh 4.9–5%",
-    "why": "Trong khoảng 4.8–5.2%"
+    "status": "10 năm 4.99%, 1 tháng -0.11 điểm %",
+    "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
    },
    {
     "key": "inflation",
-    "score": -1,
-    "status": "CPI T11 3.7% y/y, lõi 2.9% và nhích lên từ 2.6%",
-    "why": "Lõi y/y đang tăng"
+    "score": 0,
+    "status": "CPI lõi m/m 0.2%, CPI y/y 3.7% (3 tháng trước 3.7%)",
+    "why": "Số tháng 11/2026"
    },
    {
     "key": "usd",
@@ -432,12 +436,28 @@
    },
    {
     "key": "other",
-    "score": -1,
-    "status": "WTI khoảng 78 USD (16/12), thấp nhất 4 tháng, từ đỉnh khoảng 104 cuối tháng 10",
-    "why": "Chế độ Fed THẮT CHẶT (tăng lãi 9/12): dầu tăng là xấu cho vàng. Dầu đang giảm nên lực ép lên vàng yếu dần"
+    "score": 2,
+    "status": "Dầu WTI 77.7 USD, 1 tháng -15.5%",
+    "why": "Chế độ Fed THẮT CHẶT: dầu tăng làm lạm phát và lãi suất tăng, bất lợi cho vàng"
    }
   ],
   "news": [
+   {
+    "timeVN": "20/12 00:04",
+    "ts": 1797699899.0,
+    "title": "Gold price drops by Tk 3,149 a bhari - New Age BD",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRxOHdqTWItYVNVaks5ampDYjJPSTJCZ0Z5YjJSek9ZMk9HakdIOUxOQUhYb0NBRGNQZHlCZUZXaEpEVHBMbWdqcXdzNUtqbHh1X2swMElpQWtDczdXNTFNZkhwT1VTalJGeHRWN2l0VUdKckpQWmlUak1aSTlvNFBldjB6N0o4T1NhTUh5WkFkWUVFelhF?oc=5"
+   },
+   {
+    "timeVN": "19/12 23:48",
+    "ts": 1797698934.0,
+    "title": "Gold prices increase by Rs900 per tola - The Nation (Pakistan )",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRWo3REdYUTViNGNUR3pfU2lBOWZ1RXpDdU5iMkFCTV81bktFSExIMnNXc254TS1YZmxVc3czNFpxM3lnSWdQOFFjYkdyVGE0V0U0Uk5qdmpUbjQ4V1RZSFFkdHNtMG0xWmhnbXBxWS1JYUQ1aGNkRnhQSU9xZw?oc=5"
+   },
    {
     "timeVN": "19/12 22:59",
     "ts": 1797695969.0,
@@ -445,6 +465,14 @@
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLS1oR3VvSmJaRHhQQTItNU5OcmZ3R2k0d3VoZHFzMHE1Z0tkWXk1ZWIycUVGcF9tQmluQnoxZHREd0IwQ3MyUGJJZEFXOGtwR29Ca2NpcjFpbG9LTkU2VWRfc0xIZUlFdWFSSHJyWkREb1lQSThLZUtkSFotY1BEMkNlSXV3Q2Z5WldnMTk2ZEhSZzYzQUlmYmxsc2YzT21aWFRFZk0yVXpCQVNWX3dCRnk0OGo5X3hjYTdzR2FrczR2Z3NGUzhNaFNSbTlNSXU1Wl9TbS1BblF2SlY2OVE1dXdsb1l5LUVr?oc=5"
+   },
+   {
+    "timeVN": "19/12 22:20",
+    "ts": 1797693609.0,
+    "title": "Gold Rate Today in India, 19 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5"
    },
    {
     "timeVN": "19/12 21:31",
@@ -477,30 +505,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczUwVjQycDNYc015T1dmZXpSdmxKbm1sLUw0T0hyMjlDMFI2cTBHaW8weVRNVlFFRDdGOGVRZ1RSTlhKTmtEZjQzTmE5SGRIX0xaOU0tOUhEUEF2UE5lTjlMeDBGX09aZDJ6djdGczB4R0NvM21QQndjTWNzRFR1MjBQREMyVE5iazk5azNTZHU2dU1nZUNRMGdkS1VHUUsyV0FEYUZWdDBySzRZbTVlbTZ4N1J4Z0NMQ2s0LXVtZFc2T29NamVn0gHPAUFVX3lxTE5SMjdBUGF5c21TQm5UQ1M2akQxcW9IT01WN2dzeHpHSFF0dGJKbDZHM21TdFB3cnFxMHg3aDhCdUhVZkZDbS1ZMkRBZTVqMTV4WDJqSVZkbG5hXzJETi05M2dCTDJCNGVIdVNPT3RIdE1hQ0lieEl4N09HdEs5UVVlZHlIUEJFRTVab2ZRUXhWWHpROTdpY3JGOWZaRVA3WTBsZjVMQ195em9BQlBmeGZsdE55eEN1LWRGRkRFSXN2ZUx3QUtFQXZVVmVMMFAwNA?oc=5"
-   },
-   {
-    "timeVN": "19/12 20:05",
-    "ts": 1797685500.0,
-    "title": "Gold and silver prices remain stable for a week - myRepublica",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVU82UDJnSWt4WWx3MzhaSVR2aW1lZzlJekJTc2R0ZVkzdlp4QVpRM2VmSjN4YnpjdjlCX0lnUEtlOW9iRW5td0trTjM4TGNDTGljc1hXZDc5M1J5NXdtYWI4RzRVbzBjWW93NEVQNmlQS1JvdW93WENnVERScUpfd1c3ZWdYQVBaOHVkZzBPV240VHZBZ1FQQjVKOXByWkZDMjRjOA?oc=5"
-   },
-   {
-    "timeVN": "19/12 19:19",
-    "ts": 1797682764.0,
-    "title": "Gold Rate Today in India, 19 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5"
-   },
-   {
-    "timeVN": "19/12 19:18",
-    "ts": 1797682683.0,
-    "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics - Livemint",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYlhYdmI3a25VSWE4eWVwYXp0UVdoeU8wWkRXMXUxa2hEalJZOGgtejZuRm10Q243dG1sdVVId1VZM3dhazJnUWkzdjFqNHVMZzJVc1UtdldsR0YydUJuYl8zdEdFSFkxaUR2Sy1qNGxla29mZFA2LUZMUlBxWlFiZl92TzFHYkRER2VrTGNRaURVSUNmX19aclY0Z3oyYmJLQTJ5MFdRT25kUFlwWFdLNkFsLWNhTUJGck9kZlYxMGdNUFlTTXVVc3JBd0dLSnhtdzZBMlpHcF9SeE5wZVdGX3ZYaUNCSFM5VVhUMGZsQjdmdWVQOXZWNXg5SGNXWWvSAYQCQVVfeXFMT1VxSksxTEI0YXBwcFJxd3RMcGtTeGFqZkJjT0FvV3dOTDZ3dkNjNVp3OUFHY1hiWmJ6Q2FMUG9KVEhoUzBsT0otbWtvOEJTRkFuUTZpN2FDY1ZWd2diMDVmN1p6NVRjVEp0VDhRc2hJWEJMQVE4RE9jWV81MVlSY0RNMUxoZ2lncjE4M3hMWGRMTFJUY1V3dlgwZ0dSY0ZKZm11Y1JYWngxa0d1dnJLR1RLY2VXVFFlV0FKOTIyMVNVbUgtM2dBelV0N3ZHdGozanB4VkdfaXlQdUVlMnJ1SW4xemVZdVU1V1JQYXd3a1Vfb1lFRlBoa00xS2M2OUhQVzNPams?oc=5"
    }
   ],
   "trendInfo": {
@@ -517,28 +521,11 @@
   },
   {
    "date": "2026-12-20",
-   "ctx": -4,
-   "gold": -8
+   "ctx": 0,
+   "gold": -5
   }
  ],
- "log": [
-  "fred('DFEDTARU',): The read operation timed out",
-  "fred('DGS10',): The read operation timed out",
-  "fred('CPILFESL',): The read operation timed out",
-  "fred('CPIAUCSL',): The read operation timed out",
-  "fred('PAYEMS',): The read operation timed out",
-  "fred('UNRATE',): The read operation timed out",
-  "fred('PPIFIS',): The read operation timed out",
-  "fred('RSAFS',): The read operation timed out",
-  "fred('JTSJOL',): The read operation timed out",
-  "fred('A191RL1Q225SBEA',): The read operation timed out",
-  "fred('PCEPILFE',): The read operation timed out",
-  "fred('ECIALLCIV',): The read operation timed out",
-  "fred('ICSA',): The read operation timed out",
-  "fred('NASDAQ100',): The read operation timed out",
-  "fred('SP500',): The read operation timed out",
-  "fred('DCOILWTICO',): The read operation timed out"
- ],
+ "log": [],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
