@@ -1,6 +1,6 @@
 {
- "asOf": "20/12/2026 02:39",
- "updatedMs": 1797709161067,
+ "asOf": "20/12/2026 03:38",
+ "updatedMs": 1797712701279,
  "context": [
   {
    "key": "fed",
@@ -60,7 +60,20 @@
    "note": "Đúng dự báo",
    "previous": 0,
    "time": "02:00",
-   "manual": null
+   "manual": null,
+   "move": {
+    "nas": {
+     "up": 0.95,
+     "dn": -4.35,
+     "net": -1.39
+    },
+    "gold": {
+     "up": 1.85,
+     "dn": -3.89,
+     "net": -1.62
+    },
+    "done": true
+   }
   },
   {
    "actual": 0.2,
@@ -71,7 +84,20 @@
    "previous": 0.3,
    "time": "20:30",
    "manual": null,
-   "note": ""
+   "note": "",
+   "move": {
+    "nas": {
+     "up": 1.37,
+     "dn": -3.86,
+     "net": -1.29
+    },
+    "gold": {
+     "up": 1.53,
+     "dn": -3.62,
+     "net": -1.48
+    },
+    "done": true
+   }
   },
   {
    "actual": 3.7,
@@ -333,6 +359,38 @@
  ],
  "news": [
   {
+   "timeVN": "20/12 03:01",
+   "ts": 1797710460.0,
+   "title": "3 Key Insights Investors Should Know About Rank One Computing Stock - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObzFlZkZvR3VEd2ZoQUFJMUhENmJ5ZV9qTXVSdUxlS0dLaGQ2Vks0V25ua2VDam5zN2kzb3VGVUNmNG9zemYxOFg0UFNaLUVXSjJrbkRRaC1YNHh1RFhOWGw4Mlg2ekRsYWh2bFdjY1gxNU9oVTk0WXloZXZSaG14R19hUDRGdUFvZF9KMTQzMnRnc09lbzUwRmhEM1BRWU5U?oc=5"
+  },
+  {
+   "timeVN": "20/12 02:53",
+   "ts": 1797709980.0,
+   "title": "Why Jabil Stock Surged 34.3% This Week - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zQTg2SXNBY0RmcG1qbHZxczk4MWMzX0RuMTVXSTA5SFMwZUE5YzRFQW51YUhwTGx2TlZheFd0QTRnMkFsSXo1Ynl1ZFRYNVNuV0c4TDdlRFdtU2QxTWNJQmVCbjI5QVpPZW5xZ1NkSjY?oc=5"
+  },
+  {
+   "timeVN": "20/12 02:40",
+   "ts": 1797709200.0,
+   "title": "Finance of America: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzFtQUtEdVpfdVowdk9aWVNYQ1dsM19FUVRQWE5mVmViSDNIcWZSZUJYYU1KNEtoV2lQeUtoM1VHMHNZZklKMUk5ZnhjZzk1U2NaT1RLMzFWbERhb0stODQ2UVpFc1NVLWlDUVRaLWtzaTdmRmN6a3diREV0Y1RCTVppUjRPRklNNXFJ?oc=5"
+  },
+  {
+   "timeVN": "20/12 02:22",
+   "ts": 1797708120.0,
+   "title": "If You Had Invested $10,000 in Amazon Stock 20 Years Ago, Here's How Much You'd Have Today - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTU4TFZ1MmdTbDhIcmF6N1FlOTJoSlZBNm1mcUdQeVRjNlBhVUJjYzZ1VnFLZkhxdkNzOER4eWloRThNeGF1RjluOWJQZGJqZi1LWkcxMVRvb3NDTjh3TlBXZU0xSTNhb29KLVhYZUpjQXNYSnVIMGdYQjZ0eHdmTGRNQTNlMDhFM2NsSjk1YW5HdnRwVlFlM0VveGN2ZkpSVXBmOFRabjhtY2hTalBWRkQ4em0?oc=5"
+  },
+  {
    "timeVN": "20/12 02:13",
    "ts": 1797707580.0,
    "title": "Should You Sell Bloom Energy Stock After This Week's Jump? - Nasdaq",
@@ -351,50 +409,18 @@
   {
    "timeVN": "20/12 01:40",
    "ts": 1797705600.0,
+   "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These. - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzRJOUZYTlJucUxhVzk1TmdKalZVQmtJTF81VXNVX3hkZnFZc1k4Y0dhUURNdWQ5NlBNdHlYSGZjWVZYUGZtdV81RDNnYTd1RXhUZ3NHQlJuMlh4UlZQdFpGRUhkUFpBdVE0VXp6RXhIcjFudkhlUzRVdjVacS1pZG9jaVVlMTJOVVFuQXJWLVRsYUR0U3VQMVdLNmpKc0pVbGl5RnJjZjZZSzI0ZFJRbExZaVdRSS1f?oc=5"
+  },
+  {
+   "timeVN": "20/12 01:40",
+   "ts": 1797705600.0,
    "title": "InnovAge: 3 Key Takeaways for Long-Term Investors - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTEJTVXExVWthUjlYUzNoS0xHbGdDNHdtOHhtbFRQdG5yeHo2RmttTnBGZC02TVJ2X0xqNzgyUTVFTTVmUVowZ3R2UTdFR1dtRWlKalo2TzVmRXBiQklSZXRaaW00RlEySXhVeTdEQnVKdlB2cVZPMFk3eTNQMUMtVl9R?oc=5"
-  },
-  {
-   "timeVN": "20/12 01:25",
-   "ts": 1797704700.0,
-   "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QLU5KZXB3aW9zWUk5cmJKM19fY3ZBYUd3ZHZ4b24yallObnlOY1lxdGF5Y0NlLVhYMFlTTUpvT2VTbUJNSUVfTlUyUXo5U1pjZVYyUHJZNXJtWEo4UmhyNW1HMkRnWjMzZ2lrc3QxWFZXZnNiOGRwMFp6ZVQ?oc=5"
-  },
-  {
-   "timeVN": "20/12 00:53",
-   "ts": 1797702780.0,
-   "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1d1cEhnMXdVYmhydVBDU0xuY3hZaVdSdjk0UkoxbHVTbFowSWZYZEljdE5BR0c2UW9ZZWtZdU5ESWlfcWxsYmNPdldHNDZPQUZIUS1FWmw2NWpuTm5jZUJOZ2VNOHNQSFN0TFdFY0l6aUpRSWs1VlF3U1lDRFFEMjRVZ21oVW1Lb1g5OU9n?oc=5"
-  },
-  {
-   "timeVN": "20/12 00:35",
-   "ts": 1797701700.0,
-   "title": "Should You Buy Vanguard Total International Stock ETF (VXUS) in December With $2,000? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkFkT3JNN0xWdmtfV1lPRnM0cnBheDhIOUkyRnRUOGJ2MkZubjNfSDNRaXdPTV9nZDZHWEJVczJ3TGtqTzVyRFc1bW1sbFFpZTdOWGI3VHRseUtfNlhhLU43Z3duUzNNWXczemVybGNKNUZoV21xdDY3STRBQ1JCbXZOc3czZHVOMXp5eGFLQ3FNSzZRQXV6NFFjQmJ0RnRyVnNtbFNmTQ?oc=5"
-  },
-  {
-   "timeVN": "20/12 00:20",
-   "ts": 1797700800.0,
-   "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHRBQUI5ZE5kX3prXzU2bXhDb2Z3b0R5MWdmMXFUdmVWdWR4UW5wVEZfRkg4SVJ4ZkY4YjNRWnpKbVcwTkUwcW9DVmJPWTBTRlZjeHpnVHdPWnc0OWU3dC1KaWg2YXNqMWZ6T0dtWFo3NXBvdWQxeG4yR2EwWjY4Ym9ENjY0dU1IMGY1Wlk0eHFzMkdBUUdV?oc=5"
-  },
-  {
-   "timeVN": "20/12 00:02",
-   "ts": 1797699720.0,
-   "title": "3 Things Investors Should Know About Micron's Q1 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUG1hYjJQWVhxdnRueUNpYnBzMktkZ0ZiRlBpREgtbC0xS1RLcXpQSXpnR0MwMTY0eGU5M1g2ZUZiSnBpT18wSnhkTVBqaDY4bDc0TDl6Qmh2Y3lGdnA0TS1oS1pvUUNiVDhwc2Z0S2dJNkFOMWhCTk1MWE9LLXQ1NnhYT21yQQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -460,11 +486,19 @@
    },
    {
     "timeVN": "20/12 01:13",
-    "ts": 1797704008.0,
+    "ts": 1797703985.0,
     "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYUhacldIOHZmQ3MtSWViUjNUcHFBRlJCS3dzYlMzX2R3bFZ4eGxJVzNOM3JiZ2tQQTBtNVlvSlVCd2JKWXZfMXBwQVZ5RW1uQncwTVFScThyM3ZUSEZFMUpINkJkMl9HSTBYMllCR1BYdGRQSTkwNmUtQlIxMTdTMkJsSGVyQ1RiZFc5dnJiUTdJZURpUHp4X05GX0tBYmRJRVRWYkxPT2k4MGJUeW85OTl3V1prTlRKcE5ac2NuaERMZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakFHSnNHbnNLLWIzNkhZcG9vQXFsNXY1Y1pUUkRKSU51Z2I1dTEyZlVTMGVYOTlWTXVMMk13ODEtZGM3MUtOMmw5czNPcGdaM2JTT21zM0dzNFljZnhlamhoeF9VbjhkM0x2Rk4tTU0tRV9Qb1VXTWNkRENWNmdjc3dDYm81Q3p4QTFiUmlEa2NGa3Z1R05uQTk3RnNoaEM4bmhhaXNvYUlKR0ZQT0FzdU5KenZoX1pGVk5Qc0FB?oc=5"
+   },
+   {
+    "timeVN": "20/12 01:00",
+    "ts": 1797703200.0,
+    "title": "Gold price drops by Tk 3,149 a bhari - New Age BD",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRxOHdqTWItYVNVaks5ampDYjJPSTJCZ0Z5YjJSek9ZMk9HakdIOUxOQUhYb0NBRGNQZHlCZUZXaEpEVHBMbWdqcXdzNUtqbHh1X2swMElpQWtDczdXNTFNZkhwT1VTalJGeHRWN2l0VUdKckpQWmlUak1aSTlvNFBldjB6N0o4T1NhTUh5WkFkWUVFelhF?oc=5"
    },
    {
     "timeVN": "20/12 00:29",
@@ -473,14 +507,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
-   },
-   {
-    "timeVN": "20/12 00:04",
-    "ts": 1797699899.0,
-    "title": "Gold price drops by Tk 3,149 a bhari - New Age BD",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRxOHdqTWItYVNVaks5ampDYjJPSTJCZ0Z5YjJSek9ZMk9HakdIOUxOQUhYb0NBRGNQZHlCZUZXaEpEVHBMbWdqcXdzNUtqbHh1X2swMElpQWtDczdXNTFNZkhwT1VTalJGeHRWN2l0VUdKckpQWmlUak1aSTlvNFBldjB6N0o4T1NhTUh5WkFkWUVFelhF?oc=5"
    },
    {
     "timeVN": "19/12 23:48",
