@@ -241,7 +241,11 @@ function tick(){const now=Date.now();
   // khi qua mốc (tin ra, đủ 4 giờ, hết 48 giờ) thì vẽ lại ô cửa sổ
   const st=[n&&n.t<=now,l&&now-l.t>=4*36e5,l&&now-l.t>48*36e5].join();
   if(STATE&&st!==STATE)render();STATE=st}
-render();load();setInterval(load,10*60*1000);setInterval(tick,1000);
+// tự tải lại khi trang có bản mới (app trên iPhone hay giữ bản cũ)
+let PAGEV=null;async function checkVer(){try{const r=await fetch('index.html?nc='+Date.now(),{cache:'no-store'});const t=await r.text();const v=t.length+':'+t.slice(-200);
+  if(PAGEV&&v!==PAGEV)location.reload();PAGEV=v}catch(e){}}
+render();load();checkVer();setInterval(load,10*60*1000);setInterval(checkVer,5*60*1000);setInterval(tick,1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){load();checkVer()}});
 }
 </script>
 </body>
