@@ -1,6 +1,6 @@
 {
- "asOf": "21/12/2026 04:50",
- "updatedMs": 1797803440964,
+ "asOf": "21/12/2026 05:48",
+ "updatedMs": 1797806934416,
  "context": [
   {
    "key": "fed",
@@ -361,6 +361,14 @@
  ],
  "news": [
   {
+   "timeVN": "21/12 04:20",
+   "ts": 1797801600.0,
+   "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFZqdVo5Nmx0U1NUc3NRYjZDaHpMZktCNkVWa0hDT0dtMUhaWlZ6T19WLV9ZN0VXU3FsWE81RjZtWHN0b0hEdlNKbVg3dGtsOXB0aHZZMldjbC1EZUJhR21RV2c2WkNmaEQ0ckh3MmpFOXhiSGRIdDFIeVNZRzFzS0F2SkhsUE42UGhOSXhnc0ZzQnJtRnNmZkhzSkQ4by1CUms4c2xXSDg1U054S043eWlQbUxJQmZiWEZTSFJCYw?oc=5"
+  },
+  {
    "timeVN": "21/12 03:47",
    "ts": 1797799620.0,
    "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027. - Nasdaq",
@@ -415,14 +423,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem5jbENDTFEtdnJWQWpVQ2llWWxDcmVpRlNaa2RBN1ZIZ1VPWTh4Tmh1UFNPWXIxbnU3RGd4a2N2OE9vRnhQN0VMYmUwc1N5S0hLUjA1X1lSZWZESkJqaEhvaF9pbzN4dlg2Z0haWU5CTklwR1FoeHhMamhZZEIyU2hFSGxPR1pOby1hRUZiMDJHRFdqbVZXYi1ad1RQbjR6b0tF?oc=5"
-  },
-  {
-   "timeVN": "21/12 01:47",
-   "ts": 1797792420.0,
-   "title": "3 Things to Know About Aqua Metals' Q3 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1aXZyZjBKeXExQUJualF3NE1xa2VJMDZoZEdDMWFHUFN0ZkVVdTRMTHhoWTl3WjY2Ui1MN2hFUDE4X0tUc0NMcnRNc21uUWhyZDNkWm9xdTFjRm93VTNVWWVKSUd2QXJQM3NfY2FFVmNqc0c3?oc=5"
   }
  ],
  "trendInfo": {
@@ -453,7 +453,7 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.29, 1 tháng +2.3% (số ngày 18/12)",
+    "status": "Chỉ số USD 106.44, 1 tháng +2.4% (số ngày 20/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
@@ -471,12 +471,28 @@
   ],
   "news": [
    {
-    "timeVN": "21/12 04:35",
-    "ts": 1797802500.0,
-    "title": "Gold Prices Plunge 34% From Peak as US Tightening, Strong Dollar End the 'Golden Rally' - BigGo Finance",
+    "timeVN": "21/12 05:34",
+    "ts": 1797806040.0,
+    "title": "Stronger dollar keeps gold from making headway - Bangkok Post",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iWlpKdjVXcTFub3hkRWtHT0xVM2Fmc2VGMlZhUGYya2c5aWZ2V2x1Zm9sUWp1d1V1amlHQ2RsVDhreDhDLXBtNVZRcWpyc2RUSFB5c0dtQ2lxUEJGekVPcXVFVmEtNi1aT1NWUzZWM2MxdFFSdlE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDlodS1qUU5ud1RNYUZuVXYxUDRoQmFxMmpIdjFjU3FZNWpqVlBaRVQ3YWYyZTNkb2tjMVctMldvczl6OVZJRGRONzRBWXdkSzllMHViV25QYzNoYjd3UmNEZGpvM1BPNE9vZHZ5b3ljMS1wc2E5dXZaR2lWc21Cd3R2OXZFWFFTdkxQOGRrNkh5UzZENi15YWNUY2tVMWxn?oc=5"
+   },
+   {
+    "timeVN": "21/12 05:25",
+    "ts": 1797805522.0,
+    "title": "Gold price today (December 21): Gold faces a major test at the end of the year. - Vietnam.vn",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHBqRE9ORy1td0FPOGttN1AxWVY4TU90UF9SbWlXNk1ubFJnU0ktWXJ4bEx6by1qTDk1YjhlS0tkYjgyMnZMMldVbVJvVGZKUmxsd1NYMExpM0VPS0xhVlJLYTZHb3R6VWpNaTRjenBoeFJrdTdqZ09NYW9hb1NsUHoxTk1oMXlT?oc=5"
+   },
+   {
+    "timeVN": "21/12 04:27",
+    "ts": 1797802048.0,
+    "title": "Gold Rate Today in India, 21 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5"
    },
    {
     "timeVN": "21/12 04:05",
@@ -485,6 +501,22 @@
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5"
+   },
+   {
+    "timeVN": "21/12 03:43",
+    "ts": 1797799397.0,
+    "title": "Gold Rate Today in Kullu (20 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdEdiRThsTVN2aHJabkR0Y0RNeG1pY3FXZXVnS2hYbHpEbkpHLXBWZlFxTllUR0Jvd1dmYmxCSkRoR1NDaWoxYVA3dk5qYUkxVHNLWU9JSEdxR05xUUZZWXRnRENGU0hNdVlNZ1Rn?oc=5"
+   },
+   {
+    "timeVN": "21/12 03:30",
+    "ts": 1797798658.0,
+    "title": "Gold Rate Today in Jammu: 22K & 24K Gold Rates | 20 December 2026 - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sb0xPYS1wczBUazdDTVJpNnRrcmx0UXpuZzVDWWpSQVFkLWtickFHOE54c1lMNmRYS0NYRGhkQXNhR3JxNDN3QUVBQm5xazVRSXZDbE5IdmtXWmxWSWNsOWdvVjhnQ2RLa2JuemJyVnM?oc=5"
    },
    {
     "timeVN": "21/12 03:13",
@@ -501,38 +533,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VcWRFdzV6ZGFHTENBNDNpR2k1cXVWaWtabFhnY0t5Q19kVG1WSHJDdXl3Zl9iUlktVWRjM05zRFRKa0xadUhMNFNkNXAtSDVzRW5HV1hQa18wWmttRVI2eWljOGREMzZuWmdrSVl3ams?oc=5"
-   },
-   {
-    "timeVN": "21/12 02:56",
-    "ts": 1797796573.0,
-    "title": "Gold Price Forecast: XAU Bulls Look to PCE and GDP Data for Relief and Softer Fed Rate Policy - FXLeaders",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcDkzLW9FRUhEQmMtblI2TU8wY21UUjdESnB6YXFyMFZLaGxkcUJ2UGVDQmJaeDNPS05jbkx6NEJuOWprTnpzZzVYMS1odGFDQzluSnIzaXR3amFORERRMF9KMVFaR1h3Y3FRTjFoalFRX3l4aDczeWJpbVpMWC00RkpaZzVReTdkYUVrTHR2WWxBWW1fdmRZSmFkWUN3SlllanJnME1YLXltazNwUzlsNXo0OGhPZnRzVGRHVm1BVlBXWWdFMXdXNmtib2xyNEVZ?oc=5"
-   },
-   {
-    "timeVN": "21/12 02:37",
-    "ts": 1797795470.0,
-    "title": "Gold Rate Today in Lalitpur, 20 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUWZuU0tRcTNackpsOVJiMlpvenZPNnRRalF5OW5qcUlsdEFXaDNwdkZpR19sRHhyNVZQWFZyY1pNcDduWWd6TGs0c1RFVkpQTmxpT1VUTVNKT0h6cUNDRXQyOHphU2tSeTNLVFAzZUhkQQ?oc=5"
-   },
-   {
-    "timeVN": "21/12 02:29",
-    "ts": 1797794941.0,
-    "title": "Market experts tip gold, copper and uranium stocks for 2027 - Gold Coast Bulletin",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNUdLTVp3elZyQ1hqN0FMdUw4SVVMUV84dzFLdWJiS2FyOGcyU2dsSllOWDV3Y3JiRUxtOW81aF9HZjIwTE40ZmFiRUVOMzZRbEl2NkdTS0Z1el9EbUdTV205VDZNRVdiS09zWlN5MGt2UWZNRmMwVzA2VlEtWUQ1N1BFazZtdENXUjdGNEFMTk9sUnhkbnVsVnZFX3U2R2tpSWlqdmREWkZvcVJHbm1IQVNicHlMU1pvYmRNNW1kNzRBdmFCUGVjVnpxM3VoRFRzRE4zeFVOYU9IM1VZZFpaX1lmUGNzMnJHeTFXS1JpeDNZRzEyWkNuU2w2Z09hMEViX205bmE4S1FEeGxFZUVB?oc=5"
-   },
-   {
-    "timeVN": "21/12 02:28",
-    "ts": 1797794900.0,
-    "title": "Gold in 2026: 10 investing lessons from the yellow metal’s historic drop in 2026 - Upstox",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZGplSTBvNHpPcHgyb3VZb09PbHVlclROLUtwV2lMTDZWdnQtWTI3eENqMTRsb2ZENHA1REFZNF9yTl9tWEpqdEt3Z2MxdTdzaVkzVnU3cUNWRlJPZy1Tb004QnB1alZTaWZDV0FZU2tTMjlUbGdFb3VqLU1zc1Z1OEVSbXc5Y2FMcTZBODA1VzFUTmZfMUJCS3BZTEh6ZFB6LTA1eWZvTjdwWUlQRElGaVVDYk1wVTljSkNZVXFVQ1B4X0VyNTVLOGY0blhDNHZmR3NYc3JNcGJaQ1VyUVFKYnN3?oc=5"
    }
   ],
   "trendInfo": {
