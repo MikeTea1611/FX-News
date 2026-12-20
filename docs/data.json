@@ -1,6 +1,6 @@
 {
- "asOf": "20/12/2026 07:56",
- "updatedMs": 1797728191491,
+ "asOf": "20/12/2026 08:49",
+ "updatedMs": 1797731392489,
  "context": [
   {
    "key": "fed",
@@ -359,6 +359,22 @@
  ],
  "news": [
   {
+   "timeVN": "20/12 07:41",
+   "ts": 1797727260.0,
+   "title": "Why Pasqal Holding Stock Soared 54.1% This Week - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1dS04UXVGdHA5R2tiRnY3NG52YkhEU3dPZTdaUGhmWEJ6RGtpOV9WblB0a3NtX0QydDY0OVBTd3pGOG84NWVESE9pX2ZjQVF6NmZ3YWx2XzVuZzZpSG1iTmJPTkZ5Q0FPdGF0Vy1xMTFoMkZhemVrd3JFZ1c?oc=5"
+  },
+  {
+   "timeVN": "20/12 07:39",
+   "ts": 1797727140.0,
+   "title": "Down 81%, Is Archer Aviation Stock a Buy for 2027? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zM0c5ZUJrX2ZpZUNzZ3V2VkhZaHVOby16UVZhVWZXZlZPZnlmQjR1Ml9vTlg3dGZ0cXJFYXNWeWg0QUVnd2Y0SVh4N0pIbFRxZW12R0NuSnBZTmVscWdQSURlYnk5b3E3ODFrS19pX2NoTFJyMWJqUnhB?oc=5"
+  },
+  {
    "timeVN": "20/12 06:50",
    "ts": 1797724200.0,
    "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - Nasdaq",
@@ -405,22 +421,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WUmUyNnZTMHE0aHd4aXJFZ2gwbmNCT0tBN3o5cUdKRTc5a0gtcDZ3NE1kSkxnNkZkbDBWTER0VE44dEFUSHRMYjhTOVZ5aHNmSGM2dlhDci1EaUFOcVh3c0hTTmxpcVZ2cjc5SUhsOUZTVy1DQ0Q5eF9xVlk?oc=5"
-  },
-  {
-   "timeVN": "20/12 05:07",
-   "ts": 1797718020.0,
-   "title": "3 Key Insights Investors Should Know About FF EAI Robotics Ecosystem Stock - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVBpTWU0Ry13dWwySHdGVXZRS2NibkxpY3p0ZEpBSDlsaFc5WHBVc0RCM0NQQ3JBdHRiOWhtTFh1VDN6U1BkcFRBOG5rVUdMaWJHMU11R25iaV81SHhfZmtkU0dESXhXUE5IUmkya1NTVEl5a3Y1bUpFS0FkdzJpMTI0UUprRms5NDZPOWxLcXlGZEJaNF9CLXpEcG1MOUJoX1E0VFVoUXl4Zw?oc=5"
-  },
-  {
-   "timeVN": "20/12 03:37",
-   "ts": 1797712620.0,
-   "title": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3NGZmItVGV3SXVlMTQxYjd5UUdRUWZQUGpCcFJQbFVELURTQnFnOXlleENIQTBuNW5OVGJuQUZIRExrRDF1cGJFSVo3S1o3MFJteFZoVFNQTG8tLWFTdUdMamJHdk1OZVpNMGJIUDFNYnBRUTBZeVZsUlYwY2VWcUhJelNmZmVPRHVvRGhnT2xFYVBDMnlj?oc=5"
   }
  ],
  "trendInfo": {
@@ -469,12 +469,36 @@
   ],
   "news": [
    {
+    "timeVN": "20/12 08:18",
+    "ts": 1797729525.0,
+    "title": "Wall Street tips gold price comeback towards record highs - Mining.com.au",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOQXBkVllJQmp3cTAwQTJXOUZ0aTFKYklFOU5veDlfeThkRGNvb0xlS2FFb28wamFwQWk5aVlPSk9nckhqUktJQjBWbXZ3VGh4cmJXVWxmUjRmZlpaT2xWVFVDTHozZkc0bllucHd2dWNIdUVBTWQ5LXZn?oc=5"
+   },
+   {
+    "timeVN": "20/12 08:05",
+    "ts": 1797728700.0,
+    "title": "Bitcoin and Gold Price Plunge Reignites Tether Reserve Debate: \"We Have Capacity to Raise Capital\" - BigGo Finance",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWVFVT0I1cE1Bc2F0VVVmOGF2OFMtOUcyWjNRSGpPUXJQc19MRk9VN2hVMThjalppak91N2pKNVhsUUQ3U2FhTmZKbHZYay01YXJRVkVzUURzTVRMOXUwT045TjhLRTVrQ3duY2NEN0Y3SVdReVE?oc=5"
+   },
+   {
     "timeVN": "20/12 07:51",
     "ts": 1797727867.0,
     "title": "Gold prices today, December 20th: SJC gold bars remain unchanged, DOJI gold price decreases by 500,000 VND/ounce. - Vietnam.vn",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd01VTjVPbF9kY0xPVHRHclVkNmpyVC11cHh2M1JmVlVXYUgwSjlnY2QydFgyNG81YUNBTGlkWGFUUEVkdkI1WmRCQkJSenh6MXNILUItUTQ2VzFJOGotSWE0Q0dBOFlyM1luTmVvaHRuWnNrbFM0VV8xbkdQeWsyTHpCNTRvWVFrWW93WUpqLUJlSXBhUzczVWxFcmZ0TWZrQ1VoZzVn?oc=5"
+   },
+   {
+    "timeVN": "20/12 07:46",
+    "ts": 1797727592.0,
+    "title": "Gold prices today, December 20th: Global prices reverse and fall, while SJC gold prices rise compared to last week. - Vietnam.vn",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT08xYURHUkMtU0VNMy1KR0NsenRqWDQ5ODR4Tk1rUndCem9mODlncHVmVy1tWEh6dkQzY05PLWFoajhiVHF5SjhjQWpzVmlwVG1XWVZqS0NHNW5VNzJmeEc4cWZONnpRZ09rVDhKcm5lM0JkMU5pTFMxbFctbzRCTWMyZ1NSSEtHbExHaXF2MWZnTFM0YTNwWTdwcjVBcms?oc=5"
    },
    {
     "timeVN": "20/12 06:16",
@@ -507,30 +531,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTlZcHk2QUZTTUcwa0tZQjFackx2QXZ0WlNMNTNMNVR0YmFuczZubGVZOTRPZS1pb1A5aG90UklaQTA1SmhvUnRydjNKdW9veEFrdkN1OElGU0NOQi1Hbm5IelNfckd1ZkpZWTVWSjhONmpzT3lEY1Y0VHBIdEwzeGRrNkVfU0RRblpRV0hrMjRuOVVzMVBsVmlQTThhZ0xHd2FmU3B5LWg?oc=5"
-   },
-   {
-    "timeVN": "20/12 04:29",
-    "ts": 1797715791.0,
-    "title": "Tokenized gold holdings rise 52% in 2026 despite 14% gold price drop, Birdeye data shows - Crypto Briefing",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZMDdiekN6dlJyenJxOGdfVXk0cjdqem04dEdYRlpFZDRTaXpCLVhJcElMNG9EbUZJVHJTY3VsUlpkUk40N0x2UFhqVkxENFhXams4UURiaE5iSjJjbG9PTnZmWFpUTmdoT0lNUjQyTmJLc2d2Z1E?oc=5"
-   },
-   {
-    "timeVN": "20/12 04:21",
-    "ts": 1797715260.0,
-    "title": "Gold Rate Today in India, 20 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5"
-   },
-   {
-    "timeVN": "20/12 03:54",
-    "ts": 1797713648.0,
-    "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery - FinanceFeeds",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG1qYVJUbkR0bWVMNmp5STEySHFaLUJTcFpJTzN1WkVMQVN6S2YwMXFoY2h0SVVTN0NEd3BMWElkaHU0dk9Iek5GZTdzcnBiNlZlNHVlTDR6MVdNdEFDOGxtMmlnaDF3U2YzWm1saGJzZFp5cVVuVklxVnpOdnU3LXFmclB4XzdlZExKcnBoenI3M0Jkem5RRHkwOTkxelRWU0Z1M0s0TWh6a0JEd2xKR3V3?oc=5"
    }
   ],
   "trendInfo": {
