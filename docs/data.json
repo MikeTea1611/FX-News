@@ -1,6 +1,6 @@
 {
- "asOf": "20/12/2026 13:54",
- "updatedMs": 1797749666096,
+ "asOf": "20/12/2026 14:53",
+ "updatedMs": 1797753180896,
  "context": [
   {
    "key": "fed",
@@ -165,10 +165,10 @@
    "previous": 0.3,
    "time": "20:30",
    "forecast": 0.2,
+   "src": "ff",
    "actual": null,
    "manual": null,
-   "note": "",
-   "src": "ff"
+   "note": ""
   },
   {
    "date": "2026-12-23",
@@ -178,9 +178,9 @@
    "note": "Quý 3, ước tính lần 3",
    "previous": 4.3,
    "forecast": 4.3,
+   "src": "ff",
    "actual": null,
-   "manual": null,
-   "src": "ff"
+   "manual": null
   },
   {
    "date": "2027-01-04",
@@ -361,6 +361,30 @@
  ],
  "news": [
   {
+   "timeVN": "20/12 14:12",
+   "ts": 1797750720.0,
+   "title": "Nurix Therapeutics Reports 83% CLL Response Rate, Eyes 2028 Approval Filing - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVDI4bU55MEFqeGFJdHMxLVBwSjVvLVpxX3VpM0J5Nm5HRHhJcFdsMG9QTmd0VTVPQjc4dy0zNXRMRGVCcUZJelQ2N3NpNDZqdVRZSkpuWGhpenVITnByRUh3WkYtckd3SWVtd25KWmdvNy1FVEtZVUwtRDdNTlU4QVVEYzBmeFJFWXpId0Y1UVhieDNWWjB1bjJTZEpfMDVjU3kyb29SSkk?oc=5"
+  },
+  {
+   "timeVN": "20/12 14:05",
+   "ts": 1797750300.0,
+   "title": "3 Key Takeaways Investors Should Know About Brookdale Senior Living Stock - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWJsQ280MU9YVFVMNi1kYm9uV3g0WHd2OHhuT3REdHhEaE9fZG1XRXpvdkNPZGlSVGpPWHBWeTgwTUZKX0ExRTRnTzVSdkZTdzBuVmhaUWNWVWJ6MkVlOElZdEdfT3V1bUJ5eFRaWTd2QnJRUjJBeGU1ellUNjRTVDlIdjRydEwxOGZPMVFRSXRFRUpLeGtabDhQdFMwY21IRC0yand4cWM?oc=5"
+  },
+  {
+   "timeVN": "20/12 13:58",
+   "ts": 1797749880.0,
+   "title": "IBM Stock Is Up About 21% in a Month. Here's My Take on It Now. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTk9pSk5ZdmEySXJRRXBuOUxFbW9oeDNjZXhpbmV4T1FCcG1QUHlYOXBTRWlUZ1RSLUFVWHRHWVp2MG9aQ3lBcW9hcVN2X3d6MTZUTkFzWU1QYm50TkZUbE9EcXVOcG1fNUdwX19XVnhMNUNLRjREWFVQSUVaRVVZQjhYaw?oc=5"
+  },
+  {
    "timeVN": "20/12 13:20",
    "ts": 1797747600.0,
    "title": "Prediction: Palantir Stock Will Be Worth This Much by Year-End 2027 - Nasdaq",
@@ -399,30 +423,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvUk5SaHNwX1k1SzU5bmRuV050bUFQa3dnZTNkZ2V3Z05TSVduanpZYjhqam8tWXFwZVJweS1GU3kxTkVJVkNXb0ViZVN4Yi15Um4wNTNCYUZSaGptQmNkSk9zQzFRZmhER2lxd0xoSWNQUjY2bENPLTd5Q2xOQQ?oc=5"
-  },
-  {
-   "timeVN": "20/12 09:20",
-   "ts": 1797733200.0,
-   "title": "Here's What $1,000 Invested in Sandisk Could Be Worth by the End of 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTE5sNTN1T1RpcjVpUXhFbnk2Nl9MMHdEcXdiekhWN0pERERycVRqaGN3d1VvZXNTSzFwQ09yV3NkMS1kSEE4R1ZCdnFERzBvN1RaRjJFNXpfUl9yeXJPUTJzZllrcGllOEpVRlhuUWNOcUNMcG1DSFZ0QXNZMEwwbUtSRDJneFN1NzhyYlRWRGxIdw?oc=5"
-  },
-  {
-   "timeVN": "20/12 09:12",
-   "ts": 1797732720.0,
-   "title": "Charles River Associates Targets 2027 Growth With Hiring Push and Rising Demand - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUZhdmZ5ZlJEMnFxWnVRWkJwNzVBWHhmZm9Ka01ubnpxX2dQLU82TDNoelA4WnBIQkJ4cm8zOW1NdEpTSVhGblNlcTlIbWpKZGVYeUFzc19VSTRvaDV6aVNsdWVxdTk0cEp6aUxSa2ZWYlI3TGdNX095Z2dqX1RWNmVDRjNDMGlBUG5PN21SRDQxVml1S2VxQ0I3UVQwa3RuVWRhTzVQOEswUQ?oc=5"
-  },
-  {
-   "timeVN": "20/12 09:03",
-   "ts": 1797732180.0,
-   "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVR1R2J1UTRvS0p3Tk9La25TTVBtZWN1VDN4aGU5b00zTEJyWl9WZTJ2aDBHR0VqMzVYaEZfbnBHNnhDTVZaajRhUi03UzRDdEhuWXFwalQyTHBuR09ZYVh1ZURyNkx0OG5yc050dkFnSUJGRjVNY0dBWUZiVVFHWUNfRC1SOHF0aExETWdTWWxYN1E?oc=5"
   }
  ],
  "trendInfo": {
@@ -471,6 +471,30 @@
   ],
   "news": [
    {
+    "timeVN": "20/12 14:11",
+    "ts": 1797750687.0,
+    "title": "Gold price drops, silver price makes uptick | The Annapurna Express - Howl.link",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FQjBSRTBBU1o1ejMxWUR5MXYxUm15NVc2WVlfNDdNYVl3cWZEVTRWM1VIR1pxUXMtTm1J?oc=5"
+   },
+   {
+    "timeVN": "20/12 13:52",
+    "ts": 1797749547.0,
+    "title": "Gold Price Today $3,657: Only 3 of 13 Analysts See Gains - FinanceFeeds",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVXY3M3lYdjNYS1E4SFRXZHppd3hmR2JBZ251VzNnSlB2aUh3bDQyRmtTOXBvV1BuLXFISnBHajl0QU1aSjFIeGpWM3B2YzZnR2ZrbE1kVXBRX2NZZ3JZYkNlazRBTEE1Vi1mYkttTXp1Tl9Xemp2bjVFMUNoMEpCbm10azlCUmtiWDRfeldfZXFydXFqSmtkSGQzRVQ5b0lURWFBcmNCUktGblctV2YyR3FRM0x1Y1U?oc=5"
+   },
+   {
+    "timeVN": "20/12 13:37",
+    "ts": 1797748658.0,
+    "title": "Gold Rate Today in Raigarh (20 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5"
+   },
+   {
     "timeVN": "20/12 13:19",
     "ts": 1797747596.0,
     "title": "Gold price drops, silver price makes uptick - Nepalnews.com",
@@ -495,44 +519,20 @@
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFSzhxYUI1LWRRWmIxeUFDRXFkdmQ2QVVhUVpnLU1TZkJEanM2aXNIeFJHMVdwQ3BHd0RaSC1ibHFWZW1vMVROa1ktc0RyS2ZZWWlBakpzMHp1eU91U2U1UnFzZ2t2UUVBcFBqWjEzYVQwZ2s?oc=5"
    },
    {
+    "timeVN": "20/12 12:47",
+    "ts": 1797745660.0,
+    "title": "Gold and silver rates stable today, 20 Dec, 2026 in Delhi, Mumbai, check gold prices of 18K, 22K, 24K - The Hans India",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY29wZDlxY3RpRnRaZ1ZRYXEzbmg5TXdVVEo4M3BnOHpFSERobDF0dnFJOG54dGlHQ054U2EtOGNsQVB5OVc5TVBBOG5GNGViWm5RdVdVQXN2SWtvb2dPREt5eUZ2YmZQQkthU1RCNHJmS2M5d3JJNnZuVTc2WHI5WFZIa1EtZUxFTFU4UVNMcDR0WlBqUlViN2ZoVGM0enFxdmtCYVd4UWhPbnliQ0J4d1BzVTduUTBaNGc3MEliNWJXVUkwcGFCVnprNTNXUFRWUEZBWnVmREfSAd4BQVVfeXFMUEwzcGlQdDBOQnNfbHFKNF9RbTZOaXl4MEpia2F6MVlrM3ZVLTk4dW9wWmcyaDRKNURpT2N1Snl3Y19mb1UxNklyM0FUbTlKeU8wb3RoOWRNS25WVGZDQTNMeXU1QnF1NUd1S0d3UkJxcDBDTVBtZnVGd1dzWUhGTG5seUlJVUxxcllyLVUxUnhTRTZjRmxfNUxiOFU3SENGb2ViSlhkNTZQSlczZDhLV0NMMVlTbjNZZkdCS3pPcUc3SW1OUHpZYUlYcGtTOWNyODJzMEd0aDk3azhiTUNR?oc=5"
+   },
+   {
     "timeVN": "20/12 12:41",
     "ts": 1797745260.0,
     "title": "Google Trends: ‘Gold rate today’ tops 2026 searches, but returns disappoint investors - The Financial Express",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkdZTDFBc0NhcjZETjlzNUJKcTdvWTFQZkd3QTBqYUdJZ0xSTkRtNUJiY0hPcE9qVXZjRlZPeUJHTjBhX2lXcDJMT25JX19lZWR2QzcyVndfNkdLVmU2SFdRMjN2NEtQT3RnNkVoaEotclB2dXFwV1pGOWg2WWctc29TeF8xY3IxZGIxQmMwN3NxcVlpMGxiTUdTMnAzRmFSZzl6ai1nOEwtRzVQLUVwTkxxREw5MWdiQmw3MGdEWWVabDdnclhQUHlBZnk3RVVmYjY1atIB2wFBVV95cUxPYkFmMlEtTHRzaU5jbG1EaWNId3lFbG9kRmpaU2d5Q2tCMkd3ZHJMZ2ZBeUpTN01sbVd4ZTZJOTRCWG5LYVAzVk8xMU1ydDFLcTFNUDJwdWU5LWJ4WTRhelRHYkV6c1gweFBYOHpLbFQ5V1c3VmJKWjllU2tCdHByUnlKTHdVSWU3bkt5MmdXM2pnNllkaVlwdEM4TnBydXp0WjFzZnA0elBWQzVlYmp0S0F5YzNkOTZOdm1fSHlGamc2TGVpZktqYnFBV25tMndqRFNEeDFYdEhObnM?oc=5"
-   },
-   {
-    "timeVN": "20/12 12:00",
-    "ts": 1797742811.0,
-    "title": "Global gold prices closed the week lower; what are the prospects for the coming week? - Vietnam.vn",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUldoTXpkYTBUc0pWTEV5bjhuMnpIVW9HNXEwclFDamV6c1hmQzJyUlc3eU9WbWVVNk90RVhCMF9uWmFtWjZYTnpfN1lEdVc0cVNOUUtiX0V1bnJZQS1tRnNoMWozek1xMG5fMUZmRTV1ajlSeHVhaVo0MUxJOC1wS0xZMDduSFlEQlNxNWpB?oc=5"
-   },
-   {
-    "timeVN": "20/12 11:55",
-    "ts": 1797742536.0,
-    "title": "Gold price update today, December 20th: Gold loses support level at $3,700, Wall Street sees massive pullback, gold's resilience faces new challenge. - Vietnam.vn",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWc1SnpHY3oyNmQyT1JUMEFFTzJFV1hDVDJ1QnNXTEs5QzFOMDYwbGJlMGliempZWnFyVXcwOURsQXM2OTVYbFVncGMydGlXUlgyN1MwcXB3X1Y5RUUzY3ZueUtoWlJUeHdJdFo5RU44OFJCdEVnY1R6RzdKM0tMMUd2NFQ2SW1vOUtGUzREa2t1eVRUSWdvOFkxMEEzS1RScHpOdFRESXV1WW9RUVhoQkpqaXZGRjdJWm85SHRGMzNVby1yOW9MUFRvNWhnWGpkTUx6RXNtZU5sWlFqdk5MSGkweVJ2eGtoYi0xcFRR?oc=5"
-   },
-   {
-    "timeVN": "20/12 11:52",
-    "ts": 1797742350.0,
-    "title": "Gold rate today in Hyderabad, December 20, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU2pFcmpUVWJiN2hYUi1VeVUwMUNDY0lWX0VJRXYxR2hsV05pQVBkQlZ2OVA5b0tIQUY3d2pWdTZEQS1rMF9TalNNeU5LbDRHd0NVOFVfTVlhajRfSmR2WmRoQTYwcGw0UWZMTXZpUWNTTGtLN3puYlJuRmpjS2hJUw?oc=5"
-   },
-   {
-    "timeVN": "20/12 11:40",
-    "ts": 1797741618.0,
-    "title": "Gold Rate Today in Agartala (20 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5"
    }
   ],
   "trendInfo": {
