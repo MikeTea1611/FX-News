@@ -1,6 +1,6 @@
 {
- "asOf": "21/12/2026 23:52",
- "updatedMs": 1797871934898,
+ "asOf": "22/12/2026 00:45",
+ "updatedMs": 1797875130845,
  "context": [
   {
    "key": "fed",
@@ -357,72 +357,94 @@
    "forecast": null,
    "actual": null,
    "manual": null
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:30",
+   "key": "NFP",
+   "name": "NFP (nghìn việc làm)",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:30",
+   "key": "UNEMP",
+   "name": "Tỷ lệ thất nghiệp (%)",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
   }
  ],
  "news": [
   {
-   "timeVN": "21/12 23:28",
-   "ts": 1797870480.0,
-   "title": "SINTX Technologies, Inc. Enters into Securities Purchase Agreement for Private Placement - Nasdaq",
+   "timeVN": "22/12 00:35",
+   "ts": 1797874500.0,
+   "title": "This Off-Price Retailer Keeps Winning Over Shoppers. Is the Stock Still a Buy? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZjR5OTFUNVplVDZsaWsxWUtoZFlqSWE4a2huWFN1Ukd5MTBMRE1pT1NFWGRkRTV5TDJWY0FnNjJhV1Q5OFY1VERCRGJIZGkyR0Q4NzM3VE9lQ09hemtFekQ5NDVDSVE1MVdHUmhmRi1keEQ1SkFfTGFGSjNGeERiNUp2V0c0NWZBQm9SOHZmZlVBSWV3cVpHU05ObGdOb3ViRXFjSnJ5cEI5eExvaEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaloyNEFMNGNWc1Z4WmI1UVk4UEtvdWxiam0wcGpPZWNSYWVsckxWMTNnOXF3T3NPbnU1djZpbHpLSHpFdFZqZ1BId0NxOTJIOHhGWU5IdGlYOHhBN3R1Z2xrWTVtdFg3YUFVOWhUOEtJSWVDWlYyNmI3UzRzX1gyZVphODRHVFBOMkc4ZmtmdGRjYzM2?oc=5"
   },
   {
-   "timeVN": "21/12 23:28",
-   "ts": 1797870480.0,
-   "title": "Werewolf Therapeutics, Inc. Provides Update on Anticipated Board Composition Following Merger with Ambros Therapeutics, Inc. - Nasdaq",
+   "timeVN": "22/12 00:27",
+   "ts": 1797874020.0,
+   "title": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1RwaUxZbnAzU1R0UGpRN1BzY3F3TDlDdHRZY3VfeHM0RVNzaDBjR3J4eVMxLVVpeHk2OHh6ckNFT1AyaExkOVRoeHVZTUUwa2FqS3dlYVFBSUNRZW1ad3BNOGw3di1DOWFhRWViX1lGb3JIUWNXaXNIaGxiWDJZOXdLckhFdG42bTFEcnVUYVVPQzM1YlYtSnBfcHNSZVU5b2JkZzRvU0dWR3lwRGtxdHFQQ3NUcnp1S0xsLQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXdlTU5NS2VLZHV4M2FUTjNtTkMteE1wYXhFbEZkZktHeTJYdFNBYVNjdURYbGEwSTJ0VUE3UlFVSmVEVWM5STJudGJuekhDdDF5S3hacWNTcTZCWjhUeldVRGVUU2Zjb3VxbmxRUWtKQWJwaS1ibG5HWW4wY2ljb200MA?oc=5"
   },
   {
-   "timeVN": "21/12 23:28",
-   "ts": 1797870480.0,
-   "title": "Jaguar Health, Inc. Enters into Amendment to At The Market Offering Agreement - Nasdaq",
+   "timeVN": "22/12 00:27",
+   "ts": 1797874020.0,
+   "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzlJQm9uOWhGT1VQRXVRbkU4bGRQcFV2cm5iZ3BqaW1XbEVTbms0UFhyNXlSVEJhZjJGV3lHXzZxSUFhNkdIRG1PaGJsNkl4a3E2UjA3M21nX0VhclJzTHZvSlhkQ05yYUFRRWJVWVpjSW1zbmlMU3JaMkJpRHNVSHJLa09uNkRHY3NlbEN3aUJFVkJWbzZR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeW1IdGpkbkVHTVVXb29keVgyWjdNVG5SNlVpeHFFa2NTME5yekNmYWdaYk5zZWpyOE9rczBqdG03M0M1dXhWT2NQZnBqWWRoWWc0X0VfdUZXcUJJSTZrdGZXdlN0ZFhwZm82cU1uaTZObFllYWF6S2N6WFoxQXdxRlF0MjlTeGI3NGlOVmE3d1JHWTgtVzV1Z295cGs?oc=5"
   },
   {
-   "timeVN": "21/12 23:20",
-   "ts": 1797870000.0,
-   "title": "Micron Just Demolished Earnings, but the Stock Is Still Plunging. The Reason Is Obvious. - Nasdaq",
+   "timeVN": "22/12 00:23",
+   "ts": 1797873780.0,
+   "title": "Stocks Supported by AI Optimism and Positive Seasonal Trends - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTNEQUJrS0FwRTN0RlQ0Vk05Y01ieW01YUh0X2FQeENRQU81WDZPTUJEM2s2SHhYT3dDUjJrazliNWxNRVRFeE1OTzNTUEl3RUFlbHcxU1gzOWdjVG04WGphajVFUmFyRDNsbFFybnBDaTR2M0w4WWo0d254SGdhLUZURTFQYzVSUG1SZGVfSFhoeDJXWmo5ZVI1cGhkX1ZW?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWi1DUUUzZFNlQndVZV9HeG1DY0duSUZ3N0w4dWEtZktfM2R6ZjlWWGhrczVpeDB4dUcwWm9kNXNyX2hkU1F4d3F0cUxfaENKZWZHWVdjSUhQQ1ZQWjEzZVltXzFJYnRVM3N4Z1ItQ2ZfUWx2VlBvWnhQQW5jak9YSklsS09SRi1vOHVUYUxHOVJ0c0k?oc=5"
   },
   {
-   "timeVN": "21/12 23:18",
-   "ts": 1797869880.0,
-   "title": "BTCS Inc. Repays $7.5 Million Convertible Note - Nasdaq",
+   "timeVN": "22/12 00:19",
+   "ts": 1797873540.0,
+   "title": "Banco Bilbao Vizcaya Argentaria, S.A. Reports Share Buyback Transactions - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlltRW9ITC1oQ0FYdlpVSDF0NVdLaDUxTVRLYWJFZUE0aG0tTHFleV9fNWJTU3lUVlE1Z3F4NHQ4UnBUYWkwNjRYclBxSW82WHFOR2JhUVhHZG0yZnhhNjVVT2xkc1ZMd3hSZGsxSEs0R3dtQ2J5OGhQN0c0b2FwRA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFI1b1RnRHRJdUlSRHNlZm1VelFiMDM3LVk5YnQ3RHVFbWctYURGaDhPN0piMTZodENaVEQ2VWVxNXBPZ3dNMm1vcG00UlJGVEdIR3J1V2VVSk1lclhTVkVLZ1U3THVBel90SG03MXpyczNuc0tTMHFJajVjQl9RakZvaV9acnpYc2pSakphVUoydmxrTkFmNDRUZkRqeDlhazg4cGZR?oc=5"
   },
   {
-   "timeVN": "21/12 23:18",
-   "ts": 1797869880.0,
-   "title": "MaxCyte, Inc. Completes Acquisition of Akron BioProducts LLC - Nasdaq",
+   "timeVN": "22/12 00:19",
+   "ts": 1797873540.0,
+   "title": "Capital City Bank Group, Inc. Appoints Erman Edward Murray, Jr. to Board of Directors - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHFtQjVXZ25QS0ptTF96aVM5Y1VNcHFWVnAybFdQOFNiNzBSYi0xcVduODBISXJjTzN0YzROUnljaExwZXhYRUxBQ0lhY1UxdkZKSXFCeHF2QTdWakM2U2ZHVzB3VTdpTmhCa3MwXzNmVWlsN3NVQS1SdFZkYjFZNF9XZHh5TWFuc1g3X1JtckI?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONmVsXy1nRUcyR1YwUVBUbmlseGdMU1BJOVM1NmFZUWxTRUhac2EySlJSSDdZSVNvVU5NLVFYSjV3OVBkUTJVd2VIX1p6RjFzUTZkVG5FTExWa0NKMEFtM1dMWHM4ejRqZGRuQ0VtWndXWmZWcjMzQjI3Z2Q5bklEZUNQOFpDN3VlOVl6Vmc0NXBzVmZ5aGd1TFhXWXZiaXVGVTBMLThVX05hRms?oc=5"
   },
   {
-   "timeVN": "21/12 23:18",
-   "ts": 1797869880.0,
-   "title": "IRSA Inversiones y Representaciones Sociedad Anónima Reports Share Repurchase - Nasdaq",
+   "timeVN": "22/12 00:18",
+   "ts": 1797873480.0,
+   "title": "Nova Announces Board Leadership Transition - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclhyRnkwOGdxYnhqYkFGRjVWV25YSW10QmJ5TURqTFh1ZnlGdEljcTRJSmhKYmMwUWZtVnFVWS00QUJrTW9WVnBsMm9ZN1RKSmJqZU1sa0VodFpqZThPTWtFOUg2dEdvdWhfYlBnQ0xBN1QwRHZ5bTk4UWxCWDkzS1cyR3pFMjVXYXZrR3psa05XY3dHTXdyZjZrVWh2RU1kVDNPMWplaE9uOVFZclE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUGZsU2E2VWx6Zk14THJpZXg5R1hhVUVFZXJ3aEl4UFVWc2Fsdm9rUnA0WjFjNm8ydkVqcDViS0cyX0JLdFMwTjBscTVMeDZDLVNyWDFyQXhud25nZVhNRmhVWGc3bWpqWmxnUFI5X1dwNmp0bTFZenhiUjlpU2s?oc=5"
   },
   {
-   "timeVN": "21/12 23:16",
-   "ts": 1797869760.0,
-   "title": "Why Energy Fuels Stock Popped Then Dropped Today - Nasdaq",
-   "impact": -1,
+   "timeVN": "22/12 00:15",
+   "ts": 1797873300.0,
+   "title": "If You Bought $1,000 of SpaceX at Its $150 Opening Trade, Here's What You'd Have Now -- and What I'd Do Next - Nasdaq",
+   "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMndZMkNKMHU5MldSVEFCRHBEbnRZeXRxVU5IQm1zMzNZbnVkdjJRMVVUQzJidFlFcmpLQ2VGWEU0NkhMR2hiWFhfcEJQa2QxZFJaNzg1MmgxcExCQjA5ajhfSTJHelNyMVE3MDBCdHJ5VjJlUmRjQ3lEYWhrNTdiOTJpdS1PSFU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU5JMWNVMXVMc3E0N1FxOHI0TVh5R010VFZuS3J1UzVLNi1aYUJCMzFud0FQZTBwQTVKaEdmRTNjVFRibVMyVno1YnAyeVRMUURlRDlNbmV3RFBvNU1FUzVuTjhXcmRlSVBieHI2ajZsX2Zhazh4VUFRbnpTSWF4ZHVpNlhsakVERnBaclpfVzJGY3haTGNWZzV6dkJGT3ZKRTNQclIwZkRDZEhEbWR6MExXdjlfaWdGNnZr?oc=5"
   }
  ],
  "trendInfo": {
@@ -453,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.20, 1 tháng +2.2% (số ngày 21/12)",
+    "status": "Chỉ số USD 106.21, 1 tháng +2.2% (số ngày 21/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,644 USD, lệch EMA200 ngày -12.1%, EMA dốc xuống",
+    "status": "Vàng 3,638 USD, lệch EMA200 ngày -12.2%, EMA dốc xuống",
     "why": "Giá đóng cửa 21/12"
    },
    {
@@ -470,6 +492,46 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "22/12 00:20",
+    "ts": 1797873632.0,
+    "title": "Gold price falls 1% as rising oil, yields weigh - Mining.com.au",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KbGRnRXh3T29tZGhURG5zRmxUVmpsbTlmUXdwLWZ4UW5SOVZsQy11RXl0VmZkU192X01hNVlJSllabFBGWDEyTUdfVzlWUUhXVWZ6MUZqZVg3aDVoRUxocTdfSkFaZDBMNmFpNDhRczA?oc=5"
+   },
+   {
+    "timeVN": "22/12 00:19",
+    "ts": 1797873570.0,
+    "title": "Gold price slips to near three-week low as rate-hike bets lift yields - Mining.com",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVRqcFQxcmhMQ05HWTBkeVFqc3JVcFNlWWJSUWszN0xQMlRPdzRYMzFfbHNGdGRIYW15TE11Q1JFZVdVLW1IUlJQTjN0Ri11eThrWlVpTXhKak9pTlBtMl9zX21HSnRONmlNX1ZILXBnQ2w3Rm9KNXpxQUgtM0xMX1VsUHM5TF9EUUFXdEJIaURnd1YySXRsdlY3VGMwUQ?oc=5"
+   },
+   {
+    "timeVN": "22/12 00:13",
+    "ts": 1797873180.0,
+    "title": "Bank of America resets 5 gold stocks with a clear 2027 message - TheStreet",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSU4xR3BKbUR4OVNrYVFCbERWRmJJWlNLMVcwWlN2WE9FS0ZWdFE3ZnY4STVEeGk3Yk1NaG1ELURJNGdNdVBXdWVmMndIYk5LZW1GR0RtRURwbWt4c3RzR2d0WFRaem10clhab2pNY1d1VnhkT2FkU29EbXBZUWFaQnV0c0ZubUh5TEIzSFR3?oc=5"
+   },
+   {
+    "timeVN": "21/12 23:53",
+    "ts": 1797871980.0,
+    "title": "Current price of gold as of December 21, 2026 - Fortune",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5"
+   },
+   {
+    "timeVN": "21/12 23:52",
+    "ts": 1797871958.0,
+    "title": "Gold starts Christmas week on the back foot amid hawkish Fed outlook - FXStreet",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3ZiY0x5Y1l6bm9kekpWNXljd2NZM2xLR2FuNWwtclVRSWRoVTNxSWJ3bnZiZDBkVUdsNG1JVTlDQy1RM20yb0VCMk5TR0FYVkZsdmRHNkpEYThpbUtSUkpheERYTzdJX2hXSjY1WWozbjVRUDFhdnB6Z056LWNHaDNHWkJXeGdXMm84NWdlVXA3NTh1NG9EdFVDbm5SaEpMYncyTVZXdmhybERjUDhXQg?oc=5"
+   },
    {
     "timeVN": "21/12 23:51",
     "ts": 1797871864.0,
@@ -493,51 +555,11 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGhTbG1TUGdZUmx2UldBSko0dnlxbk41OGQtT09NOW9oU1pIcDRCcks4T211RFI3TjJtWVBCNkJRbTJmZDV6YnZIUUtSRFA0ZTJDalAyMENJMTV2elRmNkR1QnplUktYd0M0bko2ZnRGZnVLSHFmRk00Yl9ianJvQ05ZelQ?oc=5"
-   },
-   {
-    "timeVN": "21/12 23:09",
-    "ts": 1797869378.0,
-    "title": "Payrolls Barely Changed in 48 States. What Does That Mean for Gold? - GoldSilver",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HU1pMOGtKZWxxZVF5MkpNd2U2d3NmZ3hQVWtaUC16X1NDTERhb1lXSlktel92a0FXb1FEMWU5VTZpVGpkU1hfMGxCaUlnU1hRaHdScnA3dGpkRkZTMjF0UTlsT3ZfcjQtRlZmckk5SDRHcG9sVVp1enRtNHoxUQ?oc=5"
-   },
-   {
-    "timeVN": "21/12 23:01",
-    "ts": 1797868889.0,
-    "title": "Gold Rate Today in Garhwa (21 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdUVlbk1Sa0JHUzl1aEFXb2M0bGpsZUFPcjNsNkhxamZ3WFVWZEN1dEtiY205TmM4WlhHWDVuV1M5WWpLeE9XVWR3WDlndUMybmdIcjlIRXVIVHM5bjEwVWhrTWlnUGZHSUNSNTlRWQ?oc=5"
-   },
-   {
-    "timeVN": "21/12 22:55",
-    "ts": 1797868556.0,
-    "title": "G Mining eyes $923M third gold mine in Brazil - The Northern Miner",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNG9za0lrS3phVDNVU2xBSmtnMGRQeDdyUG13MWhmSk00Y0taYThyNnk4TmtqRlYycHFyblFrRklMTXE2RVMtbzBCVUZhc0NGb1lUcXdobGxwYWsxaElPZzdqMVVUanFuVEZQUS1VRkpPeHNEZ3hXX1dnc0wwdnFvZjhSbGRHZ1Z0ME95SzRuSjNCNGNEZWc?oc=5"
-   },
-   {
-    "timeVN": "21/12 22:50",
-    "ts": 1797868200.0,
-    "title": "Gold Price Slides Toward $3,600 as Bullion Heads for Worst Year Since 2013 - CoinCodex",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2xhSGViT3l6WFlfX3Y3SS1ZbFZVcmR0R2Z2aXJOMjVoR0dMb1ViQ3B0X3BlN3VzSlpJX2VzYkc4dG9mcjJuLVJEVndaMEtJYWpPVTY5QzNEN1hzbG42VnZmYlNRVlhhYWZUM1RyTWhLLXdyZlNFTTdSdjd0MldzZVFFYjUyb2wzbGVLd0VpT3JiUTlaWWJXUHNOd2tGVm5mdzJHay1VbzA0UWtmOEE?oc=5"
-   },
-   {
-    "timeVN": "21/12 22:50",
-    "ts": 1797868200.0,
-    "title": "Invesco Gold & Special Minerals Fund Q3 2026 Commentary (OPGSX) - Seeking Alpha",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc3lMY1FUZkVQdkJQbk4tcFJjZnBoVXJBNmxDblFtUkRHYWJObHU4MGdMYWF2a0ZydzVjTHVoVDdRMTFPSWg4OEJKTmpHZy12ZlRIUjhpLXlfczlHVVpwd195TGpJQl9fcDh4MHhpVEFfblByZXFDU2RLMTBWcGEyTklIY1cycnJaT1RmaWoxLXR3VTRnSzRxckhiN08wOXc?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.05,
-   "slope": -44.5,
+   "dev": -12.2,
+   "slope": -44.6,
    "asof": "2026-12-21"
   }
  },
@@ -554,6 +576,11 @@
   },
   {
    "date": "2026-12-21",
+   "ctx": 0,
+   "gold": -5
+  },
+  {
+   "date": "2026-12-22",
    "ctx": 0,
    "gold": -5
   }
