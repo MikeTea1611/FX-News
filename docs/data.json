@@ -1,6 +1,6 @@
 {
- "asOf": "22/12/2026 04:44",
- "updatedMs": 1797889486280,
+ "asOf": "22/12/2026 05:44",
+ "updatedMs": 1797893054583,
  "context": [
   {
    "key": "fed",
@@ -383,68 +383,68 @@
  ],
  "news": [
   {
-   "timeVN": "22/12 04:25",
-   "ts": 1797888300.0,
-   "title": "Canadian Stocks Advance As Gains In Energy Sector Override Canada-U.S. Trade Deal Concerns - Nasdaq",
+   "timeVN": "22/12 05:28",
+   "ts": 1797892080.0,
+   "title": "Anthropic's Addition to the NASDAQ-100 Marred by a Stunning Fall From Grace. What Gives? - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc0JBSG1Tc1pUem5MdzNjRThBNUpyRVN2R0NpMDViWUlBTncwVEFmMWdpUEVteXJYZ2RFNVFPZFdjMnJ0cGR1RlZER1lDYXBBRnlrNFJ5TUpsdzdYWC1wUkVsd0lFcnFTR0liZ3BUakhkOGxIN0o2RkdaWEZEQmNUN2p2a0Y2T2RhdTAyR0I0dU1mdVkweWQ5S0hZWi1rTTQzSkE?oc=5"
+  },
+  {
+   "timeVN": "22/12 05:28",
+   "ts": 1797892080.0,
+   "title": "RF Industries Reports Fourth Quarter and Fiscal Year 2026 Financial Results - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWk9fSzlWZTVGZHZ5UmRJaURPNGF1VF84Y3ZRY0N2TmVlc2FIOFdadkZQMGVLR0VseHhzMEc3dnBOVUYyTlo3c2FfVjcxVE14TnE5aTlsSENDNVAyV1dKZ3Z4SmZPYlJlMXh0M2VfZEM4M3FmNG5vekJ2M3NSUnBlUlpaTkxqVmgtTTdNUG9POUIxQTJPRy1DLTJQUEN3VzlubkdHY1Ftb0NBeHM?oc=5"
+  },
+  {
+   "timeVN": "22/12 05:28",
+   "ts": 1797892080.0,
+   "title": "Autolus Therapeutics Reports Anticipated Full-Year 2026 AUCATZYL® Revenue - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEFhYzJwTkpyQWl1TVhZXzZtdlBLZzBMeEZJZng5UWs1Mkw2TWlQQXdxdFp3YkVndWtTbnU2Q3Nic1VVSG95Y202MmduMlpDRWNZczdfb1JoVExlbVdLcjB5WFVsLW5JRFBnUHRuX2d0ZEFoRjZ5NmZpa0RqMDBsMHA5WW8zSnI5S2F5RWx3WGw3UnBma0E2OU9ueVlFalZydWM3QlBNRHk?oc=5"
+  },
+  {
+   "timeVN": "22/12 05:20",
+   "ts": 1797891600.0,
+   "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSldHOFJ2N05CWHhDYk53cHh1dmdaRUMwZ2RVUGp5Z3VZVUlCY1RCckxpMXh3RW1aTzRLWk1YbGU5UTlSTklLSzkyM204RnQ1M1dkZ2FGTGpaTm9lUXFOR3k5cWhmZkVENnU3dWlHWjZMQlRYTEIwdTVGdkJqelpGcVdId0M1OTc0UlRmaWVKSzhCZGZDYTdQcE5HNmFrV1E2c24zU2dYWUFKbGZDVW1JNVR3?oc=5"
+  },
+  {
+   "timeVN": "22/12 05:19",
+   "ts": 1797891540.0,
+   "title": "Banco Santander (Brasil) S.A. Announces Executive Board Changes - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVpHUTNzVTNicXpZRExuVFdINUxYUWpEdk1YM1ZrZ29xekFfaHB1RkpHaU5BZzZYSE52R20ySHZtbERNdEl6VHBwQk91T2FyWGtvckwybUZyaXBsTzJqcTR2cU1tbXp3RXhJWjJzYnplUXRHZUNPeG5ZRnRQOTI0NEhLWkk1VEhJQlVFS19GSVdkaXhRQUJkU0ZJUXMwTUVZTnl5WldPd3AyUnZ3eEFJZDd0NHg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb28xQmtkaU9pcmFHNGVOVnk2VVBpV25Edk9oLU0yd2tvaF9IZXgzdzFCYlZyanlJaEV3M00zcmh5bFBOckpfclFGcmIyMXVjaldTUXFaN1Nhc3RwZWpaOWN2SnRmM3VQZENfZVg0M3c1MktBbFpxRHNSVVZXdmV1ZUpWbU03TmJnb1BJWUVIeDdiUmRhYUE?oc=5"
   },
   {
-   "timeVN": "22/12 04:20",
-   "ts": 1797888000.0,
-   "title": "Materialise NV Reports Share Buy-Back Program Progress - Nasdaq",
+   "timeVN": "22/12 05:19",
+   "ts": 1797891540.0,
+   "title": "SS&C Technologies Holdings, Inc. Enters Credit Agreement Amendment and Issues Convertible Notes Settlement Election - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3lzQVlJaXJLdm5mZWNQQldNdDB4aG1fV1BMdFQyOGlTaHBjRllzMnRtTmcwbG92WmVIdjc5WENDNnh4ODJya25NRGlLM1BOaXBWQzB3WFJ3cXZBb3JfZXZHSWtwWERiV0lyS05xMlV5SXRpWXFpbVozay1FQUNlWjczM3pYMGpBMHJEU25TUmdWZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEtJXzJCYlY1MUR5VS1ieTFpVUhfd0RtUU1fZHU4NVYzNW8tMGFvWWttWVNVMjBVb1hRcjZFLWczR2pGRFpBbXJmV1labTNOdjVvMlJJQWxBTUlwbGh2bFlRSXlPQnRNWVk3Q203Y3YyS3VIbGlkbXZXQ1lrTFRnUmVpbUlCcVM0cVlsMDcwekttSnBibkxFRHJvcWJRTHBOZkktM25IZVk0WnpfdUppM2RacWxiNXFZTlE?oc=5"
   },
   {
-   "timeVN": "22/12 04:12",
-   "ts": 1797887520.0,
-   "title": "U.S. Stocks Move Mostly Higher, Extending Recent Upward Trend - Nasdaq",
+   "timeVN": "22/12 05:19",
+   "ts": 1797891540.0,
+   "title": "Travere Therapeutics, Inc. Appoints John Torell as Chief Accounting Officer and Principal Accounting Officer - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNTE4NjZjdFJXQUNtdklVZWlYb1J4cDlLWkg1MVkwb2JfNk5iV1NwcWZSb0lISGh3a2FRMUMtREhaeXJRN1BWRVQxWC11dDItM3dTZ19kNm1CSE1RVHRXM29mYy1zemctd0UyMm4wQXI0d0M1OG5IclNfY1h6eDNPVnMyd2RBOEtDeGRxOUU3WVYwWXBk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXBOdzNSOUd1MlZYei1nbTVOVTdzYWN5NzNFckhoZHZKNzNUTU9haGVNLVhDU2JGWjRFdzJwYTNqdUxtck9UR01ZdHBUTk50RmlIYVc4YV9Ha3BWMm5qREE2OEM0OHduNEcwMXgxMWozQXZDWXVtZVZraXJvdF9wSjZ5c2JVeHJsMWZNbE00elNZdWNtbVY5aHg1ejgzVk5oODhXZ01mQjY1Um5oY092eU8xU3JWcUU?oc=5"
   },
   {
-   "timeVN": "22/12 04:09",
-   "ts": 1797887340.0,
-   "title": "Spectrum Brands Holdings, Inc. Appoints Ms. Jessica Wolfe and Mr. Marco Habert to Board of Directors - Nasdaq",
-   "impact": 0,
+   "timeVN": "22/12 05:14",
+   "ts": 1797891240.0,
+   "title": "Dollar Falls Back as Stocks Rally - Nasdaq",
+   "impact": -1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXI2eVpYQ2ljMEQ3alhMMWcwX2x0UWxud2VRcm42NEdtNy1hYXNiZUgwRF9jdWpJdEM5Z2dFbXZoeVpoRkcyUXlCSGptRUlPamFpaUJ1TWdZNVJLSzhXM2F5bEtGZUJ3eXJOYV8yWjQ0bkl3QWNLb1ZtX0U0YUxuS01HNTlBU2Y1cHlVc3o0cDgtOW9xWmRBZGRwSUJnbWxGcVN6NHduakZMWEhuZllYXy1UWHB5SGNOQXF4Q1JRbw?oc=5"
-  },
-  {
-   "timeVN": "22/12 04:09",
-   "ts": 1797887340.0,
-   "title": "Churchill Downs Incorporated Closed an Amendment to Its Senior Secured Credit Agreement - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVFpWTdWRjNCVDZ4aFVQSWdSemZvcDROTnlOaUloMGkxZzViN3FFRVNXMHdYMjRURl90Z3NuTVFHSE83aVJfdXBWOFpPV3lMeU8yUEhBOG5BcXE4cy1QLWd0cDRPdGVuVk5lUVB6alQtM2FTbmRxcnNvMGgyMmZDTFpyR1RaTkZpTGZHM0JIMzkyYUdJTHZhTGlydjExVlh6eGt3YklRWXFianlaMV9jUTBFYw?oc=5"
-  },
-  {
-   "timeVN": "22/12 04:09",
-   "ts": 1797887340.0,
-   "title": "Northrim BanCorp, Inc. Obtains All Regulatory Approvals for PBCO Financial Corporation Acquisition, Targeting January 1, 2027 Closing - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcG1rUGJZOE1EZTYtY3lEd0YzVVF3NFhHYnRLZnpFOXNqTTUzRmRJX2M0V1ViRVB1OGJCejFfc1pEQVcwTjAwaUFlRzVQRGVGeDdnUGotTGtrQ1lwN0NlUk1pTEJfaTd2MUlaN29uMzE4TW5SYkZfNE1lLS10U1lBeTVuTU9TM3lPSHV1bmVyYVN3TnpHWEhRaW5mYy1reE1CWXJHZk1pYWZNTnhqTFdrVlNn?oc=5"
-  },
-  {
-   "timeVN": "22/12 04:05",
-   "ts": 1797887100.0,
-   "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHpVeVhxWkl5OVRqRHZWZllGNHBoa2ZBWWk2dkJqQ0didlc2QnV4Z19fX2Z3dW5ZdWJXWXlnTkVMMnBick00TTlzYWdVa29sNjcwOU9iZk5pRnlWc0hPVXdJNE1VaW16SDMydmRTTXpqeTRGVUg0dTFZdGo4NklkeDVtQWNMWE1vcHJIZmdyZERhRW9GUEYxY09mWWU5OV9Da0pHQ184OA?oc=5"
-  },
-  {
-   "timeVN": "22/12 04:04",
-   "ts": 1797887040.0,
-   "title": "The Santa Claus Rally Arrived Early. What History Says Comes Next. - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWZxcGJxRDB3QmVPbjJYYkMyMjJJMXpkU2FhRTNlS202U1FSLVZkOWVRcVlBNHkyNzRJaXVCTEQzekZfNUlCMENYOUFEa0hBbHVwc0J3SXR4NS1ldlF3ZmRsRk93M0UwNmQ1bGZDM3loczFHUjE4VzUtMXBpZU4tTGpvVlJua0VVWC1DdUFJSEZmNFBiZkZn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5STU96ekNsZk4tMkNtcGdsN2Jub1h4XzlnbFkyTllkMTFvUGYzRWVMYzBjNVl2SVRuQU1IYURqNklrUWE3eUpqRDNSYktneEtWaHU2cHpzbXVHRUp5YjI3NlFud1loWU1OQnpYWlNoRQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.19, 1 tháng +2.2% (số ngày 21/12)",
+    "status": "Chỉ số USD 106.14, 1 tháng +2.2% (số ngày 21/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,634 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
+    "status": "Vàng 3,635 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
     "why": "Giá đóng cửa 21/12"
    },
    {
@@ -493,72 +493,72 @@
   ],
   "news": [
    {
-    "timeVN": "22/12 04:00",
-    "ts": 1797886800.0,
-    "title": "Gold price falls 1% as rising oil, yields weigh - Mining.com.au",
+    "timeVN": "22/12 05:13",
+    "ts": 1797891223.0,
+    "title": "Trump imposes 100% tariff on US anthracite coal imports - Mining.com",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWkxOUpNSnBIclJ2LUVvclBjRERRLTFSSUxXUW5hbFFQOXgxeTFHUzBXRnZYN0xuY2VHR2o4S2FjNHgxUHJjREJDa0ZEb013WmxfU25zY0Z5MUNwTU5ISjI0LTRodnFwc2xnYkEzLU5OSl82dWMtOTg5bkZVdXVDWE5EZzAzYTZYa1E?oc=5"
+   },
+   {
+    "timeVN": "22/12 05:09",
+    "ts": 1797890972.0,
+    "title": "Gold falls Rs700/tola as global prices slide - The Express Tribune",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KbGRnRXh3T29tZGhURG5zRmxUVmpsbTlmUXdwLWZ4UW5SOVZsQy11RXl0VmZkU192X01hNVlJSllabFBGWDEyTUdfVzlWUUhXVWZ6MUZqZVg3aDVoRUxocTdfSkFaZDBMNmFpNDhRczA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZVLXMwT1h6SllXVjJVaWdvY1duRV9xSG9qVlVUNC0yOE03UmNBbWllekNJa0FNVzQ1Qm5iU2p1VmlvWDJ3WTBab0QwSFZ1NER2ZDdWbmdYLXBzTUVRUXBUSHh1V3pmTXBNOHp5SElUNEVCZ2ZzekhLWmo5QXFlU01FcUVwVlXSAY8BQVVfeXFMTldDb2cwc3V3ajVPVlhFOUpBWmdmMHhWdkd6ZHdDeEx1QnUwUHppazZxaUl2SGM1TThQcG12bkNXMHRsaGxnZTBHbmxxemYxOGhwSjhqREZnQndEOFhzQTZnYnZ1azhtZzdaUE83dkdEVWtCOUd5dmlJNmZHYm5iNEh1aDJ5ZkdqbjZjdU91Mzg?oc=5"
    },
    {
-    "timeVN": "22/12 04:00",
-    "ts": 1797886800.0,
-    "title": "Gold Prices Down 30% From Their Peak... Should I Try Buying Gold With My Year-End Bonus? [Financial Odyssey] - 파이낸셜뉴스",
+    "timeVN": "22/12 05:04",
+    "ts": 1797890674.0,
+    "title": "Brazil court rulings divide rare earth developers - Mining.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yZzZFSHNBVmxIZUpoLUNFYnBUVGZzOWRDMU1qcVhkTTJwR0FfUXpUa01jSWpkN19rOGtGZGZRMzlCS3ZUNk5PTURJYVZNTlR6Rkp5emVaMFI?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FeFhrWVpyand4MVdLUlF6aFNkQ1p0MktXajA5YU9nY3BfWndMajNoYUcxY29VZ3lfYjF4MVpiazVmcXZqRVJFYWNIcC02clEySXV3NDUzS2JIZVQ4N1hfSlMzMDBLUWpRZGtCdUxDbWlvb09OV2x5WHdBVmh1QQ?oc=5"
    },
    {
-    "timeVN": "22/12 03:29",
-    "ts": 1797884952.0,
-    "title": "Japan Raised Rates. What Should U.S. Gold Investors Watch in the Dollar? - GoldSilver",
+    "timeVN": "22/12 05:02",
+    "ts": 1797890550.0,
+    "title": "Gold Sits 35% Below Its January Record as Treasury Yields Top 5% - PrimeXBT",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEJvYWdiZHJwSzQteEVNNlJTZkZjVHZmbnFodUZwMmRsWEl4SGhWNjRuU3VwVDNtWks5QmRxM2xfaTkzMnJKek5TakxHWWxZTDZzNVdISGhBckR5SGctVE5iT0JSc094QjVKQzlHa1g2U3dkajExbHNub3pXaW84aG13VVowNWVvLXFIUHFrUG1KakU?oc=5"
+   },
+   {
+    "timeVN": "22/12 04:55",
+    "ts": 1797890140.0,
+    "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project - Mining.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX25LRlQ5VVZ5dmg5bW9odk1LRkhXdHZ5U0hobDk4QXVCZmNtVG5yc252cFRmZW1iMHFMZ0ZYUnhCWVhVaFBfN3BVbG90VDZEcGN4bDU0MEFlLUx4LXpPd2xjMk1LQmMyLVE4TndnVVowVTE4TkRlZ2ZsdHFuQmo5M3dCUmVlMy1ZVHc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5"
    },
    {
-    "timeVN": "22/12 03:13",
-    "ts": 1797884033.0,
-    "title": "Gold Down As Global Rate Hikes Continue - Canadian Mining Report",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFZDaEFXT3ROQnBCMmVmSkJMSHdLZXJsUVpUZ1dfZUFYbUF2Q0ZLTTIzQlptb3BsYzN3N3lUOWg1N1luYWpKM21BRjd4UlgyVGpxQ0daQ1FKQnB3V2lxSHBVbjd0aUh3S0V5WDZvVkp3U21xRE5Jblp2OUdkSzU4M3ZuSnZaVlAwb2RLWU1hWHBzZw?oc=5"
-   },
-   {
-    "timeVN": "22/12 03:11",
-    "ts": 1797883870.0,
-    "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031 - Mining.com",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3ItUEJnVVFYOGRaTE1ZdUVvbFhtWGpDX2laZmJiODIya0tJUkxBZmJqQ2I3WWtudzVoU3JEbHJoZE10Q3JmUlVWM1N3SG5ITG8tR3BnN3ZtVmpwWExHWk1wQXp6aWE3U2JYQlVRanFnVXZGZ3Y3dG80SURNYVVjbXJhZGkzdmU5UVJyaHM3TDhWVVN1cTlNNzJrVTQtMURwcW1uNQ?oc=5"
-   },
-   {
-    "timeVN": "22/12 02:29",
-    "ts": 1797881370.0,
-    "title": "Congo approves stock market regulator ahead of planned 2027 launch - Mining.com",
+    "timeVN": "22/12 04:51",
+    "ts": 1797889915.0,
+    "title": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING - Kitco",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWgzQnpNY2RTNmR5bjVQek9yX3ZjMTV1SmFUQjRSZ0pDQWowbGt2QXpaRGRqMmd4M1lkd0JSQVNMSGZFSkQwVW9HWkItTGd4SjFxYXI1LTNBYUhLNVprbFBRa2NnalpKekF3TnplQnJjS0t0TnlMblloaXl0cThBejBtSHRQalR3ZUg1NWpxY091dE5tNWlKT3NyMzlGX3Zzd3o5ZGlFM2RrbnhKZHZjcWVNczV3bXk2?oc=5"
    },
    {
-    "timeVN": "22/12 02:09",
-    "ts": 1797880140.0,
-    "title": "Gold Price Today on December 21, 2026 - USA Today",
+    "timeVN": "22/12 04:36",
+    "ts": 1797888970.0,
+    "title": "Gold Rate Today in India, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzNWd0RIZF8taFFwNmt1eDZBRFRxLTlnMFJ0X1pjeTBYVmdrWEFjaENPaGloM2JSY1llRTNZbnVVUzJnSG5ydXN6ajlxd0xVTHp6MVM5ZDA1eUlXVkltZlZfcF81YmNGcXFsd2JWUWVZZXdTdzRLTk1yN0JvUWRjYVpZY1ZWT1RnaE5VY1haZ2k1NE1xbVV4Tk9BaGNWWEVSaWFj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5"
    },
    {
-    "timeVN": "22/12 01:54",
-    "ts": 1797879295.0,
-    "title": "Sibanye-Stillwater to sell some gold assets to DRDGOLD - Mining.com",
+    "timeVN": "22/12 04:13",
+    "ts": 1797887595.0,
+    "title": "Barrick Stock: Reko Diq on Hold, Fourmile Awaits Drilling – how much gold price leverage remains at 35 dollars? - AktienCheck.de",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONUF1QzVncUdWYmpJeG5fbkJCaW5kVThIcTczOW5QV2NqUF9UcmJkLXQzNjhWQmtIVmlsc2xOazVrT0RzUXRPeTZHMkVSWUxEbl9TdXBCRlVYLVlCSk9ZRXhMZkk2dHZiMEg1OGJQT3ZfN3N0MVZTQ0NfV1NXLXhqeUVqS2dVdmhLaWc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXpJUFVhUmwyeVNtSmZGUXBEUUo5alowbjNjTzAyTmlpWkhpa1VVa0M4NGN3VXJrYzZkVHJjR0paUGZJVEhKcHE5di1vVGpMMjBXNE9QeXRfbnY5bTJaUHdlMU1ZRmRqaEs4V3ROTzU4dkhiUEM4SmJ6Z2FqRW1qVHJ2aXJfcFliVVFDcjdMOGFCcGVISU50cE9heGRPQm5LV2c?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.29,
+   "dev": -12.27,
    "slope": -44.6,
    "asof": "2026-12-21"
   }
