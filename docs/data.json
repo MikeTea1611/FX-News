@@ -1,6 +1,6 @@
 {
- "asOf": "21/12/2026 13:00",
- "updatedMs": 1797832827156,
+ "asOf": "21/12/2026 14:25",
+ "updatedMs": 1797837941759,
  "context": [
   {
    "key": "fed",
@@ -361,12 +361,20 @@
  ],
  "news": [
   {
-   "timeVN": "21/12 12:56",
-   "ts": 1797832580.0,
-   "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
+   "timeVN": "21/12 13:19",
+   "ts": 1797833940.0,
+   "title": "3 Key Takeaways Investors Should Know About Lumen Technologies - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTzhXcWtmdy1veVEyMWNsbnZfVUlnYmN0VjBDSVdvMkxOMXF3M0FWVHZvZzYtUmdVaTdQWG91eE1WRTlZUWI3bE9pbXJmMmF2bGJUYllncVlvODRYQkpzajdhVjJrV2pKMjYxdkNpLWVPcVhRN2lRVENhaXF6RGNpNzNlVU5vdnM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenNJSFNLdkRBTUZ1WFI2YnVQU2d5bjN0c1prRnpid3FtZTNJZmJSdkRWOUlLQUEwcWVGZmZEc3NUek53YVRtVzVlOTBHcXNybnRhYllSajMtbkpUS1lYLUFSUFBtVHlVLXFDTkk1VU9PNHdxaHgwTy1hOTVzUU9ZcHhlcnNaVWZqZXgwWDR5TGxaRW5SVENHS293?oc=5"
+  },
+  {
+   "timeVN": "21/12 13:09",
+   "ts": 1797833340.0,
+   "title": "SpaceX: Flight 16 Of Starship To Launch On Monday - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBacS1YRXhvVUdPWFVGT0QtYlpZby0zZlg2N0NWTG4wM0FVWDhDT1A0YmpxVW9MY0pEUFlzdnlyaF8zdVVXclJBeHg4NnBPRlZsbVpyRDdrWGVQLUlsMjBVdEh2YUM2b2FPcWoxNm9qUUhkekdKLWdmS1p1cw?oc=5"
   },
   {
    "timeVN": "21/12 12:49",
@@ -377,12 +385,20 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeG5JNWtXQ0U1YmcydjFHTHh4YkxNSjktYXMyQVUtYlpxNXR1UnpPYXpFUmZQV3lvRVI0TTJKRmpLVnktc0llUmVvUUNnck5tSVhoeFZqdkhJMGJwbkRGSGw0aF9NbXd2S0drYTItRUhjR2kxaFhtaE5lMUxMTXI1R3BXQVptSFFLVjBxdFNxaWlLVWhXZGtkTg?oc=5"
   },
   {
-   "timeVN": "21/12 12:13",
-   "ts": 1797829980.0,
-   "title": "3 Key Takeaways Investors Should Know About Evolv Technologies Stock - Nasdaq",
+   "timeVN": "21/12 12:41",
+   "ts": 1797831660.0,
+   "title": "3 Key Takeaways Investors Should Know About Ovintiv Stock - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnpGZnRfWDQ1bWVxLUxfMGpYekdGejhGZGFYVDQwMEVRSmxpUFVrdXZ6Rlo5RFBmMzRPaU91bFhKeHN5UFI0RlJyQk01b2NhUmNIUHpHWnFjdkRIbWZ4SEU3V2hvVmV0MDM1UDRQZXRqVE92N1FHbm1ZdklZV2tKelZmLUs4Y3R2VE9xbVhmYzhoMTBwTkNMMk5ncUNXZnlyTEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1dMREdPWmVHWnJhM2d6T3ZodTd4ZG1uWlBaOEZQQjdKNjhKazZRWVNNSDdCSWlWRGQzTGItcVFpMlNJYlNBSjdmeldkNEhGZnF2UmphM3FTTmo3WTd6NlV5dVBOYW90S2RQLVgxcFRpNjVuMmdEVURxcm5YbjNvZE1iNGFITGhJZVhnb0UycFRuWmM?oc=5"
+  },
+  {
+   "timeVN": "21/12 12:24",
+   "ts": 1797830640.0,
+   "title": "Adecco Group Proposes Detlef Trefzger As Next Board Chair - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzZPOXdacmJETWJZcUNGS0F4SzZiRFNsZDREMUlZMzA1TkpIb0Z1cjlqVm9lMUticTZtRG50TnpoNGcwXzlUaU53S2hwdk5jNWxRRndlSkI5VWozRW53cHpUVml5cWx5enp0V1NwVlpGTFNvb3FoQnlrbmY2LWpPREJtaS1PbnMwRTVNMmNtMA?oc=5"
   },
   {
    "timeVN": "21/12 11:50",
@@ -407,22 +423,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1VDWEMtcEdkclFQV0xZWTdzdTdVOVI4UGVMbHo1WjVZeXdrZkRHelVLbDBXTTNhM3BrNGREWTU0SzZOWDBOMzhWUkVEcmE1bUhyM3Z4M0FUdXVDUGdwSDJzNXI0RXJ5d3JDUHhqYVpoUU93LThIOVhPcmxBNXdSWmNiWQ?oc=5"
-  },
-  {
-   "timeVN": "21/12 11:01",
-   "ts": 1797825660.0,
-   "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5"
-  },
-  {
-   "timeVN": "21/12 10:45",
-   "ts": 1797824700.0,
-   "title": "22,080: The Nasdaq Level Where a Correction Becomes a Bear Market - The Motley Fool",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1YwOFM0aktjSndfMjB4N25SVWlrOUZja3kwNXBuQm1NWW8yckExY3JPTUdiQm05QmhsX3lDUTlNa19Rcm1adEdzOG1KcFA0TWFUS292U1VNYnlKMmx3N2hHa2NCUUE5a25tM0FkbVEzRGwtSmE4amsxU1RILWtwaGZNSUlPLUVyMWcyS2FBWC1BdWZSWXBYcUE1ZkZVb2xTTUtGb0laYVBjQU0?oc=5"
   }
  ],
  "trendInfo": {
@@ -453,13 +453,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.31, 1 tháng +2.3% (số ngày 21/12)",
+    "status": "Chỉ số USD 106.36, 1 tháng +2.4% (số ngày 21/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,676 USD, lệch EMA200 ngày -11.3%, EMA dốc xuống",
+    "status": "Vàng 3,666 USD, lệch EMA200 ngày -11.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 21/12"
    },
    {
@@ -471,73 +471,73 @@
   ],
   "news": [
    {
-    "timeVN": "21/12 12:53",
-    "ts": 1797832391.0,
-    "title": "Gold price weakness may drag financiers' AUM growth by 13-15%: Jefferies - Business Standard",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQjJGNzRMekRzYVl1SzBOaHRsd3dISERZMmxXMHlLb0pQZmNrVFNrSndTc1NmbFFfVWw4c29MUVVDdjJJS2NzMExxRllJWFFWaktnczRmY3pHam5MaktfeVRfT2JqMndFT0JiR0tmVTlRd2R1VGx5a1g4cnR4SkdyRTJoV1RmQW42THFfV1hNNVQwdElsQTJjUEJGZ29XNE85VFAwLUhYVC1NeHhycmlDWVMzM19DWlQtdWs2Rkk2SW80SExMdXIwQ2dNa0VNS2szX3fSAdcBQVVfeXFMTm5pOHUzVFlUTEN5VWxmbFYwd05PX1FWQnlKeG9nbUI0NVVyTWJwVGtDYW9UcTBhemFXMTJyTTJUN0hnWDJtSkY3SEZGLXRNRnJORXVBOWVwVF9xSVFPNDAzVTdXRFk2OVRGMHBwNjAwczM3RGpFTmxpSlBVT3BvZk1VdnRwZGZLNFpMZDROSkV3N1NyUnltZjBmY2JYdzBNdEtETEM2MGsyN0hPWmNsVjhIbjFfaUQtdEQ1bTBFeGRIMnF2WkEwYzFMcXBJYXlidkdPS29raXc?oc=5"
-   },
-   {
-    "timeVN": "21/12 12:46",
-    "ts": 1797831960.0,
-    "title": "Gold muted as markets await inflation data for Fed rate clues - The Straits Times",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWS1QNU1UNE5BVkpRMEtZOTNEeUV3eVpXc2pibzhrZTRFZmQ0RTZIWGtNb0lKOW9iMjR4VEVEWlQyaVZ3MURWUFd2bXJQdU52Y3RISThFWG1zLXppeDNtZE43dFFGLVBTNXlOcGNubjNDWld2S2s4NXlMcEZrODl5YXhmOXhlb0Q2TmJMZzJzOEg3NndNYm44dWdIVmlJUmlf?oc=5"
-   },
-   {
-    "timeVN": "21/12 12:40",
-    "ts": 1797831640.0,
-    "title": "Gold, Silver Rates Today: Check 24K, 22K Gold Prices In Delhi, Mumbai, Chennai And Other Cities On December - News18",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaG1fNFRXSFZmZF9SdWJNOUlzNFlMTkxBMXl4WjNRcnpFU1ZHUHBUVVhnSlk4Z3NUdzhNbmlHWm1pLUF2SGhZa0lnWnlyeElPQldCaWlwTElER2t6SWgySVdOX3kzaS1fYzJZSnJQZUJUSXJFMklEM2Y5MUZIcm8zMVVqdVpEdVRkdjRGTHZTem9iZEpHRURPWks0WE14ZG9ObHVUUFZ6N2NSTmJRSWhrVGpfNDZMRVBPVUYxTlpNNk1VX2R1dWVNOWhtbjAyc3ZxX0NtQ0JFSHc0ZVo0cVE3Z3M0Sk9tVU05VER5bnhvRHVyc0lFSmVZWVBmMF9jYXhaTGY0Ri1R0gGLAkFVX3lxTE5tRHNHdVFETmJvNzBsVndlNDJqbEJvQ3B5TU03X09UZDIyS2NYY0laQmVHMW5nZU1yRkpsTF9DX2NvcVViSExvWTF1Y0g1VjRid0htaWo1WFpaTHlkSHdyTEducDBMSjVFMHJ2NUZuVTYyZ19URkNtd2JiRE1rYWFWYzJLNW9MSW5kWmxHbGFLeHhUaEVEOG1BRUhZbVpTd0IxclA3Vng3c2ZIalZhNUVrcmpiZWl0NWZha2Q0UzAtOC1MMnFESGJJY1E2QUJlTk54R2MzblhzTlEyNUJLUXkwMkd3bFJ5bXdKeW9ZN0ZONEp3U1NrelpBNzFpcno3cG9DQ3dnSkcxTW5rMA?oc=5"
-   },
-   {
-    "timeVN": "21/12 12:38",
-    "ts": 1797831502.0,
-    "title": "Gold prices fall, silver rates rise - OnlineKhabar English News",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91Z2JDVElvbGY2R3BlelFIWnh6UzlGd3VjSmlvR1ZiTkI4cUFuZHBBWmZUSVJkZUcxYUEwbWdFZGp0TGVmclhvMmVrT2xxR2IxWDRoaW1HTnhSRFkzNUxEbDFiRlE4ZEdPZTNlTVpEdWd0UXdkdUpCUjAyTkI?oc=5"
-   },
-   {
-    "timeVN": "21/12 12:36",
-    "ts": 1797831419.0,
-    "title": "Gold price drops slightly as silver prices rise in Nepal - Nepalnews.com",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzg3eUJHVzhwYUxUbnlocFozM3Y2ejRTNTBBcFZLY3F2dVZSM0RYZ2owbUNuLUVvLVBNcUZYRG1pZWNGdHFYUmpuRm1SZWRSVGdKV0V3Qi16MDJyYlREcmp5a1Bva2ZGZnNmNnpwTTBZN29pUVVZSmQzZ0xqUkVtYlRRLXpYVlZYTDlFcnQ4MnpKWFcyQU5SUTZGWjZxVzQ?oc=5"
-   },
-   {
-    "timeVN": "21/12 12:31",
-    "ts": 1797831088.0,
-    "title": "Gold price drops by Rs 100 per tola, silver rises - Khabarhub",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5WmpSUEJfZ0E1OXpfTUpDYU11bDRGTC1BMV9BRXpRQWpScmRNWGJhYnBJRzlPR3l0a3hjVFk4MDJ0bm84Rmk0OEF6RUZ2Q2hOZHAxM19rMVg?oc=5"
-   },
-   {
-    "timeVN": "21/12 12:24",
-    "ts": 1797830678.0,
-    "title": "Gold price edges down slightly, silver rises in Nepali market - myRepublica",
+    "timeVN": "21/12 14:04",
+    "ts": 1797836676.0,
+    "title": "Gold (XAUUSD) & Silver Price Forecast: State Street Cuts Odds, Can Gold Clear $3,671.32? - FXEmpire",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDd6YS1EUndpOHZTUnhrUjF2SFN4SHgzM0MyNlREOGt6TFROa01PVDFpTkdkZ3o2eVhHQmNwczBIaU9HaEEyYUpxY0hYUWNSUlZma2ZCMzJHWGZtSElqV2FVOE9rTTlnMXptaTFDM2xwTFYyY2VQUnJjVVJZRFZELU1nMF9sZVM0US1GLW1mdzgwUEYwR0lORy1CaWt5TzVmWGpjVzE4ZmtxLUxpQmYzUEtPcUNROEgwYTNJ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU0JDMmNIYmtEQ2hDRXY2cEhIUHFKc1BhZWJQMUxTMk0zTFdYWldta2ZZZko4N3F1UjIyNUo0YnRTd0JHbEh3RS02WDJwZ1NOcGtKeVdob2h6WEIwMHI4Q3NCNGF0SHA1RDY5RFlSMURjMjJyUl9FMFl3bHNxeTFOazV5S3NHSUZFZWVQVmRlY2VYWGhIVEYzRDRxS19NelBLVVAtQm5TbjBPdXlwcXpTdmVvYmsxRTh0cnFPQ2k1R0tCOU1mVndyNnlB?oc=5"
    },
    {
-    "timeVN": "21/12 12:22",
-    "ts": 1797830534.0,
-    "title": "Gold Price Decreases Slightly in Nepali Market - Ratopati",
+    "timeVN": "21/12 14:00",
+    "ts": 1797836411.0,
+    "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3 - investingLive",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFFzekZsa0pUUWMyZzJhQjZmN2NoTWwwLW9lQVNOWkhHTm1EUnpsZzYxazEyVFF6UmxmMzJ2NkFhZ1EyMHhxaWlBbUg3M1ozd0lhN2s1VkpoX2VSMTNJMC1IcUV4Y1d5dVc5NUlmcDdUcGxETHRhNFdVcnEzOEtuWEphOUhESGhGM0pkM1Rwd3hoLVpzV2IxdE8wOXE0aWRRVVlSa0w2R0s0Y0txTVZUZlU0b1N0XzB0eE4xRzJuanVoV0Q5RlF6TVloVDlGTGZjSk9Cd0xYWjQ?oc=5"
+   },
+   {
+    "timeVN": "21/12 13:50",
+    "ts": 1797835847.0,
+    "title": "Gold Price Today $3,654: Early Rally Fades Before PCE Data - FinanceFeeds",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRlFIcWhQQ0l1cEdwM0FuaWRiZnRVZzFldWlHRU9CTURpQnFaX1VTQ3FaYUlmOFVLMGk2Qi1fWkY2QXhSQVVjZW13cU1uVTY1aVJsUXBLMUxtazIxU1p6ZEd2b2RBMWRtazZ6akRBSlJQX05vMkN6Snl0QUdhMmN5blRVN1RpWlczRHdMRjlla3ktVUZ4bVFMVFJwb0NvTGJFbk1xQVlCQ3ZVaFI0N3BrbGtrdw?oc=5"
+   },
+   {
+    "timeVN": "21/12 13:47",
+    "ts": 1797835677.0,
+    "title": "Gold Futures Fall To Rs 1.25 Lakh/10 Grams; Silver Declines To Rs 1.51 Lakh/Kg - ETV Bharat",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ0p5dnV1amlwUDVwMUpBQkdvdVNwSGNIWTA4MHVpTEFtRGx5dVNpTjRpeWxaT01FV3lQandCOHR4cHktQUF0cm1zYUt4WDg5TFRyY0xISUY2V01NN0lvM21QN29PSlpBU1NUbHVUS2ZERVd3U2JubWJNdFAtRkFudE02VDBTUmlkYkpiYzZzT2czVUlkNHU2S1k5c19vY2Z4MHR2dnVTR19DWHktYW93VlFrdER5Nk53aTVKc295U0XSAcYBQVVfeXFMTzRKSFR0Z1hKNVh1VnBsOW5CNUI4NExaZ0dPTUdCajRySEpXNzZhWDdoenF5TXZhRXkyYjkwa1g5UmI5dWZ6a1h3UGZIZGN3dENlQXZsRUNESmVGOXk1ZXlGdHZhWkw3Z0lrdWs2MUtzWjdTSnlJYndpVFh0d21SWVM4NUhQOHlldF9BQlJIVHpDTzRDd2hJMDVBajdyVzFSQnhhOEJKSERPOWJHQXM0LUVaQ0JKYVBVZnJsbVZwVkJVRzg2RFJn?oc=5"
+   },
+   {
+    "timeVN": "21/12 13:41",
+    "ts": 1797835260.0,
+    "title": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:decaf6208094b:0 - TradingView",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2o3MnVibm1DZWhpN2NnbjB1aWV5OG9KY2tVQ3NWQ0hmZmdZQVoyRWJIQUVubkZCc1ExZGVkUWxZc0RMYmpuc0NYcnd6ZmFEaHFpNVh5OHZEbU5pZ1dLbTZXM2RfOWtxejZBeHQzUGFzd1ZFYXVkZ0RBNms0eWMzWEpWZHVJbkVMZXE2Tkl3bVBPdm9ISE1SaHRnZ3BPUU1iUzlDandYenYzRFUxQzRz?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTWEzVzQtZ1JkZHhfWHBhWGFkTjQxTGNJYUFWTTd1NEJOTTUwUGZlNWk0S0JLQ3lTYXBIdFdqRXlwc1E2QlkyTEdhbXA3c2FKMlFnNy1jYmZVRjNXYTdJd1NtRmdDeEE?oc=5"
+   },
+   {
+    "timeVN": "21/12 13:30",
+    "ts": 1797834620.0,
+    "title": "Gold prices edge higher as investors await Fed policy outlook - Mining.com.au",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTRmVHVxSG54NGZKdm5VRXZrT3pzazlzZzViVWFMcVlOM2hCWGR3aWdtQlhNZEdrYUtSSVR6eHkyb2tHQ2d3Vzc5a1BGbm1SUi1QR3RVaDN2U2I3b0pvbnFvejZ0dGVSMi1IQkdXVWJUZ3U2LVNfb1p6bnIxbzd1b2dyZkZONjdlWUJ1Vg?oc=5"
+   },
+   {
+    "timeVN": "21/12 13:17",
+    "ts": 1797833869.0,
+    "title": "Gold holds steady as markets await inflation data for Fed rate clues - Reuters",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+   },
+   {
+    "timeVN": "21/12 12:57",
+    "ts": 1797832655.0,
+    "title": "Gold Rate Today in Bangalore (21 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -11.27,
-   "slope": -44.2,
+   "dev": -11.53,
+   "slope": -44.3,
    "asof": "2026-12-21"
   }
  },
