@@ -1,6 +1,6 @@
 {
- "asOf": "22/12/2026 03:45",
- "updatedMs": 1797885926163,
+ "asOf": "22/12/2026 04:44",
+ "updatedMs": 1797889486280,
  "context": [
   {
    "key": "fed",
@@ -11,7 +11,7 @@
   {
    "key": "yields",
    "score": -1,
-   "status": "10 năm 4.99%, 1 tháng -0.11 điểm %",
+   "status": "10 năm 4.98%, 1 tháng -0.09 điểm %",
    "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
   },
   {
@@ -383,68 +383,68 @@
  ],
  "news": [
   {
-   "timeVN": "22/12 03:07",
-   "ts": 1797883620.0,
-   "title": "Cotton Posting Monday Weakness - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80OERkd2NrYlYwYjlsUDFpYVRSTkRfb3ZFTkEtbmxhaU1KTTFGOGFubExaX0V3VHI1WWE0THk1S2VlQ0N0LV95SkluZmlOTEFNNmFGaVJibG40SnZYVlRlejUycUhVeUZNUmxPSDdvcw?oc=5"
-  },
-  {
-   "timeVN": "22/12 03:07",
-   "ts": 1797883620.0,
-   "title": "Wheat Pushing Higher on Monday - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pQXdwQXlSVUk1aEp5RzRSYkg4RVI4ZWxzc1ZTQlJ6Uy1NeFl0VkVfVHVCMG1Rb2xVN0NHY3BaWWp2ekRQUjM1dHlPSWgyNm9MWUozVmR6dWJ2SC1jYUh5UGpobDZPSFJaYjU4?oc=5"
-  },
-  {
-   "timeVN": "22/12 03:07",
-   "ts": 1797883620.0,
-   "title": "Soybeans Holing onto Monday Rally at Midday - Nasdaq",
+   "timeVN": "22/12 04:25",
+   "ts": 1797888300.0,
+   "title": "Canadian Stocks Advance As Gains In Energy Sector Override Canada-U.S. Trade Deal Concerns - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5bnpkbU9xemk4TGZsNjF2cHZCYW44MzZLSDFzbzlIalU0SExaUkxYNWFlNXY2U3RVS2dlaUhGTEcxWVBsQjh6NHk5a1FVZVRVLUxqV2I5dmlOcldqNUsxbXdSSzd1STVHcWUyWWtkd1N1U0p2TWc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVpHUTNzVTNicXpZRExuVFdINUxYUWpEdk1YM1ZrZ29xekFfaHB1RkpHaU5BZzZYSE52R20ySHZtbERNdEl6VHBwQk91T2FyWGtvckwybUZyaXBsTzJqcTR2cU1tbXp3RXhJWjJzYnplUXRHZUNPeG5ZRnRQOTI0NEhLWkk1VEhJQlVFS19GSVdkaXhRQUJkU0ZJUXMwTUVZTnl5WldPd3AyUnZ3eEFJZDd0NHg?oc=5"
   },
   {
-   "timeVN": "22/12 03:05",
-   "ts": 1797883500.0,
-   "title": "3 Market Risks That Could Define 2027, and an ETF for Each - Nasdaq",
+   "timeVN": "22/12 04:20",
+   "ts": 1797888000.0,
+   "title": "Materialise NV Reports Share Buy-Back Program Progress - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNwR2pac2I5c21zbHQtZFMyOWNlRXNUcXB5NnplSlVqVXM1YXlQdU1YdDJDN0U3NVhmTERUdXZLZnktQ3d1SXpxMXVMeW8wS3dkaWxlVFdvQU4ySEtlM21hLUNhSm80dGVmZHExWmZJdFNHclhLcnJKdVdwVFJsRG1oVQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3lzQVlJaXJLdm5mZWNQQldNdDB4aG1fV1BMdFQyOGlTaHBjRllzMnRtTmcwbG92WmVIdjc5WENDNnh4ODJya25NRGlLM1BOaXBWQzB3WFJ3cXZBb3JfZXZHSWtwWERiV0lyS05xMlV5SXRpWXFpbVozay1FQUNlWjczM3pYMGpBMHJEU25TUmdWZw?oc=5"
   },
   {
-   "timeVN": "22/12 03:05",
-   "ts": 1797883500.0,
-   "title": "Zevra: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+   "timeVN": "22/12 04:12",
+   "ts": 1797887520.0,
+   "title": "U.S. Stocks Move Mostly Higher, Extending Recent Upward Trend - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OTnI5NFBrdVNzOGdGcHlGZXRsT3ZYRkEzN3VFbGFZTG9WN3JfaUg1cG5FcW45VXRCUWFhdVkzSmc1TC1EYzNyQk1pVURXRngwTkNGT2dnbnVKaEZkV1VOdDRtQi1XanhnaU9WdHBwNW9HM1dXenFndGphMHNPZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNTE4NjZjdFJXQUNtdklVZWlYb1J4cDlLWkg1MVkwb2JfNk5iV1NwcWZSb0lISGh3a2FRMUMtREhaeXJRN1BWRVQxWC11dDItM3dTZ19kNm1CSE1RVHRXM29mYy1zemctd0UyMm4wQXI0d0M1OG5IclNfY1h6eDNPVnMyd2RBOEtDeGRxOUU3WVYwWXBk?oc=5"
   },
   {
-   "timeVN": "22/12 03:02",
-   "ts": 1797883320.0,
-   "title": "Corn Rallying with Soybeans on Monday, with Brazil Weather Supportive - Nasdaq",
+   "timeVN": "22/12 04:09",
+   "ts": 1797887340.0,
+   "title": "Spectrum Brands Holdings, Inc. Appoints Ms. Jessica Wolfe and Mr. Marco Habert to Board of Directors - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXI2eVpYQ2ljMEQ3alhMMWcwX2x0UWxud2VRcm42NEdtNy1hYXNiZUgwRF9jdWpJdEM5Z2dFbXZoeVpoRkcyUXlCSGptRUlPamFpaUJ1TWdZNVJLSzhXM2F5bEtGZUJ3eXJOYV8yWjQ0bkl3QWNLb1ZtX0U0YUxuS01HNTlBU2Y1cHlVc3o0cDgtOW9xWmRBZGRwSUJnbWxGcVN6NHduakZMWEhuZllYXy1UWHB5SGNOQXF4Q1JRbw?oc=5"
+  },
+  {
+   "timeVN": "22/12 04:09",
+   "ts": 1797887340.0,
+   "title": "Churchill Downs Incorporated Closed an Amendment to Its Senior Secured Credit Agreement - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVFpWTdWRjNCVDZ4aFVQSWdSemZvcDROTnlOaUloMGkxZzViN3FFRVNXMHdYMjRURl90Z3NuTVFHSE83aVJfdXBWOFpPV3lMeU8yUEhBOG5BcXE4cy1QLWd0cDRPdGVuVk5lUVB6alQtM2FTbmRxcnNvMGgyMmZDTFpyR1RaTkZpTGZHM0JIMzkyYUdJTHZhTGlydjExVlh6eGt3YklRWXFianlaMV9jUTBFYw?oc=5"
+  },
+  {
+   "timeVN": "22/12 04:09",
+   "ts": 1797887340.0,
+   "title": "Northrim BanCorp, Inc. Obtains All Regulatory Approvals for PBCO Financial Corporation Acquisition, Targeting January 1, 2027 Closing - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcG1rUGJZOE1EZTYtY3lEd0YzVVF3NFhHYnRLZnpFOXNqTTUzRmRJX2M0V1ViRVB1OGJCejFfc1pEQVcwTjAwaUFlRzVQRGVGeDdnUGotTGtrQ1lwN0NlUk1pTEJfaTd2MUlaN29uMzE4TW5SYkZfNE1lLS10U1lBeTVuTU9TM3lPSHV1bmVyYVN3TnpHWEhRaW5mYy1reE1CWXJHZk1pYWZNTnhqTFdrVlNn?oc=5"
+  },
+  {
+   "timeVN": "22/12 04:05",
+   "ts": 1797887100.0,
+   "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHpVeVhxWkl5OVRqRHZWZllGNHBoa2ZBWWk2dkJqQ0didlc2QnV4Z19fX2Z3dW5ZdWJXWXlnTkVMMnBick00TTlzYWdVa29sNjcwOU9iZk5pRnlWc0hPVXdJNE1VaW16SDMydmRTTXpqeTRGVUg0dTFZdGo4NklkeDVtQWNMWE1vcHJIZmdyZERhRW9GUEYxY09mWWU5OV9Da0pHQ184OA?oc=5"
+  },
+  {
+   "timeVN": "22/12 04:04",
+   "ts": 1797887040.0,
+   "title": "The Santa Claus Rally Arrived Early. What History Says Comes Next. - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeXVoSnZwc3gtUDVLX05iQlNCX3FTRlhQSUxBTFR2ZF9iMFBnSzZQRmxaa2pKbjVnVm8wc1NwQVBaQlVCemoteUdYaDdpVW1KMWZfVExWTHo5eFgtcW9wVFpiOU1Ec2lJU0dNRGdXUXhtVW9uczJlM1U0U25GbjhvVUhrVHpZbGlZOVB2emRiQnY?oc=5"
-  },
-  {
-   "timeVN": "22/12 02:53",
-   "ts": 1797882780.0,
-   "title": "Gabelli Equity Trust's Series K Preferred Stock Shares Cross 7% Yield Mark - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzl3c2NVVGVYYldIMHpzbFFBcW1Ebjd6WG5EQUpsbmxvcDBjem05NVlLenhTMGxjWkhSTlliVERnTXZDWmxIbC15cFBYQWVkUTI1SFI2Qk9hRUs1QXE1X1IyN0FZSTZ0NExxbGNLQ0dYWXpzcGpHMDh2TVBDc0g2dE1FMGRJX0tQYVQwQ0dXWUdKdkxWQklGSUM3WFNiNWEwdFFudVBfMA?oc=5"
-  },
-  {
-   "timeVN": "22/12 02:52",
-   "ts": 1797882720.0,
-   "title": "Coinbase Just Launched Stock Perpetual Futures for US Customers. Here's What Investors Need to Know. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2FWOEE5eDFwX0VrQ1JySFlzdlJ4MnZscTUwUVVwckNHRFRxWmlfUnpUek14VktlNkRZeXJOSzdadUVJM2htckswbFZNdVpJVGRGeFpUeWxsLTNMRXdBdGtvWVpLTkh4V2Nzc2dYeGJMNDAybFAxcUx6dmFEWU5TQlo5Z01UVjNSeUJ2UkZudXVwaUpGRWNaUHZZQjd2T1hETS1WUWNUTHN5WFQ3dEpiY2xhRVJCTjM4WUY0b05oYw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWZxcGJxRDB3QmVPbjJYYkMyMjJJMXpkU2FhRTNlS202U1FSLVZkOWVRcVlBNHkyNzRJaXVCTEQzekZfNUlCMENYOUFEa0hBbHVwc0J3SXR4NS1ldlF3ZmRsRk93M0UwNmQ1bGZDM3loczFHUjE4VzUtMXBpZU4tTGpvVlJua0VVWC1DdUFJSEZmNFBiZkZn?oc=5"
   }
  ],
  "trendInfo": {
@@ -463,7 +463,7 @@
    {
     "key": "yields",
     "score": -1,
-    "status": "10 năm 4.99%, 1 tháng -0.11 điểm %",
+    "status": "10 năm 4.98%, 1 tháng -0.09 điểm %",
     "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
    },
    {
@@ -481,7 +481,7 @@
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,632 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
+    "status": "Vàng 3,634 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
     "why": "Giá đóng cửa 21/12"
    },
    {
@@ -492,6 +492,22 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "22/12 04:00",
+    "ts": 1797886800.0,
+    "title": "Gold price falls 1% as rising oil, yields weigh - Mining.com.au",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KbGRnRXh3T29tZGhURG5zRmxUVmpsbTlmUXdwLWZ4UW5SOVZsQy11RXl0VmZkU192X01hNVlJSllabFBGWDEyTUdfVzlWUUhXVWZ6MUZqZVg3aDVoRUxocTdfSkFaZDBMNmFpNDhRczA?oc=5"
+   },
+   {
+    "timeVN": "22/12 04:00",
+    "ts": 1797886800.0,
+    "title": "Gold Prices Down 30% From Their Peak... Should I Try Buying Gold With My Year-End Bonus? [Financial Odyssey] - 파이낸셜뉴스",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yZzZFSHNBVmxIZUpoLUNFYnBUVGZzOWRDMU1qcVhkTTJwR0FfUXpUa01jSWpkN19rOGtGZGZRMzlCS3ZUNk5PTURJYVZNTlR6Rkp5emVaMFI?oc=5"
+   },
    {
     "timeVN": "22/12 03:29",
     "ts": 1797884952.0,
@@ -533,32 +549,16 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzNWd0RIZF8taFFwNmt1eDZBRFRxLTlnMFJ0X1pjeTBYVmdrWEFjaENPaGloM2JSY1llRTNZbnVVUzJnSG5ydXN6ajlxd0xVTHp6MVM5ZDA1eUlXVkltZlZfcF81YmNGcXFsd2JWUWVZZXdTdzRLTk1yN0JvUWRjYVpZY1ZWT1RnaE5VY1haZ2k1NE1xbVV4Tk9BaGNWWEVSaWFj?oc=5"
    },
    {
-    "timeVN": "22/12 02:02",
-    "ts": 1797879768.0,
-    "title": "Ripple's RLUSD Meets Dubai's New Stablecoin Reserve Rules While Tether's Gold and Bitcoin Complicate Its Position - PrimeXBT",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUlzMDJZZG9INGNiSHpGZEJfdnZCSUk2alhTd21WaG9QNXZaRndKTFdPUk56Q1E1a0haWHNhUGJfY0N3d1lBNlhoYXRkUWhQc2kwODMwRGxaME9ieFRwT0lpWXY0VEFNQlRsbXlVdHAtRTcxdF96R0h4Z3dsREhYWE0yRU96a2VaTzh1TmVyaTBHZXZ1Ym10MENyN2FLYnJEY0UzSDd4MFUxakE?oc=5"
-   },
-   {
     "timeVN": "22/12 01:54",
     "ts": 1797879295.0,
     "title": "Sibanye-Stillwater to sell some gold assets to DRDGOLD - Mining.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONUF1QzVncUdWYmpJeG5fbkJCaW5kVThIcTczOW5QV2NqUF9UcmJkLXQzNjhWQmtIVmlsc2xOazVrT0RzUXRPeTZHMkVSWUxEbl9TdXBCRlVYLVlCSk9ZRXhMZkk2dHZiMEg1OGJQT3ZfN3N0MVZTQ0NfV1NXLXhqeUVqS2dVdmhLaWc?oc=5"
-   },
-   {
-    "timeVN": "22/12 01:44",
-    "ts": 1797878663.0,
-    "title": "GoldBod tells licensed buyers which gold price to use over Christmas - 3News",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWHlyS081SE1wTGRWVVVBTVJUcXM0OURKcERnUUpUZnRpUHFWNk1PUFpHSFA0SzlXQ2FMMkU4RWVPX09oTDkxSEhnWUV5UThieUk5eFNETFJQY2RJMkJuWTZKb2dPbjVaSTMwaVlXZ0dQQQ?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.33,
+   "dev": -12.29,
    "slope": -44.6,
    "asof": "2026-12-21"
   }
