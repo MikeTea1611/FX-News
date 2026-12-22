@@ -1,6 +1,6 @@
 {
- "asOf": "22/12/2026 15:16",
- "updatedMs": 1797927361606,
+ "asOf": "22/12/2026 15:48",
+ "updatedMs": 1797929332103,
  "context": [
   {
    "key": "fed",
@@ -383,6 +383,14 @@
  ],
  "news": [
   {
+   "timeVN": "22/12 15:31",
+   "ts": 1797928260.0,
+   "title": "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGdjbXN1WkJGVk1VaWhjNVBRZ3RYTHdEYlJWQ3lsaTFaLUdieU1mSUhHV1BVdE0wTm0zOHNEcUREUGU3aU14U0NjS2ktbkloOHNVcXJMRFdMLVpRSGpvNG1LbjQwVWl1VjhWWWR5UFBCQ09vUXpjVXdQNi1BVzYteF8wWWxhMzluZUdKRndjN1ZaQQ?oc=5"
+  },
+  {
    "timeVN": "22/12 14:48",
    "ts": 1797925680.0,
    "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Nasdaq",
@@ -437,14 +445,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDFkZjV2azFZeEYxMkMwQ1RXeENRckd1eTZySnNpYm5KUjU0X0NINWlNaWlxVEpUVmY5QXVqLU5SaHdqNXBlT1R3R09lSE1obmVSbDZzenhnS0VDLUFDVG5pckFhN3hUMjU1NkJvNWJnVGlzTVE3WHlKeERrLVBJRXNBem81eVY2aFRlaTUzWW1XeHA3VlVGaXVmel9feUk?oc=5"
-  },
-  {
-   "timeVN": "22/12 10:20",
-   "ts": 1797909600.0,
-   "title": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2UzVW9RN3hiUnBxTndfeTRqLTI2YmhpbzRtbWo2ZnJOZll2b3QxeFVIZExGS2dCTXNuZ0lOT21QWEsyOWc2ekwzazZyMUNzNm1xUEsyV192UHFMTjZqb00wWC1HLURFbkotajZObmsycmRxMFVaRjFKZ0xEWDROZTJnS3BLelhMdThTZG5vQ0huTE9C?oc=5"
   }
  ],
  "trendInfo": {
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.19, 1 tháng +2.3% (số ngày 22/12)",
+    "status": "Chỉ số USD 106.12, 1 tháng +2.2% (số ngày 22/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,609 USD, lệch EMA200 ngày -12.8%, EMA dốc xuống",
+    "status": "Vàng 3,613 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
     "why": "Giá đóng cửa 22/12"
    },
    {
@@ -492,6 +492,38 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "22/12 15:28",
+    "ts": 1797928116.0,
+    "title": "Gold, silver prices today stay weak as strong dollar, Fed rate fears weigh on bullion - The Financial Express",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjhNRkI5LXpSREV4empOano0NmkwUGFYOWtyY3pXZDVtNFFjNEFKaVFLNnM4ZEY3R2tkNmtXSVhuNjVRdmxES3RVVFhUcENyNEFmTDJvdEFybFpTVnR4SmxBU3BLNlAyX0JvX25KX1A1SnExS1dyZGFONjQ5SEZLYmpBZW50aDdKNEJqVWEzUGd2Z2tSUUpYVmtDUFROOV9QbXJwa1gtWXdadjZRN0hrdF9hRThyTVpxLTZTWnoyOVVkclFpaXp1dnlIVHlZXzIwLV9YbXVtVUNTWEHSAeIBQVVfeXFMT0xGdmQwaUZPcVNRbWJub1Zxek9JLUVYRFRPYUR5Ym1TSnRkM09jQmZQVkQxWkVYTHpkb09zeG1MTlpFcEVTRjJBa1Z1R19yeVpfM0pPSFFWTVhfRUR0a3g4VzZXQUxNeFZWUG1ETG52QTl3b1NhR2VTZ2tBRC1fSXhYRS1xNnVKSERfSUtNZ2FYbWNPT1VQb1dqeHhwWmxLXzY4MEFxbkJJV3RRWEZLNWozdzcxNHNXcEd6VGQ1WjRrbmhLb1g4WW9USmR0TnRTcDV2bUpzZFNKLXk5aEFNU29Vdw?oc=5"
+   },
+   {
+    "timeVN": "22/12 15:27",
+    "ts": 1797928020.0,
+    "title": "Gold prices drop twice in three days - bdnews24.com",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xdjhQU0h2ZHRSRXJBbndNRTVZUjVSd3VoWXdTRHF2Snk2cm1VLTJkQ3I5LUtXZjFjZkQtejViajMzVDBPUHlEalJqN2N2X2lTN0E?oc=5"
+   },
+   {
+    "timeVN": "22/12 15:21",
+    "ts": 1797927686.0,
+    "title": "Gold, silver prices decline - Howl.link",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWbmZRUzMwYkpWM0FBdmJlWV9PQXphaGpCcEZmZU93aXM5ejI5M2xpTE1iYzNuelp2cTJn?oc=5"
+   },
+   {
+    "timeVN": "22/12 15:14",
+    "ts": 1797927240.0,
+    "title": "GoldBod announces special pricing arrangements for Christmas and New Year holidays - Modern Ghana",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelk1aTA0R0hTLWZ3aE5COE5fcGdPTnl6Uzh3WXowbV9pNmxXNTJ6REVJczFBYThIZ1MyVXNVUGJ1cGV3WmtCajBBNnA2WW9WbFYtdWtzUThxZnBJOUh4WlZlbEFCb1ZsT0xQM1pmMjN3X3U0ODk3OEIxRy1qYWQxcnUxQkMwS2lyV1MzdGtfUnlUZmoxNGtF0gGWAUFVX3lxTE5yT1hDUGw5WWQ4dkpXZ3liaVFhcUQzRXVvNWFuV0dRTVNxaFctSFFxR1NrbEV1MGhfZVJ5c0NGd1ZPZFR1SzBBaFBucGdaYmcxcTVNdDZvaDBlWHJ6VlVTR2ttYzYwSHg3TnVYbDJsOEZyeVZxZnlnRTYyc3I4MjF3Zi1OX0NtOUVQQW0zUHZpcWdVVG9rdw?oc=5"
+   },
    {
     "timeVN": "22/12 15:02",
     "ts": 1797926550.0,
@@ -523,42 +555,10 @@
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5"
-   },
-   {
-    "timeVN": "22/12 13:55",
-    "ts": 1797922558.0,
-    "title": "Gold seems vulnerable below $3,600, three-week low as Fed bets and Iran risks boost USD - FXStreet",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUko4SWlOWXJob0xzSXJwYUVNRThNSUxOdEI1UHlyMjRVUXZlQkkzSGhNbHV1T1VKWW0zTUw0UjVaUnJVbC1pZ0I0NmFXSVJBSWh4U0dIcVhUU2wwbVBEQm1BLWVFcVd6TGdEcndNakx0b1NralJWcEFSWVc4bV94WHpZdFRjcngyb08tdVJ6NmxfWVdCUDVwZFIxVEJOWTVncU82QVpKcU05TWRJcE9PTTc4S0Q3VEcxSW1GanpPWjI5WW1WYVc0Zw?oc=5"
-   },
-   {
-    "timeVN": "22/12 13:52",
-    "ts": 1797922368.0,
-    "title": "Gold Price Today $3,596: Below $3,600 as 10-Year Tops 5% - FinanceFeeds",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2pWaHhLVUNmUk03ZlcxUUo0b0hQZHVfTExqWkV1dmdwRUdFWktXaGxVT19IOGpSRHNVOGFnZVNoT3RIRVQxLW5wUldxaG0ySjYxR1VpWHZ1QUtTM0w1cWh4NnZnaEJINlQtYTVYbmVDSlVfQ3IzVDVzY2pIUi1OOERqV2xJVXduZVgzajQ4dk02em1BUWxOdXl0XzA3bTVXdVQtOWtyUWxZZEdDczUtZG56eGk1QWRtN203OVZta21xbms0aEprbg?oc=5"
-   },
-   {
-    "timeVN": "22/12 13:43",
-    "ts": 1797921834.0,
-    "title": "Gold Rate Today in Kulgam (22 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dHg1VFBxR1YyenFFcDQxUlVEbmVkTzFvTWwxZEFja1Q1eEp1Mm90c3JRYk5MY1Qxd1lxcmpfVGQ4UmhQal9Mb3dEVmJHcmhQZXZfNFBHakc0QWpUc082VmI5TlJ1UG5FS1YtbVhSYw?oc=5"
-   },
-   {
-    "timeVN": "22/12 13:41",
-    "ts": 1797921680.0,
-    "title": "Gold Prices Decline Rs 889; Silver Rates Fall - ETV Bharat",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWRoOFdGYkRoVFlhQmpIS1M5eVNoanRkcXNpUllORmwxeE80S1VwWWRYcVdkanRMNkRpX0xiMTlPaWxmZVE5MXcxT0hfc2R1LTkzQ091MWZ6RWJ3Tm8tclNFRDZGZW82MEd0akxEa0VvczdCa1ZrdmZHNGxFanJSdnNLcTg3VjkxQzcyclZMbThVdUlZeS15TnFJUnYzSWhhcHIwLUVqWE4wTlNmNUFYRWZLakgxYm5HVjA2YdIBwgFBVV95cUxPTkR6c1ZvMnVuby1xd2lrUjdEUk5sUlZJYzZOdlZIaXgwbk1IV3dyZkFmNldOeFdodGxoMEtSNldWcjRHU1puNnBvMU9WMGE5eW0xcjdPOVd1WmNTZ3gxYTF6dWtwcDZxVEpGbkJiTzlHZDRIaHM5UmZmaGtuSVcwNFpUWk9weUNUV2hwdUdFQmFocE05cllyTmdUUjdobTdSYmhjUkJTT0w5NXBpNU52Q3VoOXVfX1piZUY4VmN4clFvQQ?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.77,
+   "dev": -12.69,
    "slope": -46.0,
    "asof": "2026-12-22"
   }
