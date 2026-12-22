@@ -1,6 +1,6 @@
 {
- "asOf": "22/12/2026 15:48",
- "updatedMs": 1797929332103,
+ "asOf": "22/12/2026 16:53",
+ "updatedMs": 1797933182321,
  "context": [
   {
    "key": "fed",
@@ -383,6 +383,54 @@
  ],
  "news": [
   {
+   "timeVN": "22/12 16:31",
+   "ts": 1797931860.0,
+   "title": "European Shares Extend Gains As Automakers Surge - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3NabzJxMHptWXlBcXhWYTdBNVNMd05WV2lmcGticGtZSmZZdlFiODNpR3pla2J6R1RIcWJlSUxQVWlDVEtNeVMwT0FQbjNKSFFvRDJ5bmFTQVBzQ1RmZFNUb1F1a0JFQlZ6OV92cGV4cTg4cVNMYnVvTG8xanF0ZS1hSQ?oc=5"
+  },
+  {
+   "timeVN": "22/12 16:30",
+   "ts": 1797931800.0,
+   "title": "Better Buy for 2027: Amazon vs Costco - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUWjA3ZWZ3LW02Y0haUGVHb0dQREJxcWRiWkNQM3RiZlJmemN4TzRmcVJaajV1R1Q1V2V2ZHdHTUN2ZWhjeXVsVlZkWlhfVE5NX0ZQVEc4SnZqTHVWaFM3dXNRS3BwUFA0bGxMSFhnU3pPZw?oc=5"
+  },
+  {
+   "timeVN": "22/12 16:26",
+   "ts": 1797931560.0,
+   "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejFYRnJETkJSUk1Cd2RYUk80Ty1acHVyOXpvYWhSUE9ZR1VuT09xTXZaUS1JUDhKOXl1Z2prUmpVaFI3a3pVWEFmbW9oYl9VZ3VfXy1lSXluVzZSNXpBYkZKY1ZqQnhnYXRhT1RkUThqcnJlNk5iOUZtX2QtRGFJdkg0WUNSZWc3MDFrRTFiVGQ5cUU2ODVZX29hN3NBaWRhSWJkU0JTVQ?oc=5"
+  },
+  {
+   "timeVN": "22/12 16:05",
+   "ts": 1797930300.0,
+   "title": "3 Things Investors Should Know About Octave's Q3 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX1NyUEVzdUZBM21rckMyRDlZU0NxcmJ6MmFYd3FETUU0YkoyNmxfRldldkdEVFVNY1pycE9ZbmJQZjRfVEgxNTlkYXJ5SFQtdUc3alpTQ21lS3RtRUtYcE95aC1XcU5HUlBJdVZIOHJKN2NCNWtlc21GM2pzX2F0UG9Ha1M4Zw?oc=5"
+  },
+  {
+   "timeVN": "22/12 16:04",
+   "ts": 1797930240.0,
+   "title": "3 Things to Know About Tecogen's Q3 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hTFU0VTlaT0ozbmJleGUxVlpFU2xiZlMwQVl6TEtiSWtaMTMyeVdUZVhCQ2xHcGxXTU10cFhqWjROOXNBeThIcDNMYWhmSWUtVkFicVNiZy1uUTltcS1OeEg4dnNHX1ZWLTEyZVg1cUY?oc=5"
+  },
+  {
+   "timeVN": "22/12 15:46",
+   "ts": 1797929160.0,
+   "title": "Asian Shares Mixed Amid AI Doubts, Inflation Concerns - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3BwYWRKSVNDc3UxN1FmeXd4R0hWNHV6MFRMUWFHRzRyZHRqb3ZkUGFiSzR3TXVzUlFHeGd1NEdSVnk1cUx1OVBSZmpUV1BtdDItM1VnNl9KMGNibUc5a1oyMlhTbmV6ei0tTERTX0tnZDEwWVNGTHhGTE9BcHNiWWt0QXVmV2lBa3pORQ?oc=5"
+  },
+  {
    "timeVN": "22/12 15:31",
    "ts": 1797928260.0,
    "title": "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
@@ -391,60 +439,12 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGdjbXN1WkJGVk1VaWhjNVBRZ3RYTHdEYlJWQ3lsaTFaLUdieU1mSUhHV1BVdE0wTm0zOHNEcUREUGU3aU14U0NjS2ktbkloOHNVcXJMRFdMLVpRSGpvNG1LbjQwVWl1VjhWWWR5UFBCQ09vUXpjVXdQNi1BVzYteF8wWWxhMzluZUdKRndjN1ZaQQ?oc=5"
   },
   {
-   "timeVN": "22/12 14:48",
-   "ts": 1797925680.0,
-   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXJraXlrRE5idHFWTkgyM3pjYURDUUN6RzNpMjA0OWlqS2FfVXRyemx2YkZaOGxNblJIaFhOTkNLVGhhVHE0NEZWSmdhaW1nc3B3eEI5dzdLYlhTSnJYLWt3MUNUWlhDRTVGMnFTM2VYc2pKOW1DbjVvQlNDYTA4aFh0NE5iNjRMUDhMRTh6dTZyUE0?oc=5"
-  },
-  {
-   "timeVN": "22/12 14:41",
-   "ts": 1797925260.0,
-   "title": "Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said. - Nasdaq",
+   "timeVN": "22/12 15:28",
+   "ts": 1797928080.0,
+   "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWY0QnoydklhNzNfbkRQdHg3MTVuT0hMS2h6RFBPdWNRdVdhWjFUZXM1amVIaF9lOGpUNEl5ejFBcmJNdjlWUDg5RjlSWUJYcEluT2ZJZlA1TTZXNlNuS2k1UlBaazlNSFV1WU41RzlQZGxQUm5wcG9UVXFrS0s1NER6Nmw4dTFPcEl1blJfak1ETEJJV05HVTQyLWExUzNjT1RjOF9FVW1nbWRXZVNUVnQ2ZXVnWWgxc1prcFdR?oc=5"
-  },
-  {
-   "timeVN": "22/12 14:25",
-   "ts": 1797924300.0,
-   "title": "3 Things Investors Should Know About Integra's Q3 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmJsQThpM1NnMVYxS2lybnF0dEh2eEhmYkRlTFF1N3dtenF6WUtDeEZBaklxRFFndlF2c3VRNHA1aU9ZWUcyM0xNVkgxUnhrOFF4ZkRTaThUU1AtVks3TURzMVJGUk1zcGd2WVRmdUtlSGsyMVNfMGh1ZF90UURhQk02dGtIVDA?oc=5"
-  },
-  {
-   "timeVN": "22/12 13:44",
-   "ts": 1797921840.0,
-   "title": "3 Things to Know About InspireMD's Q3 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tbmZHQnBBWk9GOEtBbFJ5TjhyLXNETldLcU1wd1FRNHZKeHlyQUoyeGJJZlA0Q0VPcGhmZlctY1N2alM0aXI0aHo0RjdvZjh4dk1YeUx1VmttX0t6d1dYSWhPUFJhZDNlOUNoTlVUQVpQeGc?oc=5"
-  },
-  {
-   "timeVN": "22/12 13:20",
-   "ts": 1797920400.0,
-   "title": "Is Broadcom a Millionaire-Maker Stock? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5SWR0RWpnVzJuRDItMU1vYUR2SjNGT1BpUi1oTEhFdFJhQzB2MEwxZkY1TnpOX2xHWDU1c1lsNDl0Tng4VlZZcWJfeWdUTHZwd2Utcl9PXzBXTUl4UFltSUNkRGVRM3RHUWlKaU4talFGRjJZ?oc=5"
-  },
-  {
-   "timeVN": "22/12 12:32",
-   "ts": 1797917520.0,
-   "title": "European Shares Set For Firm Open - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOT1R3Uy05WHl6X0hJbmZYbG1sTWRDUndwTDNTb0lNQWZoSDRvNlN5enN5UW9ZYXB1UVhueVdlTzFKOGc0YmcweVNqZVZsX0Z2eWl6NDdjWTF6dTdmNVQtLTBEWEtrZmx2YV9jSEZ3?oc=5"
-  },
-  {
-   "timeVN": "22/12 11:20",
-   "ts": 1797913200.0,
-   "title": "Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDFkZjV2azFZeEYxMkMwQ1RXeENRckd1eTZySnNpYm5KUjU0X0NINWlNaWlxVEpUVmY5QXVqLU5SaHdqNXBlT1R3R09lSE1obmVSbDZzenhnS0VDLUFDVG5pckFhN3hUMjU1NkJvNWJnVGlzTVE3WHlKeERrLVBJRXNBem81eVY2aFRlaTUzWW1XeHA3VlVGaXVmel9feUk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUGtEMDFidzVaRnhnT282ejlOTEJJV0g2RHRhOWxpUUQwZGFJTFFZbk5kaEttVUpCT0ZEV29RR09PelVfOWhYQXV0bi1GZ2Y2cXZiNGpmdmRza1ZvclJSSW5tSFVSMlhfOERNaDhTRV9WR1djZmFyZ2tGRTE1d2d6MXJHREtBZ2lwZk5r?oc=5"
   }
  ],
  "trendInfo": {
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.12, 1 tháng +2.2% (số ngày 22/12)",
+    "status": "Chỉ số USD 106.09, 1 tháng +2.2% (số ngày 22/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,613 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
+    "status": "Vàng 3,607 USD, lệch EMA200 ngày -12.8%, EMA dốc xuống",
     "why": "Giá đóng cửa 22/12"
    },
    {
@@ -492,6 +492,30 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "22/12 16:22",
+    "ts": 1797931350.0,
+    "title": "INDSUTRY OPINION: Gold price drivers and when to restock - Retail Jeweller",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDExQWR2WUJscW4wNGRHNUtfWmF6cHJ5dmxzWFBOd1BXY281M24xYWc4aGxJdlc2TldkYUlacWRhbF8yOENZYTZUVDZyN0ZuMzFqekpuWTZYN01UdGtqZEh2eURpeDNzUVdIbEx3R0l3dGdTN25HTmdSYjNHeEtzZUttUUUybjZmSTl4NFU1akFWYk9fWURZbWZHTTdvNHdvQWxzdkctSVZkUW9hcUY2bHFkbw?oc=5"
+   },
+   {
+    "timeVN": "22/12 16:17",
+    "ts": 1797931074.0,
+    "title": "Local Gold Prices Fall to JD 73.80 per Gram... - Jordan News",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbm5NZTFSN3llSWVBc0F6RUpTT3RxbDFRYmRqS1V4RWZKNmtXVEVfNG44bzNKOUxpUFdfV0Z4LWd2ckxKRlVDT0VYYzRuc08wb0txNjNQWlRYa0thVEZZbGNncnFwSnhZY1ZlaUxFMnd2OXQ3UWZjUkFqTFZVc0llMy1OUTNBc3NYZGE5dUgwZGJHdk1GSWxQQlRicw?oc=5"
+   },
+   {
+    "timeVN": "22/12 15:57",
+    "ts": 1797929864.0,
+    "title": "Gold delivered returns of 2% or less in 7 of 8 US Fed rate-hike cycles: What does history reveal? Here's what to do now - Livemint",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPTF9lWVhMenpNcDRSbVV1Y3VhampwdDBEcHd6dnoyYnVYZUJ1UG5LS1Brc1paR0o5cklPTlhJTU9ZSGxmZ3VucFNtYUI1WDNtN3J0Mjk5VUJ0MDB4Tm5aTFdiTGhodXl0dGwtMVkxcks4T3ZibjBMRHJ6T2dtVDhfX3VlY3RMajAzeDd1cHRhT3J6QllZeDBxaV93OVFpSVBQN3BJV2R1S3hDdmRPSHhjdWxJeEhSTnJ6Si02MkxLU3dSR0hsZnlaYktLMk5wdjV3N0ZHaURxVTlucnZEbHJEdUhGV0JkcXVzeFhzb25VeVR5cjN4ZU5vQUhyaVFkbkVHSWpRbzFUcHJhLXU0a2p2ZNIBlgJBVV95cUxPUzcyaXNpMU9Lc0tZZnJfMFNuNzJES0ZmallweUNkdTZhWXowMlkzQkdsQW9uWjNNdVZSTHNERkQ5ckdma3lTbURLN3pCYUNxZG85b29FMF9BYlBZSURveHNyLTdUZHRVQ3NkUzk0X2xoN2VNUzlINGh0UUhzTmlyR09QVTJKVEppcTZSVW9lSkVBOGtkdUlzdHhQTG5aa1RZUjZSVkxWSUdrcFpLZHdrR2pFRGxSTXJEUm1MbmpfWTRoa2d4amJ3WHIwajFQdEFGbloyeTFEMFIxVERPamtwUU9TY25xSS11dG5melJLQUc5aEhTZTlySUR5Z0w1XzJpUGhZZmVEOFl1MHduUHlUdE5nUXlwQQ?oc=5"
+   },
    {
     "timeVN": "22/12 15:28",
     "ts": 1797928116.0,
@@ -525,40 +549,16 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelk1aTA0R0hTLWZ3aE5COE5fcGdPTnl6Uzh3WXowbV9pNmxXNTJ6REVJczFBYThIZ1MyVXNVUGJ1cGV3WmtCajBBNnA2WW9WbFYtdWtzUThxZnBJOUh4WlZlbEFCb1ZsT0xQM1pmMjN3X3U0ODk3OEIxRy1qYWQxcnUxQkMwS2lyV1MzdGtfUnlUZmoxNGtF0gGWAUFVX3lxTE5yT1hDUGw5WWQ4dkpXZ3liaVFhcUQzRXVvNWFuV0dRTVNxaFctSFFxR1NrbEV1MGhfZVJ5c0NGd1ZPZFR1SzBBaFBucGdaYmcxcTVNdDZvaDBlWHJ6VlVTR2ttYzYwSHg3TnVYbDJsOEZyeVZxZnlnRTYyc3I4MjF3Zi1OX0NtOUVQQW0zUHZpcWdVVG9rdw?oc=5"
    },
    {
-    "timeVN": "22/12 15:02",
-    "ts": 1797926550.0,
-    "title": "Gold Slides Towards 3,594 USD as Fed Outlook and Thin Holiday Liquidity Weigh - PrimeXBT",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDdqTlNHRDVOQWpqMlFlaUFUNllvbkx1Qks1Q2tNVHZ3WDd5blVEemtBdVNMaDJkLU5nVEk3eVdsbTYxN0Jad3hWWV85Qks5SEhJRkl4aWpFOU9DTWVhWkpFZ3hmWWhPZ1FpNC1QUzNGTUhVR3poSmpnakFPM2NZY3J3X2t6b1BPWXVfMFBCNllPeDRGamFfdHE5VS1peG9nd0FjMmln?oc=5"
-   },
-   {
-    "timeVN": "22/12 14:44",
-    "ts": 1797925445.0,
-    "title": "Gold, silver price prediction: Forecast 2027 by financial firm ING; gold rate at ₹1.34 lk/10g, silver at 1.60 lk/kg - Livemint",
+    "timeVN": "22/12 15:08",
+    "ts": 1797926888.0,
+    "title": "Gold hits near three-week low; US inflation data in focus - صحيفة مال",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOM0FUTHFxSXNwVF9QX1dGSVBUS210SXZNV0g2SENWdkZrR1VJb1dTRGgxNWw0OHduZnlON25kSFJmVHFEbTVIdHM1dkc4S1dYSlBKLXZsOVZxd3dhdHhkbTJ4ZUM4Y29vYzdqQkJOTUd0akxBNWdibmZfa1dFY211dkx2U0NkYUQ4M3VaTE9Ra3Q2cFNxcTlZcHVtRUoxd3pLZUhxSzlMMXdEdU05NFRiYS1IRE9nRUJ5UnZoNHFmNGl4SVlqcjE1RWFrbkxwZU9zZVhYU0VDVUFJT1NwdEotdlJXZFhiS2pieHBvTXFUZmRHZTBVODJ3a01BSDVFNGt1ckZuV1U1aw?oc=5"
-   },
-   {
-    "timeVN": "22/12 14:30",
-    "ts": 1797924655.0,
-    "title": "Gold Extends Losing Streak on Fed Bets, Firm Dollar - TradingPedia",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQngtSXhCdjdFa0pneDdEOFpTWTE1dmZNQWlMR0JLRFFXSkQ4QndRaGZTS2NNa2RiYmpxY2RRSzVzdDFsMnF1b0tPLXlLNWlmVmlSMkZTcDI2NzllejVmaWxRMnZwclVTbjFEMm9MYmE2bHIzbHZUcWJMTmFaUTRiRE4xMmY4aUFHaWs4ZEZidkR0T2JPU1E?oc=5"
-   },
-   {
-    "timeVN": "22/12 14:16",
-    "ts": 1797923817.0,
-    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFZadXhTRzF0bDhzUGdydTVjRmplSUYtN2duRC14R3VQWHEtR2I4MFNORDJrOER0OHRNSEM1dmhXY25ySzVlT1phV0p1NEhYZjZOZDhiTEliMWlrdjhlUnNPTDZPd0xHc2lTdEE4UmtQcnRKTmxKYUgtc3huUllBcFp1VzFleVd5TGYwQnRyZ09SVWJHY3c?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.69,
+   "dev": -12.83,
    "slope": -46.0,
    "asof": "2026-12-22"
   }
