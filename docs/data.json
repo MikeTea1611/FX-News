@@ -1,6 +1,6 @@
 {
- "asOf": "23/12/2026 03:47",
- "updatedMs": 1797972477511,
+ "asOf": "23/12/2026 04:40",
+ "updatedMs": 1797975655900,
  "context": [
   {
    "key": "fed",
@@ -11,7 +11,7 @@
   {
    "key": "yields",
    "score": -1,
-   "status": "10 năm 4.98%, 1 tháng -0.09 điểm %",
+   "status": "10 năm 5.02%, 1 tháng -0.02 điểm %",
    "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
   },
   {
@@ -383,68 +383,68 @@
  ],
  "news": [
   {
-   "timeVN": "23/12 03:20",
-   "ts": 1797970800.0,
-   "title": "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following - Nasdaq",
+   "timeVN": "23/12 04:29",
+   "ts": 1797974940.0,
+   "title": "NETSTREIT Corp. Enters Into Amended Employment Agreements and Updates Alignment of Interest Program - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFA2Y3JlVFhodGR3YTJ0SDMtdkZYZXJXbVBlY05TRnJrWVJ0RWl2SFY3S2xOWWtDQkF0Qlk3bzdnS1hzRWZXakZ6Sldra082cHk3cU50LU9ZcFFtQkI1TER4OWwtNmVuSUFMMjVyUmVkeVM4RmpCRVI3TXlqZDRNTWxQVnh4ZEdsbHVDVUpkQjNiQWFjX2JIQkl6M3hPTmNqZlE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXdyamxaWU05NXJEamZGSXhfeVZZeGpfbDYwNTNxRTNLbkM2TzhVZFZFV1VXSFNzd2lMc1R4OGxaTHBXVXNMOUc4aHpHS01vb2YtbUQwNDlSbXRFTzVDUGFUM284aWlEN21OZ3p5WUVMbWxMOUJRclFfaXFzSlVDRlBUTy1JMmpSc0pablp6eHlVM2NseXhoZDlwYVVhb2tlRnlQVXc4ZEVQYVdIYXFMU2x6dWZydGJ6XzZPLS1uTQ?oc=5"
   },
   {
-   "timeVN": "23/12 03:17",
-   "ts": 1797970620.0,
-   "title": "Cotton Popping Back Higher on Tuesday - Nasdaq",
+   "timeVN": "23/12 04:25",
+   "ts": 1797974700.0,
+   "title": "Latham Group: 3 Key Takeaways for Long-Term Investors - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LY0VYNzgyVWFxdDVsVTNiNlhfY2VfM2lTNk95RjVEUlRwMzlQVUEwY2w1NjZpT0RYWm1FbG13ZDVSQTlvckhvM3BIajk1dnhDVzdnM0ZMLUVNaVYyZHdlTlFHc1FpaW5FcVg4VS1FWGV0eXNP?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHJtVWxXTkp0dDN1S1hwaGo4Rm1NV2FwQ3NINVZOS2VuaENLbEhaa0tsODZubVdRZUQtTDc2cnphNWt1RHZMOGVkZFJKV3V3U3UzNXNUeFluOWVRdDJyZXNZeXk4SEtUMTlsdV8wSFlqWU1MU0lvZ3FjSC1RTmJyWlB6akIyZkE?oc=5"
   },
   {
-   "timeVN": "23/12 03:06",
-   "ts": 1797969960.0,
-   "title": "Cattle Posting Mixed Action on Tuesday - Nasdaq",
+   "timeVN": "23/12 04:22",
+   "ts": 1797974520.0,
+   "title": "SUI Crosses Above Key Moving Average Level - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10Y1hZZV9SS0Y2dWZDRHRDa3l5MzhjNUEtOWNWb05kUzFXUXZ0TjNYMGhzb01UNlA3NEljSGg0TDQ5S3Y0bFF5djBLQWI2YUVGbTlIRmRBRjdQM1VtSzRJQU8tTFlzbUZ1ZGJnR01tdHRRRUtfaWhEYw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TenFBcmdNVEw1OFUxRTNuUE5ZYnVNcGlpem5VTXdBVmlKaUlWRElYTEtPU0ZhVjRjVXFPYTkzR2pjbW5IdWxLSk5sWGNaSnNwTFB3LWlpMTNfNTNhTlBfMURpOTJscHdHRDJod19DOTRUcVNLR2hMX1R6WGxxMWM?oc=5"
   },
   {
-   "timeVN": "23/12 02:52",
-   "ts": 1797969120.0,
-   "title": "Chimera Investment's Series C Preferred Stock Shares Cross 14% Yield Mark - Nasdaq",
-   "impact": 0,
+   "timeVN": "23/12 04:19",
+   "ts": 1797974340.0,
+   "title": "Innoviz Regains Compliance with Nasdaq Minimum Bid Price Requirement - Nasdaq",
+   "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZS1Ja1pET0tKVVFKYk1hempxc3BwcjBIWk5RMWxwdmp2STBYR1lORkZEekhTcVBwWnVWT083RHZ5WWNyX0RvRmhtd0RnbkkzMDV1cXJ0dnBTeC1yT3ZoTkZfb29Nb1dHdVYtdS02YnAtMW9qQ0c1c0J4UHViX3ZyRnl6aW9ORUdPQmY1VFl5Q19BNlpZQTl2QjdmZTVpNmpXYkROM3R3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQmZXZTBDT0gzZjlsXzFtTm15bWhKRVl1a1F6X3JCZmNZd09ndko3eEpoQTQxMUF6ZzIwTkl4U1c4TGhIZHdIdE5qRXhyX20yNzV4Q01sRUNySE82dkFTOWhEYVdJZWdxLTBxQ0J0dU05eklXOENrTEF4VkphODJDc1BMeHdPME1rZjRsN3BxQXBKUVVpYk4zTm1NVQ?oc=5"
   },
   {
-   "timeVN": "23/12 02:45",
-   "ts": 1797968700.0,
-   "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks - WSJ",
+   "timeVN": "23/12 04:11",
+   "ts": 1797973860.0,
+   "title": "U.S. Stocks Move Back To The Downside Amid Renewed Tech Weakness - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLW5NY19WNE82bW1PWGZ5eWZTbl9xT29vV0ZLTjFCYnRTN3BuTU83NlByNS1nSFdhVURxcXFMM2VrSmp3ZTl5UWJUdVJNLV81RHZ0UE55bXh4NUtvQTVqMklNY05laEhDWHNhaXNKUVhLUmI3NVBUOURrWDAxRDdRQUlyMXM5c3pEWkJqQlNBcW8?oc=5"
   },
   {
-   "timeVN": "23/12 02:42",
-   "ts": 1797968520.0,
-   "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - Nasdaq",
+   "timeVN": "23/12 04:01",
+   "ts": 1797973260.0,
+   "title": "Nike's Dividend Is Under Pressure. Here Are 3 Dividend Stocks I'd Rather Own in 2027. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzgtOEhzeUFYYU5ETnFMY194VUdwcWJoZmxJby1JYlJwanRwM05FZk1iX3llQWxHNzNaR25hbThWN1dMbEZNdEptUmNhZWhrYm5DTkd6dUdKWE9nR2pjVHRyX216YkZmU2ZhU2s3akR2dG9TelViYWR3T1JnY2cwLXZwMUNMRDlSUGd6eVFKREZiMmtJMmxSNmZRRGtnN0VyYlpGYl9hTml1ZnVMY1VFQ3BlNmVFZnU1bEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGhlWmFqaE05WEZ2SC1Dd25iMWJpVGlCbEtmVWpZUy1oU2dBcVFwQ01lUE0xa1RFcWJoS1M5cklvOFQ1c1BuVlhzRXJjUjFYQ3ZDMi1sZGJyRUNWblZHU3dPbXo1MDhwX3JObi1ZbnIzaGtsOElpdUNnX0dxVDlvUkk5YkxHX1oyNkdWTUpEa3JiNzFRYVBIWVFiTE1Cay1IYmg1NjlPdEQ4cW8?oc=5"
   },
   {
-   "timeVN": "23/12 02:42",
-   "ts": 1797968520.0,
-   "title": "Flux Power: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+   "timeVN": "23/12 03:58",
+   "ts": 1797973080.0,
+   "title": "SUNation Energy Inc. Enters into Securities Purchase Agreement for Registered Offering - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRDFVMVZxTGZtWW4xWmc5eHFaM1ppX3U2SDQxSW4yd21RSGZGbDFTaFliYnNwSm9VZGE1bkNUdWtMV2k1X0JZR3hOT0t6S28xdHMxWFoyZF92U3ZUVXJpSGtwNTRvSE95M2hVWU1GaldjVHVmakZPWG5MM05RM3YzMWkzVXE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNGhuT3k5V3F6dUFNNE9FdWxyN1pLMkhtUGY1SGJmeUR4VzFVUEhQZS1lRE80RTZpUFdkOUw0RXpnNUJ0aUZXSjgzZDZEaXBROUswOWJEdkdmaUZielo5Z1NhVWFYWk9qS2hSX0lpNG14cDk2a0Q5ZEVSc3JiVktSTU1lN0o5QnBHdC1FVzFIVElGNkNpWnI1S1Q0QUhna2MzLW9aWVNidU9URjND?oc=5"
   },
   {
-   "timeVN": "23/12 02:32",
-   "ts": 1797967920.0,
-   "title": "Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years - Nasdaq",
-   "impact": 0,
+   "timeVN": "23/12 03:50",
+   "ts": 1797972600.0,
+   "title": "2 Beaten-Down Stocks That Could Bounce Back in 2027 - Nasdaq",
+   "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFhfdFFmNmlSQWVYYUFpd1k2TWxHZjN3RXYtSlVLaHd4UjhLb2dyb19WbEg4d1JGRl9MZjhLZENDMTRKUUJuNTNsa2FVTk9MMWd5UzQ1OHVXRmNyTWRtcGVSTUhWdGZnSUJsbEFpUWFBVm9FRTZQYmRiRklNdVhPLVNZc0ZIeDZVQjRJWmlzMDlCOG5rZUs2b3oyYzQ4R1d5NHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3p0dEJSMm5SVmlBZFFzZm0xT1g0STd3dy1jbUtzZHIxNHBYVXFrWDBnMDZDQ3IzQ3ZYV2RQNWw5cG5OSDFxU3MtRExvNVc0MWl4RnQtdHRxZVZsRUFlMDlHQWVybURuSm1iaFE5VTdpSGlUbGlHWkl2Wll5d1ltUA?oc=5"
   }
  ],
  "trendInfo": {
@@ -463,7 +463,7 @@
    {
     "key": "yields",
     "score": -1,
-    "status": "10 năm 4.98%, 1 tháng -0.09 điểm %",
+    "status": "10 năm 5.02%, 1 tháng -0.02 điểm %",
     "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
    },
    {
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.12, 1 tháng +2.2% (số ngày 22/12)",
+    "status": "Chỉ số USD 106.13, 1 tháng +2.2% (số ngày 22/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,613 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
+    "status": "Vàng 3,614 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
     "why": "Giá đóng cửa 22/12"
    },
    {
@@ -493,12 +493,20 @@
   ],
   "news": [
    {
-    "timeVN": "23/12 02:42",
-    "ts": 1797968557.0,
-    "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+    "timeVN": "23/12 04:02",
+    "ts": 1797973354.0,
+    "title": "Gold falls for a third session as traders await U.S. PCE inflation data - PrimeXBT",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEF3VWZLLVBzUlNrTzBSUUhtVjJrS1NDQ2JoZndJRnlXRHQ0VXFjcFROX1FMZDNjOGJpV3ZlQjUwYWhtWER3S1VzRG5xRTlBVkVkdjNZUHRsVmozQk9KNUpJY0x5bzNLNU9pU3QtbWx4UTJsam5FQWhRS1oyRm1kMWo4OGVoazMzOWZKd3pNMklGQVNERWFKeHNBeU9fQQ?oc=5"
+   },
+   {
+    "timeVN": "23/12 02:47",
+    "ts": 1797968820.0,
+    "title": "Gold poised for worst year since 2013 and first annual fall in four years - The Guardian",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZGxjMTJJZWRxM200ZmVGMjNfdXZhWGYwNy1zQmpJbmZNSklZQ3JYR3Nkd185bnZueXppTU1FMW5Kd04xVHBoZVBUaWRFVlVGdUt2ZWZRVDR6aGs3eGh2VnNpYXp1N0ZzcmdRT2tQbW1uR0wzblBUX1BWMGtDTEdZb21BTlAwRWUyZER2YmxQc1Vzb3I3VTRhMnRWX1hZU3F1cmgzY3lKS09xa2ZuekFYSDNFekNncnBuN2VOcjlfRQ?oc=5"
    },
    {
     "timeVN": "23/12 02:08",
@@ -541,24 +549,16 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VQkhnU2Zld1FCUDFaUFN4eEUzNVVLR096WkhZalViSjU3UU1IcWxGVFh2cHFfUl9nSWpjTXdSV2l2ZUluUDhfUEZXWXBZS1BXbElVVlo3V0tucnFsZmJxRW9pZ1ZYV0N6VFN2bE53?oc=5"
    },
    {
-    "timeVN": "23/12 00:19",
-    "ts": 1797959959.0,
-    "title": "Gold Price Forecast — XAU/USD ($3,610) $3,870 Upside Target on 85% Fed Hike Odds and 14.24-Tonne GLD Inflow - TradingNEWS",
+    "timeVN": "23/12 00:49",
+    "ts": 1797961786.0,
+    "title": "Gold Falls, but This Token Keeps Paying Holders More Gold - Streetwise Reports",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWttTHoyNjJ1SVZhUmxUYk4zaFdVZkg2SkMyeXVwZTVfTWlUcFVtV1JMWGY4M2VUNnZxSmk3d1NYbWg2X2VOcFh4SG53dDRnTnhuUlRObGNJRm1pNVNWZ1NMeGF1UGNBQ1BtY0VIcUZOMlpkcGVycUV1WnBYNk52N3JjalNVdDNoOTVMLUpycENTNEx1OWZweFdsV2RjM2kwcWtVM0NWY2ZWU2Q3a1dHRQ?oc=5"
-   },
-   {
-    "timeVN": "23/12 00:11",
-    "ts": 1797959478.0,
-    "title": "Gold, Silver Rates Today, Dec 22: Yellow Metal Slips to 1.24 Lakh/10g; Check 999 Silver Price City-wise? - APAC Media",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnc1LV9uNDJnS1JfV2U3VmtkSG1GNkNqQUJYY3ZzdWZyU0tvWWF1b1pvNEN2VFRoLWVWZUN0V2dHaGxrY2tUWFptVklILVdkOXpsUU5xck0yX1hjcHJ2cm1mQS14cmhsWTNKUzRFVUdCOUtoSXZjYkk0WTRNVXRMbXZJSWxxSHpoQkdURTFzaU5kVlRUYWRTUTRJcHdQODNGSmc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3lscklaV3VUQnZCNnU0VHppMFBQTDNSRklrZmhyRzZYZjJLX3d2YWtHeExJWlBzQW5DeFE1U0l4VF9LMXRNWjQyU3lXdUNtMDRlSG1SWEJKc2RLUE00NFBkaDd3WTB3VnBzaEV4LXphLURoSnk0MkQ4YkszT2tLbVlQUDk4Z2VWTy1wanpHTlcwa2c5WGtjVTRqaEt1Z3RXUVl3SEZEcHE5V0xqQW1ycEJJZDI?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.69,
+   "dev": -12.65,
    "slope": -46.0,
    "asof": "2026-12-22"
   }
