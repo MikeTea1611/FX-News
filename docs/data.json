@@ -1,6 +1,6 @@
 {
- "asOf": "22/12/2026 12:52",
- "updatedMs": 1797918771968,
+ "asOf": "22/12/2026 14:05",
+ "updatedMs": 1797923103866,
  "context": [
   {
    "key": "fed",
@@ -383,20 +383,20 @@
  ],
  "news": [
   {
+   "timeVN": "22/12 13:20",
+   "ts": 1797920400.0,
+   "title": "Is Broadcom a Millionaire-Maker Stock? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5SWR0RWpnVzJuRDItMU1vYUR2SjNGT1BpUi1oTEhFdFJhQzB2MEwxZkY1TnpOX2xHWDU1c1lsNDl0Tng4VlZZcWJfeWdUTHZwd2Utcl9PXzBXTUl4UFltSUNkRGVRM3RHUWlKaU4talFGRjJZ?oc=5"
+  },
+  {
    "timeVN": "22/12 12:32",
    "ts": 1797917520.0,
    "title": "European Shares Set For Firm Open - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOT1R3Uy05WHl6X0hJbmZYbG1sTWRDUndwTDNTb0lNQWZoSDRvNlN5enN5UW9ZYXB1UVhueVdlTzFKOGc0YmcweVNqZVZsX0Z2eWl6NDdjWTF6dTdmNVQtLTBEWEtrZmx2YV9jSEZ3?oc=5"
-  },
-  {
-   "timeVN": "22/12 12:20",
-   "ts": 1797916800.0,
-   "title": "Cloudflare Surged by More Than 70% This Year. Is It Still a Buy in 2027? - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObDdYTS1fVjJtN2FaRXhudWV3ODhpeEhTRWQ2OGVmNV9WS19OcE9BN092VEU5ZEdzZmRPOG5KdlM1Ti1HYjh3X2s3ay15bW4zcWlsN00xUHhvbUlTRUtIclJQOVdLU3kwZEVJWHFveER5bnVXRFF4cXJvRlZiXzY0a29hbVZTNHc?oc=5"
   },
   {
    "timeVN": "22/12 11:20",
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.24, 1 tháng +2.3% (số ngày 22/12)",
+    "status": "Chỉ số USD 106.33, 1 tháng +2.4% (số ngày 22/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,617 USD, lệch EMA200 ngày -12.6%, EMA dốc xuống",
+    "status": "Vàng 3,610 USD, lệch EMA200 ngày -12.8%, EMA dốc xuống",
     "why": "Giá đóng cửa 22/12"
    },
    {
@@ -493,73 +493,73 @@
   ],
   "news": [
    {
-    "timeVN": "22/12 12:45",
-    "ts": 1797918330.0,
-    "title": "Gold price drops by Rs 3,000 per tola, silver falls by Rs 90 - OnlineKhabar English News",
+    "timeVN": "22/12 13:52",
+    "ts": 1797922368.0,
+    "title": "Gold Price Today $3,596: Below $3,600 as 10-Year Tops 5% - FinanceFeeds",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2pWaHhLVUNmUk03ZlcxUUo0b0hQZHVfTExqWkV1dmdwRUdFWktXaGxVT19IOGpSRHNVOGFnZVNoT3RIRVQxLW5wUldxaG0ySjYxR1VpWHZ1QUtTM0w1cWh4NnZnaEJINlQtYTVYbmVDSlVfQ3IzVDVzY2pIUi1OOERqV2xJVXduZVgzajQ4dk02em1BUWxOdXl0XzA3bTVXdVQtOWtyUWxZZEdDczUtZG56eGk1QWRtN203OVZta21xbms0aEprbg?oc=5"
+   },
+   {
+    "timeVN": "22/12 13:41",
+    "ts": 1797921680.0,
+    "title": "Gold Prices Decline Rs 889; Silver Rates Fall - ETV Bharat",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTFSNUNuby14WHhRbFBBU2RuQkQtc0pDRDViRzBucFZQaC1hejlsbHkxWFViRXZMLU9La2pUbENZNURTYmxxeGotR1RocGd3R1FYUldnblR3eHhFQW9PTV9XY1MwRG1faW1uNDZLUEp3OGhGdTNySlItTWJaOFB6M1RQM3NiME9mUTVHcFBkTVRubG1VWXdSeXpQcVI?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWRoOFdGYkRoVFlhQmpIS1M5eVNoanRkcXNpUllORmwxeE80S1VwWWRYcVdkanRMNkRpX0xiMTlPaWxmZVE5MXcxT0hfc2R1LTkzQ091MWZ6RWJ3Tm8tclNFRDZGZW82MEd0akxEa0VvczdCa1ZrdmZHNGxFanJSdnNLcTg3VjkxQzcyclZMbThVdUlZeS15TnFJUnYzSWhhcHIwLUVqWE4wTlNmNUFYRWZLakgxYm5HVjA2YdIBwgFBVV95cUxPTkR6c1ZvMnVuby1xd2lrUjdEUk5sUlZJYzZOdlZIaXgwbk1IV3dyZkFmNldOeFdodGxoMEtSNldWcjRHU1puNnBvMU9WMGE5eW0xcjdPOVd1WmNTZ3gxYTF6dWtwcDZxVEpGbkJiTzlHZDRIaHM5UmZmaGtuSVcwNFpUWk9weUNUV2hwdUdFQmFocE05cllyTmdUUjdobTdSYmhjUkJTT0w5NXBpNU52Q3VoOXVfX1piZUY4VmN4clFvQQ?oc=5"
    },
    {
-    "timeVN": "22/12 12:18",
-    "ts": 1797916693.0,
-    "title": "Gold Rate Today In Bhubaneswar, December 22: Check 24K, 22K And 18K Gold Prices In Odisha Cities - NDTV Profit",
+    "timeVN": "22/12 13:36",
+    "ts": 1797921360.0,
+    "title": "Shoppers turn to zodiac jewelry before Year of Goat amid dipping gold prices - 巴士的報",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNakdVZXVJVVhCZVBrNzRVd2dzcG5Lc3Jjc210QTc0aFJqTWpRMmxQZF91N3VaM0l3MzVTOVRTaDhnb3d1QU9tMktwZHJWWTlENXJJWlN0dXEtZl9ERE9MMGM3UFpGNHV3MW5YVWtkOXdJLV8xSzFxcHZ2NmNHN0RNZV90MHVhMTQtMTFjWHpfbjBBYWtrcmJ2Z19YTE80dy15ZWxKblkyOWcyelc2RkRuOEVrS0NuU2l0T1c0OEM2QXp4bzJ4d0dEUDQycXphX01GOVZv0gHbAUFVX3lxTE51cUZrakZURF9mODhCSFRtaExpcXRraEFMdGExdmVObEZVMXQyeDZaN1Rqc2tGU0txbEx4QmkzLWFwWDNLbUpYa29BdkNPdDdDdzZzQTVfYmZZbWtVWU93bEtyeDVOMHNVamZFeEdwc2UtT1V0MWtuOHZIQWdualVGUlZnbnlLUWMycjJkbUVtWWxEX0pwRS01aUxlYzdVTEE0MC1HLXV2ZXlHNkszUUdra0JZRUxOcXY5dnJHTHp0dnR4X2ZTblJOZ0NnZ2JWekk2NXJlbXBZeHp4aw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmI5RlYtZUc4VU9fN0pIby1NeWtzRDNCMHBfdVhKVGhoeTdFN2pOV0VwNDhWZnJYUUlZbVQtMTBrcFloVFgwOWtfczZTUFFWVmJpbXdXOGdnN0Nkb2k0RG1HQWtSejBIZjFFU1M5WldWVWZSM1l0RTZ2NWpwVnFpY1dfcGczUUlfcWtlWVRDcndPSWVROVExSnFqYTc1YWp5aXpMLVZqOWlPOV81czlkaGEtN0I4S2RMT0hrV2h3alkwTG1TT19n?oc=5"
    },
    {
-    "timeVN": "22/12 12:15",
-    "ts": 1797916515.0,
-    "title": "Gold price in Bangalore today, 22 December Tuesday: Check latest 24K, 22K and 18K gold rates in Silicon Valley of India - Livemint",
+    "timeVN": "22/12 13:35",
+    "ts": 1797921326.0,
+    "title": "Gold (XAUUSD) & Silver Price Forecast: $3,618.98 Gives Way Before PCE, Is $3,586.80 Next? - FXEmpire",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWlJyaTR5cDd1bE1uUW0yNS1nUUpBSDRtOEtWUkF4Q05lUUMtY0tmWGdoVlVYMGxzVDl2SGUtS0RvdXFkTTJhZ29HZHUxeHJqblZuX1cxRGlDLU5TZlZhX0MteGgwdnBNMXhtZWxzb1ZWQS1XZ2tnTHpSSXF4RTd0R1FtdnQtT1RhMDN5S2VYRFZNamJ5QnJjSWI5XzEzOUdJd20zS1FCYUswamI5QkcxQkMwMTVMTTV6OC1nXzJJODgzNDhHdGYzUGNZTGEtSjk1S1Z2SDBuT2N4OXlaNzRsa0ZFa0w2Zi1DSVg1ZS1vUTI?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbW1tUXBrNll6QkFKeTBMaVdwTV9CQ0VrZXhfWVhEQ0ZaOFBON0R3LUx0MTBIZWNWN20zR0FwM0llcGdyazhwRlQ3aW1ZTVdtTlozUTljaUtoMXItUkRvYVQ5MnNVQVRvdnozWFFaSElfTGUyWkRwVEduay1FcXpENzRwY1QySVA5a0xESnR3VGgxclB0bHAyLTVrSmlxYW1BVU9OcXVQcTlQRFlrQmlmdE1HczEzZVFrcW5DZGEyVDNmSl93ZkJVLQ?oc=5"
    },
    {
-    "timeVN": "22/12 12:13",
-    "ts": 1797916434.0,
-    "title": "Gold rate today, December 22, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, M - The Economic Times",
+    "timeVN": "22/12 13:26",
+    "ts": 1797920770.0,
+    "title": "Gold, silver prices decline - The Rising Nepal",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPX1dpc3VicmxDcGd2U2w2T2dnWFJ3WDV1aVlzNy1zdXRlVDhJaHBzeXEzMlA0OHF0d0lMVF9KQVh1UVZma0w4YVRURmlrUURiekNTUFg0d3pBQi1wVk5XLVVYZGNtZHViZG9ZYmI2cHA3VEdCSmRzWWljaFQzTXBMbzRkaVNPVmxtblhuZTFkZ09EVkw4aUF3MVk3clg2UGVaS0hWN0VqVGpZM3VsUDg0aTExSHJYRUUwLUtoQzJsUmFwZWx1dHpta0JDTjJ3cGM0d1g1VVBlNUluNGpLNmpwMWFJWU54cG9LOEpxNWdjb2VjQ2h2RmVDdGNud3M0alpVMzFKcy13U1hMdkl0TzgyTXpKakxPTzJrVXEtZ2JMUXZfZ2F4UXZUZVZhS1BacXRV0gG2AkFVX3lxTE1zXzMtdnk0U3lVQlhsNmZLSzBESDktQzgxbWpxUW14Mkp1WGMxaHYxNWVVajdtZVZFM0xqSEo1Ql9aWi1kekpBbUJHZ3BCZGkxa2NtT0pBQnY2anp1MlpoMG9HRG1vRzhxbW1DN3pNOUxqamlOcG1qbURaSWhkOFl4Vzdlemt4NVg2dnFETE9CakYtdVM3dm9ROGFmT0llTkV6UDFfX1k4MnlYR0RHejZ3Um93RGl1T25ReGx0TWpZU1V5RWd3WnM5OEhsTkVXYzdScVNNLTB5VGhqd1h4TWJRR3k2YjhqZzVzVXdtakNoODFKamF4SjFMTVd5cGJMaWV0UFRmWjBfSjVWanhhVEE4N3lBYXA4RE5pWVB3cm9wWjBaRW04ekxLSnA2SERqMzVjU3FaMnc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVUVpa1paUkltUlBFa3JsbHRWcWlLSmdMX0hENU04MXBPa05ZTXlwdDNENE5rU2tudmptTE1ycGkyUzhwTFBObXVZck83ZUMz?oc=5"
    },
    {
-    "timeVN": "22/12 12:04",
-    "ts": 1797915887.0,
-    "title": "Time to buy gold? Major institutions' return to gold feeds rebound hopes, but uncertainties remain - The Korea Herald",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3bUd3X2wtSmtremN6Vk9LSXlkRjBzQXctMW1vY3NjdmlvUlB2SW1lNkpoV1NsN3J6Y2ExemE1UWZUcENZUVhoSVZHLUpoMUxHMlROa0h5UQ?oc=5"
-   },
-   {
-    "timeVN": "22/12 11:53",
-    "ts": 1797915215.0,
-    "title": "What is Gold-Silver ratio, how it impacts prices, why investors must check it for buying? Rates formula, logic explained - Livemint",
+    "timeVN": "22/12 13:07",
+    "ts": 1797919668.0,
+    "title": "Gold Rate Today in Dibrugarh, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOSTBsS1NycHdlSTBWa1ZKcklRMER3d3FreTZIMWpGZWxOcEZOUkRtLXBZUE83OXd2VEJtOEhTN1g5MHdGM2ZNLTNUenloeXdRUUZjcEd6VFlwUVZfMTFITE9oT0tIbWlZS3d5YWRxYnYxV1Vnd3ZmVFdLSHJWejVuYW0xZVVOeTFDeWlWOXNtSlA3d3Q3ZlhWbjNrUVo0YmVnQTMxQUJzZEIyMGdVZkhZN2VPTXc2Z29lSjdtWUdSdndYUDRwYWM1UUxkWHN4dmxVUWdob1ZVTjg1YzFIbV9lb0xtVG9IWEE5Uzh6dHNwbzVRSDdVcEQ0MGN6clFfLU1QRXBwWXlTRWpTaWJWWjdjSFZn0gGXAkFVX3lxTE9CUWhlTTRnVEhNa2NaMmsxWlRaUm5FNVhrOGVNM0VrX3BFOEhaMTgxSkVrY0g2cGQ1U29PT2trM3BFM3hnTXRrQ0tROS1FcXc0TzN1VHRRZGpKcFctNWxfUDB3bEFzSk1vanY4UWpfd1hxLVlkcFF3VkZQVzlwbWZBOGp6eGozVS1JU3Z5VDF1cldSc1ppX1lZSVU2R2F4SjhfYXdKMHkzTVRSRlNuNFdrRTFhdTJ2MUVyWTNyTmJyVlhvLW5FaW8tNUpLOXdSb1hFUlBiWWJTTGdKSDhqWVdhcU9lV1RRWE9jSVpYZENMbVVFNDM3dVNXbjRlVlJCZmpEMjg5alVoLXJsLU85UUZEbl9sU2FKaw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MeXpUemplY3Y1Wk9XYVUzX1o1ZlBuVXpzQ3dJUmt3WGZqLVUxRFBremJJallFdm44Yl9DQTBTbFQ0bUg1T3Ywb3F3YVhQZTdnaE5qUFZTbWt5ZVVCenZyWEZKZmV6UmdJSnhwMWJveHlaWDA?oc=5"
    },
    {
-    "timeVN": "22/12 11:48",
-    "ts": 1797914931.0,
-    "title": "Gold Rate Today In Patna, December 22: Check 24K, 22K And 18K Gold Prices In Bihar Cities - NDTV Profit",
-    "impact": 0,
+    "timeVN": "22/12 12:59",
+    "ts": 1797919140.0,
+    "title": "Gold price prediction today: Will gold fall more? Check December 22, 2026 outlook - The Times of India",
+    "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSFN4YXlMcnloQ1lfNUNWNHhrcXJybFp5U004dXFtejk4VUJtZzQ2VFVSZ0RIXzA3aGdDNlloVW1WNElpT0RNZ2laR0FBdkotd0VzNzlsUVNRNTlhak9mUjVacDFOTENERzJNZm92Z0dlX0NzbG8xT3FDX2lkM3F1OTliTnd5Qm53aFJQcWw2Y3RYT1VWTjBtclpZUkhBWEV0b1pRS3BZUXB4eFNEV0tKUkY5Yl9ZVnExd1FzYTZxVWFNTVNvdF9WMFdn0gHSAUFVX3lxTE9DRFBOV2JoY1RWN2ZYUzBFcndqV09jbGNLOU94cGNlN1hpWTd1QllCNXRoMXdDLXpwQUlCb1dWMVczR3EwR2N1WFd0X2JyTUQwR05ZR1ZWT3VraDZYaWJZS0l3anQtVnZvU2V3eTZISUFXVGdQTTlSN2JjbUkyWmd4dm9BYzdicmE5TjJQVklhZ1NKN1hOM0MxSWRNdEtyRWpfNmpsLUQ0YnQxUl85UnRSUTFXZVZ4VHFTZ1p5bUNlTS1LYUo5MXFLTXFRckFhRlZYQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObkJqTlV6M2NNR19Ca1hMSWVzM2cyc0wxV1NPbUxKX1VySVJXN2FJNUM4amE4ZTdJZGk1V2lHeS1XM0xFb01OZ3Rid2xfQ3hxOTJVcWY4YU9wNEhqUlozcGFod053Y3RDTnVfbnhLU1JMemVkaXM2b094ZFlKd25FQUllTk9uWWt6OThyNFhYSnBUbGM4MEhPZlUxT0F6bW50WFlBZ0JHNmhCaENFZkZNLWRMZTNYelBIWFZmdkx6cWpneHh5UmlwRTUzZFVwdzYyUWU0aEE2djl5eF93VEQ5Uk9qaXR5djRVM0lMSmlJOU1YS2dfRk8xQ0VtV3MwQ3FIRTJwNFZlX044YWszcTY0VE9acUFlUUMtN244bWN1Um1nZll4TG9wVDBRNzB5UdIBswJBVV95cUxQWE5SWW4xLW9Tc2NGQXlYWUladUl2bzk4dVVacko5dFBkUDBXeFg1UTYwQlh2c2QtOFdoWFFTOW1PUG5Za2NwcGQyZUNWckhhakZUaHJON0JiZnZOcG1RelRvcThSa0xQT1VuQjZnaDltSXRkVE9DSmJlNGhjNGF1RHN6cG03bkhfWTg0Y05fZHNJRWNDUVNVamRhQS1Xa0I3ZXQzRXJQaHRHRDR3NHMxemc0SU5GTXNpZEdQNEQ4MG95VmFzanpZSjU2WjREWHFBYnRjRlRFQVQ3dDFWNHdaQnlVRmNkVlpVX0RLT21Qd0Z3ZXduSldYSFpSM0VTeW1HalZLTG80cWtJRjNUblQ4X3EzNTZiTXAxVGdpSHY2TXA4NHAxQ0dONUFqd3hCUDJfZUMw?oc=5"
    },
    {
-    "timeVN": "22/12 11:38",
-    "ts": 1797914311.0,
-    "title": "Gold Rate Today in North Delhi (22 Dec 2026) - Kotak Neo",
+    "timeVN": "22/12 12:58",
+    "ts": 1797919138.0,
+    "title": "Gold price decrease by Rs 3,000 per tola in domestic market today - Khabarhub",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBraGVkNEs0R3E4Sy1qYTFkdEk3ci1Yci12YTZtWHdJT09xZTF2NHB5MzFWemREY2pEcnA5SS1SWXJxQ0JSOW8wclF3em9zTHlOSEViUnlLTFhlZmtzN29nMnBfcjROU3p3MENSekkxdlVhUVFFQ2c?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlWTRyb0hYM0dHZUpEVjJ5NnhxNURaVDNDSXVBeXlpU0xGUlhCS1ZxMmZjOUd3dV8xb2s3eU13ZFVLSWU3VnFJU0tjUUZFTktJRGpwckVZV1o?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.59,
-   "slope": -45.9,
+   "dev": -12.77,
+   "slope": -46.0,
    "asof": "2026-12-22"
   }
  },
