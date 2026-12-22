@@ -1,6 +1,6 @@
 {
- "asOf": "22/12/2026 21:56",
- "updatedMs": 1797951371152,
+ "asOf": "22/12/2026 22:52",
+ "updatedMs": 1797954745899,
  "context": [
   {
    "key": "fed",
@@ -23,7 +23,7 @@
   {
    "key": "ai",
    "score": 1,
-   "status": "Nasdaq 100 so với S&P 500 trong 1 tháng: +2.9 điểm %",
+   "status": "Nasdaq 100 so với S&P 500 trong 1 tháng: +2.8 điểm %",
    "why": "Đo sức mạnh nhóm công nghệ/AI bằng chênh lệch hiệu suất"
   },
   {
@@ -383,68 +383,68 @@
  ],
  "news": [
   {
-   "timeVN": "22/12 21:38",
-   "ts": 1797950288.0,
-   "title": "S&P 500, Nasdaq open lower as chip export-control bill hits AI trade - Reuters",
+   "timeVN": "22/12 22:43",
+   "ts": 1797954180.0,
+   "title": "Down 50% This Year, Is Nike the Best Value Stock to Buy Now? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQTVdZb1F5SVBEMENHLU5vNllaYWpxMVg3WDN2TjY3RjRyS1FnMkRKVGtXUHVBTEpfdXF3ZnV1RGdlTzFDR0ZUOGhXLTAxbDRYTW9fMHlFR3ZfbFJOTDhyYlI1OWNPb0hWYldXSzlMd1NuUXFmVVVXT3hIbmtocms?oc=5"
   },
   {
-   "timeVN": "22/12 21:38",
-   "ts": 1797950280.0,
-   "title": "Paychex Reports Second Quarter Fiscal 2027 Results - Nasdaq",
+   "timeVN": "22/12 22:38",
+   "ts": 1797953880.0,
+   "title": "ProText Mobility, Inc. Announces Successful Deployment And Verification Of Its Api Token (Txtmapi) - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZTBWYXlTMUl0ZlRFMHgxV3lsNlR5VnhaeTQtYlE1WlRNSmg3bGlDWHFNbFlxMWlqRnUzSUNTYXZxVE5TQTV3eHZFblRVU0lTRm8zMFRjckwwSDI4RGxjN1F0bWs2cUY0M2VvaXlDejc4Ni1faWlqXzlxbmtTMDE2X25BMWlYOXRhRWc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2pGNGJWcWExZmFCMFdKYVl2LVlzaFRmNWlPdFlicl96cFhsWkI0akZRbXJMTEZzNW1nLUx2LS04enRrSW5uRGdqQVhDdWJYYS0yLVFMa1R4VjQyc2Etdm53NEVtTnoxMnQwdHVEbUhNZXhCSVBZeTNWZWM2eGdycllmVHhJMnEydVBZRDV6bU94R0xhQWVvY1RzQVlOS3RLX0N0TkFrS2VJcjhZMWpHZUttM1Uydw?oc=5"
   },
   {
-   "timeVN": "22/12 21:37",
-   "ts": 1797950220.0,
-   "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlJURWJBQnVnbUpBekpwUlpyT08yMTJoR29Gc0dMZTVNZjFocDJodDZ5NThyRGNOWkpweFNxMnc2S3JHMEZmWmdzelFVUkJvYzhaYklsd1RINTJvSWhfbjVLMV8zM3RLX3VaQnVGa2JlbExOX3N4NF9SUWxLRlBMc2Y4SGVtdnFKYmc?oc=5"
-  },
-  {
-   "timeVN": "22/12 21:30",
-   "ts": 1797949800.0,
-   "title": "This 11.2% Payer's \"End of Year Sale\" Just Got Even Better - Nasdaq",
+   "timeVN": "22/12 22:35",
+   "ts": 1797953700.0,
+   "title": "Should You Buy MP Materials While It's Below $35? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGNnc0djUjdhc2lCdF9sMnpXdTQwU3J1NnRvQnJXemdqdWpFMXpBbnBrNVF2N0VIUGtCZjZEU0g0bVdVYjRfNDIzMXpmQXQ5aGVDcFdzTXdYYXgwbEpjdkZEVzVpTmxNQWJUN1BtNEpya2twY00ydDc4M25zVDVQQk54MA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFJqeE5iYlJMTXVFN0g2R1NFSW93eEg5NGZZQ2tHd2g4clBJNjBQZWFxWmFzVVI1QWZYRXVRUWo2ZFg0N2VibTdKSlR6TFJLc20tdERpb3FxZVdzb1lNbHRIOFNBVVpsT3hJSThXVWhYUFRYazBDZUYzMDBqRWh3VXJoN3I?oc=5"
   },
   {
-   "timeVN": "22/12 21:28",
-   "ts": 1797949680.0,
-   "title": "TON Strategy Company Announces Executive Leadership Transition - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSk9ZLTBVMmVTSWVOTnpLVlhPek56NnZKdDNCQzRCQ1c2WHZ2NVJWLUhuX0NTX0s2WUx4YkxPWVhTdHlEZ0ZkYkdHZng2VFNWWHVpdkRkV2JYM2lPajBSc0ZlQzU5OVdlSG9laHVTb2F5UC1KdDFCUXlrVUNIV05KVlpfZ2xXX3RFM3F2YmJfNzlDVmNKWHhVSWZR?oc=5"
-  },
-  {
-   "timeVN": "22/12 21:20",
-   "ts": 1797949200.0,
-   "title": "The Fed Isn’t Coming to Wall Street’s Rescue—3 Stocks That Could Benefit From Higher Rates - Nasdaq",
+   "timeVN": "22/12 22:28",
+   "ts": 1797953280.0,
+   "title": "Core Molding Technologies Issues Fiscal Year 2027 Financial Guidance - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FFMGxsa05Ed1lUUV93ZEdUMjZtOVltTnFLN1hFaDF1SjhFV3ZYTzJzYy1JanI3SF9peXZiTlROYkxpUFhFdmlOamMtUm1zcUtwN2FEeFhnc3NQM040OE5NU1ByNVBEX1VnVGpkdXNwU1pOMFVEVUlZejJUdHBYUEdQVFVrLTVYQXdjOUx1SUE3bkRTTGhOcXhaM0tfdS1MRmdyU0hB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGpyMWhldUZVb2x3ekxjUlo1MVhwOTFQM3JqUkIxclN3eGNtQm5tNEp4OUxhcmR5M0ZMU2VXWGw3WGRPZG42dVo3RVBxTlRYa3ByNHhaUDJYNl81aWtRcXVmclNNQjZUaERqRzlvdElnWnRJOFczbXc4LU9FOGExOFY0dkx2OEY5dkxiZmhpUE9WWC04N29YM0MyeV9ZN1RDZnc?oc=5"
   },
   {
-   "timeVN": "22/12 21:18",
-   "ts": 1797949080.0,
-   "title": "Rein Therapeutics Announces Completion of Enrollment in Phase 2 Renew Clinical Trial - Nasdaq",
+   "timeVN": "22/12 22:25",
+   "ts": 1797953100.0,
+   "title": "3 Questions Netflix Must Answer on Jan. 21 - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGNRbGxucnNwazR5Z1NzT1FiN0ZLVzllZng5OGtnRjYyX1dCM0tDNkpQNUsxaXR0S3JrNTcwNXNseFJ6bm5qLWM0aFlaRjc2azJpRnV5QzlFeU1rNkZYd2dTOGJLRG5GQ3NDM0tUX1E0cVRTTUp0aS1zQXp2dGJ6UE8wS2RtaG0tMXYtVDQyRUo1QTVrcWlQVzFydmhZTjJpWmRBbUNGUTFyNXM1Nng0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xbDFQUTZBTmFLeGNtRE93LW1nNlFlVGgyNXpuREpxdjZSRkxBckxaNzNweUlMWF9TNjV4LW1kMXU5dTF6NktycW1raTkxQWFoSmoyNGNsR2N2UGZVbVN3RW9RaTlVelhadHFsdVNWa05iNy1IbC02ZlJB?oc=5"
   },
   {
-   "timeVN": "22/12 21:09",
-   "ts": 1797948540.0,
-   "title": "Bilibili Inc. Announces Grant of Restricted Share Units - Nasdaq",
+   "timeVN": "22/12 22:20",
+   "ts": 1797952800.0,
+   "title": "Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027 - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmd1OElhTHhtRjdhY25LcnFzcS1xTXYwWEE2RjAyRG1NQ3JuZ1ZfSmwtN2FIa1d0RkFIU3hBMDBITTBNSUhYSUhTblpaYm1yTXhiTnNUeVd2Y3RFMjlWS2R2dThSTXBMRC0wN3pXbEh6amZqclpzWWx5WF9NWC1VLXY3T3RPX0hRa1Jv?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFgtYUZpanJxNmMwcnBTWGZER2t5ZVRFTk4zRlBzZUhVU0RHZGMwR2FubE5qZnM3enBSdXlXcXdEem0ySWphRGlEd29NOFVKcFhlNzhhTFdKbXg1aHVsWkFfR1JSTUl6enJtM0xrWV96YzVzcnZOQmxoWll4bmNERkhya0hDWTZfWjV1OUFncm5vRmd4dXM4ZDZHaWdXZms?oc=5"
+  },
+  {
+   "timeVN": "22/12 22:18",
+   "ts": 1797952680.0,
+   "title": "CaliberTokenizes Three More Securities, Bringing Its Total to Seven - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPem5zSzI2MnlZSDFxaUJQakN6M2dvVW1pbHNZT0p5akNiYlBXT1BrbG1MaFNNT3NkVGJINGJtNGJEZ2FSRjNLT2NIZ2FMRjY2RzFEbFZ5T1ZJT0p1UFJYTUNPZkRxZ0FoeXpSZFlLWUduWENxUVExTllDX2t4OGg3ZWNwWm00UHdQNmZDclNBemdnNHVpREVsaVZoYw?oc=5"
+  },
+  {
+   "timeVN": "22/12 22:18",
+   "ts": 1797952680.0,
+   "title": "Everforth Announces Brand Unification Updates Previously Announced Financial Estimates for Fourth Quarter 2026 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0hNT3h3LXVVb3lhdmJRTzdZbGQ4YjRBVTFkbHpvWElVR08xOGt0emRIcEpGQ3UxWDI2WU1MTTA1UXVmX01tVW54YXhzX2JqYW5rZXowYnJJMHpyS1Nyay0zamRCLUszT25EaHBYQThQd1ltRDhrVHRkbEphdE9wblFkZXZzaE1SQzFoM2ZxdmFMdjJaZU1sWUNUSEZTYXFGdTBNVlhVM1E5VlhzMW5USmRONVJVb21pS0E?oc=5"
   }
  ],
  "trendInfo": {
@@ -481,7 +481,7 @@
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,629 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
+    "status": "Vàng 3,623 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 22/12"
    },
    {
@@ -493,73 +493,73 @@
   ],
   "news": [
    {
-    "timeVN": "22/12 21:30",
-    "ts": 1797949800.0,
-    "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move - 24/7 Wall St.",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbVFfS2ROYVdTUFFIVEJIdUdDQWxZdUJBT28yczl0YktqVmF4d29FYU9qQnY5MHdXOHNhSEsxUXQ4V2NxY29Ia3lOQmZyLVVEYTg2aE9Ud2xkSjYzblNtZVY4YkpKaHpHTi16cVo2ck1ucHZqdG5kdjVUazRVRXY0RW9rTXJWdmUxaGFDc255SVRHb1lXYzkzcjgwOVItNE4yOFFSMjdfQVV6TWx1ZlV3N29WQS1tUQ?oc=5"
-   },
-   {
-    "timeVN": "22/12 21:09",
-    "ts": 1797948569.0,
-    "title": "Gold price crashes to 3-week low, heads for worst yearly loss since 2013. Check what to expect for bullion - The Economic Times",
+    "timeVN": "22/12 22:45",
+    "ts": 1797954300.0,
+    "title": "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge - Coinpaper",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNS1QZGFXVDFsZ05DUmpPZjZzTDllMVZKQ1dZdU5FYkVKWS1JcVpCX3Y1V1lqdUQzMUZsWHBCd01ReDhnU2pfVjhRMVh2b01CckU5WW50N0piaVUxRWlQRXgxV0NPVngyRFFvQUNZdmM1VGdwWHVWN3BCWnNPTlJ6MjZVRzhwRGp0WVUxUnVQRDdZenpzS2JzNmtNTUJtbmh6YU9pVHEyUjRMcFFLa05ReEdBaDczOTNvUE9qbjlmRHpVQWg2ZmVVZkpvT1hwc2lVUzJ4QmlwYmxEaEVFY0FEU2pjME83TGw3ZHhkLUFwN1J1X3Z0RVRNeWVvcUZHajhMZ3Q2TXdUUDl1MWZ2SFNHQ3ozVkTSAZoCQVVfeXFMTkxtNFY2bHN5dmZjQVlMV1EzRXdUWlNoaHhqVkp4Q3dPLTMwUGtTWE9ub3dEcjVDOVJfbHBETm5HaE9TeHhjM3U0MnhOQ01EbEtOSmxNNGVLV0FNVTI3R2R2ZEROUjlKUUpLeExUaVY2QzBudGVxQnEzNkRZRHJiZ1J6bFpObU1sSVhaWmJpaXd1WHdyU0lNMFpkd2Y4YUpPNEpkeXNmZ05vUXRxdDRTRjJJWXNqVG1VMlhtakN2RC1DSmU2a1lvUENJUWM4ZWtRUDRZTVR5d085U1dnM2p6dFpoUU5wb21JZE5wMm5PRFViY3lNZ2ZfOENBbzN6c3l2RXdTS0Z0cXVIWm8wOWJWbG91YVJ1cUp3YkVn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWpPc1RGcExuYTBncllFUm1lU0c5UzY3dDlyZDNUOWtPRk5qYXNDUGFWaVBTVmp1RWZNVG51ZGNnVFNhaFZBd3RJYUhUV2hCOC1tLVZXVzA5NVpsSTRmQXNmaE9CMXBqVmFGalg3Z28zaWJRZkZBN0pQSU9Fb25jcTQ4djZ1RUY0aGlvZTYzek9QTVpO?oc=5"
    },
    {
-    "timeVN": "22/12 20:44",
-    "ts": 1797947063.0,
-    "title": "Gold Hits Near Three-Week Low as US Rate Hike Bets Weigh - ASHARQ AL-AWSAT English",
+    "timeVN": "22/12 22:38",
+    "ts": 1797953916.0,
+    "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off - BullionVault",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0JuTjFsSmJveDFmc1FhYU9lcmtXblBRRGJ3Y0dyZkktWV8yc1hnalJ1WE5UeUJzcjFKT0F4NzlEYk1xU2habTNUM0RMWEpQSjdMNko4cklQTkM5U1Y5MFh6Mks4Z0wxZFI5Wk00NW8tV0F4RWZ6NzVNaHdpd0RxamtnREpDdVZySlJV?oc=5"
+   },
+   {
+    "timeVN": "22/12 22:30",
+    "ts": 1797953459.0,
+    "title": "12,000 Gold Loan Auction Notices In 6 Months: How Falling Gold Prices Hurting Borrowers - NDTV Profit",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUNHUlVLRUNXV2tleUFTcWw3Z21uTmtndV9GcWdzcjUwTHdLYVRBeVp3QW5mNTJDMUNOMG1mZ2FvNWo4MlBseGV2YVZyVmYxMUx4S29PYjU0NGhvSEVHM3lNcXdyOXVUcy1yVEd3N3ExTE5FNnMzVXBBcnhUeTJ4S3hVODFIdDI0VkFWNTRMdGt4RkR1UjduWkhSR3F3QQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPekRlc1otYW81VjVzOGV3T01uQUJBd3NSdGhIaHlKWkhJNjRMcEdBenZSNjVWY0hxU1l5QkQ1SHI1SHRGYUJMc29ha0NpcmxDQVZsRmp0ZnFvUGE3LXpZQTJ4OWxzSEFLaHpRN1FSRVZqUDgyOS1taDhoZ0J5MkpwTUZYcXZINmotOV82YzRxRjhjY05LWlFPandienRMWkZkMF91TV94RWRDcjZScXRmUlQtYS1HVEVnSmY3T0RsT1k5Yk5Hd2U0RFFFNTBfa2PSAdcBQVVfeXFMTkxjMThNZ0t2anQ2aGFZdWZaYmtJR05zaW9zd3U0cjBHWGhMUkhIUUZvRzdaaG53cWU3WmgwRlIzejJIRm9vU2g1aVhZbldZOWdDZFd4Tld5RWloTTFOUi1xQlVJYUk4bi1QNXl3YzA3aFVKQkxMdU95UnRBN0EzbW9UVG9GbDZHQ01ZTmdpY1BzTVlCLVhHY1dHMW80YkxoMmJHUDJlUU4xNjg1TXRNNmNjekFrOTNyM1RlZ2VfTkdsdW5UY0VOOTFEQ2w1bkZXeFdURGNxQ0U?oc=5"
    },
    {
-    "timeVN": "22/12 20:26",
-    "ts": 1797946002.0,
-    "title": "Gold usually shines when markets are nervous, so why is it falling? How high interest rates work against g - The Economic Times",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWkRDcWp1V1JEOVQ3YmdCbzhScDFqSWdhWXJyYjBhbkhVZmUxUlh4OUJaQkU5N1FzUGpKVVI5aHQ3YmczZV9YUmY1SjlWclRaWjNwVmxDalVsSGRCdk82U3kxZUNZQXk2Vko2NTloS0g4SHU4YUM2SzhzWTMtR0NnUk1GRklNWGdNWG5valNJZ0dsbWJybEEzVGVidTNpTENuc2xuVXVVMHIzZEUxdVJXd1VYM05jODVnMW9xdW5Jd3l4d25ZT09ObjBncXJ4eDJrV1NETmp1a1pxM3dVT3pRcmFtNGJCU0U1MWw1Y1hNYXhHRmE4NkJaUlhqTjZpa25VV2dyX3dTXzdJblVMNm9mSU9RUXNKZENoc1dLWkVoY2dtUUVzY19j0gGsAkFVX3lxTE9HQnQxaFgwS1k2Q282QUZpd0RtaWxlZDBKb0lRb21SNUtGTlhYa0ZaSjdqV0ZKV0pYU0RQa0RpRG5MSXdwLUN4cmhTVWl0Z3p3TGFhQ3lkM1VWa2lxLXRWbGpGb1E5Y2k4NGNVdlhTUVZ0ODJ1S0QtVlBGXy1acEgwbWUwemJlNVBUa0NuR1FVMTVRci0yd28yWnhpaXQyWWREWVFZVG1pU3IyanYxLVlKazZ0bFF0VHpyX09lakQ0anFkSEtqN3VYR3FLREN4ZVctbGx1NGJ1N202MWV1LVlpbGtmQ3VzRk5LcTlfaElxOFE2Z2FQX1V3OURGQVNKRWp2UzEzVFNRSzRCT3BzSTFPNE12T3NoQzVlTll6LVBvSktLNWtvaFNjZk1nbg?oc=5"
-   },
-   {
-    "timeVN": "22/12 20:16",
-    "ts": 1797945416.0,
-    "title": "Gold extends losses as dollar firms ahead of US inflation data - Reuters",
+    "timeVN": "22/12 22:21",
+    "ts": 1797952877.0,
+    "title": "Gold price forecast: Break below support would expose $3,550 - Traders Union",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmFldHY1bjJmQkxwUVp6bERzODdKVlZKd2U2VHgtaDNFMVVMWWlvUW1vMEZzaEVrR3N0QVFmdmt6YVdCRTJOUTNYRk9uM2R4NWRxeHc0Y0dRTXNvby1rZV9NQUZNYnl4YUR5M1hiZzRZbTcyUWtTSW9UNmhDdS1lMDJUWTRmazAwclFWNmp3ZFo4Rm5TYVltX0NKMA?oc=5"
    },
    {
-    "timeVN": "22/12 20:13",
-    "ts": 1797945215.0,
-    "title": "Gold Under Pressure as November ETF Outflows Hit $1.6 Billion - FXEmpire",
+    "timeVN": "22/12 22:09",
+    "ts": 1797952164.0,
+    "title": "Squeeze threatens LME aluminum benchmark status, sources say - Mining.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGpaMFg2YklXLTA2bEtZbjA3NkhoSkUyMl9scXU3TVlpUk44WkN6OV9pMXdZNmRSa193RWZTSVJwMEpubG9xOXlBNzhGWlQxWmNrNENkUGgwUjFFeXBSeWtsRGcwRnBTb1ZaNWV3TW0zTG9iUjRUZ29mZ1VIUGpjVVNydHZNS2RxazB1M0JRUTJJRGFTMkl2S3A1cURDNzJrYUh6c3QwNnRHR3EtUXM3Yw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUQ1eDZibHJxQUkwQnRfWXlqdzJ4TU9oX2hmdkdhM0tSYW9hN3BSMnhOOGhOcTV1QzJfUDRDaEhDQTEtU2Z3ZmhKSnNhWGlkYTAzNkF4OUdLOGp5VnhJd0s0bFlaYjNBRWtzWnpNblRBV3ZVTVVKVDdSMm11b0lBendxbHcwUHRtVlBpYm1rSHk?oc=5"
    },
    {
-    "timeVN": "22/12 20:04",
-    "ts": 1797944672.0,
-    "title": "Gold hit a wall in 2026 — here's where strategists think it's headed next year - Yahoo Finance",
+    "timeVN": "22/12 22:01",
+    "ts": 1797951661.0,
+    "title": "Gold ETF or Gold IRA? A $100,000 Side-by-Side for a 63-Year-Old - AOL.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVuUFlFejJneGFHNE9obkxrVEpra1BHUG5PQlh2eHg4RU4yZ2N4cElZRnc5T21OUFFyQ3d0ZFVTaEVETjZFZWZjTkwtTjRQV0JYNXEzLXlhWHJhbmJVMlpZZEppQ3RDYkZsZVRadTg1THBtRHQ1WkxPTDdkcTNoODlmOU1Pd241c2ZnZGpweF91ZDFJQ0x4QklEOG51ZG1mS3hYOS1OenhTQ2hQb1ZIekpwai1lcTVObGJVNHhmMzBXeUVsT2R3ay0xY1VVb0NWOFRDcHctMEo?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tZk16WmYxYzdBYjFfM0E3d2xTNks4MlROaF9JcXJqbFFHY2o0enhUQXRudTdwU2tkOXRTT1pRV3lvci1fVGZXVWdTM3BJT21SaHQwdmJoLWpsdXNfcjFrY1c5WDJTZC15ZE9kU296R00wYms?oc=5"
    },
    {
-    "timeVN": "22/12 19:57",
-    "ts": 1797944238.0,
-    "title": "Gold, Silver Rates Today, Dec 22: Yellow Metal Slips to 1.24 Lakh/10g; Check 999 Silver Price City-wise? - APAC Media",
+    "timeVN": "22/12 22:00",
+    "ts": 1797951635.0,
+    "title": "Spot gold price reclaims $3,600/oz after Consumer Confidence falls to 92.2 - Kitco",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGZsSjVJZjBDN3FkM20tZ0xVcFVXVUFETHN0WURZR2tVaTBuOEJuekRTSXQ4UjdCbmFZTlNQUWZ6QjlSNVVXZVJkWlpfa1J3SUpJWWxoTFVJdmE3VGNGaERYM2gwNGJyd2RmV1FoTHdxOUdpNUF1YTEyU0JyNHQ4bjVYRzIzQ3pyWW01SWhieVNIZ1lNa1Z5eDQ2RUtvcmhqVl9kWnBHYVhYVEpEaGk2MXNNYw?oc=5"
+   },
+   {
+    "timeVN": "22/12 21:49",
+    "ts": 1797950940.0,
+    "title": "Does gold go up during a recession? Here's what history shows - USA Today",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnc1LV9uNDJnS1JfV2U3VmtkSG1GNkNqQUJYY3ZzdWZyU0tvWWF1b1pvNEN2VFRoLWVWZUN0V2dHaGxrY2tUWFptVklILVdkOXpsUU5xck0yX1hjcHJ2cm1mQS14cmhsWTNKUzRFVUdCOUtoSXZjYkk0WTRNVXRMbXZJSWxxSHpoQkdURTFzaU5kVlRUYWRTUTRJcHdQODNGSmc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekFSOGJXY2dFVEp4Q3VkRV9fSWk0aDdYZDdzcm5BMFlaeTFYemlwQ1lmRTc1UzlPUHk4bHYtSWFmdFBkNWdkTnc2ZjhSUXlXMWlKcU5BZzMyRzRORnlnVTNJY2gxaTNIeEVGeGtJX1p5aGN4MFJFRzB5c2UwTzFTcFJ6TXp4LTkxdVhHZ0N1T0RIOHZLYW8wNEZ4c1NhMnpN?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.29,
-   "slope": -45.8,
+   "dev": -12.44,
+   "slope": -45.9,
    "asof": "2026-12-22"
   }
  },
