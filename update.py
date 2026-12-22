@@ -504,7 +504,8 @@ def main():
     for e in sched: put({**{"previous": None, "forecast": None, "actual": None, "manual": None, "note": ""}, **e})
     ffev, span = [], None
     for wk in ("thisweek", "nextweek"):   # tuần này và tuần sau, tự có mà không cần sửa lịch tay
-        js = safe(lambda: json.loads(get(f"https://nfs.faireconomy.media/ff_calendar_{wk}.json")), log=log)
+        # lịch tuần sau Forex Factory thường chỉ có từ cuối tuần -> 404 trước đó là bình thường, không ghi lỗi
+        js = safe(lambda: json.loads(get(f"https://nfs.faireconomy.media/ff_calendar_{wk}.json")), log=(log if wk == "thisweek" else []))
         if js:
             pe = parse_ff(js); ffev += pe
             for e in pe: put(e)

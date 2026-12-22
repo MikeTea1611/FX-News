@@ -20,11 +20,13 @@ jobs:
       - name: Lay so lieu va cham diem
         env:
           FRED_KEY: ${{ secrets.FRED_KEY }}
-        run: python -u update.py
+        run: |
+          python -u hist_backfill.py || true
+          python -u update.py
       - name: Luu ket qua
         run: |
           git config user.name "nas-bot"
           git config user.email "nas-bot@users.noreply.github.com"
-          git add docs/data.json docs/NEWS_ZONE.pine zone_schedule.json
+          git add docs/data.json docs/NEWS_ZONE.pine zone_schedule.json docs/hist_backfill.json || git add docs/data.json docs/NEWS_ZONE.pine zone_schedule.json
           git diff --cached --quiet || git commit -m "Cap nhat du lieu $(date -u +%Y-%m-%dT%H:%MZ)"
           git push

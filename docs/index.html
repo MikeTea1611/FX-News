@@ -144,7 +144,11 @@ tr.cur td{background:rgba(13,118,128,.08)}
   <h2 id="newsH">Tin mới ảnh hưởng NAS</h2>
   <ul id="news"><li class="muted">Chưa có tin.</li></ul>
   <h2 style="margin-top:28px;font-size:18px">Điểm bối cảnh theo ngày</h2>
-  <div id="hist" style="display:flex;align-items:center;gap:2px;height:80px;margin-bottom:8px"></div>
+  <div id="histBox" style="display:grid;grid-template-columns:auto 1fr;gap:0 8px;margin-bottom:4px">
+    <div class="muted" style="display:flex;flex-direction:column;justify-content:space-between;font-size:12px;text-align:right;height:120px"><span>+12</span><span>0</span><span>−12</span></div>
+    <div id="hist" style="position:relative;display:flex;gap:1px;height:120px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"></div>
+    <span></span><div id="histAx" class="muted" style="display:flex;justify-content:space-between;font-size:12px;margin-top:4px"></div>
+  </div>
   <p class="muted" id="histNote"></p>
   <h2 style="margin-top:28px;font-size:18px">Nguồn</h2>
   <ul id="src" class="muted" style="padding-left:18px"></ul>
@@ -258,9 +262,16 @@ async function load(){
   finally{$('upd').disabled=false}
 }
 function drawHist(){
-    const h=((data&&data.history)||[]).slice(-90);const f=asset==='gold'?'gold':'ctx';
-    $('hist').innerHTML=h.map(x=>{const v=+x[f]||0;const ht=Math.abs(v)/12*40+2;return `<div title="${esc(x.date)}: ${fmt(v)}" style="flex:1;height:${ht}px;background:${v<0?'var(--claret)':v>0?'var(--teal)':'#8f8581'};align-self:${v<0?'flex-start':'flex-end'};margin-top:${v<0?'40px':'0'};margin-bottom:${v<0?'0':'40px'};border-radius:2px"></div>`}).join('');
-    $('histNote').textContent=h.length?`${h.length} ngày, từ ${h[0].date} đến ${h[h.length-1].date}. Cột đỏ là âm, xanh là dương.`:'';
+    const h=((data&&data.history)||[]).slice(-90),f=asset==='gold'?'gold':'ctx',H=60;
+    if(!h.length){$('hist').innerHTML='';$('histAx').innerHTML='';$('histNote').textContent='Chưa có dữ liệu.';return}
+    $('hist').innerHTML=`<div style="position:absolute;left:0;right:0;top:${H}px;border-top:1px dashed var(--mute);opacity:.6"></div>`+h.map(x=>{
+      const v=+x[f]||0,ht=v?Math.max(3,Math.abs(v)/12*H):2,top=v>0?H-ht:v<0?H:H-1;
+      const col=v<0?'var(--claret)':v>0?'var(--teal)':'#8f8581';
+      return `<div title="${esc(dmy(x.date))}: ${fmt(v)}${x.bf?' (tính lại)':''}" style="flex:1;position:relative"><div style="position:absolute;left:0;right:0;top:${top}px;height:${ht}px;background:${col};border-radius:1px;opacity:${x.bf?.75:1}"></div></div>`}).join('');
+    const mid=h[Math.floor(h.length/2)];
+    $('histAx').innerHTML=`<span>${dmy(h[0].date)}</span><span>${h.length>2?dmy(mid.date):''}</span><span>${dmy(h[h.length-1].date)}</span>`;
+    const last=+h[h.length-1][f]||0,bf=h.filter(x=>x.bf).length;
+    $('histNote').textContent=`Hôm nay ${fmt(last)} (${level(last)}). ${h.length} ngày gần nhất, cột xanh là dương, đỏ là âm.`+(bf?` ${bf} ngày đầu được tính lại bằng luật chấm hiện tại từ dữ liệu FRED/Yahoo (chỉ bối cảnh, không gồm điểm tin).`:'');
 }
 addEventListener('hashchange',()=>{asset=location.hash==='#vang'?'gold':'nas';render();drawHist()});
 $('upd').addEventListener('click',load);
