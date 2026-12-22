@@ -1,6 +1,6 @@
 {
- "asOf": "22/12/2026 09:56",
- "updatedMs": 1797908196633,
+ "asOf": "22/12/2026 10:53",
+ "updatedMs": 1797911601292,
  "context": [
   {
    "key": "fed",
@@ -407,14 +407,6 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSXpiazB5TEtRYlJPUmNybW4tZ0pHcFlyQnFLLVZmYmVNMmdOV1RJeGtNT0xmZ296TjdiYlY5cWdNMExxaVM0V1hhaVQ5eFJQNTBFSGo5T0xQQkVSUmxYTFRKa0lXdmxDODV1clQwdERkVHNFM185SUozdFVta3N2cnV1SV9OQQ?oc=5"
   },
   {
-   "timeVN": "22/12 09:10",
-   "ts": 1797905400.0,
-   "title": "LendingTree: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWGxwWWRQVkVoWlI5Zm53aF83RGlsbXRCU1B0YWN0bkNzQWdweC1UR3JYWGNSaFExalNfTjZiMXlld0dXSDN1RTVkNVJWR0JHaHJKUVRBQ0tzeXV1LWJIb0M0ZEstY1R4WmRLMjBHZ3BWb1dCZy02SVdzaC15YUMwMWNvcDVtdw?oc=5"
-  },
-  {
    "timeVN": "22/12 09:08",
    "ts": 1797905280.0,
    "title": "Boxlight Corporation Appoints Greg Wiggins as President and Chief Strategy Officer - Nasdaq",
@@ -445,6 +437,14 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIdGdycUpkcTJKTTI3R3o3REU4M1I4YWx4b19fVkZmLXBDWFd4UV9nbmZiY1JuLUp2X1YzeXA1YTlRMTBUanV3QVlfRFdLazVhb29zMlRBa3BYeUotZmdmMm91VFQ4RzJoXzB4eFpGWkZyQQ?oc=5"
+  },
+  {
+   "timeVN": "22/12 08:58",
+   "ts": 1797904680.0,
+   "title": "AutoZone, Inc. Enters into a Fifth Amended and Restated Credit Agreement - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWDlWdkp4RktIR3RJQUFxbFZtR0dDcDM5TGdhWFZ4bjlXUnhHY0ZtdUVvZHpGSk4tM3ZCSDNEd2tBcmRaeE9kdi0wWEh6Nm5kcHZ2T0JoaEVsMEowRzRXN1N6VlduMmJ2MVhIcjhUVWFBOGs2MU5lZXZ2bFpsUjF5MGtZeGxTUzk3ZnJGUjNNWnBaUDV5aEE3c0VFbw?oc=5"
   }
  ],
  "trendInfo": {
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.26, 1 tháng +2.4% (số ngày 22/12)",
+    "status": "Chỉ số USD 106.29, 1 tháng +2.4% (số ngày 22/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,632 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
+    "status": "Vàng 3,630 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
     "why": "Giá đóng cửa 22/12"
    },
    {
@@ -493,9 +493,41 @@
   ],
   "news": [
    {
+    "timeVN": "22/12 10:42",
+    "ts": 1797910958.0,
+    "title": "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXpfWnZpb2tPYlF0aVVMaHFRSTNLV19YUWFNVm1SUWptcTZfVjdfbmpiSjhHeG0zcVZsLThmVFBXdGlvazF6dTF0UUw3YVZfZ2JIRGFlVTdiT3p1eVhPNndTU0VjZFZvdFViWU5BenVMbXZVWjdBckJaZ3dUUDhkWDhKUjUzcjZ3RjVRX2F2bUpxWllRQXhNQWpTTDVwRGVHV21uYXpMM3BFRFhsQ2xDczZOT0dXNWlOUXA4?oc=5"
+   },
+   {
+    "timeVN": "22/12 10:39",
+    "ts": 1797910770.0,
+    "title": "Gold Rate Today In Keralam Cities, December 22: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSDZCOUxSdnltWWtzUHV2c3dGMkh5bERiN3UxNFFnY19KU1lEMnhlV09QRXoxQ1pEdkt5V3JqNHdZNE1ualJGcldiSXFGdFotMEd5cEZtWGNuOFVTWUlaNmF6NWZGelcteUlwUFg2YUVFblpGNlI2OVlUNGN4TUhCeHlaQVVGSXc4dl9ENk5qX0RGNkY4cXRIOEkzWmxjb19TYVE1Sy1qZmRSOWNmcmhMU0ttR1ZURHliSHBweFdUTG1sakxVRlpEZjluemloRzlJX3JpSTI2RXFqVm5GLWdjSUNiRm9FV1FJcFpJUUZ0amVpTUpOLW1rc2hUR3B2QdIBhgJBVV95cUxPU25mZDhnNWZHOHp1N3lJYS1vNnlKZlFfOUtkTGxrOGhna010c3c2aFRKRllfeUZBMXNjMWNuQWdkM2dGY1ZKSzJFYTVzdW9ZcGhuZXU3alhZV1N3NmR4dGo4cUo2eWwzV2xaTEFtdGx4OHpKWVY2M1FCNzNmSHRwR3RsU1JiUGRoZ0o5SzJWUUFSbVFQNmFHSnpQY203X1ZlZzBHUk02QnFVWVRVLW9EWk5BYzdzSVdGOGozOEs3amE3OWxFQ0hENFR2eXVQaDBYTmtJNkFIY0diWHZFSExzSVBxZFNoaktiOW43V2dJSS1DT3NONllwa21tVDI4dUE3MHh3YlFn?oc=5"
+   },
+   {
+    "timeVN": "22/12 10:07",
+    "ts": 1797908827.0,
+    "title": "Gold Rate Today In Pune, December 22: Check 24K, 22K And 18K Gold Prices In Other Maharashtra Cities - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmpUX0NzSUxUd1d4YnFVdmZ0NzVPUWVBT0R4amdOQ3hCUDYxRWpQUlViS25kREkwNU1aVWZYQ3pzSWdKaGdZdFkyQ1lPYkRjU215Qi00NGRVZHNGbVd3VnlNQ014QVBHRmtGQnltX2hkN1ByY0pJZ1hqM3loZHhFR3NIR3VTcVRSeEZXb0VfQWN4aDdrMnVSVlZOVzNLSXBhUmRNbEJhNTRYeXlrYUZQVlZnS1N3TDdhMnhYLUt3S295NjJVd3g5TmdUZ2RENHh0dzRkLU1OcnbSAeABQVVfeXFMTUd3WWlIWTZndWZBbDl3VmRkNFlnOGR3X1hlR1pQdzltS1dVLWZlMnl3amd0MEg0NE1zUXhKOGFMbHNnbUloNzZTMTBDb3FBT0hVem5vc1VNQ2ZBMEVQWXFmU3dINGdrQ0VVLWRTYkpETXlTckszMEpjTnhfeDloMUtydmc0bzVaWWw5YkFjTy1JYndwczR3Y2d1emZZam9Gd0hMUzVEcVBnYVM0TXhQVTlKU3dCaGdTTUV3dnlRWXJWLVpWYkpROWhYS0xfdEgzLWN2Y3M2RTgxZ0xJbzBPXzA?oc=5"
+   },
+   {
+    "timeVN": "22/12 09:56",
+    "ts": 1797908194.0,
+    "title": "Gold and Silver Rates Today, December 22: City-wise prices across India - Mathrubhumi English",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHFvV3B1UEQ0bnl5eDhLNFpQMGRJYWZtaUZjanV3R2dPd0pzYXE4cjlwUnRVLW16UkNrc1Y2UEdHdnNGNTAycU5HRHQ5VExRUXdhVVBlb3loWFNlOUxocEVXWnhVQmQtamtNb0NHN0Q5ZWFnTWpNdEZQa19mNVcwS1ZmejRqOXRjb0lsR3Z2UFlGN0tpSVRNdkY2Ri1UY2tOVDNBbFp2Y0dEM1lOR2fSAbMBQVVfeXFMTlRYMTZHbEhHZmNVLXVvaGdINzdPUFh1MFUxellqM2NYLUhseVBJR2JnQjRSOXBSVEtRaGk0UHptcFRlS0JuYmZNQjk0Wk5PMDNLZEtpZ2tKVTg2cHl4RHBEcElOS3JMQWgxSU5GLXFHN3FNT2x3MUwyY3RJVHNhVUQyUDU1Tmp3WHpJNkNYdERBamZRcDNOUzR1amstV0JCbzhQN2FpeENSSG1CRnctVEExYWc?oc=5"
+   },
+   {
     "timeVN": "22/12 09:44",
     "ts": 1797907442.0,
-    "title": "Gold Rate Today, December 22: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit",
+    "title": "Gold Rate Today, December 22: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala - NDTV Profit",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVjJ1cExMb1YyaEJpR2lOOWozRkhLdXV0Y1dsNHRXZmZuU0hLWThMaHZ0NnZiRkpmanctREhreXI2ZzcxamlOTEk5eVpqWHFQX0lJYmVPalpXNWJycGlpbHVNeVR3bmJrOXpWOS1WYlpmSi1rcWQ4WmxSdEkzVURsY0FOS0N6aXFRZ2h0U3dIc1BRRWtUdkRlQzcwX3JyX0RvNy1MM3RNbnUxajRKYmpHSHB4ZXV1cDBaOFhjTFhvZzgtajZDcFF6SWZRdllMR1Q3LXNfdnQ2VW5XaHBhQ3RtNXRud0JUVVJIa1NfVVUzMDY3Rkk4VDVlUVFUMEo5Z9IBhgJBVV95cUxOUlU5bkFPQVdoR1hGMFkwT2daOWhPM0s3SlZ5SVRkOEZuVTZKRmVDNkZDWGl1cHkwQ19sZDZWVEIyNGVaWHZKNDRFWS15YnV5SzY3Vkt2RFpTRXJVVHNsaWV2NndHcDFPZjFtWkJ3THVDYU9kWU9XVi1ndnZrYVlyaUE4M2xLSGFaNDR3SW44X1FYLThJSUpkUTdjWWZ1OTRuM28xNmVkU0E4bDRjdml5VEZhT0JRRzZ6Yk05aVpvWjlDSjlJczdGRnhneEQxOXROeWVvWVprdXlvc2p1ZzAtelBhd0xvQWh4MUxEcTUzek5jVE1HMHdsUUVScTM4QnZiY1RCSkVB?oc=5"
@@ -514,7 +546,7 @@
     "title": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi - Livemint",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWGJjallBRnR2Wnp5aHJDREN2WERLaDQ3SVRoMWVLb2c2MkFHOXVBQ0x5cXluNXhvX0ZSX0F5VDBkZE0tMkxKMm9mWVdJTWlOQmROR241SmpZR2hIMUlfbENLSm02bU0wRjBxOERCUE9qYUI3TV93SksySnZETUpIdVQ3emJkdTAxbUtDQ05fM1RXY2JoV2ZZRldyUlBRdEh4Q2ZDVUk3M1pNLWtnNHJ2RVZKVl91MWNzTFZMWm1pSzlnYm9qUlJVcURSeUloUUdpSURBNEVkUU13eHFfTDRHYk94WkVQaVhPUU1PSEdGZVpwclkzVURRc29pWGpyR18t?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWGJjallBRnR2Wnp5aHJDREN2WERLaDQ3SVRoMWVLb2c2MkFHOXVBQ0x5cXluNXhvX0ZSX0F5VDBkZE0tMkxKMm9mWVdJTWlOQmROR241SmpZR2hIMUlfbENLSm02bU0wRjBxOERCUE9qYUI3TV93SksySnZETUpIdVQ3emJkdTAxbUtDQ05fM1RXY2JoV2ZZRldyUlBRdEh4Q2ZDVUk3M1pNLWtnNHJ2RVZKVl91MWNzTFZMWm1pSzlnYm9qUlJVcURSeUloUUdpSURBNEVkUU13eHFfTDRHYk94WkVQaVhPUU1PSEdGZVpwclkzVURRc29pWGpyR18t0gGGAkFVX3lxTE9UelNOXy14MkJueThDbHNNOWExWXo1NFppOG9sRW9XQnhBYTRBM3lLdWVTeWFjWjU5WURvekZvOFpYV3VPbzd1MlUza1VjYjh1VTFxY0hpU2ZfWU5aaFVULXVPVlBhaXNnMTVJOUM4OXFja1kyZmJzcFZ3QWxFdzl0R2Q2M3JuNlBFNDZ5YVRHZUJ4WlluX2pNamIxVjN1bnpJWE03LUdYcXBvYVV5U0tzR2lpUFdGT1A0ZUE3NGpHeXg5aWtwSGdSZnFQV2ZsUFBKYlVtN2lQekhpVmdlaWVLdW4wYWdWbEFVdHNGaENmWEpCTGhlR3lvNnhPczRFZ19TWHlHQlE?oc=5"
    },
    {
     "timeVN": "22/12 09:19",
@@ -523,43 +555,11 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjloS1daT3BXbXJ3aTdMd095V1NYcGxCbjQyVEozckphcVlHTi0wOG12OFRDZXRIRUs4S0V3ZWhMX3MyNjZfZ0Y2Y1pOa1k1WEpXQjRjaTNtbVJIR3ZqblJjNkw4VTFfTG1pM1NtOVQ4NEJ0dFJRWEY0QmZjeUdMVWdpOG02dkNULWNsQ2otTzlpa2U4eVVGTE9HT0o0Zm5udWNBSVg0bVlGLUVCMFgwQ254Sk41R3hXMmZUMTlBWjVCdV9lY1hqcjZHSEJtVGFBeTJFSmpxdzNJc2vSAeMBQVVfeXFMT0UzNE5OdmpmNy1IVEl1cEFUMFh0QTk3WUJtanNqTDZMSHZHS1B2R0M4SXhmNnFQY1poc0c2SDFZOWtISUp5M0doRGlBX19LaDdES0JoWTNBeTQ0ZTVDWUpmTm9HQ1lNN3BNOFFpekJMOHdpdVVkWkY2eldYOWhzaXlocXZMcUVtWUI0WnZacWdIM3ROeWZOelFWNFNncDdDSnVvUWRYS0pOaE1lUnp3cVVpcWxkRk55RDRpMTYtZGhjeFhYa1NSdmFzMTZZVlhVRU9Zd2JxR0c0TGk5bHJHSmlwWFU?oc=5"
-   },
-   {
-    "timeVN": "22/12 09:13",
-    "ts": 1797905635.0,
-    "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
-   },
-   {
-    "timeVN": "22/12 09:12",
-    "ts": 1797905567.0,
-    "title": "Gold Rate Today In Ahmedabad, December 22: Check 24K, 22K And 18K Gold Prices In Gujarat Cities - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGxNVHVOMTVhQWxQZXVUYXJfVUNBeXdsVm1kazZzY016XzhmZEkxQ2NSRjVyUXNPb0tsRU9ZQlVXdU95R2stV2dyQmMtLTdQalRzU1V4WmpGMFVEV2lYWEVTeHNjZzNmRUFZZzJTd1lPOWhuU29hdkhVS3pjazZnVkYydHRKRk43cnZVbU5HN1Boemo4NHFaMlpCUzRfZFg2aUFzS0hiQWdrdTkzN3FQQTFUdVZfZ1Z0VjA4ZHNYdlAzaGpTUnJ5Z0EyQ2FJUmloVGfSAdoBQVVfeXFMTnp4VHBSajAwQ2FncUZBcm9iWWM4NURhVWdxM25ROTFpRV9iY09PVzdWZ3NCTEttd3RMS1JiT2lEMU1nVGFjX0RuWE92TENDQ2FpS0YtUXVXbWtDUFYxTGItUWVmWUdhNjc2Ry1PS1RQYVZERTN6UDFYaDdyVG01VkN3aFdYNkUyRjVHbklNTXE1QUtuYTQ4OFNJdUlGNG1IampGN2Q3YlpBZEtPZVM1QnRqd1YySFJTV3RGODl1S3cyZGNwUUJjaWNwSDEzVEtZS3lpNHpwMmZzLUE?oc=5"
-   },
-   {
-    "timeVN": "22/12 09:01",
-    "ts": 1797904902.0,
-    "title": "Gold Rate Today In Maharashtra, December 22: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMW15Qm8xUzFGdURnWFdMalBXLTZzclNTX29wZGlVUmZuWEk3d3BYU3M1SDRvXzFBSjl3d0NuMVZkVUJKa1hTbUpjckRsQ1V5V05ZaHctalRQcGFRb2diajJlQzNyTF9oUm1XeEJ2d3dsZzkzaDdrTkZXZThIVW94cVRYRllKbElNLVA2U096M2dIRTlKb2NuejIxSzBfWWI4VnFITnl6V05NMGtUTnFwUmlnMHY4SlJUOWtPYkZwcGFPUnNkTUFaNVF6X293ckdETm1aOW91LUNvRWRRSktRdGpOUE4wbGthZFh4eXBkWlLSAfgBQVVfeXFMT1hfRTdYRWkzMlV2SHFWcjliNkkwLTdNdWlJUWE1N2FmeHhJVHhCdHp0OC1pNWNIS2UzS0JrekJPYXpad2RxZks1WU5aVFpheEV4aEpmYWlzakc4LVo4cnEwV2dVSi02eGtHQmlrWGJZenE5WXVIYXB1bVJucEJNb3lsR2Z0X1lvNGRMWDNlakxicDZaZ09qREV0ZGVBRzlDNnR3OTRuZ3UtLWQ1aUw5UXBZTlJKWFBJMVlMdEJLeTdZUVFIbllsN25ydWJaR3EteF9ZUWwzNUdzVVJrVWxJWWdPcjIybHhTSVlQUVFOaVV3WWNOQWRuME0?oc=5"
-   },
-   {
-    "timeVN": "22/12 08:52",
-    "ts": 1797904330.0,
-    "title": "Gold Rate Today In Delhi-NCR, December 22: Check 24K, 22K And 18K Gold Prices - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSC05cUg1RjBYQmIxSlNxZEVYLTJkWjdhcm5vMkJ6d3hXSnJyd2pWSkhaYzRqeFlSNjZtSjl6djdXRzJVYldNNDhDQm5Ya2d3SmxVd2JLZmtiSmFzbUhGd2I2M0d1SGZTWkhLQjVsdUgtVHV2UmpVMXZXalpsNU8ybVhoOG9Rc1RlRkw5NFYxRVhoRGZJT20wTXBsU3B4dlhxSEYyMWxzQ2c3bWttRnl0aUFQVWpYakQ2dmfSAcIBQVVfeXFMTUZ5U25sZG93YUhETzhRcEVYN0tONjdWVEUySW5scG1SUW1YVnRPRUppeDg2MWhZVHRIT3V2X3RGbWdyU1NMRG5DWXkzRUZEMWFoVE1SN0dQTTNTbDVnSjVtemg4MEJwTVNQVkR0SVJtWTNPMHFaUmpOWks4NC1kZkpRZTFMLXpOUXFHVkwtajRFTGc2Mjlsdndkdmx5SVV6ekpFSnhYRFNzVjM3YjdXQm8wQ1p3bWx1WlgtLXNGRVhUN1E?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.32,
-   "slope": -44.6,
+   "dev": -12.26,
+   "slope": -45.8,
    "asof": "2026-12-22"
   }
  },
