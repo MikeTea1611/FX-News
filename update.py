@@ -448,6 +448,38 @@ def zone_sync(ffev, span, specials):
         json.dump(Z, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     return {"version": Z["version"], "changes": Z["changes"][-10:], "pending": pending}
 
+ARCH = os.path.join(ROOT, "docs", "news_archive.json")
+ARCH_KEYS = {"CPI_CORE_MM", "CPI_YY", "NFP", "UNEMP", "PPI", "RETAIL", "JOLTS", "ISM_M", "ISM_S", "GDP", "PCE_CORE", "ECI", "FED"}
+
+def archive_events(ev, log):
+    """Lưu vĩnh viễn dự báo / thực tế / độ lệch / giá chạy 48h của từng tin (không bao giờ xóa),
+    để sau này kiểm định trọng số độ lệch so với dự báo. Dự báo chỉ có trên Forex Factory trong tuần hiện tại,
+    nên phải chép lại ngay lúc còn thấy."""
+    try:
+        A = json.load(open(ARCH, encoding="utf-8"))
+    except Exception:
+        A = {}
+    n0 = len(A)
+    for e in ev.values():
+        if e.get("key") not in ARCH_KEYS or not e.get("date"):
+            continue
+        k = f'{e["date"]}T{e.get("time") or ""}|{e["key"]}'
+        r = A.setdefault(k, {"date": e["date"], "time": e.get("time"), "key": e["key"], "name": e.get("name")})
+        for f in ("previous", "forecast", "actual"):
+            v = e.get(f)
+            if v is not None and v != "":
+                r[f] = v
+        if r.get("forecast") is not None and r.get("actual") is not None:
+            try: r["surprise"] = round(float(r["actual"]) - float(r["forecast"]), 4)
+            except Exception: pass
+        if e.get("move", {}).get("done"):
+            r["move"] = e["move"]
+    try:
+        json.dump(dict(sorted(A.items())), open(ARCH, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    except Exception as ex:
+        log.append(f"news_archive: {ex}")
+    if len(A) != n0: print(f"news_archive: {n0} -> {len(A)} tin", flush=True)
+
 def main():
     log = []
     old = {}
@@ -539,6 +571,8 @@ def main():
         mv = {a: move48(b, t_utc) for a, b in bars.items() if b}
         if mv and all(mv.get(a) for a in ("nas", "gold")):
             e["move"] = {**mv, "done": True}
+
+    archive_events(ev, log)
 
     lo, hi = (now - timedelta(days=21)).strftime("%Y-%m-%d"), (now + timedelta(days=45)).strftime("%Y-%m-%d")
     events = sorted([e for e in ev.values() if lo <= e["date"] <= hi], key=lambda e: (e["date"], e.get("time") or ""))
