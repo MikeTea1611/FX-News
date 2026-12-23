@@ -1,6 +1,6 @@
 {
- "asOf": "23/12/2026 18:46",
- "updatedMs": 1798026376213,
+ "asOf": "23/12/2026 19:59",
+ "updatedMs": 1798030761209,
  "context": [
   {
    "key": "fed",
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.32, 1 tháng +2.4% (số ngày 23/12)",
+    "status": "Chỉ số USD 106.31, 1 tháng +2.4% (số ngày 23/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,622 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
+    "status": "Vàng 3,616 USD, lệch EMA200 ngày -12.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 23/12"
    },
    {
@@ -558,7 +558,7 @@
    }
   ],
   "trendInfo": {
-   "dev": -12.37,
+   "dev": -12.49,
    "slope": -47.4,
    "asof": "2026-12-23"
   }
@@ -1301,7 +1301,8 @@
   "pending": []
  },
  "log": [
-  "news(): HTTP Error 429: Too Many Requests"
+  "news(): HTTP Error 503: Service Unavailable",
+  "news('gold+price',): HTTP Error 503: Service Unavailable"
  ],
  "sources": [
   {
