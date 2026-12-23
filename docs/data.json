@@ -1,6 +1,6 @@
 {
- "asOf": "23/12/2026 17:51",
- "updatedMs": 1798023081122,
+ "asOf": "23/12/2026 18:46",
+ "updatedMs": 1798026376213,
  "context": [
   {
    "key": "fed",
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.26, 1 tháng +2.4% (số ngày 23/12)",
+    "status": "Chỉ số USD 106.32, 1 tháng +2.4% (số ngày 23/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,623 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
+    "status": "Vàng 3,622 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 23/12"
    },
    {
@@ -492,6 +492,38 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "23/12 18:11",
+    "ts": 1798024277.0,
+    "title": "Gold rises as softer oil offsets caution before key US inflation data - Reuters",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
+   },
+   {
+    "timeVN": "23/12 18:11",
+    "ts": 1798024260.0,
+    "title": "Gold Price Today on December 23, 2026 - USA Today",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEJWOXNTbGg1dmcyR094cEpHMU9saUhpN05BYlB5SElzai0yQ2ZZSldvQy04MkxENkQ1dzVyd1FXUWg2aWV1REdiQ3BQLWNTSFd0RjdyRUxkZ0NkMEhFZDYwTUNGdUFaM2g5WFFtZ18yb3o5TGFXRElCcTBYbnVCSWtjMDVmOUtnMGhVUW5lZXdqa2t2cnQwT2xRb3AtM00xQlJJ?oc=5"
+   },
+   {
+    "timeVN": "23/12 18:00",
+    "ts": 1798023600.0,
+    "title": "Investors are hoping gold prices rebound, but some clear challenges lie ahead - Yahoo! Finance Canada",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmpfYXZiYkdfMzVpUEdLYjh5ZnExRllmQWhGeTN2ZkMtbFRkSlNfTXJtMkNOczNTbDVZcjJJeXdUMXNfTVlnOFpST0YwUHFxakRSbmQ0STh2eW1HYlZxd3pBY3dhVFpRUFk3OEQ5Y3VtOGhZQl9ia2owbmZVOUIxaTdQUzM1d21VSWNhVDNR?oc=5"
+   },
+   {
+    "timeVN": "23/12 17:39",
+    "ts": 1798022385.0,
+    "title": "Gold consolidates near $3,600 ahead of US PCE inflation data - FXStreet",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5"
+   },
    {
     "timeVN": "23/12 17:12",
     "ts": 1798020769.0,
@@ -518,47 +550,15 @@
    },
    {
     "timeVN": "23/12 17:00",
-    "ts": 1798020000.0,
-    "title": "Gold Holds Steady As Oil Prices Snap Five-day Rally - Nasdaq",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2dXa01mN2o2MC12RVdxcjNCYUl2QWRldVVad2RDS2lfc3hfMzNrOUVqOWRZTFBqc05weTdOVjFxMzg2Yk5EUlp0ODlsdEVvT0FrZlVKVmw4ZlF2NWpwMmZuQUo2SFQyQ2xlSkF3RTdWZVRyQmJic05Nc2dKVmQxQjEwbFV2cnM?oc=5"
-   },
-   {
-    "timeVN": "23/12 15:58",
-    "ts": 1798016310.0,
-    "title": "Gold vs Silver vs Copper: Which Metal Could Deliver Biggest Returns in 2027? - Dynamite News",
+    "ts": 1798020005.0,
+    "title": "Gold Rate Today in Tirunelveli (23 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUJ0ekxXMlJieTRSbTdvaFdkTkZCVEhVV2hxYW5IdDNvb2tsMC1iM0k2YXlCaXBPSzdyZlZ3R1BhMnVoZGxlTkktYUtucUVzUDQyVWsxU0dGQXZDUWExWHEyYkJuVmxPS2RoMjdkTXpXTWd6MVRuNTZXMjczVy1tZnFaaTRHU3kxTXBPYW5heXdVN29Tc2pic1puYy1RZHVUMmFEaGhmU0hoVEhBeEHSAbMBQVVfeXFMTjV0Tzd3S1cxNkdab1lMSlZLVmdDNjh2Z0U1VVc2dEk1Yzg2VVFuXzRmcDJvUzZEQ1F5S3d5ZXBpUGtZa0d4WktiaFI0dVFud3kzVmZ6LWdGWmp4a1BLa0RpX2ZNVWpZa2U4VXZFNFhGcE9mYnpXWmJKTjZQV1V0NUhQSnRUVjJIQTJCcDVMVk1NcFpJcGo5Tk53XzJQYU40SmxnOF91NEVlR19weTFIZTc3dnM?oc=5"
-   },
-   {
-    "timeVN": "23/12 15:51",
-    "ts": 1798015916.0,
-    "title": "Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000 - FXEmpire",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2Y5bEc2NUJtZm9PQm8xbEp2NjRmeVpaenZEVnBsMWtyQnZHcllrY1F1RXhDVjZYRmlfempIUnY4Q2Y3NnBvV2xUaDNzdkRVdlVEX3hQOXM2MTZBZFI2WnFxSml4MG5uU2Vudi0xbk5YUHN0RWNnZUNQeW1FOVlpZy1XWmNuT0pZTHh0S0MwdzNzNnNmeV9HSFo3SmxTVWt4VG5zcXNNMjI2R1hRYnJV?oc=5"
-   },
-   {
-    "timeVN": "23/12 15:44",
-    "ts": 1798015452.0,
-    "title": "Gold Futures Fall To Rs 1.23 Lakh/10 Grams; Silver Prices Decline - ETV Bharat",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONThmV1BoX19ReGFXSlZkYnBaTXBPbVJDOFFfVEc2b25rSXllSU1YOWF1T0FHVlR3MFpoZWxBRTVqdENRRS1FM19mN3dFdzVwWVViOHV3YWFKWFdZU0NRNUVLbTNfRFZVeFhob3RhaXRGYVI5bmY2NDhhTGpMZEhfU0dqdUhpalFJWmx6aXhHMi1ucXpveFItUVZjMkpCS24zNmpQbVAyY2R3YlpHVDhmLXBHSkRNejk30gG-AUFVX3lxTE02QTZTSk80bzZkT3dmYm1mYmhodlhpMjhHZmpVd19reVJmY29HZzd6QkdPVy1nMEV3dHM3Vmc0dkZ2alphOGJtS05XcGJaSWpFQjFsdkx3dTE0bjhEYmRhUkp0dVNKVF9YVXkxYlZPeGtwTmtILTBWN0xkMFlIcjdoUlhNeThFak1EWWhZT09iS2FQRGFqSXhXeXRZaGtpd1hua1FZZC1lVGJnMlhDcEtKam1QYUJFcERkNlVidmc?oc=5"
-   },
-   {
-    "timeVN": "23/12 15:37",
-    "ts": 1798015021.0,
-    "title": "Gold, silver prices today: Bullion cautious ahead of US PCE data, Fed rate hike fears - The Financial Express",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS16cjFQRUF6NTF5TktBdDBlZUp2NTlyMkVJb3dIWDByV29NQXBhdUVYUXIybVQ2TThxOFRNeTdxUUpjdzBWYnUtWEFWdFg2SnM1ZmtfaEktTGNRdkwzU21tNXR5a3NJME5QZG5fOU4wSEVmVUlTQkd4SGhvWFJDZXpscFJZdy12WVo1TDRJblo0UUJjclQ5YVlfU242dTRZVlVlU1FyWi1xMm1OSTUtMVFrc2pFenZIdEN0eTlRcHNXSE5sdnUwUHNGUFBtTDFxdTh1amJSTnJPQdIB4AFBVV95cUxNQjJtS0Y1eDU0cWc5SjdfX2VHcVJPRl8xMFdQU2lydzZoNnFjOE9KUGFyLUhiZUN2WmQzdGl2MFNNdHk4eHRXT2F2V1MzNTV1cTVzOVM1YjU2RWF6blBPX1RpSW1IcHRTcmdERVFuNVF6YjRJa3lmMXJnR2t2TmpPRE5kR09HeWJCMXFuaGx4cEpEWmJqWDZoY2hBQzNURFRFRVlNSkEzRUxzZGNoZDBuc09wX2hLVUVnSmR2Sm1JZ1RUNmlBOXRDQXlVcl9XVFZIdldOa3pOODdlZHN5X0hpQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqM0U4ZHN2T3daZXF2NnJ0Wjk5TWg2UEo2eDJRTV8tcG1aZGhkMzV2MXZJZU04TURKTHNZVi1NRmVHYTBQaHdWZk01bDNac3UycEtEb2ljM0VMMUhXOXYwYXBYd3NUb3Z5V3ItYXREVDdBNXpZWHc?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.33,
+   "dev": -12.37,
    "slope": -47.4,
    "asof": "2026-12-23"
   }
@@ -1300,7 +1300,9 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news(): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
