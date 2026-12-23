@@ -1,6 +1,6 @@
 {
- "asOf": "23/12/2026 14:04",
- "updatedMs": 1798009496746,
+ "asOf": "23/12/2026 15:15",
+ "updatedMs": 1798013743835,
  "context": [
   {
    "key": "fed",
@@ -383,6 +383,22 @@
  ],
  "news": [
   {
+   "timeVN": "23/12 14:20",
+   "ts": 1798010400.0,
+   "title": "Is Micron Stock a Buy Right Now? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWTAtaXZjY2VfNzBYcWdCMnZtOGlYdUxia2lsR2dmNVNpWURYMmdCclVsTkt5TmRUYVRGQ0w3Y1h5ck5nSWZrT0c1TFQtM1diMzJPbnR6anowUmstUGhsbFdWTk5ldjNHZy04dw?oc=5"
+  },
+  {
+   "timeVN": "23/12 14:05",
+   "ts": 1798009500.0,
+   "title": "Is Palantir Stock a Buy as It Nears a Record High? - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lWU1sejN6U0d5MGdGcW1OLUhKSHYwLWg4RXlOTGU5VGNuemQ0R2JmeHlaZF9SQ05FWGdLT3Y5ZVFIelJFOU5heHVVVDczMzN6dzVwZzBkVGh4Ul80Q1NSUGxxZVBLdzBSVm1XSW5jNnl6LVFjYU1JZlQyUQ?oc=5"
+  },
+  {
    "timeVN": "23/12 11:20",
    "ts": 1797999600.0,
    "title": "ASML vs. Marvell Technology: Which Stock Is a Better Buy for 2027? - Nasdaq",
@@ -429,22 +445,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVm9pWnFld0EteTJkU1BoZ1E0Z19ZTEVWNGRJdVJmRUpHSHRidEo0SjNTS3hUTTEwVmgzRHZuLWFXYndYZ0F0Q2JfWTZ5T0F0NEIxaVJQWE1pazBUZVRlTEdRUllCSWRSUGhOb1M5SGY1a2tCYXo5NlNibXVFR284d0hIaWpuZUo4?oc=5"
-  },
-  {
-   "timeVN": "23/12 10:35",
-   "ts": 1797996900.0,
-   "title": "Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXBURG5pcmprN3M4MFZYWHNsb205LWkyWk95Q0kzRTRBOFhIMTRYR3pLTk9yQndic1AtYXNJQzdzb2VvR013ZzhfSGxPQmlEelBwdlpXaUdXV2VRZC14TFJjZ2JlWEZOV0s2ZE1fM1lJTVdXcDJtdkloQVB4ZFkwUFJHVzFqYVlzbl9FZWxmMndHUGdwZUdLN0I4MEUxUQ?oc=5"
-  },
-  {
-   "timeVN": "23/12 09:50",
-   "ts": 1797994200.0,
-   "title": "5 Stocks I'm Most Excited to Own in 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDaG10NC1rdnlPUm5lR3BoSDdhREt0ajBLYTYwWXgwUDVWeERHMnJQemw2MzZKd3VZYTQxZ3ZUUW1oMkpZRDM5bl9FR0dYNFRxRVBtbEg5MENwa1RJTFVKVUlTQUZSNk5VOEhRa0Vwc0w0STQ5LXc?oc=5"
   }
  ],
  "trendInfo": {
@@ -481,7 +481,7 @@
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,608 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
+    "status": "Vàng 3,620 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 23/12"
    },
    {
@@ -493,73 +493,73 @@
   ],
   "news": [
    {
-    "timeVN": "23/12 13:39",
-    "ts": 1798007952.0,
-    "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONTRwN0cxN05BTWZrN1JoMFdOeEY2Z1VTV0ZVeERpWnZTc0NzNHRJaUZWel9xcklOSGg4d0NVTXRScVB5V1M5ZUpKX1hwdHFnUFNVQk5ZMk5TX1BueGtBaHVqUmNXeHV2NV8tdDZRMWVqNmZleW1XYS1vSVVLZ3lRaWZocjI2NDl4aUlSanRUZTR6bC0yYjE1Z3ROOUFfTzJCUWtvb3JqVUpPTTZ5Zm5JZDhCUjdybERFX0FtWEVab250RXRYb24tY3BoSWl6cnBVQ0Y3SFk5WGlZNW9fa29hZGlIdnpjMkpKMU5fVVE5dGFuanlnWHN3Slg4SmZEX1ZvQWpLY09EblB1UWJGb05v0gGUAkFVX3lxTE5fS1pUNnlYN1hrTzQxX1BjV2c3R0lZcjlNS2p6RVdXalRHeV9iaEJGenJNdDdqSVYtZm1GSy03c2N4czVGZEFseHMwZVBQN2IxMk9YSXFxWVZ5UXhldEd1cThtSUxxOUtZUk1FWld4SklwOUg1WHhvVEd2VTNBX2xjcVU2c3ZxMUpPSTdWdGplTTBxX3FMTkFad3VONUNPUm1JRXlfWS1IOXUzRTdHQ2hrbGl4YWhZTGtSS20teHJLV2l6NVpKb3RlbWtaZDJBV3BDdy1nU1BSMVYxY3llYUdxdEhkeTdjS2JINjBSbGNzakI2U0V4aDUySGhwWk9ERUdBRFFtdERDMzQ5QThiekJwUEFzLQ?oc=5"
-   },
-   {
-    "timeVN": "23/12 13:23",
-    "ts": 1798007021.0,
-    "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold? - Livemint",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5"
-   },
-   {
-    "timeVN": "23/12 13:16",
-    "ts": 1798006595.0,
-    "title": "Gold rate on December 23: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities - Livemint",
+    "timeVN": "23/12 15:08",
+    "ts": 1798013323.0,
+    "title": "What to Expect from Gold in 2027 - Morningstar",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTDQ2a1FWaGlkVnZ2b0ZCcDFteGZoMFYzNldCYWQxbGhWZTNuc09aRU1jNlRsV0Y0dUFmSHRSaWtZUEpKV1BNOU9jTHNLMmU2LU9hTkpMaUt6Ri1uY2QtbzVISmFoa05XSzdCODlMYlIxLWdnYVpmejdQY0R6dEZwUjZHY0ZYNmRKNXRuVzZqbDhUaS1LT3UxeFM0MFRwTmhuZjh5R2g4R2k3QXhWRHphSzFUTHV3dTdpNEs4d1VtUjlYVWJJY0YwemNfb2hDOE1NUkVVUDlIWlBNeW5kd0t5dXM0TU05c3BvaUVsVGxkNTZhdjhhbkV0eG930gH_AUFVX3lxTE1VZUxLUk5IYnltQW1tTllvWWx3bml4TWJQU0NTd3NvaXVqbld6MHJCb21rbmthQnZ4YUkyckNKMm5mWUpuT01RQWJfOWYyRXNyOTNCZXlLcDNoZmh0NHFqM1ZRMDd4SndMazJKM1NkY3k1dzR4OTB1R3pXUThiREVRQ0UwY3lzRmNCWHdmNzBsRDFtYndGQi14U0wzVmwwazhkbVAyazZ4dlNSWHc5OFkyeDN4NXBkLWJCa3RtemRJQkxEdmpjVVYzNHI3b1ozZUxBQTdkczJIdVZraGtoTVlwQW1FQ2xLZ3ZzQ214dERPLUZtZURaRkp4Yl80WXMzdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5"
    },
    {
-    "timeVN": "23/12 13:07",
-    "ts": 1798006050.0,
-    "title": "Gold Price Rises, Silver Price Falls in Nepali Market - Ratopati",
+    "timeVN": "23/12 14:56",
+    "ts": 1798012615.0,
+    "title": "Gold Fields Stock: My New Position Ahead Of Gold's Next Bull Run (GFI) - Seeking Alpha",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWI1NlNTSVZqQjNhTmFEY0FEUUM0T19vTHlPaGRXZjZaWDZvRlhHNE01MV9neENFY0Q2Q3ZuTVNRaWhlYjRUaWlWZHMyTDVweVdhSjV2Z2xTdnNNem1ocDRFbm9PTHVLLXE0aWo3cnNBNV80SFRDcmo1SFhuSlp5VE5zekpQYURuVDZWNHRn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2g0Y09rQlpEUjdIM0tkTkt2UG5UNmo1dUZPeWJTVF9hWl95Mm91SjFNaUlXLUVyU1ZERWhCa1M4cF9RLU9zYWNMTEhjYk5KSXJGdXFRb0NFY1FxSFBheFY2a1BzSzhZaFhHN0trUk9vYjktcEYxVVZIMEZSM1dsaEh2VV9QQ09YalpzalNLUFQtSTdBWC1HZ0FURG1Odw?oc=5"
    },
    {
-    "timeVN": "23/12 13:05",
-    "ts": 1798005955.0,
-    "title": "Gold muted as markets await US inflation data - Reuters",
+    "timeVN": "23/12 14:52",
+    "ts": 1798012365.0,
+    "title": "India gold price December 23: MCX gold rate in ₹1.23 lakh to ₹1.27 lakh range; should you buy as rupee tumbles? - Livemint",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUDdWNVNJRF9CRzc1ZmNWQ1BBYjYzcGZmUEcwa281MkhQc3F2TVlFMi1wNjIxekRuVzMyVm5pVzJiZHd5MXg2Y1pTYlZOaXRmTnhfOTdHUVBKTGQtOUQtSEtYX2RhVnE1R2hhcjRDSDc3UGhtNmxTdWctTjBneXpwQl9JbHZhVGlvSEJBbmdrdHZzdEotLTM5ZkxhUndPc0hLRV9pcW1ZS1lWak5EazBWQ2dJc0RaRzgxdVJGREFnT0NLSmlQUDF0Wm5vVXBlbTVCQ2l2Z3NpWnFPeFRJNXpPRDB5X1hUUHVLQzhRTU84OERrRkpIS3ZHNmpLUDU5MGdVd3pNWFNVb9IBjAJBVV95cUxOVzNiV0JhRGQyS1dhaEE4bk1TY25ZYzY0R0w3ajA5aUFLUGZLbjlXOUo2eXctMmdubnhrR2NibTk4cDlXal9VZ2JJc1Q5Zkl5SWM3cFAxX2ZMUUxfNzBGNERyNFNzd0VIQVJnRk9LeEVPLWRGMUdOUnBic3FrQy0wVmx4aHdweXVySjYyNnV0MnJzTVktTWVaZEJubk84aFRYVVhsb1RaSndTdGFudmk4OHJlcUEyS1hpV0pRcTEzLWg4S3V1TUtncWctU0t3MTR6RWEzVGxhcGZKQnFqQi1ZNm9uQXpsOEpCOC1QVzg3bzRLQWdwTzg4cTlWc0Qxd05ic0Y3VjJyclIwTTE1?oc=5"
+   },
+   {
+    "timeVN": "23/12 14:38",
+    "ts": 1798011493.0,
+    "title": "Gold Rate Today In Bhubaneswar, December 23: Check 24K, 22K And 18K Gold Prices In Odisha Cities - NDTV Profit",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNakI2VHBGUGdpWE1iejlsQ1p5Yk1kZHJBNzlycWp1ZXlKLTdDTjFIUF80bXEyd1FuaUJJdVVEclZkemRzdzl0YlloYkJOY3RhZlpaYm5VdENSN3JvLWVYcG5yXzN2OFg4TlRmRXBMUVJEbDVBMVZZVXYwOGVFR1owM3dMWTJBSzc2VjlYYTFoZ3N0aVNJZVdKclBFRGR2MHMwdW1LUzA2TjRqSEdrelNGREhaXzhTbjZ6bHEzMktJZDh1WTlNX3lENmcwREg1UWlIOGsw0gHbAUFVX3lxTE5FeWswM3dpX3V5d2swSnJkOGpCOEpHTGpRM2xyNXIwZC1DTndwOGJDS1NtOXlia0NGbXR6RGcwQUN4WndWNGNaOXdMTDNSYWphTnFVZ3ZhS0pVVzZqNGtYTVZoR2sydVNwWGlaSVU3ZkRlWXUtV0NuRmp2SjdMbnRNY3RvV2RoWGZKVm1YRE03Sm9COTR6a1pwRkpmdlhyaEMyWEJzRnpkMldKWDBqVDhVVk9uZzVWbFhnWXJNOGRSOTVPczNjRWxjZzNhOUw1LTFmQk95RUZVUnI4SQ?oc=5"
    },
    {
-    "timeVN": "23/12 12:50",
-    "ts": 1798005058.0,
-    "title": "Gold prices rise, silver falls - OnlineKhabar English News",
+    "timeVN": "23/12 14:21",
+    "ts": 1798010518.0,
+    "title": "Gold rate today in Hyderabad, December 23, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZl9sa21fTlVpbmhFdG5RUThXd0JlclNBWU44aTNmTFBOZzFSQ2dnTWVIdVYxNXEwUXkteXNKS29LWTRRNFFQZXdObThBV05hTWF1dm04MzB5V1pLZWx4Wk5ueDlnMjR4cVU3TGR3cUs3dTNHcmhGLU81Y1k0anJKUw?oc=5"
+   },
+   {
+    "timeVN": "23/12 14:18",
+    "ts": 1798010320.0,
+    "title": "Gold price may hit $5,000, copper $15,000: What brokerages expect from commodities in 2027 - CNBC TV18",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSV9DWlJMZVcxZnN5Sk1EemdMYks1QUFocUZ1aTVDZV81MEo5UV80WDcyM3NhOVI2X0ZtZ1paZ0NlX3NfcFJuN2JTSVRtWHQ5dmM1TU5kRkVOWU55T0pDbmplRU1oVEFHSnlnd1N0RjRzc1BGeHdlMUFjN3NGME9tUWVZYjJhVVBSdXMzM01iOVhnSzFtcmxUNlhBQVNQbVNRYUlMd0hvcC1hZ2V6WHoyWGMxUDl3SmRBMlZUWXNPRmZyOHVDTk1INzktNDRIamxUMHVB0gHYAUFVX3lxTE42dUlDV2JPSm4wRkhyWk9nRkthOTVqcF9ORkt3dFlyeU5uS19VUkRJLThqMVh1MVpIaThUam9Yekl5ZV9RdTctOVVWYy1tVWtzU2tpNmcwNnd0ZlJSVWY4WFVWbzlDWHhDYjVQclhEaFYtNktXTmh4eTJzUU9FUEJJY1NLTmpRZ0NQa3ZXT2REXzdvdlFKWExtVm1zeXJmUlUtY0ZiTEQySWhFWk9KeWVDVHhJdXI1V25LdXk1UUQ4Ukd3d3Z6a21pbHhTOG5hcXhDeGVzY3gzNg?oc=5"
+   },
+   {
+    "timeVN": "23/12 14:10",
+    "ts": 1798009841.0,
+    "title": "Gold retains negative bias below $3,600 amid Fed bets and bullish USD, ahead of US PCE - FXStreet",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzA0c3ZqWENTdFhmc0dTWVRYa3F5THl4X25xV3JXS1NqQ2RNaHBLbGowelhQbXJpYmtLQXBmNnE0NzRqWXZWbnM1OENCYmZ4eGFXbUtLNGxMdW4ybmVoanlfdVVZblA2LXl0eHhWREZ3bDVYTklYQUZVOFVuVEdMWGxWVXM3NDlGSzY4WElOampKNXE5NlJxYWlITU1SMkNtOGcxNk5SeEJzUXFRdC1JcEFraTA2VlFndHNDMVNkazk4d3R3RkZr?oc=5"
+   },
+   {
+    "timeVN": "23/12 14:05",
+    "ts": 1798009555.0,
+    "title": "Gold (XAUUSD) & Silver Price Forecast: 83% Hike Odds Loom, Can Gold Hold $3,568.22? - FXEmpire",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95RGdVUVFmaVJMaUEzTUVNNkVJS2VKZmt4bUZtNHZsQU9UZkxZdlA2ZXJpamVjZkxMd0JDWkRVVkJlaENhdl8wSmNNVnpyQ1hqYmRwa0NpMGdrOXVvaW4zUm11QUZ4YXY5MEJqUDc2WHVZOTBPeVE?oc=5"
-   },
-   {
-    "timeVN": "23/12 12:40",
-    "ts": 1798004400.0,
-    "title": "Gold price rises by Rs 500 per tola, silver declines - myRepublica",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVZLWXp4cURzYWdDekRKUlU3TVMyRHZiZE15OTlPYy1sM0N3UVhjcG04UDBHM3ZRVm1fVXpJbHhsaFRYaXhMdVVOcnBUMG9jV3hqWkVIYl9LeEQzOHE4RlplTUEzTjNIODIyTnF2WXpaSXFvaXpCV0w5NnJpVk42WjBtY1J4a0lrdnd0dTdCOVZ4aVpWR1RoNjlvdXZSZzViMXhFQnQtdjZ6QW1KX2FJ?oc=5"
-   },
-   {
-    "timeVN": "23/12 12:34",
-    "ts": 1798004040.0,
-    "title": "Gold price falls below $3,600 - Apa.az",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LSlNhTFNmQ3B0Sm8xSFpxZWZUc1QwVWVOZFJJXzJmMzhWX3hCQU4waU9BX0h4bWlMWUtBcWs5MWpXaThyYVdFRHRlYXpjNU1iRlV0bTlpc2xVY1FCX1UtUDktWkRoY1duRGdj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjdTdG1XRFVsQXdvRFZDTTVPcmRYOE5TODhvZ2JSMlRZcWlmSUFZMVgxYzIyd1pHR1ZyVWlZX3ZfZnFQWGxDR0tGSlpRWjU3MXdCQ2dmM2MyYmtHYWxvNnVSZ2o3WFRvNG5GcnFleGpUWkhRYkQxeHloX0pyWi1NVnF4SmJBRTE2Q3IyYzVSODZVMWtmaGRrZ0VtaUdmTzNrQlgwYVc5R2pjNjItUXliQm9SeXl0YS1EemphYUtjT1kxUQ?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.68,
-   "slope": -47.5,
+   "dev": -12.4,
+   "slope": -47.4,
    "asof": "2026-12-23"
   }
  },
