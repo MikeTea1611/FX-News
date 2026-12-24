@@ -1,6 +1,6 @@
 {
- "asOf": "24/12/2026 23:51",
- "updatedMs": 1798131109397,
+ "asOf": "25/12/2026 00:45",
+ "updatedMs": 1798134316335,
  "context": [
   {
    "key": "fed",
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.10, 1 tháng +2.2% (số ngày 24/12)",
+    "status": "Chỉ số USD 106.04, 1 tháng +2.1% (số ngày 24/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,645 USD, lệch EMA200 ngày -11.7%, EMA dốc xuống",
+    "status": "Vàng 3,648 USD, lệch EMA200 ngày -11.6%, EMA dốc xuống",
     "why": "Giá đóng cửa 24/12"
    },
    {
@@ -492,6 +492,30 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "25/12 00:18",
+    "ts": 1798132714.0,
+    "title": "Gold Price Forecast — XAU/USD ($3,635) $3,854 Upside Target on Triple $3,567 Hold and 106.17 Dollar Dip - TradingNEWS",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkhYcV9rbHNGTzZ6Q1o4X2VDZ2MxMkZSSE5IdUgwR1pneHhRNDRvVG1YcHBwXzg3Zm9MSG5TNUJWMlV0MVVFUlVpRGpzVnlkcmNXTV9OWGxJdGdBcWR1MmRsSkVKdDRXWE4wNzZzR3Q2RkNWeGp5RzF1RjRUdEZiNFB0dnBaem5FMC1zeUxYUUJwdkY5Mk83V2R0UVJzaG5DZDZXUzZocUZ2T1ZLNEhOU2JRRVczWEZw?oc=5"
+   },
+   {
+    "timeVN": "25/12 00:15",
+    "ts": 1798132500.0,
+    "title": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5raTVsVHNpRnBMZ2h6WUNRdGdVYnM1MVRxMkV3cW5vYWdFYlQ4dUsydDkxeTlESGY0YkN1WWVYeUZqclMyeGl4cUpydl9xMk14Y2ZFVjQ4Z25ZdmVrUy1weGZnSG85OVY5Tm1iLQ?oc=5"
+   },
+   {
+    "timeVN": "25/12 00:08",
+    "ts": 1798132080.0,
+    "title": "Gold Price Today on December 24, 2026 - USA Today",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGVqM0pPWF83X1JpSG1JR25zYWpmLVBvR3lUVzdDQlFUQk9wUWlyM1EyeS0yOWVtMzNNWDRxbjh0NFZWc1Bya3hONkhJbEF4Wm83MkdENEhTOHdXVDN5V2RxNUtmellaMWVkbHZxbDV1Q3hJNUpJRUxmY1NaYnllbkFSV1R6QUhmQU9rU3BEZ3M2amUtcDJTQmZnbk54THktcFlj?oc=5"
+   },
    {
     "timeVN": "24/12 23:41",
     "ts": 1798130507.0,
@@ -509,22 +533,6 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFVQOHNqUzlJdWFtOWE1X3g5S0tjWE9lMEZqNEdZOGNDdkxWbGxtYlFpVFR5aWM2U3RVbVdTNTgxa2poek1YczBBX3Y0UjV0UGd1SllvMWduSHBxYld3RUlHaHlkWTZseTFubDF3R1htZFhVd1lLUnVjRVJSRU50LTJPaTJTTFhDTm9FZWVILThldEViNTdfMmRn?oc=5"
    },
    {
-    "timeVN": "24/12 23:07",
-    "ts": 1798128450.0,
-    "title": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5raTVsVHNpRnBMZ2h6WUNRdGdVYnM1MVRxMkV3cW5vYWdFYlQ4dUsydDkxeTlESGY0YkN1WWVYeUZqclMyeGl4cUpydl9xMk14Y2ZFVjQ4Z25ZdmVrUy1weGZnSG85OVY5Tm1iLQ?oc=5"
-   },
-   {
-    "timeVN": "24/12 22:58",
-    "ts": 1798127881.0,
-    "title": "PAX Gold (PAXG) futures: Live market data and trading guide - WEEX",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kU2t0T2xJUXY3WExlN0xNa1FsV0V2YUIyR040UVBlRjg3UUVQbldvRjZIUURuN3lzejluVkFjb0F5bzltaWpPYUpvcHl0c2dfYXg1NDBjM0FYcU1kLUFsaDhBNnc?oc=5"
-   },
-   {
     "timeVN": "24/12 22:52",
     "ts": 1798127522.0,
     "title": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - AOL.com",
@@ -533,32 +541,24 @@
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SQlg4anQ5dkFWaXJ3dmFGTjRtYnBUSUJidFlqbFd4WU1UZ0RueU9fVlJGMm9hdmxGdXo0eDZiVHBmZy1wb0VUc0RmZEdZdkRKYzZBbVdlbXpISjlHeThaTFhGbHNsdGlNY1J3N0pYcTBCUnI5dnJQcmF2SXhOLW8?oc=5"
    },
    {
+    "timeVN": "24/12 22:38",
+    "ts": 1798126703.0,
+    "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5"
+   },
+   {
     "timeVN": "24/12 22:30",
     "ts": 1798126200.0,
     "title": "Gold price rises by Tk1,575 per bhori after two consecutive cuts - The Business Standard",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXYybjBYaG5FMXAzaVQ0VHpuZUU3NlowWlh0V2pPUVBHV0pocUZ5YXgwZHd4TVFVX0dCTjd1T1o0dWJrZDc5b1FKSnctMTZZYXlSQ0N4ZG9BR0sxM1ZwdUlhNlllTnlVWmRPSVJRbkhHcmRPeVVDTTdkQWNoWHdyVDRDTjVqYnV0NVduWG8yU1NiWFVDcFNyUko0dnA?oc=5"
-   },
-   {
-    "timeVN": "24/12 22:29",
-    "ts": 1798126177.0,
-    "title": "Gold demand holds firm in India; China trade subdued ahead of holidays - Mining.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2g0S2pGNHI2Vjh3a1h3N0ROYkhIWVQ5czk4YTNhM2tVZDZLQXdnRGgzN25wUk1NM0p4ZEoxU2RKdndBaU1vNG54c2Q3SllhaHEtUm1NcGZVLUFGM2Zfa05veENJdldrTVJnRGZGRXZzRDVBZ3ZJZ3BobW1aZDhiYjZLbUc1NmRCbW1wQzhLemNSb3hJVHdwVm9XUFh6Zw?oc=5"
-   },
-   {
-    "timeVN": "24/12 21:50",
-    "ts": 1798123853.0,
-    "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait? - Livemint",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamk3dDlYSUFxcWdYa1pMMHNBVkRhaEVhMHhsWHk1MXdMMzF4bGFDV0dRdkI4ODBJRExZbUx2cXU5azZ0dGQybjlwUzFrU3dieHlNY2NXaG9ETnN2SHZPU2d3YVpkZnM3dWZ0V3NQWThEWjNaUXdvLUtEOEV1cXA4QUlGX25kWlBlRm5nWERxeTJIYzF5MjJRZlRmci0xWFVtX1NoQjdYSHNhYXgtbm5ZVHNLSnh3dGk0ZGNpRVdRRjZKdnhHTUFsdTVmTUpvQUNqZlN2RzVYZEtkaElxaDRYWWtzdTlTV3ZGX0lDRWV1TzBBZUVMR3c0YVNrQdIBgAJBVV95cUxOWWYxb0NJWG1RQ2U5bFJMSGhrdXB6ZzhRMndyRXJaVTk2MEwxZTdEVkNUanNtbUVLaUFWUmc4MnA3RlFCVk1McWZxeWtBZ19zMWtrNFMyMi15aFZkMDhwOWNic0lqUWFkZmVheFJDUk9JS19hZWVzX3FldlVWVTBmVUJRbXRjQ09tYlpqUWtXMW1JS1Y1YkUxbUpPOEpuMG5WZEtJZm93QnlmZXAycU1WaWNNeXdIZUdBX1NrNElNSTVBUDF2enA4ZnYxdzA4U2w4TGo3bFNzQ096TzJidTRQR2JsMjlicDJJU2xnT1M5anpIWXdmSTBpdk9Pb1VzVlA3?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -11.7,
+   "dev": -11.63,
    "slope": -47.9,
    "asof": "2026-12-24"
   }
@@ -1298,6 +1298,11 @@
    "date": "2026-12-24",
    "ctx": -2,
    "gold": -7
+  },
+  {
+   "date": "2026-12-25",
+   "ctx": -2,
+   "gold": -7
   }
  ],
  "zone": {
@@ -1305,7 +1310,9 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news(): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
