@@ -1,6 +1,6 @@
 {
- "asOf": "24/12/2026 12:54",
- "updatedMs": 1798091646032,
+ "asOf": "24/12/2026 14:05",
+ "updatedMs": 1798095915684,
  "context": [
   {
    "key": "fed",
@@ -481,7 +481,7 @@
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,661 USD, lệch EMA200 ngày -11.3%, EMA dốc xuống",
+    "status": "Vàng 3,668 USD, lệch EMA200 ngày -11.1%, EMA dốc xuống",
     "why": "Giá đóng cửa 24/12"
    },
    {
@@ -558,8 +558,8 @@
    }
   ],
   "trendInfo": {
-   "dev": -11.31,
-   "slope": -47.8,
+   "dev": -11.14,
+   "slope": -47.7,
    "asof": "2026-12-24"
   }
  },
@@ -1305,7 +1305,10 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news(): HTTP Error 429: Too Many Requests",
+  "news('gold+price',): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
