@@ -1,6 +1,6 @@
 {
- "asOf": "24/12/2026 11:57",
- "updatedMs": 1798088228168,
+ "asOf": "24/12/2026 12:54",
+ "updatedMs": 1798091646032,
  "context": [
   {
    "key": "fed",
@@ -407,14 +407,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTdvOE5mcWdQTXQ2Nzl2Mm5vT3JWZkJTc1lLT0JURmlfTmF4RmtwNUxLTThMUjRjeGQ0bjZKS0hLVnhPSTROLXBzZlBoRHpJWUMzSHphZUtMOEdiNTJfc1JRekY2X0FuNXl4U1B3OGxRQWpDUXNUbXJXWWczTmZDR3lwMV8?oc=5"
   },
   {
-   "timeVN": "24/12 10:49",
-   "ts": 1798084140.0,
-   "title": "Aflac Stock: 3 Key Takeaways Investors Should Know - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORndLOGlJSHVHTGs5b2IxQWhnVnFYa1NIaEdQc1lkY0dlWGtxVG1uTWl6WTJ5RFlCX19oeDFBWFhDT0Z1c1hWNFRpRUtWanR5dWpvZmNlQ082TVJkb0lDV2liX0xUNFotWXVHdUdINXY4VDdMb3FjTjBSSk1BdFNVcHFJa0F6UXhp?oc=5"
-  },
-  {
    "timeVN": "24/12 10:38",
    "ts": 1798083480.0,
    "title": "Commerce.com, Inc. Enters Into Agreement and Plan of Merger With Haveli Investments for $4.15 per Share in Cash - Nasdaq",
@@ -445,6 +437,14 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlREbnN6SUlVNDc0QU84UzJhM0hwYVlvMm9SM3pBQVFqVnZHY3ZfeVItUENFUTk3Mm44eWRYUkR5N1hnS3pwVFB4TlBSdG1iZjdtYy1xLU1OSEpaY0hNSXRfMGhZSkFPZ09rZENHUWlNNTQ5OVFTMlVmUkdXdW5mWldCOHhweEQ0cGoyVGhKN0lGemtSM2dXRml0WG00cDJqeGc1STNaclhXSWJRQ1hv?oc=5"
+  },
+  {
+   "timeVN": "24/12 10:18",
+   "ts": 1798082280.0,
+   "title": "Faraday Future Intelligent Electric Inc. Announces 1-for-80 Reverse Stock Split Effective at the Open of Trading on December 29, 2026 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkVUZVZXaGx2bHlfd3JVaXBCUHRYRHJYV3VKdDZxSkdPYzFHSmNGdTlsdWVaeFJlb0R2bW5LZnlQMHk2RHVESmxEVGpic0t1djhRblNLX2xENEkzdVoxVklVZHo0cnRzZ0ZwWXJwTkNOZWtBU1FvWS1Ba2xIQ0MtdDFRZ0hGbzAzT0pvNENoSzRNVlpWS1AybnI5LTNMSVNFVjFWakVNanpHRXlQYkVSemsxUFhRR0kwX3NIeldB?oc=5"
   }
  ],
  "trendInfo": {
@@ -475,13 +475,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.24, 1 tháng +2.3% (số ngày 24/12)",
+    "status": "Chỉ số USD 106.25, 1 tháng +2.4% (số ngày 24/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,654 USD, lệch EMA200 ngày -11.5%, EMA dốc xuống",
+    "status": "Vàng 3,661 USD, lệch EMA200 ngày -11.3%, EMA dốc xuống",
     "why": "Giá đóng cửa 24/12"
    },
    {
@@ -493,72 +493,72 @@
   ],
   "news": [
    {
-    "timeVN": "24/12 11:37",
-    "ts": 1798087070.0,
-    "title": "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities - Livemint",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcXNuSnFiM0h2Vm5HLXA1cFVEN3V2NFU0Vko3OGlzc25vaWhMVFVObXlQT1h0LUNqMEVuZFdrWVVXLTVhelloS04zamNhS1IyYWVETnZOdEgtYWZfZnRrYjZGQXBZLW9DeTRPY09xTnJqdlRuYWNqbnk2REpNVE1RZV9CRXI1UVFpLXR4eGZYRGZ1TTkyOHhYa0ZsaG5aY3k2QUNLY3BpZDlRckJvQTBvTHp2dW5meGc0UDZQNlhrbU5Sc1BHOGN2OHpIaV9qRUVyYzFVZFpRVWtkNTRZMUVhcmdVLTdMR1lhNHdvT1ZncVRwcU1mVVZIVFhCZ1ZSek1VOEIxX3lfNDkzUndTUFViLdIBlgJBVV95cUxQYmpxNmlpYUtlU2tJZHhtbVRSdnFyRDhzRUdPUmZQcHhMRUJNYXQtRU8welJ2S1dRcm5hSnJZby1tM0x5R050cmpuTEt5Ul9jSDFja3BNSkN1dGZKU0p5VUZ0dGgycUJLeUlFXzJWQ2didl9abkFQMlBfSHlPZU5UY1U0Slp6TzdvM2V1Vk9pLXhIamtPbVoydm12UmtPLVhzYWRWc0hROUNzMnRQZDlwT2JmY3VkVXdmN1ZfQzlld0tBdXNHYTRWMzkySkh5dGRhNU9nTVQ4VEtGU0JtMTU3Ry1NeTBRM1l6Rzh3MXFIOUlSRTBja1kydGl2anNTb2xKQWVocUc3WXFRSTF0RVRlOFpWYUZsQQ?oc=5"
-   },
-   {
-    "timeVN": "24/12 11:35",
-    "ts": 1798086910.0,
-    "title": "Gold price in India: Rates on December 24 - FXStreet",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZk90cmRpczVLa2VzaDNrZlE5YkpKdEtLX0lBX0NUYU5tQUtGa2lrS2F2QTdjQ2pJMUk2SGFVa3YyRkN0QTZRUTBFb1lqVGhFQ3dlNGlNdVhydGpuakxPOHVEcEdNQWVGZFRyZmlVckFDMWctTkpIdHhhd2xyMXc0ZXZERkZLM2FreGFCQ2NRT2FoOEo5a2RTVFowZ2dVYmIzN0hKTW93?oc=5"
-   },
-   {
-    "timeVN": "24/12 11:35",
-    "ts": 1798086900.0,
-    "title": "Gold holds near $3,620 as traders raise bets on January Fed hike - PRESS Insider",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSzZKSklkY1lfUjZXQ3ZMazNtWWl4WC1weEtRMWJETDhuLW5PVUY2VTU0b0I0MGpGMjluRWN6WUZHTUd1cWstMmVRaTZBZjR4c1RhXzZXNm9PRFY4MjYxZ19xclBTeEw5MXVrQkdWTVFGUmM?oc=5"
-   },
-   {
-    "timeVN": "24/12 11:29",
-    "ts": 1798086575.0,
-    "title": "Gold rate today in Vijayawada, December 24, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoOGVLVVlVX3J4SXlCTWp3cHBpTXhfZkRQRHh6Nkl6N1ZETUdmRkIzc1VaZW9MdW1PVTBBSGk2YXJuSVQtQ1kzN2JCSGgyc1JlQy02S21sbUxHUHV1MDdzSFpoUWI1d2VVS0tPcG1jaFdudVJsdmc?oc=5"
-   },
-   {
-    "timeVN": "24/12 11:29",
-    "ts": 1798086540.0,
-    "title": "Chennai gold price rises by Rs 640 per sovereign on December 24, 2026; check today's gold, silver rate - DT Next",
+    "timeVN": "24/12 12:40",
+    "ts": 1798090818.0,
+    "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach? - Livemint",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHNBbENSY0t4U1VKNEU3b1ExUi0ya1UtcGE2c3BIM1JkWVRpa3lFN3Y4bnJieDJYYms5OVEtN1ZzcjV1cTBidUMxeW5TRkZsUEpBM3dJemZYanl5Z0xTdjk3Mkx5REViR1p3dVVQcmIwMGEtOHhmMU1zaVFmNFJNa2lXV0p1eXVtd25xM01rd1VKUDJPeC1BSWtVMF9oU2duMmhzZXRncjdvZVk4dzFFcjhMMmhxcDhPcFp0SmhQZmU2ZlBOMWRzZ3YzM1FtLWPSAdwBQVVfeXFMTWNPeDB1STBlM0syUXQ2RUo3UTZQMGJLY3l1dUlSeGF6ZndoUUFkQUlQaC1UZTlGNHd4Zk8xTGJ5VWF3b3I0bG5mT3d2SUVHRi1McTVlWWEyMXVtNTZ3T0VxNjlKOG5laURTUVZLV1J5M2JNQzlKSWw1a3ltUDB1NW9sb3NrUDJXZkhIeUgzNW1iSmpQYVhiWU5FM0pVdjloXzZka1lyalcydFpYbUdZUnpCMkdTdEJwdHk1d19PYTRFRTljVmRfMEdsalNYMGduSnBxem1GMGJWbXpFbg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTVpCQkRvQ2RHdmtKVmFTNjBoX1pXUUY3YWU5bkpZamtPamJBZ00yNE9DZDczRWkzZUU1MlV3bnVSMFRyUWNYMlZfaS1Nd2Q4bDhsc0tCdHRqdnZpM3BXMzFjUTQ1RmtHdG81QXdYbUtVX194aV8wZ3poMkNRMEJ1Vmt5SjFsLXREMEdOSVEzbzN5d1JqRGxENGxLLVJqWllQZlo0SHg0X1V4eTA2U19SZy13TTJOLTk0c1N3ZkNlb1FvNXc2SW9JTlAxb21FNDJ4Nk9tamo2TjY5Q3pwUWI0bFZxQ3lRSlYyWnBoOFdhUE5Obk0zdC1IZtIB_gFBVV95cUxQWkJoNFc0WG52T3JkYzFKYTFmaTFYSXdDYmYxSGlUUERFbmYtZ19JSWJMblJEeHpGQnduY1B2WElpMU9VdXl6ZkZpeTJrbUtPZTN2U05vb0JjNHU4NFVxR1JXal82eFhMbVhnTUU4UmFvTXplMThHbFoyYkZ2RGQxVmVBRjJ0YW5GYndZYnR0QjlYRHVtQU0yVXJZeHUzbl8tSHdDYWxsX25kZUdkRWFFQVM2YkRnazR5cXlEYzBnYjJKLXZIaG9MVXd3eE54SmVwcjVkM1RKZlBzZl9ldjZqbk1pYlhOQVJHQnJzX042VTE2aDN0dW1udUZlbXNuQQ?oc=5"
    },
    {
-    "timeVN": "24/12 11:26",
-    "ts": 1798086360.0,
-    "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed - 24/7 Wall St.",
+    "timeVN": "24/12 12:35",
+    "ts": 1798090504.0,
+    "title": "Gold Set For Biggest Annual Decline Since 2013, Down Over 16% In 2026 - News18",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY2JlQ0tMdGdzV094SjJIc0wyXy1wcTNJeUl1bVUtZkpYT0U5RlB4X3A4Ym96LUVfeHNyeU9Cbmh2Q09KMlMxZDdZQVhQZTJfdlpXTHJmVmcxazRkSFBFMWhHWE5mRXppM0pIV3VtTzhSR2I2U1FZSTNTXzZrM3VGdEU4T2dwZ3JnUjYzNzlSX0ltYVhndm0zWWdjZklWYnFDb0xPbnFRSlFPcjVINDZYTmVNSm1mZjNRZzdHWDU2QXVPN3VEaUFLb2F30gHPAUFVX3lxTE1MNGhaMFE0eWF1Q2VxQXNZVTBlT0dSbWNJN24yUUdjOF9oSmpoSkZKeDNSMUdRbmttNUZraFU5bnV1VXBldlg0ZFEzaVl3YUQxZVM3XzR5ZEFKTmpGdmx4a0JZVTBhbVNsUHhuX1JmQmxCM3BaU1VaXzJ5MWhsU21HNWdIbXN1WFVlcHlKeWthTEd1Vko1TUg5dEphVy1kU1JfLUVkbFJPYnprQ2xoWVJ2Q3BnWE1od0hIT19JNl9oWWhDdGxuNHgwNFJBZ0dmVQ?oc=5"
+   },
+   {
+    "timeVN": "24/12 12:31",
+    "ts": 1798090296.0,
+    "title": "Gold price jumps Rs 2,500 per tola in domestic market - Khabarhub",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOeGk4aXJJM2NmQVNQSzI2cXBvTnhNWVVMQlZoQU1MUUt4dWU5aW8zdEhqRzQzSnJjUjN6X09IZHhfLWFVeHRyek9qTjY5SkNGRXhUTzJXcDNaZWpNNEc5elhDYlBlSVhXTUtCVlpKbEE0bnhpRmx6d2djTHZhR3pUWWQ3cnFHQkxrWmNkNHRXX0lkUmdvRnh2TXBQMzJnTFFoSHVJUVJGbHdRZEk2dmpzcVlSRFBxaTVHSW82amhNRjlnUjhaQ2VTUVhya2NIWmVOQ250QUtwdlVxWlVvdkJnbFROU0pGaEZTemR0VXhURFV5Vm92QnMwVlVDNk1vbTJYMUVNbS1DUlJRZTBrSlhVTko5b2RqNGRhNkE2WHVDc01SSU9UWTdVQ1VuTGZPVW52VTlKZWxYODVRUGs3QjhVNUhLb09SUG1mOWJtcWFZTEttSzkwTkpmbkJWOXEzMTNNT3Nj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TZ3REak1oMDhRclZzRnVDbGNhQzlxS2lVbE5zblJnQ0I1c0dfOVA2UDNqUk1KR2hkbXhEMGdxT3A5dnRONU1GdWkwbjctcXhDeHhyam1rWHI?oc=5"
    },
    {
-    "timeVN": "24/12 11:21",
-    "ts": 1798086086.0,
-    "title": "Gold and silver rates today (Dec 24, 2026): Why city prices vary across India - Mathrubhumi English",
-    "impact": 0,
+    "timeVN": "24/12 12:28",
+    "ts": 1798090080.0,
+    "title": "Precious metals rally across gold, silver, platinum, and palladium; the precious metals sector rises, led by Zhaojin Gold; buying sentiment in the spot silver market is moderate [SMM Flash] - Shanghai Metals Market",
+    "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFpUbnlCUmJrWEs3S0gxb1VocGxaSF92OW8xX2xEaTNUck8zS1JsZmNXWUJIUWZPVHI2UWtFUXptYlNtRlNBbTJGVVBQajByQ2VPRHN2MGVVNTRMOVAxQUZfOWNWUU5UTXpvb0o2UlJHYkFGbWYzX3I1RjBzYzhFU0hJTzlsWUhfTkc1MTV3QUhBaE1ZTkttTTQ0R2txeUZhSFFjYXVPTS0yNmYtYmItencyU1JTWE1TVkFFZ3pNR1d2SFXSAcgBQVVfeXFMTW1mWXFQcl92bXNkVGtsS1lFMmNKWlhyd1JNYzZwVWppcFVzUC1ydm8yYUZ3dkR2Wi10UVFDbEsxSGtxa2EwRHp0OThJRG0tNGNBQ0FzcHp2TFA5U0l5SFhxZTF5YnI2a0hGSFhhTkMwQVVhQUlWNVlfU2hyMWZsc3lsM3pFSDUxa1Y4dV9SajI4QmVUbjQxYjNiVXpNbFhrbUVRd2pDUEw3LUs2MjBnaVgycVBLSFZMT2V6V1piRzJGVzZkcmRMbGY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPYndSZTJqZHdRZVV6cmdiTGVGbERONkk3X2l5N0hjS0IzVHFuMGdXcXZjX2hLV3M4Q0JZUWwwVXlVd1BJekxZb0pzOEdQVEwyVHRqd0IwanpDSDRPY2lrdWxNcXgwMThCR1I4ejFoQ3VJY05YWmNUcG9hSFV4VXdGYW8zMXh6QzMxTW9fUE1LQmo3MV9HVjJjVmVnbUV0SDNrYTJDeUdLNEJpVkJzNFdOLVZfTHZwMXlLUklfVXlOekl3bjMxNEhzX1FZUDFyb21sTDZaMkxMbUxFM0Z6ZHNQcmtQOEJfeTF5aXNmQ2hURUJ0Mm9UMjVuak1hUml5a3RIMFpnUjdVLUs4TlY1bENRZl8zT3Myd3MycUdMR3NHdXYyRGtpUHRzaUNneEoyeFliclpNZzBMeFpuRzgtUGktZk9fVG1lNmh3dERaTnBPRE9xMkp4REJ5TldNMGxZdk1DV0pXODVPNHRfUTY1aEh4SmtR?oc=5"
    },
    {
-    "timeVN": "24/12 11:21",
-    "ts": 1798086081.0,
-    "title": "Gold (XAU/USD) Price Forecast: Buyers Defend Support as Recovery Looms - FXEmpire",
+    "timeVN": "24/12 12:27",
+    "ts": 1798090031.0,
+    "title": "Bajus raises gold price by Tk 1,575 a bhori - Daily Observer",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGk5NDhwODhIVmtaeVhFTVY5MWFCd0trOW9SWmVPNW1oNFE3R1FoQmFPTWIxM24taUlhaFRfbDRnZHVWQlgxLU9NTWI1WW4zYlVZM0FwamhJTTluVF9wY003c3FjZi1nd0s4V2plUm5RbUNlWmE1MkZvcjhaZzZ0dGVqcjE4SE9STzNWN3FMSVNVVDdQcjd3U3VWZnZtdXNaODJZanJCWWpiWXhRWmtVVVJ0RDBxdmF1WWc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RWGZaUUZVZVp4WjlDcU5WRTdiTTZOV3djR2ZwZUxtQzdFSThNMkxaWVBLdGxaSUtOWlZhZTJwY2g4NVA4Z3VvVjNB?oc=5"
+   },
+   {
+    "timeVN": "24/12 12:24",
+    "ts": 1798089868.0,
+    "title": "Gold Rate Today In Patna, December 24: Check 24K, 22K And 18K Gold Prices In Bihar Cities - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb0x4anBrNHVKUUJQMjBHYW93bmdFdzdIdlBIX1FBeTlSdG1LR1dncVFNaHlDdmI2QThETkNqaEQtbHgyRnhYWjRzeTljMXJiODlIVUdkbnZNWDJkeVpSOXpwMU5MXzRPbUR2dm9panhKbi14bWt0SjN2azgwSEpqR2s1QdIBiwFBVV95cUxNb2Eyb2RsODFIM29Ha0NWby1ONEN4R2Y3ajZKOUVTZktZTm1nMmV0QmxmX3RwY05VaGhmYWZDYllZSFAyQUQ4UncyN2pYX1p0VGhBcVB0SjlvYzVuRTB0YkVzd296MXJTQmVEUU5pOUplbUx4VW9xNnpzVEpOVk1FWV95bUNFaVJKbThn?oc=5"
+   },
+   {
+    "timeVN": "24/12 12:13",
+    "ts": 1798089228.0,
+    "title": "Gold rate today (December 23, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar - The Economic Times",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOMzB3OHJLQ19PcVpTeGFmNzhhRXRPYkNXZ0lGTkNjOVZyVVFSN3R3cjdOTnhEVkhkemNzcGd0UE5HTDVwUGRJbk8tQXlnSmd4U1JXdEYzN3pXYnNTWU9SY0JFVTZVb2xHdWN4bU9PZlliRWRIS19tMzdKRl9LaU55c3pQb01MVXBHQjM3ZzNBQVNyejRGN1pSbmZCeWo4cjM1MWd2OFJudDg1WmtPNDJuOHFCRXJCQmtqemRGT21Ha2w3UFlmR2F0bDFkdHlnUU41ZUgycmVaQXluUnV0bmg4S1FNMWhZS0xXamlqTTNFVUFCdHlpV3ZHRmtIcmkwdXZtMV9XVS04b0RSUGRKeENvQm1XdU5CRFJidFp3UkNwTV9hUWVuRV9sSGlYRVYwREQ2U3dBUVN5NE9fbDRxWXJ5eXN30gHHAkFVX3lxTFBSbEx6NkJncFFpampoWUZ3Zno0RC1GRU9aVGdfWmpBRUd6UzRQM3ZMX3laM0IxRXNCQndrLXhIWTA0eHR0Rk02SXB3bmRKQWV0QzljS2xVZzUxeTdVbkR0SERwQ2NYREJSazlGVEYyUXFCSm9tTHlYcDhxM19xOWJiWThlYnVaLS1GX1ZWMGlrbkFwR1JUZmljZFFnT2x5NS1zaEdyOVJOZlpPNjlLdlkyRGNHV1p5b19MR29WWTc4M1AzeXdkQ1piVUc3YlJBNVFEaUk3VjExRUdReHhjdUFHYTNqWjMyU2JJODUzYzItaVFKdC1MeTB5eDM2anF0eW5hVVI1aW4tQUlRNUVqM1dVR3YtNjdFbnNhS1FMR1FlekZRUDVQYmRvNjZ4Q1IxZDVBU2tTVHV6Um5SeVZCc3lza2JIOHBTdw?oc=5"
+   },
+   {
+    "timeVN": "24/12 12:12",
+    "ts": 1798089149.0,
+    "title": "Gold Rate Today In Kolkata, December 24: Check 24K, 22K And 18K Gold Prices In Other West Bengal Cities - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaWpTRlhqRnNTU0VEbHZFNXFqU3pNRTRrVktDX19yTnNtVTBXSDBrZWpPaEx0WWNnZmNwXzFidTNWZF9TaXN5TVpCemtOelVWdlM4OFZEQ0t1UE1tODZReDJaMWZpekxXNmVGaXdfVDBhSEd1dldPRVdLSDBydThGT1diYmdPRGswR0RWYV9lQTdsMHJaOC14QlREclhKbVA1cEpVcFEtUFppNXVVbklGMV9TWHY4ZkhwRHlKNVFONmNESjVKSDAtNFA0bm5GaWhkbzZIMVl1VGM1V0dl0gHkAUFVX3lxTFB0T3FGR0J5akZPOW1BQW83ZEtCbldXaWpndEljM2VyYWM2bUVocXFndWFMOGlidXFsdEVNeGQ1Tmd0bHl0T1hodFcycVlxS3Y5eU00Qll0eG5MNC1LZlBiSl8xcldqRDJJRUpfTlNSbDk0clpUd0pqY3g2d3ZFYUFJSVQ3cmo3SjZzLWJjU29YYnFtV2swblVEQVo3c0l1SnRtdVIzSG5TLUFBSHV5Q1pKNUQ4NXNkY0NxSEpVSkUwR01Lc1JFWTRwelJTQ21UNUQyaGpyOERwTVEwMXd5OWhYSjlRbQ?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -11.47,
+   "dev": -11.31,
    "slope": -47.8,
    "asof": "2026-12-24"
   }
