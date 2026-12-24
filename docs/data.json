@@ -1,6 +1,6 @@
 {
- "asOf": "24/12/2026 06:42",
- "updatedMs": 1798069325651,
+ "asOf": "24/12/2026 08:01",
+ "updatedMs": 1798074116001,
  "context": [
   {
    "key": "fed",
@@ -474,15 +474,15 @@
    },
    {
     "key": "usd",
-    "score": -2,
-    "status": "Chỉ số USD 106.35, 1 tháng +2.4% (số ngày 23/12)",
+    "score": -1,
+    "status": "Chỉ số USD 106.33, 1 tháng +1.9% (số ngày 24/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,641 USD, lệch EMA200 ngày -11.9%, EMA dốc xuống",
-    "why": "Giá đóng cửa 23/12"
+    "status": "Vàng 3,629 USD, lệch EMA200 ngày -12.2%, EMA dốc xuống",
+    "why": "Giá đóng cửa 24/12"
    },
    {
     "key": "other",
@@ -493,12 +493,28 @@
   ],
   "news": [
    {
-    "timeVN": "24/12 06:33",
-    "ts": 1798068788.0,
+    "timeVN": "24/12 07:07",
+    "ts": 1798070858.0,
+    "title": "Gold (XAU/USD) Price Forecast: Buyers Defend Support as Recovery Looms - FXEmpire",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGk5NDhwODhIVmtaeVhFTVY5MWFCd0trOW9SWmVPNW1oNFE3R1FoQmFPTWIxM24taUlhaFRfbDRnZHVWQlgxLU9NTWI1WW4zYlVZM0FwamhJTTluVF9wY003c3FjZi1nd0s4V2plUm5RbUNlWmE1MkZvcjhaZzZ0dGVqcjE4SE9STzNWN3FMSVNVVDdQcjd3U3VWZnZtdXNaODJZanJCWWpiWXhRWmtVVVJ0RDBxdmF1WWc?oc=5"
+   },
+   {
+    "timeVN": "24/12 07:07",
+    "ts": 1798070858.0,
     "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm - FXEmpire",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpfbHdYMDU2SndCclpVQWxTYVYyWFBjMlBDNG5yX1YzQWZBajBYTnBUTnlhZXl1ZlBfZF95NlFPdkRrdl9sei10Vk90V0dhWUtrc1UtSmZuVEllNFNOaThaSHJaeHRQbW0tWHU3UFl2eGtSNzdsVW9FREt5T0dueXFwQ1FocjF5QlBGeDQtemZ1ZHlYdnNvMUFWc1g4WDBJRnZVSHNVQ3pYWTZ6WTRoVE9YdmdRU0hCY29NQ2YyZF9wc1V3?oc=5"
+   },
+   {
+    "timeVN": "24/12 06:41",
+    "ts": 1798069260.0,
+    "title": "Robert Kiyosaki Told CNN in February 2009 to Look at ‘Buying Gold if You Have a Lot of Money.’ $100,000 in Gold the Next Day Grew to About $370,600 - 24/7 Wall St.",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPT01kX1ZIenNvbmdtOEwwNnYtMlJoai03emlKdkhMa0NZZ2FORUFZUG5wTEwwWkZkdHpCM1BaY0pMN2htWV9BMU16Uk0zbzlOeTNXZWtCMWdsOEFUaWh0Z1ZKQ1dXMkxuM2lTLVQ5cjZkVkxzRlZLMFhkaFVmRGhLY0tmZ1BjYnJRSW5tTkRoYzFjbnhKYUxDYjJfeTNYNm45bDVqUi15REZsSm1acEoxMlNrR2d0bkZCaExZSjIzYV9mUUxIUnI1aTdUd0huQnVzeVpzWGVJVDA1TklRdXJtRVE5eXJ4d1R3UENkcVY2NWdNQ3lrbnhVQ2J1WXZLTWNIWVFtUWhjN2pvMnA3cHMyVWxJR0Vxb1d6ekhV?oc=5"
    },
    {
     "timeVN": "24/12 06:19",
@@ -525,14 +541,6 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGxHNUdwbl9UN0pVUXlKRzVJMWhJbWNFOVdsQUU4RGg0YmwtMU9tY1M2dHV6b2dQR01ENHY0ZExka3FrazcybWlIWHhTQTdxQ01Gak5MQ3BFYmoySlVnNG1CTU1zTWdFUFI5dXlyalJxcElTWDhHLXNtUS1VdndCSU1maFlMOU9QOFRKenBoeTlTZ0V5VzN3SkVPeWNCUQ?oc=5"
    },
    {
-    "timeVN": "24/12 05:50",
-    "ts": 1798066210.0,
-    "title": "Gold (XAU/USD) Price Forecast: Buyers Defend Support as Recovery Looms - FXEmpire",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGk5NDhwODhIVmtaeVhFTVY5MWFCd0trOW9SWmVPNW1oNFE3R1FoQmFPTWIxM24taUlhaFRfbDRnZHVWQlgxLU9NTWI1WW4zYlVZM0FwamhJTTluVF9wY003c3FjZi1nd0s4V2plUm5RbUNlWmE1MkZvcjhaZzZ0dGVqcjE4SE9STzNWN3FMSVNVVDdQcjd3U3VWZnZtdXNaODJZanJCWWpiWXhRWmtVVVJ0RDBxdmF1WWc?oc=5"
-   },
-   {
     "timeVN": "24/12 04:47",
     "ts": 1798062438.0,
     "title": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report - Kitco",
@@ -547,20 +555,12 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUVmb0Q5ZG00Wi1wY3B3QTRZeTh0LVQ0WjV4RW5COGlYdFNYNmZlZUZhM1pIZXRIMmprR0pEc2FDR3FQeHFtMy0tWmZkc1B1ME5tZkZZbHFnZjBWckRCZTRVWUxJTng0RE8yYk1VZU1HU3dWOW9ES0M1STA2aURkTQ?oc=5"
-   },
-   {
-    "timeVN": "24/12 04:31",
-    "ts": 1798061474.0,
-    "title": "Diamond Source Jewelers Explains Why Gold Value and Jewelry Prices Are Moving Apart - The Manila Times",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTkpLWk5TN19GdWdaWTExNHlVVHhCZ1QzRFFyYVJvVTBmd2dudGIycVZUXzcxazlnX2ZkTnhaS3RCWGNWX3pkYVJWQmJhOXNSWG9pS2s3eTF6dVhSRHcteG01SFlDcU9TaU8wUEM4S2RlYTQwcno3ay1MWS1ZM19RRHRWYWFQQzNyaTEwdlNxUTZ1N3I3Qnp6ZTcyektNbTlCbDkyc2JzbjhKdEpwNDRob3RDb2dZaU1DNkRELXphYURuY2xtNHpBNEk0M2lmSGVDZ1EzM1RuUHhpbzV6ZVlQTC1zMkZfQjJJNGlYY2hB0gHzAUFVX3lxTE9qSjN0amRiV0xCcC10NlpYbHd3V1hPZXdCRm1wbkJSTXNMeEVBQm9uMjNJNVBvenVSV0swNE54a0xUbEZ6U0RpTlVwLVBjcmtwXzhfUENaY21EaUZsTl9QVUFYaUx4RDY1NGNESEhyMG1WTzMxdGJZckZxWXBFLUlGU0w1d05GTk95SUptbWwzVjUzLWJVRVNQX3loRGVhWUpCYmxFUzcxb0hQM1h6ZVFua2xWemV3b1c2ZEpCVjlpZVNDWFhvNTBzaHk2Zk9ONTZjdFBCRDRfNi1CMHBYSlBiZUVYNTJMS2NsaFU0dVBJUDM4WQ?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -11.89,
-   "slope": -47.2,
-   "asof": "2026-12-23"
+   "dev": -12.2,
+   "slope": -47.3,
+   "asof": "2026-12-24"
   }
  },
  "history": [
@@ -1297,7 +1297,7 @@
   {
    "date": "2026-12-24",
    "ctx": -2,
-   "gold": -7
+   "gold": -6
   }
  ],
  "zone": {
@@ -1305,7 +1305,9 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news(): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
