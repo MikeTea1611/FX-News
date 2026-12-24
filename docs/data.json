@@ -1,6 +1,6 @@
 {
- "asOf": "24/12/2026 14:05",
- "updatedMs": 1798095915684,
+ "asOf": "24/12/2026 15:16",
+ "updatedMs": 1798100161782,
  "context": [
   {
    "key": "fed",
@@ -383,68 +383,68 @@
  ],
  "news": [
   {
+   "timeVN": "24/12 13:49",
+   "ts": 1798094940.0,
+   "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1hfVVJPWWxIV0hidEI2Y29IYkNnX3lJUm1BbVJqZEYzX1p5YXRBMEpLYkt4VXk4N3UyR1FKQmZVT3pIYUM0c1RpWm93TnNORjZhbi13UnN5U1VsUnh0Q3V3ZHBSUlhsRnc4TTZoQUxwNjY3bl9SS2VhalV6dkJpMjVSalhwcHp1NTZRUGV0RV9qMktJVnZ1YjZRYlIzN1NT?oc=5"
+  },
+  {
+   "timeVN": "24/12 13:49",
+   "ts": 1798094940.0,
+   "title": "4 Reasons Netflix Could Be a Big Winner in 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ybGFQTTZVTnN2MXV0LThMSXNXR0pMZ2hzLUhZRnNhVl9KbDBKa3AydFpVUXVoanNnd3BCNG52RkNLVV9ZMm9JOHRHZW1JalRXdjZfcExRMlRwVTd0YUhPMXk5LS1mV0laYVNKUUxUdGdfNjI1ZjA1Vl9DaER3N00?oc=5"
+  },
+  {
+   "timeVN": "24/12 13:07",
+   "ts": 1798092420.0,
+   "title": "Vistagen (VTGN) Falls 28% With 1-For-30 Reverse Stock Split Effective From Dec. 28 - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWk0ZkpTb0NGXzFYaWNHUmIySFpnaUh0NFZpWGVsMEVwVUhQelhUU0N2M1duSVZYVWcyTlhaODQ3QzZnbjdMdVM4MzE4NWM5M1F5VllnTlNaZUZsMVFQRVRpNHpKZDZBckNJSGZ4MEFDMjltMlg0cV9qZWQ5R0lDbHBDUnJGRmFTUFdiTlpFdmZYLVhabWJSdHFibXQ?oc=5"
+  },
+  {
+   "timeVN": "24/12 12:33",
+   "ts": 1798090380.0,
+   "title": "Zacks.com featured highlights include Chatham, ZIM, OptimumBank, Avnet and Sanofi - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXZDTXNoSHU3REJNcXNsSkJSdmFrQVpLcjUxakhWM2tOYkpMWmtsWU4tQ2Rva1VNeE9WelNmT3ktY1R0M2lFVndlZUt1a216X3JaQmdXUURsbzI4VzJIMm84NVZqS1RQMVpYdWtQX0wxUTlfYktnTVNDV09Ic1lmNGUzOTBtOE5EUnF2aTJUQUUzUWREWnM1eVU3WE44SWFKMFR0bG80U1RCak1CSVE?oc=5"
+  },
+  {
+   "timeVN": "24/12 12:18",
+   "ts": 1798089480.0,
+   "title": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlBMQWgtS3U5WVpER3F5RjByRktsaXdBWUZjeTd6Q3I1WlhqZW5qU0c1c1ozQ05VanNFb09BXy1laDlMdWVaTUhyaUdCVHlnUlJjTnNiNmFDa19HazV5eEU2M0JpanlQcmFUVTZXd3VhcHU2SDJ1S190OHNmNndmQV82UU1yTXZGOTctTnl1bm90WnhOUF9WMTNnTGdUZlJKamxaekdmUWV4bkVOSk9V?oc=5"
+  },
+  {
+   "timeVN": "24/12 12:07",
+   "ts": 1798088820.0,
+   "title": "The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEJYMGxBZ3BjUDd5SllDZDExWWdFSzlCUGt0UzRlc1U4U2hYQXNrcC02VzU5aldYX0lwNHE3RmZqOEFNSFZaZFhCZ1U1eENSWmFCbGtEY3BVckRET194S1pYS0ItQy1ZOTQwa1FVSGNmaUo4NS1iVndLdDVnaEJiSERnYWF6U2ktRjNrX3A1Y2cwN3hnZkd6UU83bHRuNlpUWmZjejFHNERUTkNBNVFyMk9mY3RQdw?oc=5"
+  },
+  {
+   "timeVN": "24/12 11:54",
+   "ts": 1798088040.0,
+   "title": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmZHcXZwNnVlS3dSTW9XNmkwVG5mcXFmWWFnMWhPZjIxWWcyVUxrc09SQ3hTRVJSaFI4MXlMZGxRQjY1b0FmNEFTUlNhQjdYOU5aa0NIQ3ZhNVhYLVNYUlVmSTZ1UWE3TzJGY3VpTzFtRXhyTkNyNmNNQTMxUFYxbDVTOUdnUC1UZU9zUExtTWhLY2d0YVNnRTRPUmpRdFdKR1I1cWREOWpvOUJxZE9WdnVIcWNFbGxrb1F3RUFR?oc=5"
+  },
+  {
    "timeVN": "24/12 11:20",
    "ts": 1798086000.0,
    "title": "Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2tpZG92b1FpOVdhMUlNazZrMnJzdWxJWmlPY3RaOV9MRXl3bXB3QTZCS0FMR29NTm51U3ZTaGhkOF9xa191Slh3MUNfVU1JSFJtWWpCTzI5OXRMVm42YThJbFdlbWpSNFFlczM0Q2UydnpGZEgyM0xta2d3bVRKd29VdHBBNUhDRDd0eEZCTVBBS2U1WHdxbHI0dXBxQk0wWTJxaWF3Zw?oc=5"
-  },
-  {
-   "timeVN": "24/12 10:50",
-   "ts": 1798084200.0,
-   "title": "CME vs. PayPal: Which Stock Is a Better Buy for 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oMzhkOHRTYVVlcW16SVA1a21MVFlwMEpuVW9uN3JEdkpWdHV3YURQRTJ0Q2RodWw4Y1dZcVAzNm5laVUwbnMweDU0ZUZ2SUE2eVB6SmM3SVJvMWpicjFTWS16WlJaQUNWSS1GamV1OEFJYmo4R1huWHFEa3plUQ?oc=5"
-  },
-  {
-   "timeVN": "24/12 10:50",
-   "ts": 1798084200.0,
-   "title": "Is Sandisk Stock a Buy at About 70% Below Its June Peak? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTdvOE5mcWdQTXQ2Nzl2Mm5vT3JWZkJTc1lLT0JURmlfTmF4RmtwNUxLTThMUjRjeGQ0bjZKS0hLVnhPSTROLXBzZlBoRHpJWUMzSHphZUtMOEdiNTJfc1JRekY2X0FuNXl4U1B3OGxRQWpDUXNUbXJXWWczTmZDR3lwMV8?oc=5"
-  },
-  {
-   "timeVN": "24/12 10:38",
-   "ts": 1798083480.0,
-   "title": "Commerce.com, Inc. Enters Into Agreement and Plan of Merger With Haveli Investments for $4.15 per Share in Cash - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUVtdzJBdGlmam1SRlZCUjdUVXphQjFyam1mR2duNzFpUDJnNURMYmxtbm50UG5FMlJ4aTJyeXdHT2ptdW1QS3NELW5Tb3NHYjdwYlNvY3cxS0N2RnVhdWJHSzlYRVVtYzR1QXNMZVZFT09fT01fRFpuOVhCZWFtYkZLQXBHeGh5ckFTNTJTUGtNMHJvVDEtaDFGQ3JFM08tNmRKQ3hFVkd2WS1YZXJrMlFHS2Q?oc=5"
-  },
-  {
-   "timeVN": "24/12 10:28",
-   "ts": 1798082880.0,
-   "title": "SKYX Platforms Corp. Files Form 8-K/A to Include Financial Statements for Acquisition of Deako, Inc. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDlwYldPS2lHUXkzb0s5SlBvV3hMV0ZTVVE1U3hUbkNENE9nMjdvQ3NXVmxud0o5d28yR0U3ZDJXUWJQaEZyNUFoQlAtMUt4NWZCM2s2eVVEcjdGa0xNM09FY1hOVHhQcjE4T2xtU3R2ZFdKVWloTmJYcnVmM0NmQVFfUVdqWi04bmNQX1htT1dRQmV1SzA2V3FMeU9zdjM4ZElaaG02VHZ2c1hHdVF3bTRaT0NxMzNN?oc=5"
-  },
-  {
-   "timeVN": "24/12 10:28",
-   "ts": 1798082880.0,
-   "title": "Alico, Inc. Announces Chief Financial Officer Departure and Appointment of Principal Financial Officer - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazhNQTlrRk5XM0pMWHdxYURUaEp0VjZxdkVJYzhOSzhyZkxSMG9JbUIwQXVEcVVjcWxIYUZsVlZOQS1GN3FyTkpRYXdqZFpYbTBuNUdkSEpZa1JNR3RzSW1YSGJVS0hJSXhGaUxDU2FqNW1aNUFUNzFON005anVEdXZUdFpTRVZlNFdsdllERG9DcUZxNTlsWThZVzQ1bzFlV3Z4SkxQOXQ0elBkaU1XcjJEOVhmNVBGTFFsM1B3?oc=5"
-  },
-  {
-   "timeVN": "24/12 10:18",
-   "ts": 1798082280.0,
-   "title": "Sui Group Holdings Limited Received Nasdaq Minimum Bid Price Deficiency Notice - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlREbnN6SUlVNDc0QU84UzJhM0hwYVlvMm9SM3pBQVFqVnZHY3ZfeVItUENFUTk3Mm44eWRYUkR5N1hnS3pwVFB4TlBSdG1iZjdtYy1xLU1OSEpaY0hNSXRfMGhZSkFPZ09rZENHUWlNNTQ5OVFTMlVmUkdXdW5mWldCOHhweEQ0cGoyVGhKN0lGemtSM2dXRml0WG00cDJqeGc1STNaclhXSWJRQ1hv?oc=5"
-  },
-  {
-   "timeVN": "24/12 10:18",
-   "ts": 1798082280.0,
-   "title": "Faraday Future Intelligent Electric Inc. Announces 1-for-80 Reverse Stock Split Effective at the Open of Trading on December 29, 2026 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkVUZVZXaGx2bHlfd3JVaXBCUHRYRHJYV3VKdDZxSkdPYzFHSmNGdTlsdWVaeFJlb0R2bW5LZnlQMHk2RHVESmxEVGpic0t1djhRblNLX2xENEkzdVoxVklVZHo0cnRzZ0ZwWXJwTkNOZWtBU1FvWS1Ba2xIQ0MtdDFRZ0hGbzAzT0pvNENoSzRNVlpWS1AybnI5LTNMSVNFVjFWakVNanpHRXlQYkVSemsxUFhRR0kwX3NIeldB?oc=5"
   }
  ],
  "trendInfo": {
@@ -481,7 +481,7 @@
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,668 USD, lệch EMA200 ngày -11.1%, EMA dốc xuống",
+    "status": "Vàng 3,669 USD, lệch EMA200 ngày -11.1%, EMA dốc xuống",
     "why": "Giá đóng cửa 24/12"
    },
    {
@@ -558,7 +558,7 @@
    }
   ],
   "trendInfo": {
-   "dev": -11.14,
+   "dev": -11.12,
    "slope": -47.7,
    "asof": "2026-12-24"
   }
@@ -1306,7 +1306,6 @@
   "pending": []
  },
  "log": [
-  "news(): HTTP Error 429: Too Many Requests",
   "news('gold+price',): HTTP Error 429: Too Many Requests"
  ],
  "sources": [
