@@ -1,6 +1,6 @@
 {
- "asOf": "24/12/2026 10:54",
- "updatedMs": 1798084442825,
+ "asOf": "24/12/2026 11:57",
+ "updatedMs": 1798088228168,
  "context": [
   {
    "key": "fed",
@@ -22,15 +22,15 @@
   },
   {
    "key": "ai",
-   "score": 2,
-   "status": "Nasdaq 100 so với S&P 500 trong 1 tháng: +4.1 điểm %",
+   "score": 1,
+   "status": "Nasdaq 100 so với S&P 500 trong 1 tháng: +2.2 điểm %",
    "why": "Đo sức mạnh nhóm công nghệ/AI bằng chênh lệch hiệu suất"
   },
   {
    "key": "trend",
-   "score": -1,
-   "status": "Nasdaq 100 lệch EMA200 ngày -1.1%, EMA dốc xuống",
-   "why": "Giá đóng cửa 22/12"
+   "score": 0,
+   "status": "Nasdaq 100 lệch EMA200 ngày +0.2%, EMA dốc xuống",
+   "why": "Giá đóng cửa 23/12"
   },
   {
    "key": "other",
@@ -383,74 +383,74 @@
  ],
  "news": [
   {
-   "timeVN": "24/12 10:08",
-   "ts": 1798081680.0,
-   "title": "iSpecimen Inc. Enters Into Exchange Agreement and Amends Series D Preferred Stock Terms - Nasdaq",
+   "timeVN": "24/12 11:20",
+   "ts": 1798086000.0,
+   "title": "Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0cwbDN2Z08zb2lkalJIeHdJNWFWMUJsWG9YTndQU25LckJDYk9KZTdHXy13YXR0ZjlxUDdPM1NIQTgyV1MwZWNKWGVWOG4zLVZYX19qRjBIOFdtVU9xc2dfSFpvMU9ta0xWMTdsWEdZV3ZXZ1ktT3Fwb1JrRG9QWVhURGdQaWxyREJNeWUxUkRxUGZJdU9OU2UxSFh1bGRUcXRUU1ptaWJXVm5nUXg2R3lSMA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2tpZG92b1FpOVdhMUlNazZrMnJzdWxJWmlPY3RaOV9MRXl3bXB3QTZCS0FMR29NTm51U3ZTaGhkOF9xa191Slh3MUNfVU1JSFJtWWpCTzI5OXRMVm42YThJbFdlbWpSNFFlczM0Q2UydnpGZEgyM0xta2d3bVRKd29VdHBBNUhDRDd0eEZCTVBBS2U1WHdxbHI0dXBxQk0wWTJxaWF3Zw?oc=5"
   },
   {
-   "timeVN": "24/12 10:08",
-   "ts": 1798081680.0,
-   "title": "Aurora Cannabis Inc. Announces Voting Results from Special Meeting - Nasdaq",
+   "timeVN": "24/12 10:50",
+   "ts": 1798084200.0,
+   "title": "CME vs. PayPal: Which Stock Is a Better Buy for 2027? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT3A0cVlYUkVMSklXRVctQ1hPSVJta1JjdnoteGxSVW5FbG1fRTAweTB3ZS11bmNNYnYzQVlKWHdfMVZDLUVQcVoySzFDbk5ZQVV3cUlyWFdyaXlyMVRkRjIzSzIyMmRObHdpS1VrSHB0SE9OQnZKV1RrWVVqa1BVZGNHbWpMajJZdmdrYS11X25yZkc3cFU0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oMzhkOHRTYVVlcW16SVA1a21MVFlwMEpuVW9uN3JEdkpWdHV3YURQRTJ0Q2RodWw4Y1dZcVAzNm5laVUwbnMweDU0ZUZ2SUE2eVB6SmM3SVJvMWpicjFTWS16WlJaQUNWSS1GamV1OEFJYmo4R1huWHFEa3plUQ?oc=5"
   },
   {
-   "timeVN": "24/12 09:58",
-   "ts": 1798081080.0,
-   "title": "Goosehead Insurance, Inc. Announces Third Quarter 2026 Results - Nasdaq",
+   "timeVN": "24/12 10:50",
+   "ts": 1798084200.0,
+   "title": "Is Sandisk Stock a Buy at About 70% Below Its June Peak? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVQ2TERoSHJNd0NMQ2hOVkhCSnlEOVFrNl9RUTQ4a0drOU10U3VYOHoxNE9JVzFyUFRCMEM5WUNqSXZUSnBwNkpNM1hPbGxLNDAtRDBsMFBfamNvc0ZtOTA0OWo5TkNuUHg3ZlEySldxQVktZmdrWWdmcmhaaFlLNm9MWGFWdWF4MGotMVZQbEtUeWJEcWZN?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTdvOE5mcWdQTXQ2Nzl2Mm5vT3JWZkJTc1lLT0JURmlfTmF4RmtwNUxLTThMUjRjeGQ0bjZKS0hLVnhPSTROLXBzZlBoRHpJWUMzSHphZUtMOEdiNTJfc1JRekY2X0FuNXl4U1B3OGxRQWpDUXNUbXJXWWczTmZDR3lwMV8?oc=5"
   },
   {
-   "timeVN": "24/12 09:58",
-   "ts": 1798081080.0,
-   "title": "3 Key Takeaways Investors Should Know About OUTFRONT Media Stock - Nasdaq",
+   "timeVN": "24/12 10:49",
+   "ts": 1798084140.0,
+   "title": "Aflac Stock: 3 Key Takeaways Investors Should Know - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUpYVUFSQnBBZUYxUzVYYlFwMHVleHNseW9EM1dzUlNFdDlTTGtHdWY5TWs2Z3VPaXh2N3pNUThzXzFWZ0R1MlJIWG1UdUgyQUFrai1mY1VPUHZBU0s2ZmxQSWJmN0libUdndUJMajBFVWNSZjFCdzFSRURsRVM5ZnR2RHdfRmtxVGFJeXZOUmZqS0RwQXR0S0p4UVA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORndLOGlJSHVHTGs5b2IxQWhnVnFYa1NIaEdQc1lkY0dlWGtxVG1uTWl6WTJ5RFlCX19oeDFBWFhDT0Z1c1hWNFRpRUtWanR5dWpvZmNlQ082TVJkb0lDV2liX0xUNFotWXVHdUdINXY4VDdMb3FjTjBSSk1BdFNVcHFJa0F6UXhp?oc=5"
   },
   {
-   "timeVN": "24/12 09:58",
-   "ts": 1798081080.0,
-   "title": "Organigram Global Inc. Shareholders Approve Aurora Cannabis Acquisition with 95.48% of Votes Cast in Favour - Nasdaq",
+   "timeVN": "24/12 10:38",
+   "ts": 1798083480.0,
+   "title": "Commerce.com, Inc. Enters Into Agreement and Plan of Merger With Haveli Investments for $4.15 per Share in Cash - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcE1OOE9YVURwVDdjdEJvSC15aUE4ZjMyQWd2VEdUZUt3MWphcWhvZ1NOOUswSWpGMFFrNmFhX0UtY25YQTZteE5QTWpwc2ZUSzhiYlBTLVlEdFR4RnFXclZYUGgxUkNwRVRQT0VCM0lLSnVoNHhPODBEREJTZzhVY0xqM01rbjMyMTlpelFaTkVjaGZfd3BXV1BBei1UUDlsRUhuWEM2aVc2U0hQdUR4UUlMcHFaTWZzNHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUVtdzJBdGlmam1SRlZCUjdUVXphQjFyam1mR2duNzFpUDJnNURMYmxtbm50UG5FMlJ4aTJyeXdHT2ptdW1QS3NELW5Tb3NHYjdwYlNvY3cxS0N2RnVhdWJHSzlYRVVtYzR1QXNMZVZFT09fT01fRFpuOVhCZWFtYkZLQXBHeGh5ckFTNTJTUGtNMHJvVDEtaDFGQ3JFM08tNmRKQ3hFVkd2WS1YZXJrMlFHS2Q?oc=5"
   },
   {
-   "timeVN": "24/12 09:58",
-   "ts": 1798081080.0,
-   "title": "Aurora Shareholders Approve Arrangement with Organigram; Election Deadline Set for December 30, 2026 - Nasdaq",
+   "timeVN": "24/12 10:28",
+   "ts": 1798082880.0,
+   "title": "SKYX Platforms Corp. Files Form 8-K/A to Include Financial Statements for Acquisition of Deako, Inc. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQXzlDaXltY1JGaUN2eFN5UmNyZDU5dEpuQ3lqbmNSLXBucklXOWRfck5QVHpmclBWbm8xdkF4eDU4Y1lELXZNQm5vXzJPa2YtWDhWLTlxbnRnZy1GazdRX2poaU01bzhUZ3ZMaUU5bmVRRDBDdkRVVHdZVnpSZThEU0hCcUF1MlFJRmZ2Ym9OLTFuM1ptWHRtcUdyWWM1RlNUN1hRdWNzNnNDMmJ6OGxGX2NYOUZzbVM1R2d2WlRB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDlwYldPS2lHUXkzb0s5SlBvV3hMV0ZTVVE1U3hUbkNENE9nMjdvQ3NXVmxud0o5d28yR0U3ZDJXUWJQaEZyNUFoQlAtMUt4NWZCM2s2eVVEcjdGa0xNM09FY1hOVHhQcjE4T2xtU3R2ZFdKVWloTmJYcnVmM0NmQVFfUVdqWi04bmNQX1htT1dRQmV1SzA2V3FMeU9zdjM4ZElaaG02VHZ2c1hHdVF3bTRaT0NxMzNN?oc=5"
   },
   {
-   "timeVN": "24/12 09:48",
-   "ts": 1798080480.0,
-   "title": "Nuburu, Inc. Announces Postponement of Annual Meeting of Stockholders - Nasdaq",
+   "timeVN": "24/12 10:28",
+   "ts": 1798082880.0,
+   "title": "Alico, Inc. Announces Chief Financial Officer Departure and Appointment of Principal Financial Officer - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHBwcVZrOXNuQU9mNlIwdFQwTEUxSkZyd3hySE41emoyaDY1VXk1b2F0dk5kUWwxUFU4OHROQl9Oa0s2X0t3aXpGNUk2T0xESGgwRE9qaFBLOEpwOEJRZ0sxcXJSNmk2YzZ2a1pNSmdpa081bml3dVRqQUpUOXB0ZGFNX0s3SUdkb2RmZTdkT3QyOUo4NWJteQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazhNQTlrRk5XM0pMWHdxYURUaEp0VjZxdkVJYzhOSzhyZkxSMG9JbUIwQXVEcVVjcWxIYUZsVlZOQS1GN3FyTkpRYXdqZFpYbTBuNUdkSEpZa1JNR3RzSW1YSGJVS0hJSXhGaUxDU2FqNW1aNUFUNzFON005anVEdXZUdFpTRVZlNFdsdllERG9DcUZxNTlsWThZVzQ1bzFlV3Z4SkxQOXQ0elBkaU1XcjJEOVhmNVBGTFFsM1B3?oc=5"
   },
   {
-   "timeVN": "24/12 09:48",
-   "ts": 1798080480.0,
-   "title": "Canopy Growth Corporation Announces Resignation of CFO Thomas Stewart, Effective January 15, 2027 - Nasdaq",
+   "timeVN": "24/12 10:18",
+   "ts": 1798082280.0,
+   "title": "Sui Group Holdings Limited Received Nasdaq Minimum Bid Price Deficiency Notice - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaVpnNmlENHV4cmhyYl9acjdMYkVxUjk5dk1hOVdhN0U5OUtvZlJkd2tVdlpSMExiZTA2cXAxWWdLVGJSU1JmU1RlQ1hfNUNnTFRJQ3ZOaHlMcllRVWU5RjRDMGI3Tm1vNW45R3FLaUJzMVBTUkVIWERRZWZ4Vmk0RzRpcEVRMjN3OW10MFZsN3AxMFJxSkQ1MFpQSE5wWkw1WnNycUd4enRVcjNTNENDYmc5Vl9aaE9KOFRz?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlREbnN6SUlVNDc0QU84UzJhM0hwYVlvMm9SM3pBQVFqVnZHY3ZfeVItUENFUTk3Mm44eWRYUkR5N1hnS3pwVFB4TlBSdG1iZjdtYy1xLU1OSEpaY0hNSXRfMGhZSkFPZ09rZENHUWlNNTQ5OVFTMlVmUkdXdW5mWldCOHhweEQ0cGoyVGhKN0lGemtSM2dXRml0WG00cDJqeGc1STNaclhXSWJRQ1hv?oc=5"
   }
  ],
  "trendInfo": {
-  "dev": -1.06,
-  "slope": -108.6,
-  "asof": "2026-12-22"
+  "dev": 0.15,
+  "slope": -97.4,
+  "asof": "2026-12-23"
  },
  "gold": {
   "context": [
@@ -481,7 +481,7 @@
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,649 USD, lệch EMA200 ngày -11.6%, EMA dốc xuống",
+    "status": "Vàng 3,654 USD, lệch EMA200 ngày -11.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 24/12"
    },
    {
@@ -493,73 +493,73 @@
   ],
   "news": [
    {
-    "timeVN": "24/12 10:41",
-    "ts": 1798083692.0,
+    "timeVN": "24/12 11:37",
+    "ts": 1798087070.0,
+    "title": "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities - Livemint",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcXNuSnFiM0h2Vm5HLXA1cFVEN3V2NFU0Vko3OGlzc25vaWhMVFVObXlQT1h0LUNqMEVuZFdrWVVXLTVhelloS04zamNhS1IyYWVETnZOdEgtYWZfZnRrYjZGQXBZLW9DeTRPY09xTnJqdlRuYWNqbnk2REpNVE1RZV9CRXI1UVFpLXR4eGZYRGZ1TTkyOHhYa0ZsaG5aY3k2QUNLY3BpZDlRckJvQTBvTHp2dW5meGc0UDZQNlhrbU5Sc1BHOGN2OHpIaV9qRUVyYzFVZFpRVWtkNTRZMUVhcmdVLTdMR1lhNHdvT1ZncVRwcU1mVVZIVFhCZ1ZSek1VOEIxX3lfNDkzUndTUFViLdIBlgJBVV95cUxQYmpxNmlpYUtlU2tJZHhtbVRSdnFyRDhzRUdPUmZQcHhMRUJNYXQtRU8welJ2S1dRcm5hSnJZby1tM0x5R050cmpuTEt5Ul9jSDFja3BNSkN1dGZKU0p5VUZ0dGgycUJLeUlFXzJWQ2didl9abkFQMlBfSHlPZU5UY1U0Slp6TzdvM2V1Vk9pLXhIamtPbVoydm12UmtPLVhzYWRWc0hROUNzMnRQZDlwT2JmY3VkVXdmN1ZfQzlld0tBdXNHYTRWMzkySkh5dGRhNU9nTVQ4VEtGU0JtMTU3Ry1NeTBRM1l6Rzh3MXFIOUlSRTBja1kydGl2anNTb2xKQWVocUc3WXFRSTF0RVRlOFpWYUZsQQ?oc=5"
+   },
+   {
+    "timeVN": "24/12 11:35",
+    "ts": 1798086910.0,
+    "title": "Gold price in India: Rates on December 24 - FXStreet",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZk90cmRpczVLa2VzaDNrZlE5YkpKdEtLX0lBX0NUYU5tQUtGa2lrS2F2QTdjQ2pJMUk2SGFVa3YyRkN0QTZRUTBFb1lqVGhFQ3dlNGlNdVhydGpuakxPOHVEcEdNQWVGZFRyZmlVckFDMWctTkpIdHhhd2xyMXc0ZXZERkZLM2FreGFCQ2NRT2FoOEo5a2RTVFowZ2dVYmIzN0hKTW93?oc=5"
+   },
+   {
+    "timeVN": "24/12 11:35",
+    "ts": 1798086900.0,
+    "title": "Gold holds near $3,620 as traders raise bets on January Fed hike - PRESS Insider",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSzZKSklkY1lfUjZXQ3ZMazNtWWl4WC1weEtRMWJETDhuLW5PVUY2VTU0b0I0MGpGMjluRWN6WUZHTUd1cWstMmVRaTZBZjR4c1RhXzZXNm9PRFY4MjYxZ19xclBTeEw5MXVrQkdWTVFGUmM?oc=5"
+   },
+   {
+    "timeVN": "24/12 11:29",
+    "ts": 1798086575.0,
+    "title": "Gold rate today in Vijayawada, December 24, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoOGVLVVlVX3J4SXlCTWp3cHBpTXhfZkRQRHh6Nkl6N1ZETUdmRkIzc1VaZW9MdW1PVTBBSGk2YXJuSVQtQ1kzN2JCSGgyc1JlQy02S21sbUxHUHV1MDdzSFpoUWI1d2VVS0tPcG1jaFdudVJsdmc?oc=5"
+   },
+   {
+    "timeVN": "24/12 11:29",
+    "ts": 1798086540.0,
+    "title": "Chennai gold price rises by Rs 640 per sovereign on December 24, 2026; check today's gold, silver rate - DT Next",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHNBbENSY0t4U1VKNEU3b1ExUi0ya1UtcGE2c3BIM1JkWVRpa3lFN3Y4bnJieDJYYms5OVEtN1ZzcjV1cTBidUMxeW5TRkZsUEpBM3dJemZYanl5Z0xTdjk3Mkx5REViR1p3dVVQcmIwMGEtOHhmMU1zaVFmNFJNa2lXV0p1eXVtd25xM01rd1VKUDJPeC1BSWtVMF9oU2duMmhzZXRncjdvZVk4dzFFcjhMMmhxcDhPcFp0SmhQZmU2ZlBOMWRzZ3YzM1FtLWPSAdwBQVVfeXFMTWNPeDB1STBlM0syUXQ2RUo3UTZQMGJLY3l1dUlSeGF6ZndoUUFkQUlQaC1UZTlGNHd4Zk8xTGJ5VWF3b3I0bG5mT3d2SUVHRi1McTVlWWEyMXVtNTZ3T0VxNjlKOG5laURTUVZLV1J5M2JNQzlKSWw1a3ltUDB1NW9sb3NrUDJXZkhIeUgzNW1iSmpQYVhiWU5FM0pVdjloXzZka1lyalcydFpYbUdZUnpCMkdTdEJwdHk1d19PYTRFRTljVmRfMEdsalNYMGduSnBxem1GMGJWbXpFbg?oc=5"
+   },
+   {
+    "timeVN": "24/12 11:26",
+    "ts": 1798086360.0,
+    "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed - 24/7 Wall St.",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOeGk4aXJJM2NmQVNQSzI2cXBvTnhNWVVMQlZoQU1MUUt4dWU5aW8zdEhqRzQzSnJjUjN6X09IZHhfLWFVeHRyek9qTjY5SkNGRXhUTzJXcDNaZWpNNEc5elhDYlBlSVhXTUtCVlpKbEE0bnhpRmx6d2djTHZhR3pUWWQ3cnFHQkxrWmNkNHRXX0lkUmdvRnh2TXBQMzJnTFFoSHVJUVJGbHdRZEk2dmpzcVlSRFBxaTVHSW82amhNRjlnUjhaQ2VTUVhya2NIWmVOQ250QUtwdlVxWlVvdkJnbFROU0pGaEZTemR0VXhURFV5Vm92QnMwVlVDNk1vbTJYMUVNbS1DUlJRZTBrSlhVTko5b2RqNGRhNkE2WHVDc01SSU9UWTdVQ1VuTGZPVW52VTlKZWxYODVRUGs3QjhVNUhLb09SUG1mOWJtcWFZTEttSzkwTkpmbkJWOXEzMTNNT3Nj?oc=5"
+   },
+   {
+    "timeVN": "24/12 11:21",
+    "ts": 1798086086.0,
+    "title": "Gold and silver rates today (Dec 24, 2026): Why city prices vary across India - Mathrubhumi English",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFpUbnlCUmJrWEs3S0gxb1VocGxaSF92OW8xX2xEaTNUck8zS1JsZmNXWUJIUWZPVHI2UWtFUXptYlNtRlNBbTJGVVBQajByQ2VPRHN2MGVVNTRMOVAxQUZfOWNWUU5UTXpvb0o2UlJHYkFGbWYzX3I1RjBzYzhFU0hJTzlsWUhfTkc1MTV3QUhBaE1ZTkttTTQ0R2txeUZhSFFjYXVPTS0yNmYtYmItencyU1JTWE1TVkFFZ3pNR1d2SFXSAcgBQVVfeXFMTW1mWXFQcl92bXNkVGtsS1lFMmNKWlhyd1JNYzZwVWppcFVzUC1ydm8yYUZ3dkR2Wi10UVFDbEsxSGtxa2EwRHp0OThJRG0tNGNBQ0FzcHp2TFA5U0l5SFhxZTF5YnI2a0hGSFhhTkMwQVVhQUlWNVlfU2hyMWZsc3lsM3pFSDUxa1Y4dV9SajI4QmVUbjQxYjNiVXpNbFhrbUVRd2pDUEw3LUs2MjBnaVgycVBLSFZMT2V6V1piRzJGVzZkcmRMbGY?oc=5"
+   },
+   {
+    "timeVN": "24/12 11:21",
+    "ts": 1798086081.0,
     "title": "Gold (XAU/USD) Price Forecast: Buyers Defend Support as Recovery Looms - FXEmpire",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGk5NDhwODhIVmtaeVhFTVY5MWFCd0trOW9SWmVPNW1oNFE3R1FoQmFPTWIxM24taUlhaFRfbDRnZHVWQlgxLU9NTWI1WW4zYlVZM0FwamhJTTluVF9wY003c3FjZi1nd0s4V2plUm5RbUNlWmE1MkZvcjhaZzZ0dGVqcjE4SE9STzNWN3FMSVNVVDdQcjd3U3VWZnZtdXNaODJZanJCWWpiWXhRWmtVVVJ0RDBxdmF1WWc?oc=5"
-   },
-   {
-    "timeVN": "24/12 10:34",
-    "ts": 1798083240.0,
-    "title": "Kyrgyzstan's international reserves fall 21% from January peak on gold price swings - AKIpress News Agency",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYlRsQTltemJtcExreGNsTjBRbVEyNnJteFRIX24tWVhGdWt2LW1NSXRHV0d2WE53dnEwYjZyYjM5UkxvZ3NQWkdJeUJGVWZqOUdjQng1X0l2SzZBa1NrTEt0Z09jb2M4akdDQmR6bHMwbWEyNl9yMGItQ05xc2Y1TU1XRWdtWVEzencxUUhxQnRnUXFCcHVwd1A4OElNVzR2ZnJDTFVmZWc0Z1JXLWtDUWxJNFh5ekl2?oc=5"
-   },
-   {
-    "timeVN": "24/12 10:22",
-    "ts": 1798082536.0,
-    "title": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve - FXStreet",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcEk0WHdLczI4UGN6anRkUkRxRHF1MFRQenc1Q1RuVEJXYWxDeTk3U2J5STBUM0dSNEE2VEdOS0VGcHd3d0RZdVk5R2p6V21WV1lDV1JXQ1B1M2pERi1WRURhWldqRzBSX0tBZFFKRDlXX2ZXeU11cTF4R3pnLXlpRXowVWd6ZHdqV19JNy1lOVVhaEZfTEZpVzRDZEZyYkcxREdmY0xVTF91Y3ltMERvUEs2RENqd3JIZHdqamhn?oc=5"
-   },
-   {
-    "timeVN": "24/12 10:19",
-    "ts": 1798082363.0,
-    "title": "Gold Rate Today In Tirupati, Vizag On December 24: Check 24K, 22K And 18K Gold Prices In Andhra Cities - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTjF4ZGhkMUFURURFVjdTemxBd0hHcGFzN2V2dnV6cFNPa0hMcGJtRWxJNno4cy1CbHVUTW5QVm0tbmx1aFpxdWJNcExTVVVXeHQ4Y0RBUzFPYUZXSEctZGE3bXZmQzkta1lQek4zUE50VkwtQWQ5R1dBRnY4MDJvakZDVVFWSXhDTnM1MldGWTR0TWNTSkZhU0RoN0xsY0xsX0t6NEJLbGlmVlRZZllHMUE2N1pRbDdjaEZFOU8wX2Q3dHNKcHpac0FJLUtCNUR6NDJzRXZ6OEpDajjSAeMBQVVfeXFMTU9FWkRXbnFTMzRIS0hyeHh2Qlo5LWpOWFJRdW9ZUGVOZm5ON3FnNHZHekNHdXV4bkR5MFZ2Smw0eDFCSDFmOWVEdkFQRVU5b3h4RFRnNXo0cGlMUUoySS1CYUw4VEYtZkxxbVRuaGNyWXczQU1aaGxPNDRUQUFYd05NVEdYaEZaSUQ5Y3VMMUJpemFoVjZad25KcjZITV9tSmotTFBpMFJ3OVRYZGxDWTIyM0NFUjhjZ2FIVFZibjB6R0p1eHVfeEZncldnZmdCNGZKSm40cDh2UW9pLWlBeWpicjg?oc=5"
-   },
-   {
-    "timeVN": "24/12 10:17",
-    "ts": 1798082267.0,
-    "title": "Gold Rate Today In Bengaluru, December 24: Check 24K, 22K And 18K Gold Prices At Avenue Road, Chickpet, Jayanagar And Other Jewellery Markets - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQLTZ2YkgzS2prX1E4cFYwUUduak1STk9KUWo4c3FXbXNNd2t4QzRIZUd4VXNmeEp1ZE9rZzVWNkVyYmpkV1dyM2UyX3FMR0c4bUhGTW5rVWhfNE5fajRTSTZ0LWhvcDR1cE00OGFQY2FKSnlieFdHU0F2M1prOEtrWUlHMHVfZS1RQUxmZ1d6akRGWUsyb0ZUZEtRQV9iaGgyX01YZTN3VlNVRDZfcW5jekZCb25uSGFIZVNwbnNiUGVjUGVWRDdwLTBiN2RETVFBV1pJTGpEMkJ4ZFFfc3A2Z1JzbFNXOEdTWnNBVHk3MU9ROWV1eHFvUmwtczRhdENIWURqNVc0TzFtUW5k0gGUAkFVX3lxTFBjR01HSk5iT0NlTDJ0WGJVdEZIZ3hpbklFcWowSXE4MjRYVlFQUUZQb3FJV2RHd255bkk1dnhjTmlLeEZNa1Jjb2hyMjZPak5yTXRqSmxUN2JPU0xxdks5WmtObGpwR2REQWFtSlpSY0Z6amZwcDl6MlpZeVBvU19DV25rUV8wQ20yQzZ6b0JNUWQ3ajhpcVJkOURxY3NGWHBnLTQzYWpMc1BaMVA0ZHJqcjkxQWk4cVp0dnZrT29tYVpQdHo5RVg0TVJiaWNGbERpd2hLcmEyX0lDN05ud0lnN09WeVRZR1lMQm9FMWhkcGkwX3NPUXRDWWRQZ1ZCemQ4N2EwUzV3YTlTSHdXM09ZYzJGVQ?oc=5"
-   },
-   {
-    "timeVN": "24/12 10:17",
-    "ts": 1798082250.0,
-    "title": "Gold Rate Today In Mumbai, December 24: Check 24K, 22K And 18K Gold Prices At Zaveri Bazaar, Dadar, Borivali And Other Jewellery Markets - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRkNkN0p1OE9WbXFaYTJRNVVsM0NCNG9NWWpEWE5DTGVEM25KazZDQUdJMzJVbmpRajhkT0xLMGFYVlBfU0dhUkloWE1fQndMMFdnbjhySUZTR0RSS29ybVVDVlZCT2hPa09OTUg5b3F5ajM4RXNZbHY1azhjcTc3b2VFV1dsdWhqd1lEbzBUUnIwM1FlRTBmdmxHSnlPbS10anR1ZHVfSkZKZ29NX3VlWGNnY081ZGRCcHM1WGNZRFlVT1JQWmx1MnVMZ3VqZmM2N21IaktiSEVYbkota081d0RKMkJna0FMMDVmNENHT0RvakQzd0N1XzJXdFdtdWZSZ1VRcWNR0gGOAkFVX3lxTE5JS1ZTQzRjQTFvQWR0MmxDNUQ0dlBwT3hpS1RWNzNVSEg0WmJzR1NXbnU0bTNqVVB1NmZuR0JiMFZMQlgtSDJ0Z3o1MGhDMWd2YjlkS0JkSnRPNVFFSlVtRE5ncC1vM1M5ZGJpNkszUUdxMzlob2pzSDdERkc4YzFRcGd1TEdxV1N3SFVUUXU4UkhGZFR2TmJkNGJ1c3czZFVtWUkyTU10VmZkR0FTeC1HWGNONUtpa0dfMGtXN2o5Y1FDRDVjZnJxUFVkNE1PMVhNV1d1NFlMOVBBWExiMmJfMGNyWDZNZUFXTFo1OVJESHFFX1J2dl9DTGxkTC1IMjJzeGJjVnpNUGtnLW5NUQ?oc=5"
-   },
-   {
-    "timeVN": "24/12 10:15",
-    "ts": 1798082150.0,
-    "title": "Gold and silver price today, December 24: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other... - Moneycontrol.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMUQxMkVROEJNbjFnSzRQa2dsblBwM0NJTTFLRHIxT0J6bmJiODhDeEdvNl9Xdl91NzN3cHVSY0dKU1FabUtiaUswclg0UjBObVhyNlBwMjI1NEdROXh2ek9MY1RLdzdoZVlSMVptT1c0bGNVLUFXU01QLUJiQTlqSUpjV2lLRFg3TzdnS2daNjBXeUVjVURNRG5yUEdobGdmV09WRUxybnlTdGtzbkk2OXAxaTJfb3BRVlpuWWI5T2RwWlYtblpXMGFFU21rR0s0T2hKOVo4UTdlS2czRTF0QlVXQmgzY1loNDN2aWxvRlJsTzVLSVdWYWJIanFhaE8xakw4NUhSZS04Z9IBjwJBVV95cUxObGEzbHppUmQ0cm9MRnlDU1JtOElrZGdHUG1YVnpRcXJ1MW5qY1Rqa3Via0hOR2d6Ym5PM1M1WFhGSlU2amVJS2pLbW40Nmtac05zRE05bklubmVnNW9hSlFiekUxWXhZSEswdkphVEIzanozZXZIVGpTVENzbXk0b0c4X2FrMVF4TXZxZ1VUYTY5LWdGWjB1VjdNQ09qeEFuSWRMWERUQ0dSbF9vNm1aT1dnZnlKSXhxeWZWM2l0WXBOeU9LXy02ajEtV01QVzJzSElIRHZQSlN0NWVud1ZMalc3SjJNYko3RFNUVHU0UFlUQzhDNENWai10Ty1PLUp2UUlFZTVkbHo0RlBuUFVr?oc=5"
-   },
-   {
-    "timeVN": "24/12 09:42",
-    "ts": 1798080156.0,
-    "title": "Gold Rate Today In Keralam Cities, December 24: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbFdkMGF5T2gxc3U0UVdTZDVVVEFFa2pzVjZYWVg5VzhkTnFnazY3N01XMkJuN1pVMTZlSWdoMEU0d1JXUk1tUkdLZVBWUW1pU0NDQUdFMjVTeXhETTN3NXpyeWNlZk5DcUliRmdSYVZCZjd0VUFKMjBUeVEwOVNOSmtnSmjSAYwBQVVfeXFMTXFsOGVlZk9QZk1BNmJ1bC1ZRkxrZ0puUHpHZmprd0ZlNkxteXZNb3NYLWd0MmVLSElZNExObHd1WVRIVTFRRlZ2N3BSMmdwdWYxdEtpZ2xGN1lCRzhiakdvRVdqendheHpHYzhzUG1pbU9Bd1huY0JzSnh1b3FDSDZfRnduaThRVHZPVFY?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -11.59,
-   "slope": -47.9,
+   "dev": -11.47,
+   "slope": -47.8,
    "asof": "2026-12-24"
   }
  },
