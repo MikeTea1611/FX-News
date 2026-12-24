@@ -1,6 +1,6 @@
 {
- "asOf": "25/12/2026 05:46",
- "updatedMs": 1798152415626,
+ "asOf": "25/12/2026 06:41",
+ "updatedMs": 1798155710097,
  "context": [
   {
    "key": "fed",
@@ -383,68 +383,68 @@
  ],
  "news": [
   {
-   "timeVN": "25/12 05:05",
-   "ts": 1798149900.0,
-   "title": "The 1 Number I'm Watching to See if Enterprise Products Can Keep Raising Its Payout in 2027 - Nasdaq",
+   "timeVN": "25/12 06:13",
+   "ts": 1798153980.0,
+   "title": "Soybeans Fade into the Christmas Eve Close - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpOWo2X0hHTlR1cTRCVDBJTklBTWJDbmR2VTRVYlc0R1VSZEdGaVpaRHdNVUZkMk9jUUEzbE1lMEZob1BVd29DcDZmcG9qMW4wUWJwUkJqaUlkVFNfMjZMd3k4Nkc3RTlEcG1uT0ZCZWpPdGM?oc=5"
+  },
+  {
+   "timeVN": "25/12 06:05",
+   "ts": 1798153500.0,
+   "title": "3 Insights Into Par Pacific's Profitability From It's Latest Earnings Call - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFc0V3hyUXIydV9ScF9PUC1RU3BLQjBwMGt2Y3UydVM1VTFlUV90dUw4bEt4OWk4dC1oNW5xSTJYODZ4a2dpekpMNENrcVNwMmRfU1VQeVV1Z0RaZl9iRkdNcHRhN295QlA4TVl3a1Z6aC00OWxfN1RpNFhQV1B0cFdRcndwYk1pQVI5TzBKbmh3aEp5N1paMk9R?oc=5"
+  },
+  {
+   "timeVN": "25/12 05:42",
+   "ts": 1798152120.0,
+   "title": "Wheat Faces Pre-Christmas Pressure - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZeTBPaV9tT0J6djhYQ3RpODlGQ05FS1lEQjh3SC15WVhPZHhvSS14U3dIY2h6QVB3NUVBY3F6VUNMY0lmQWRFRjZDRlFFUDY0emZsQ2cycjJKa1pGNVhQR01TZ09lci1FT2k0YWR6dW9EV3BB?oc=5"
+  },
+  {
+   "timeVN": "25/12 05:42",
+   "ts": 1798152120.0,
+   "title": "Corn Slips Lower into the Christmas Holiday - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTlRTVWdjcXZjbC1Gd3NtdjJTREpsRjVaTXYtTHlqMzU5VmlnNTl0WE4xYjYzb0p4bENURFJNSkhsYWxMVFdBYWtXWWViRGtFdmhYWm1oVTNtSjJ4WTBtYnp3a2EyZC1mVUN6VkRMS1gzRjB0?oc=5"
+  },
+  {
+   "timeVN": "25/12 05:42",
+   "ts": 1798152120.0,
+   "title": "Hogs Fall into Christmas Weekend on Increased Hog Inventory - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUJQc3NVT2dYRE9XOWh2LUpzTWZVZVpXS2oyVUphdnVpVF92YzBjdk9wandoY2hsY0NyUnJWcDlBalVhNTRFTVNNOEhFM3owb2Q1T2MtQmpFb1J2YnB4cnlPWUFkWDRuNWVQOURxRTdkMFVncVBLbWd0TVZPNlEwR0hQeWtWUktQOFJJ?oc=5"
+  },
+  {
+   "timeVN": "25/12 05:35",
+   "ts": 1798151700.0,
+   "title": "3 Important Signals From Riot's Latest Earnings Call - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQam16YmdtbkxYZUl3RkxGQm1ZNUR0d0hMZlktUEthM2N1UjlUU0dncXZjTXpUb1djbVF6SGR3NUU3WnFWMGNVQ18zWGtvLS1URGdIOVlyQkRnaW1SS3NZMlBLaXFzVjhjZzVRSUI2eXFCelJBb2VoVHdOYmJBQ2wwQ0NFb1Y?oc=5"
+  },
+  {
+   "timeVN": "25/12 05:24",
+   "ts": 1798151040.0,
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT05XNldZd3NhdjBsVXQtWEdlbFFlbG05bVozN3g5UTY4b3J0RjRmUHVTNUZST05lMDAtS3hqMV9sN3dTdVN4ZTNObzVzVWZIOUM1U3lDaFlCRm84Z1pPRTFNRzhZbVI4N1NZQTZmd0pLc2l2NEFYVjlpSnZPekxxcFpFOWxMVWdvM2haR2VhYzlKVWJJUTVpQkt6akFtczBYUDN3bklFRWVvaU9xdWlCVjhB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzhmRVdJbExiVVFkUGRxWGhoRDBvaFBKR2FucThVclBNTVl1b1pTTjZSTXRBX09Wczh0VWE0OFhBVHJQcmNIcFpHTTVGTFdYSUtmVUd3LVZzVWFCb0ZxWWxfT094SFhHYU5zX0JoWXIzUVh1ZExQYkpZVF9CWjV4YmhUSTJtbUJpcHROQzdUSUhIbEkyRTR4aHNfcFNKdzBqMnNRMUZSb01pRmlTT0w2bGdXQzhRTFkyYVdrekZB?oc=5"
   },
   {
-   "timeVN": "25/12 05:05",
-   "ts": 1798149900.0,
-   "title": "Beyond the Headline Numbers: 3 Takeaways From ECARX Holdings' Earnings - Nasdaq",
+   "timeVN": "25/12 05:20",
+   "ts": 1798150800.0,
+   "title": "The Fine Print From Flowco's Recent Earnings: 3 Things to Know - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEM2cDFuUjN4eVREaDZnRUtISUdjZEZTU25RYmI0OVdCWVdJSkJkVzhXek9ENGFneDMzOElQN2czMGtSOV9UM0NLbnEtWVFRZERiU1pqME91TEY3RTFBY1Zna2t3cUwzWFE3SFA1WWp6X3ZDalJTTG9Obk1VcW4xSVpjM2V1ZzB4VFNkRnZfYnRjQ3hnQVE?oc=5"
-  },
-  {
-   "timeVN": "25/12 04:57",
-   "ts": 1798149420.0,
-   "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWhidzRWRGtxYUJtM3dHbDhaMzEzRTB6T3o3aE9OVmkwU2ZoZ19HSlQ4R2hLcVRNekloeE0wb0lFX2M4aFZvSXFaSC1la3ZSOWIwYnBQMDZIMmd6MFZFUHJCb1VRSG1PQUg4VEpnRXlGdGluOEI1TkU2NHRHTG82ZG1XWnB4UkV1QVYxTEdUcUFLVVJjc2l1ZzJ3WldwUzdOc2FsRllTS3h2T2w0eXNtVVFXcmZ0T1Ro?oc=5"
-  },
-  {
-   "timeVN": "25/12 04:57",
-   "ts": 1798149420.0,
-   "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUERRYjZoM3dDV2wwSkd0bWllcWloei03bGVUeHdLT3otT3o1bl9rMWhPc3ItUG9xZ0NQQWpBczJvUnZhclBNb2E2QjJsVDgybml6NFFxdENzelhSWTNyM1JJN2hyN2RFRUJIelM3Y3plZjFYRDVtajVBbGUzN1lGdFBHUnhvTXdEX2FKeUN2Mk1IWDdVNVVCanZnTnZabndQ?oc=5"
-  },
-  {
-   "timeVN": "25/12 04:50",
-   "ts": 1798149000.0,
-   "title": "Centrus Energy vs. Nano Nuclear: Which Nuclear Stock Has the Clearer Path in 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9NazRqcG1ScXE4LTYzNjdkTy1oRHJIOTNielZCYTRvV0hrQ0k3U1BKU2QyNmJ3Wm9iTzBGZExTTl9sQXloaHJaZHByWFhua0hhb0x4NkdHYWxvZUNuVS1OdkVLV1oxSjdCYjBoLXdWVFloVTNRTzFTb3UtX3BVeWcyN25Tc05pOXNrNjJSd0w5Tkg1V2NtZGlablZLVTBKejl2M0cxNA?oc=5"
-  },
-  {
-   "timeVN": "25/12 04:50",
-   "ts": 1798149000.0,
-   "title": "Did Qnity Deliver? 3 Takeaways From It's Latest Earnings - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGtlbDkzMWJHcFJDYWZXckZ6aXl0UEtZRXNYLTUydExJUi0zU0RoNW1DTzk2U2JyUm1yNW1md0dOWDhlaksxbmd0V2o5azVmR1lsWmRCTUV0NzBtbHBtMVhpbTJWOWgwalRuTkMxYnlsWGNLZEp2M2pjMFFHdE9GZTdfVXVOSGc2?oc=5"
-  },
-  {
-   "timeVN": "25/12 04:42",
-   "ts": 1798148520.0,
-   "title": "Stocks Settle Higher in a Holiday-Shortened Session - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2FBSUhpLVZIVmhGZGpHeWVYSFNJWHlJRGx2VDBhQk5uNm9jNXU2VGpUWE8tXzJoSlZSZUEwVzBnXzBvX19KWk1oYXdZd050dTA0UEJKTzFIMUxMaVBEdnZDY1VQTmhabWJkeF9JSWNLRnFVSUx3OW1EZUxlLTI1N05tTGo?oc=5"
-  },
-  {
-   "timeVN": "25/12 04:42",
-   "ts": 1798148520.0,
-   "title": "Dollar Slips as Stocks Rally and Crude Prices Fall - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVJTVHRQX2RSSGo4WVp1U2lHZlRGaFlLZmRnblI2TEhOdkZjZFExTGdTTFd1UDJmT3VrWG1ZYS1qUHJhdXRSalE5NzRrcGxTVTR1bUZETlVRRjF2Yk5CUjZpU0ctVmVudGhDM3VRUUpYSno3S0V1cDE5NVJWMXdWMzRtU2dhUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOakNnQV9sVzZzOXd1OVVMOGZSMkdxM1RIZG54VDc0cXk0cVNLTDBHQndyOEZPQTk4TlpqX3NlY3E5UlVNbTV2Y253OW1Bd2ZjdDhFVzhESVZRMzdYWnhQbzZLRmVqdjd3SEd1a2I3U0tpSXFmRWpYSFV4Tkc1QWpTSXdkVGZBQWs?oc=5"
   }
  ],
  "trendInfo": {
@@ -493,6 +493,30 @@
   ],
   "news": [
    {
+    "timeVN": "25/12 06:01",
+    "ts": 1798153262.0,
+    "title": "1911 Gold Sets Stepped Buyback Terms In US$10 Million Gold Stream - Securities.io",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZERGTkJpNnZRaW1rQWd4ZVpVMUdZMzZBVlFJZC1ZTVllM1JDNGwyN240SERsbFFES0N0X3ZHQmRUZnVnS2Z2bnRSTU5RdVRCbkxwLXgzRF9ZQ2Y0eTZEWVNqTVdpcTQwdGVyZU1YRTlMcHhBNy13b19OeWhla0NuYk43TDhxemZiOHdfTjI5MFE3R0xJd29Z?oc=5"
+   },
+   {
+    "timeVN": "25/12 05:39",
+    "ts": 1798151940.0,
+    "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option - TradingView",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSk1uRVBQdzVxNHZUbGs5TTc2cDAyaUdWaEpuOHZxM1JFUk1ucENDQVo0MUdvTFNUN0NmZWxQdWtoeWpxbFpNMVFHNDBYU0hOUEFPcDJ4VndHZXhGOTJjd1gtbDVUWmJISEprZWpMeFhrekF3TnFqLUxERDk3SXEzc3c4QWVZQ0FrNTQ0QXNSdjhTRjhMVzFubVZ1SWJKU1BEQnJENjJNdGUtZzB6bmt2T08xQml3enZVVkd3U2FVZldfbWJhT3h2d3A5V1ZQZXpZcWhzYlpybWgyOXlpUXRVRjBR?oc=5"
+   },
+   {
+    "timeVN": "25/12 05:12",
+    "ts": 1798150334.0,
+    "title": "Gold Rate Today in Sundargarh (24 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWHAzT01OSzhTY09QczdxNWtYMEVZTFl4a0sya0RWbC1Uc0pUNy1DNFBDNTFQV3o0bDNMMHVIb1BWZUw0U0poNkR1OHFNUW5pMmRmc3pQOGhIRVM4dlRjUjhGcmtmVUhsQ1VLd3oydzA2VG5L?oc=5"
+   },
+   {
     "timeVN": "25/12 04:25",
     "ts": 1798147505.0,
     "title": "Gold Rate Today in Lalitpur, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
@@ -531,30 +555,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5"
-   },
-   {
-    "timeVN": "25/12 03:03",
-    "ts": 1798142634.0,
-    "title": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013 - Mining.com",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5raTVsVHNpRnBMZ2h6WUNRdGdVYnM1MVRxMkV3cW5vYWdFYlQ4dUsydDkxeTlESGY0YkN1WWVYeUZqclMyeGl4cUpydl9xMk14Y2ZFVjQ4Z25ZdmVrUy1weGZnSG85OVY5Tm1iLQ?oc=5"
-   },
-   {
-    "timeVN": "25/12 02:39",
-    "ts": 1798141190.0,
-    "title": "Gold demand holds firm in India; China trade subdued ahead of holidays - Mining.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2g0S2pGNHI2Vjh3a1h3N0ROYkhIWVQ5czk4YTNhM2tVZDZLQXdnRGgzN25wUk1NM0p4ZEoxU2RKdndBaU1vNG54c2Q3SllhaHEtUm1NcGZVLUFGM2Zfa05veENJdldrTVJnRGZGRXZzRDVBZ3ZJZ3BobW1aZDhiYjZLbUc1NmRCbW1wQzhLemNSb3hJVHdwVm9XUFh6Zw?oc=5"
-   },
-   {
-    "timeVN": "25/12 02:01",
-    "ts": 1798138860.0,
-    "title": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? - 24/7 Wall St.",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ3FUbjhNVFV0ZVRyaFdzeGhxRDdPZGlJenFDcHF0TTRuTFA4RW1fR081UVRObzJqUEVEWWNDaXRfdVd2dXRvSFVveDJJTUZoWE9EM1BKR0RrOC1HUWZ3QkdETUlaZDBpSnpIRE1aLTdJQXJiOVBIYURmaVZ2di0wZXptTGJ5ekRmWGZYNkR5ejdZNGUza0pmSkczM3BSOHZGcVQ0TVVaN0tmVmZmTF9QZU5vYlVybEUtRU9aeWltQl9lcll0MGJEcUM0NjZfdjJqNUsw?oc=5"
    }
   ],
   "trendInfo": {
