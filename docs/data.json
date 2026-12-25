@@ -1,6 +1,6 @@
 {
- "asOf": "25/12/2026 06:41",
- "updatedMs": 1798155710097,
+ "asOf": "25/12/2026 08:03",
+ "updatedMs": 1798160602686,
  "context": [
   {
    "key": "fed",
@@ -383,12 +383,28 @@
  ],
  "news": [
   {
+   "timeVN": "25/12 07:03",
+   "ts": 1798156980.0,
+   "title": "Verizon Has Rarely Had a Year This Good. History Says What Its Stock Tends to Do Next. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVmI1aXZOMnVWTkM1aG42ZjYtenJSS0ZWdklhQWFMczVOLXU0R0VWTUljNFhVS2lCcFFHWkdHSTFIeHpQTmV6d3lUbThFRXQtODRTRTBNRVN2d2FSUS1oajBQbThyN1VQOVZ6WWVZMXU5ZHoxVU9YLUVKYkFONXRRcWx0eFJyQms4Qks4Y2pqb3duWmRIZ0c0c0tHX3R2MGZ6VVpwc3ZjSnd5UQ?oc=5"
+  },
+  {
    "timeVN": "25/12 06:13",
    "ts": 1798153980.0,
    "title": "Soybeans Fade into the Christmas Eve Close - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpOWo2X0hHTlR1cTRCVDBJTklBTWJDbmR2VTRVYlc0R1VSZEdGaVpaRHdNVUZkMk9jUUEzbE1lMEZob1BVd29DcDZmcG9qMW4wUWJwUkJqaUlkVFNfMjZMd3k4Nkc3RTlEcG1uT0ZCZWpPdGM?oc=5"
+  },
+  {
+   "timeVN": "25/12 06:13",
+   "ts": 1798153980.0,
+   "title": "Corn Slips Lower into the Christmas Holiday - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTlRTVWdjcXZjbC1Gd3NtdjJTREpsRjVaTXYtTHlqMzU5VmlnNTl0WE4xYjYzb0p4bENURFJNSkhsYWxMVFdBYWtXWWViRGtFdmhYWm1oVTNtSjJ4WTBtYnp3a2EyZC1mVUN6VkRMS1gzRjB0?oc=5"
   },
   {
    "timeVN": "25/12 06:05",
@@ -409,14 +425,6 @@
   {
    "timeVN": "25/12 05:42",
    "ts": 1798152120.0,
-   "title": "Corn Slips Lower into the Christmas Holiday - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTlRTVWdjcXZjbC1Gd3NtdjJTREpsRjVaTXYtTHlqMzU5VmlnNTl0WE4xYjYzb0p4bENURFJNSkhsYWxMVFdBYWtXWWViRGtFdmhYWm1oVTNtSjJ4WTBtYnp3a2EyZC1mVUN6VkRMS1gzRjB0?oc=5"
-  },
-  {
-   "timeVN": "25/12 05:42",
-   "ts": 1798152120.0,
    "title": "Hogs Fall into Christmas Weekend on Increased Hog Inventory - Nasdaq",
    "impact": -1,
    "why": "Chấm tự động theo từ khóa",
@@ -431,20 +439,12 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQam16YmdtbkxYZUl3RkxGQm1ZNUR0d0hMZlktUEthM2N1UjlUU0dncXZjTXpUb1djbVF6SGR3NUU3WnFWMGNVQ18zWGtvLS1URGdIOVlyQkRnaW1SS3NZMlBLaXFzVjhjZzVRSUI2eXFCelJBb2VoVHdOYmJBQ2wwQ0NFb1Y?oc=5"
   },
   {
-   "timeVN": "25/12 05:24",
-   "ts": 1798151040.0,
-   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzhmRVdJbExiVVFkUGRxWGhoRDBvaFBKR2FucThVclBNTVl1b1pTTjZSTXRBX09Wczh0VWE0OFhBVHJQcmNIcFpHTTVGTFdYSUtmVUd3LVZzVWFCb0ZxWWxfT094SFhHYU5zX0JoWXIzUVh1ZExQYkpZVF9CWjV4YmhUSTJtbUJpcHROQzdUSUhIbEkyRTR4aHNfcFNKdzBqMnNRMUZSb01pRmlTT0w2bGdXQzhRTFkyYVdrekZB?oc=5"
-  },
-  {
-   "timeVN": "25/12 05:20",
-   "ts": 1798150800.0,
-   "title": "The Fine Print From Flowco's Recent Earnings: 3 Things to Know - Nasdaq",
+   "timeVN": "25/12 05:15",
+   "ts": 1798150500.0,
+   "title": "Waste Management (WM) Laps the Stock Market: Here's Why - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOakNnQV9sVzZzOXd1OVVMOGZSMkdxM1RIZG54VDc0cXk0cVNLTDBHQndyOEZPQTk4TlpqX3NlY3E5UlVNbTV2Y253OW1Bd2ZjdDhFVzhESVZRMzdYWnhQbzZLRmVqdjd3SEd1a2I3U0tpSXFmRWpYSFV4Tkc1QWpTSXdkVGZBQWs?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTN5QzUweHl2ZDMxN0NzMU1ycnZYdHB4a2V0VFJBOHZGUWdyQ0JWT1AyN2FVZ2ptcm5FTXQ1UFhfbGJpSzVlTmpKYXhJZVRfMXd4di1XZF9TUHowX1VGLVQ1aDktSjVoa0Rwd21mUTk1OUJjUmtNbnJfb1RSZ2U1MjMwUnY2UQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -493,6 +493,54 @@
   ],
   "news": [
    {
+    "timeVN": "25/12 07:15",
+    "ts": 1798157700.0,
+    "title": "New study provides value for i-80 Gold’s Cove Project - Elko Daily Free Press",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0gyOG9sVTg5VlFNcGZqT21nTW1aaHZKUlA1ejhEaEdnYU83MU5wX3V0TWJ2TTNhQnItSkN3RVFSM1ZuQWJhbE5fR1hRemdyODF0cXNRVi1yaHlYRjdsdzRtcEQ0ZHQxRThSX1RPWGE2bExMZFFHSTkxTk0tb1BKMGtkM2MwRmFPc2NKbDN0a2xSVy1yUnk5M2I0RlAyb1E?oc=5"
+   },
+   {
+    "timeVN": "25/12 07:00",
+    "ts": 1798156800.0,
+    "title": "Gold price heads for third straight weekly loss - Mining.com.au",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16S3c2dFUxMzUxYThZVFJiRUpxSE9ZV2luem1MdXl6SmxNcTlLTTF3c0k4ZUxpaG9fVVJJeVE2LUl0UVh5N0dscHphTUVuQ1JnRWRFVWZVdWYzT0w0blY4Rg?oc=5"
+   },
+   {
+    "timeVN": "25/12 06:51",
+    "ts": 1798156297.0,
+    "title": "Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round - Livemint",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3lVT1lvWEoxYXVxM1pXSDl4S2p3d2IzUHZJdF9kNG9vMnRIS1VHRkJlRkVabkx5YWdheVJyNG44UWQ3Sk1ER1NLdXRFSVBnZUM2Q1RVS2Y5NEh3V013TFVkMXYxdmg0M2JIR3V4QUZyOFdobXM1cjNUY1M3dFdhRnl2MVUxMWRJeFdPenliVWhzYjRMUDRkdU5QX2VEbVNxM0R3QWxQNUlLSjJVT0ZwaWtORDVvZWZ2NnNxbzNTdWx0cGhaYmNObzFB0gHKAUFVX3lxTE9HeVVPWW9YSjFhdXEzWldIOXhLand3YjNQdkl0X2Q0b28ydEhLVUdGQmVGRVpuTHlhZ2F5UnI0bjhRZDdKTURHU0t1dEVJUGdlQzZDVFVLZjk0SHdXTXdMVWQxdjF2aDQzYkhHdXhBRnI4V2htczVyM1RjUzd0V2FGeXYxVTExZEl4V096eWJVaHNiNExQNGR1TlBfZURtU3EzRHdBbFA1SUtKMlVPRnBpa05ENW9lZnY2c3FvM1N1bHRwaFpiY05vMUE?oc=5"
+   },
+   {
+    "timeVN": "25/12 06:51",
+    "ts": 1798156260.0,
+    "title": "Gold faces tough year as prices continue to dip - Bangkok Post",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOF9ydFR4eGNIQm9CenhHQWZ5TlVvQzIweUJ5UEdDOExNVmhpam5YQ3VUek84cFhxemdfS0V3allFbUo0TTBkb3JXXzctMHBVemNNSlBEQm9PU3lkYlRjZWRUTVBPakZhc0Q1UGdrQVBQdjVJN1JpZzAyVEIzeUZ3aTA2NlRQOXB1c01scUxxUGl3cDdXN0JrM2QwNThfU3RJNjhibEV3?oc=5"
+   },
+   {
+    "timeVN": "25/12 06:39",
+    "ts": 1798155582.0,
+    "title": "Gold Rates Today, 24 Dec: Check City-wise Precious Metal, Silver Prices Delhi, Mumbai & Kolkata - APAC Media",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUxITVA3SWxQUm1HZ1gwbmwwVUxqb2phQUxvUWhGVjNmSHVBd1BrXzUwcWMzUGJTRVMwOUFRZHpNX2pERWNaRWd5Y1BCbkRJZ3VGRFgyUkwwUFRoc01jelNMcnVoOTNNNllsUFZpSFRPTXNQcXlTTlpycFlFU3pTV2k1T3lrM2VPM3JpRzdKNnpDZw?oc=5"
+   },
+   {
+    "timeVN": "25/12 06:05",
+    "ts": 1798153500.0,
+    "title": "Gold price update morning of December 25th: Extending the upward momentum - Laodong.vn",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3NtTktBeXJtV2N4S29oVDgwUUZiaGJNTXFnWTF5SzkwTTd1MS1UY01adTBYSlpxLUxmSS1hV2RMSUlDSnRSY3B2VFYxSTJoc3lqYkQxNVA0aHZsMDJiUm5vXzdmeFg0MnpmVWEyS2RFQVhMN1R1bzVOVDRXTWVxRkNKYjZabGdIakJ4NTRaUUlCUzd5?oc=5"
+   },
+   {
     "timeVN": "25/12 06:01",
     "ts": 1798153262.0,
     "title": "1911 Gold Sets Stepped Buyback Terms In US$10 Million Gold Stream - Securities.io",
@@ -501,60 +549,12 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZERGTkJpNnZRaW1rQWd4ZVpVMUdZMzZBVlFJZC1ZTVllM1JDNGwyN240SERsbFFES0N0X3ZHQmRUZnVnS2Z2bnRSTU5RdVRCbkxwLXgzRF9ZQ2Y0eTZEWVNqTVdpcTQwdGVyZU1YRTlMcHhBNy13b19OeWhla0NuYk43TDhxemZiOHdfTjI5MFE3R0xJd29Z?oc=5"
    },
    {
-    "timeVN": "25/12 05:39",
-    "ts": 1798151940.0,
-    "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option - TradingView",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSk1uRVBQdzVxNHZUbGs5TTc2cDAyaUdWaEpuOHZxM1JFUk1ucENDQVo0MUdvTFNUN0NmZWxQdWtoeWpxbFpNMVFHNDBYU0hOUEFPcDJ4VndHZXhGOTJjd1gtbDVUWmJISEprZWpMeFhrekF3TnFqLUxERDk3SXEzc3c4QWVZQ0FrNTQ0QXNSdjhTRjhMVzFubVZ1SWJKU1BEQnJENjJNdGUtZzB6bmt2T08xQml3enZVVkd3U2FVZldfbWJhT3h2d3A5V1ZQZXpZcWhzYlpybWgyOXlpUXRVRjBR?oc=5"
-   },
-   {
     "timeVN": "25/12 05:12",
     "ts": 1798150334.0,
     "title": "Gold Rate Today in Sundargarh (24 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWHAzT01OSzhTY09QczdxNWtYMEVZTFl4a0sya0RWbC1Uc0pUNy1DNFBDNTFQV3o0bDNMMHVIb1BWZUw0U0poNkR1OHFNUW5pMmRmc3pQOGhIRVM4dlRjUjhGcmtmVUhsQ1VLd3oydzA2VG5L?oc=5"
-   },
-   {
-    "timeVN": "25/12 04:25",
-    "ts": 1798147505.0,
-    "title": "Gold Rate Today in Lalitpur, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUWZuU0tRcTNackpsOVJiMlpvenZPNnRRalF5OW5qcUlsdEFXaDNwdkZpR19sRHhyNVZQWFZyY1pNcDduWWd6TGs0c1RFVkpQTmxpT1VUTVNKT0h6cUNDRXQyOHphU2tSeTNLVFAzZUhkQQ?oc=5"
-   },
-   {
-    "timeVN": "25/12 04:05",
-    "ts": 1798146300.0,
-    "title": "Gold Price Today on December 24, 2026 - USA Today",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGVqM0pPWF83X1JpSG1JR25zYWpmLVBvR3lUVzdDQlFUQk9wUWlyM1EyeS0yOWVtMzNNWDRxbjh0NFZWc1Bya3hONkhJbEF4Wm83MkdENEhTOHdXVDN5V2RxNUtmellaMWVkbHZxbDV1Q3hJNUpJRUxmY1NaYnllbkFSV1R6QUhmQU9rU3BEZ3M2amUtcDJTQmZnbk54THktcFlj?oc=5"
-   },
-   {
-    "timeVN": "25/12 03:37",
-    "ts": 1798144621.0,
-    "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report - Kitco",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE9KWURWTWhld3ZueDVKdkVvTU1nRmJxYnE0U21kcjJNdVpyR1NWVHhreFl4bWlCYjlDQzNpMk9SLW1HTEhGZ0thMmlWbEZ4OFQ3ZExnWXZqcTFPQUQ5SUtvYVB3WHo0UmxxV2pQdW9nOVJHSXBQTHQtOGJjN1pWX0RXVWRnTEIzc0hOdFVUM0lrUDhsQjZ1T1NqX0xibV9jZ0RySFYyYVFIUy1OTnZaMUloeThPWkE1Vll3?oc=5"
-   },
-   {
-    "timeVN": "25/12 03:36",
-    "ts": 1798144618.0,
-    "title": "No precious metals market report on Friday, Dec 25 - Reuters",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5"
-   },
-   {
-    "timeVN": "25/12 03:09",
-    "ts": 1798142965.0,
-    "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5"
    }
   ],
   "trendInfo": {
