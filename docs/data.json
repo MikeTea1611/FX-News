@@ -1,6 +1,6 @@
 {
- "asOf": "25/12/2026 15:54",
- "updatedMs": 1798188884346,
+ "asOf": "25/12/2026 16:50",
+ "updatedMs": 1798192227576,
  "context": [
   {
    "key": "fed",
@@ -383,6 +383,14 @@
  ],
  "news": [
   {
+   "timeVN": "25/12 16:30",
+   "ts": 1798191000.0,
+   "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0hFOGFTTS1abDFncERXTHFCZ29makZtMUNOR2VkYjdONWJvaDlXZXg5cE1zZ2lqYVJPQm5yT1U1aFBSTUpkcjhIX2pGWThwSzhqTGE1M1VTMk00clZ0WWtHbVFHSGlxMi0wdzAtdzR6MTF0d3dEU1d5VXA3RUpjaEVFWTJhTkZuSGR3?oc=5"
+  },
+  {
    "timeVN": "25/12 09:24",
    "ts": 1798165440.0,
    "title": "Why Eos Energy Enterprises Stock Soared 17% Higher Today - Nasdaq",
@@ -437,14 +445,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaW1VOTQxRXRhdEthazNZNlVaZGEtcEg1UExtT0NObXRBTHFtUktsS0toWGNlUms0NjFxempMc25qc2ZPVFU3S0ZrRHFXa01MSVVzWWdWUzhoVmtVMDhIcFNaandGUTBsQ3JwXzNSenZqU2xYV21BUmRBOGJONzJWUVdaaEpjN05UaFRidEJRa21US0o4b25VOE5TWlhxQ3M?oc=5"
-  },
-  {
-   "timeVN": "25/12 06:20",
-   "ts": 1798154400.0,
-   "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnZ4dEhrS0h6bjA1ckNaX01pb2dqU3dDTExBeTREYmxFenVPV054czVCQUJDOHF6QVp4TVpaVlhCS2tSdkF1a2g4eXFrcjdoLTdqUUsyS2ZZRVdNaGJLb0NxQnluZ0Yzak43bWFIMU9xd1oxU0dLWTdBVTlZVUZZOG01N0FQZEVfb1JPRnZkeE9yamxGWUU4eDM0V0ZReUk?oc=5"
   }
  ],
  "trendInfo": {
@@ -493,6 +493,38 @@
   ],
   "news": [
    {
+    "timeVN": "25/12 16:30",
+    "ts": 1798191000.0,
+    "title": "Year-ender 2026: Gold’s record-breaking rally, sharp correction set stage for volatile 2027 - Fortune India",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdllvZy1KSngwMnpGaVhXbGp1SDdyWnltNTlJcG1UbnpLS2tqLXdwdzdsbUpZMkRYa0lmZjZNV3k5YTA5VUIybXNYSVdmMUF6VzBVV2ozMUVuTzdXQ1FSbmF2WkhEQ1FTc0pTbWIwYnlXOU5qalRibzU1aF94b0RtcTRlS0txRWFfT3JYYjU3Ukh6RU1SaERpaGwwQy1zS0FGVUt2SzhfRVFHS1RlTUhISkZibUZiRW0weFVERVo4WFJKbm1fV1FCU0NBMkc1SzRSS0NhbWpuX3TSAeYBQVVfeXFMTnhGNjVHb3pBNVI1bmt6WFp0aDdrWlQzN0pIM3BuSm9ZcDFuYmdJcnQ0OGhoZU5zcUw2cDVwQ294UjU0R2tJSFZwdzhOOFdWNHJOZHF1d3I4WHBWWE84SU1XS1pHT0djdnZrYXRXZ0JJT0FVZEM1R3VSS3BxY3JQQ2c3TllBODdkYjFGRjhXMGs5ZDlGczJhN05sRDFGN1liVVI1alBOOFlTbVJiVUdVUXdEYnhyN093cDBuWHMtZ0VmU1kzMFpkWmdqTGc3WDJPN0R2UWVidXQ5di1UbFFCak80UXZyVFE?oc=5"
+   },
+   {
+    "timeVN": "25/12 16:07",
+    "ts": 1798189652.0,
+    "title": "Will gold price break above $3,646 resistance amid persistent buyer support? - Traders Union",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdXpwdzVQQW50emZ2djNfSW01SkZuTGQ5clRQNG5WbUZ2U0xtczFBSERUcGk2cXY3eklPRnVqU2tVU0F2YUpLNUhkbm5faDd5dTJIUFBWWW9ldkdEYVFvLTVFN1VoREFFeXJuamZZY3JXRGU5NmNXZUFybkdPdTZsQTFYeGl6QVJLOFNtelVDT2NfQm8?oc=5"
+   },
+   {
+    "timeVN": "25/12 15:51",
+    "ts": 1798188687.0,
+    "title": "Gold Rate Today in Palghar (25 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwODFmZ0VwQ1pxb1o4VnlKZ0FSNmR5cFFsaklIRDBxNXAtVGg0WHBiSmlrY191TVRqQ3VGbUR0bmlVUzJqTTZqWVhvZUV4Vkl3N0xYOHBjZW5sWHo1LVZMYXFmZnlLR0l1enhBckdYaUw?oc=5"
+   },
+   {
+    "timeVN": "25/12 15:41",
+    "ts": 1798188103.0,
+    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5"
+   },
+   {
     "timeVN": "25/12 15:26",
     "ts": 1798187176.0,
     "title": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint",
@@ -509,52 +541,20 @@
     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR29qWFVoTFJ1WUVLN0NHNVZreFBXYXBZZzNVcEdJZWNTbzg0RGE2SE43bXVocnNyRUd5Z29mN1VEaUcxdFdpLTUtMHRvdERzUnRYMlg3bXhyRU9EYzNuRXlTc3IxQ1Z1QV9mN3BhckpLMkZiLTVDTHJpbkZsblE2TmpYVjRfY252cGpxdWczRURmTm0tZlFIeFpwcWNTcDBSajMyNFFxV3lZMGwtc2lONnYyUWcxcXhVd1JRa01neHFDWUwxQ2xsUEVCWjdxLVFKNmlaaVlDX2tQRkNYWEEydlhBYWU0Yl9qdXZlVS11eHFHakxqd1hsR3RhRWxveDNuRG14TUV2U1NjZ1lGNlHSAZMCQVVfeXFMUEhweDVzckdNY1ROcFhPUi1mcU9vZS1XajJLZkNVODNLMTQ3Ujh4M3JaYkVOM1pha29JMnQ1Z1l3NEJaQ2xGaVdjTnZVZFJtXzl1eE5ZYVZZNmhpV0xmRlhaNWJRV1J1QnBlYXBMenpjUGRldmszSkoxdEZ5RS1tXzZGUUJfZmRodVNCbkZIVWFmVkZLUDQ4Q3ZwSDhzSlNwaXhLY2QzbUhldVlYSjhzMklPSEFJWjRHczNiT2RvYjlHSnRtUnpwZWhsemtCZU5naW1Qa3JRbk8tWGlaWno4N0gxd0hJMVJ4bnBkNHVuTDllX3ZXbGoyR2J2TE1vVDYzcEo5cDVOR1VGYzBSLUtRZ0c5Vms?oc=5"
    },
    {
-    "timeVN": "25/12 14:54",
-    "ts": 1798185273.0,
-    "title": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes - The Financial Express",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5"
-   },
-   {
-    "timeVN": "25/12 14:35",
-    "ts": 1798184100.0,
-    "title": "Gold-Silver Ratio Climbs to 85x as Crescat Founder Says Precious Metals Offer a Deeply Oversold Buy Point Seen Only Twice This Century - BigGo Finance",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNLUhIZVpzSzM0NWJMcTVfcUQwQ2lfX09OTDVaZVpJMHhyZjVRU01VV1VqOFNOUUdBMHZxYmVLc2FBRVdkanRlWWtkamRzZWMycmk4d1I2NTFnOWNwd2NiN2l2WHZZdHV5VHB6T1hhUHE0aUROamc?oc=5"
-   },
-   {
-    "timeVN": "25/12 14:09",
-    "ts": 1798182540.0,
-    "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate - Yahoo Finance",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWh2T2xlZEU3ckkzbm9nSXVYb0V2TWd6OHdSTFNCeW5ZSTRlM3ZsZWp4NmRSdWdyRXlPeGdFZnBGVTAwTkM3NkNTckd3TkdfZGVFeUlSdjUxS1d5SHBsRGRxZUJKaWxzUklWR1V2YUx1YVJsZFg1S1JCU0J0WjdtUHh5QnZmdUR4TnRjSGlBZGNtOHA4Z0d0M3NIM2Y?oc=5"
-   },
-   {
-    "timeVN": "25/12 13:42",
-    "ts": 1798180951.0,
-    "title": "Gold rate in Hyderabad today, December 25: 24K gold remains above ₹1.29 lakh per 10 grams; check 22K, 20K and 18K prices - Livemint",
+    "timeVN": "25/12 15:11",
+    "ts": 1798186272.0,
+    "title": "Gold Rate Today in Cooch Behar, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcm5SdzRCOTd1cXFjY0pYeXBQdjdia3VuSGIyVTJZVVh1TS1KSDBWdlhnNTZyOUhNb2RxdFVCQ3FKbzZQckVaUzhyOU5sNjhueDN0YUN0UkMydm9hckNrNDNIY1hqZEhPdGdqTTRCQWhtVmpRNUtxSzFSYlJxeVJ3NzNEa3EtdElEWVFQX2pwclhUNFo4UXV1ZlI4Tm9xNVNsalF3b2RUU1J1RHBkdkExLW11cWRwdWd0MW5UMzFqc3FJWV9kS0x0SVQycEJsdkhudDlIVGxUSTJINFM2RDVBMk1pcGhPbVZkZDNmRG9WT1dlV2xidHJSSjJrQnk3UlFSelljaFNqaW9lS2tiSHFobtIBlgJBVV95cUxNbXNYUzdCU0JkbXh4RzRnUWR0ZjNRNlljN0toekNNN3lSSU9pZHV4NDlOWVg0R0o2VzAzdUdDRmMtVzE2R1hDNWlnRzdaeUZ3ZlhzNy1MdEptcHYxVFJ1YmwzWmJ2dzRFTlh0NllZRUlfcjdWS1BhMGxIWndCUndhOWUzdkZmaUswM1ZSSndCNlYxZUFqQjBoWEhLVlJ6NFJIWkxoYlV3cm1wN2VHUXBsbjNsSUZxMFNwSVpiOUpoYTNjcms5SW5YbFE0TFpGdzBlTS0tZjB5dkhBWnhpV2xSQks1ZnhONDZHek1XTG1kb0V5dXlVQzFNbEc5cGNzRlhCSmdiWVZMRjQwOHBoWUpaREtldnk1QQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51SVNyaHNzbl8tbW1LTUQzRkVWMGFZOW1Yb0xnZFZWbFVVZDN5ZS1FdEEtMVdZSldyVXM2V1FXZVNLX1ptT1JwTXVrVks0cmhabWVtVFdudTAydXd5Y1otdnByVXhwY0gwM3VpS0J1SDU1XzBDWXc?oc=5"
    },
    {
-    "timeVN": "25/12 13:30",
-    "ts": 1798180245.0,
-    "title": "Gold Rate Today in Garhwa (25 Dec 2026) - Kotak Neo",
+    "timeVN": "25/12 14:58",
+    "ts": 1798185532.0,
+    "title": "Gold Rate Today in Giridih (25 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdUVlbk1Sa0JHUzl1aEFXb2M0bGpsZUFPcjNsNkhxamZ3WFVWZEN1dEtiY205TmM4WlhHWDVuV1M5WWpLeE9XVWR3WDlndUMybmdIcjlIRXVIVHM5bjEwVWhrTWlnUGZHSUNSNTlRWQ?oc=5"
-   },
-   {
-    "timeVN": "25/12 13:28",
-    "ts": 1798180119.0,
-    "title": "Gold Rate Today in Raigarh (25 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91ZWNNZ0FlRVBXTW5td3lqQ2JGaVV0cTdnQlZnN1pKZTB3dm9ZMkNSZHNFdFBzNFdYX0ZmamxyOFl5MG9ERC1PZkFMTWQ4SmhOcFRTNVo3Vzl2a2Y2WFVDWGVMZTR4d0dPUFdpNnQzeVk?oc=5"
    }
   ],
   "trendInfo": {
