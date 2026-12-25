@@ -1,6 +1,6 @@
 {
- "asOf": "25/12/2026 21:49",
- "updatedMs": 1798210173840,
+ "asOf": "25/12/2026 22:45",
+ "updatedMs": 1798213531943,
  "context": [
   {
    "key": "fed",
@@ -383,12 +383,52 @@
  ],
  "news": [
   {
+   "timeVN": "25/12 22:24",
+   "ts": 1798212240.0,
+   "title": "Airo Group's Q3: Drone Backlog Tops $200 Million - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORk1fWmVzcU9odVNuRlczOEhFX3JhRUs1TE9LV3I4UWtOdlpydXpBNGlXY0Fkcm9lcWNFVDMwcThnN1Y4ZW44UDN4OHZBTmJyM2VLNXUtM2VpdlRoMjU1Qk9nTmw4N3h4OUxzUGRDSFNyVldjMlpRdV80d0dabG5WWVNXQQ?oc=5"
+  },
+  {
+   "timeVN": "25/12 22:20",
+   "ts": 1798212000.0,
+   "title": "2 Dividend Stocks to Buy Now and Never Sell - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45LTAwR0hFaEVQNFhISFNvVjBILW41aC0yeHcwSy1oVmJuOXFJQjJabXpFZVR1RVFMVDNEckRKbndySjdnZV9jOFBoNkhra3QzZDhVV083bkZoRnFQajBva2t3LTBmdXlOaEotSUJSME83VXBWdmtUaGRKSy0?oc=5"
+  },
+  {
+   "timeVN": "25/12 21:46",
+   "ts": 1798209960.0,
+   "title": "Is Berkshire Hathaway Stock a Buy Heading Into 2027? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oc05iRmkycUdEWjROWDRQdXRwem5MN0VuUUNad29nWUNjQmszU2lnMW9sUHhzT1ZfUmFOVC1zTnJJdHphdnRFWUZSZmg0YkF0RnZwcEtHVEJxTG04cVRLTGJpSEpLUmhsTzRmc2h4SHctWG9Pb19jbDVRejQ1UQ?oc=5"
+  },
+  {
    "timeVN": "25/12 21:30",
    "ts": 1798209000.0,
    "title": "Nasdaq Stock Is Outperforming Its Namesake Index—and Its Dividend Keeps Growing - Yahoo Finance",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2dwa2JCUnZhMWowNUhRcThObEVoU2ppNU9IS19vN2ZnbFRsRnQzVnVPVDFSOXlJWnZMeTVVZXRrdGd4cmFYRnBaNFd1WUVCYU0wSTBOQXNnZjB5VVZ6cXRhYjBDSGdEUU5MUG9Eb3NIYnh1eHNrcVZTT0ZLcGJvY3I2bEdSUWNIRG1FaV9WN2F1Q2xaT3NZYllMVVhaOTBsd21oNkUtTF83UQ?oc=5"
+  },
+  {
+   "timeVN": "25/12 21:26",
+   "ts": 1798208760.0,
+   "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0JaOTF6RXZiM3dCbHY1aW9kWjNaaW1ZRmpNVm9jX3ZtT1RVdzV2Z2ZoU3A1ZTY4LU9peFg0Vjg1Q3BPSzVleGNxeFVvZENycWJ5cWg5MUlqRTZ6WWpFRjIxRFJsTUhqSjNTaTZEaGtqVXFMQ0htOXdfdjRWRHlaZHNYSGNnejZ1UlhlOGlIMGt6M1pRZy12MzJoMElqcndIR1NsSWxrYXB3TXFuTW13VDR6bnIwQVFYYW84?oc=5"
+  },
+  {
+   "timeVN": "25/12 21:21",
+   "ts": 1798208460.0,
+   "title": "Standard Nuclear Q3: Backlog Doubles, Losses Widen - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9sbnRfWDMxQTJUcjVsRm52SGl1a1ZTci14TUJGZEllVktzMHVqYlZqMmh3N1QyakZxVDhlUXRjWTVuMm9rZHZnTTZ2cF95cFRHazlxMUNraTBFbU5YRGVmZzFEbnF0aTdCSmJOeU9yY1UwMnFoX05rVE9YMWlKX1FCYXJpQTA?oc=5"
   },
   {
    "timeVN": "25/12 21:11",
@@ -405,46 +445,6 @@
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWI3NTNUVVZEUEdSQzNvYXB3UkYzcFVTNEJaSVhXWXhZQ050bmpMbV9COWFRMkMtMENhNmd0MHcwUk5BZ2tsek44Uk9RQzlpaVgzUlZyTlA4UGd1T0psQm9nMW1jZ2R4VkJ2eW1qbHItQzA0Y0RsNzlfZnhJRWMzTWZsbk9FSTZs?oc=5"
-  },
-  {
-   "timeVN": "25/12 20:41",
-   "ts": 1798206060.0,
-   "title": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOXlCM2dINTZ4R3Q5cUZPX0hSWkNldUYwSG9xYkx0SEhaNTZIeHQ4N0cySXBPRGlLZTQ4ZlB1NER2aUFXZG9UZVpMekNGTzF5cUFFdl9KbGhRd19acmxWeGdnQVIxR2l1X1lJTG5JY09BcTVoS2thcGVibUZMSDNFZi1YaEFhTFU5eWtiN0FnTk5DRVdJT1RHRVZoMWJtTmZ5X0ZGb29JeUUwdmFGMEIyY3RqOUg0RTJXSllUYw?oc=5"
-  },
-  {
-   "timeVN": "25/12 20:40",
-   "ts": 1798206000.0,
-   "title": "What's Under Wall Street's Tree? 3 Stocks With Unanimous Buy Ratings - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMTZPN3hzbllhRWlLaWYxTmlzWFhnOGdWbEtweTJmRzdiV3N5bnhtTzdzZ2lLYllrMTV6V2hhMWZHYkpGS3MzUFh6WFVzMk1QMnNLM0JBQVplczEzT3Z0a21LalJYRUR6ZU02cHgyU1BRNFhmTWMxd2hfTkhsaUhZcGlxalRFOWJhcC03amNWeXE4R09CVXdr?oc=5"
-  },
-  {
-   "timeVN": "25/12 20:39",
-   "ts": 1798205940.0,
-   "title": "Intrusion's Q3: 3 Takeaways on Growth and Cash - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90a1ptdFg0VGJiclkzMjJCVW9mLVo3V283YlRhR1YtUVJ0XzdjbmdIV2FyWE1YRUswc2d1R3FBX2l1NEhqaURadjNVQ01xU3JjUkZsdDZJTmhKTUVDQ3BJV1psVTU2OHY3eUhna1czR1ZfVDlMNzgxSnV1cDFVQQ?oc=5"
-  },
-  {
-   "timeVN": "25/12 20:29",
-   "ts": 1798205340.0,
-   "title": "Intellicheck Stays Profitable in Q3 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMWW1abklMNUV3VHhwY0JVb1pVUm5rbEZCQ2ZoV0JwbjlTcHpqM2VhY1BJUFpvUnpRNU8zOThXa3JaWWx3VnJlOTRhRWRsZGZuNFVTWXdwb29ZQ29sQjBWUGFOdnFJTHhVb3ZfMGNBODJzdw?oc=5"
-  },
-  {
-   "timeVN": "25/12 20:28",
-   "ts": 1798205280.0,
-   "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51ZW0yZTJIR0F1YmwwV0ZpbmttQmhBbG5DbUxLUl9uOTE2M2JveDl5elFBRVdNLWJmdHN1M1VRTTRmY3ZieVJ3czZKWnlOVEtuRlFnaVNGSHYtYXNpazZ1R3FXM0JoSndtRktSeW13?oc=5"
   }
  ],
  "trendInfo": {
@@ -493,6 +493,30 @@
   ],
   "news": [
    {
+    "timeVN": "25/12 22:00",
+    "ts": 1798210849.0,
+    "title": "A Grandparent’s Guide to Giving Gold: Coins, ETF Shares or Nothing at All - Yahoo Finance",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkY1akhVQm0zNkMyamFha3lyUUJSQjZxTWVDeHhkMU4tQ1lMRDlUaXBvdnQtd1IzN08wa0VOclZ4TzNVY1ltOFlSYm90am52bnRfVGJCUldLTDB6NjVBQk5tYmFiUmZ3aEZmMTBXOVVYZmNpUVJwTTNtb2pBeVZnNXZrMnh4RFVkWFZUakM1Z1VOSVlQVE1odHNFTnVVTWJ0RjFwV08xOWo?oc=5"
+   },
+   {
+    "timeVN": "25/12 22:00",
+    "ts": 1798210830.0,
+    "title": "Should You Buy Gold Now or Wait? | Gold Investment Strategy for Pakistanis in 2027 - YouTube",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHZHJNOUpBV0o2ai1iQ3dKT0RlNzNBaWNCQ2tPbklfNHBnc2ZRRzQ0RWIwOXhYU1VJNVNtbzMyZDA3Zw?oc=5"
+   },
+   {
+    "timeVN": "25/12 21:56",
+    "ts": 1798210584.0,
+    "title": "Banks see gold recovering in 2027 after a 35% fall from its January record - Startup Fortune",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWdCbnllamNnekVfVDd0dEJtX1h5TmJCazVVandIcWJBVjlSaVRBOWx0NGJFaGxEX3lBS19aR3lsb0FWZ2txaWNvd3Qwd0U5MF9IYlFHVFhCX3FNRnlGM204Q1hnM3hFcUs1R0R6Snd4SmdwcGRDYlhtakpfYkU0TUItNWlWM04tV0tlODVpU0ZLX3NzcDdJV2stdDNnS2ZLX2xJ?oc=5"
+   },
+   {
     "timeVN": "25/12 21:17",
     "ts": 1798208236.0,
     "title": "Permit Extension to June 2027 Gives U.S. Gold Corp Time to Fund CK Gold - Crux Investor",
@@ -509,6 +533,14 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53NFN3QnhYVHY0b0pfSnl5M296UjE2VmdlVHhkOXRJOVEzamVVekV4U3MzdHg1dUtEdFlfYkZzcll5Q0JOUnFxLXVQNTlCMllQV1JDaUd0ZUxwYms3ZVlyUUtkeVIwYmxlRTlDWDFnbw?oc=5"
    },
    {
+    "timeVN": "25/12 21:03",
+    "ts": 1798207385.0,
+    "title": "Gold Rate Today in Kalahandi (25 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5"
+   },
+   {
     "timeVN": "25/12 21:01",
     "ts": 1798207317.0,
     "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh - PrimeXBT",
@@ -523,38 +555,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5"
-   },
-   {
-    "timeVN": "25/12 20:31",
-    "ts": 1798205462.0,
-    "title": "Gold Is Below $4,000 per Ounce Heading Into 2027. Should You Buy the SPDR Gold ETF Right Now? - The Motley Fool",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlB4Q0xOelNqWFlyRFB1LW1ycmlPMmh0VTVRWU9CcTl5Y1NlcGtFNGxSWlQ3Q29pWjBzSm5sVkRZVzN6QTI4REZGUFo1cEtxZXZ1QzhHdXRZLWZlUXpSWDVFRmR6d2hKT3NteE9nWjk4LUZxOUUzS2R5RGkyeGxJX2tPOEc0c1dCZndiSGhxX28wcWxKdUVNVi1oWHRCc3Itd3hERkFQSkhMNDI1b2VFMk1wMXNsN2RhQkE?oc=5"
-   },
-   {
-    "timeVN": "25/12 19:33",
-    "ts": 1798202019.0,
-    "title": "Gold price fall raises risks for NBFCs with exposure to gold loans - Business Standard",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc002YmN1UkdhZ1BQTVhIbFB3U3VrQ1ZYVUhQOFUxbEZQUGR5T0luNkt4UDU3Qnp6OXVqcmVYNkJxcU5nUkFMZ3NYQmNHcE9zS0VzNDFUSnRIWW5EQjBDWWlWQko3Z3JmMTF6aGhFVEgzYXQ2TmFtbGxhTEFQVERSRnAxTUJOQldaelRWR1R6NWdyOEd5ckhBNzZVa09JQnZEYUp4TEppZFBNcF9QYVV5WTF1bXNoR0FTZG9HcHdZTnhPMk90c01Eakt3MTItUdIB0wFBVV95cUxPSHhEYkg1VWtiejBHVEE3XzVDU0wwOHFxU1pVcldCM1lILTJyN1htWnRGckVkSmZYUzk4ajVheDdIbHk3UVY4YjdZWUktcHFhUHZQRTVINE9XRnB6NTdUU2VFS3QxcUpJLXVRbW1BVWh2LXFoN085R0xsT09qaE0yWERScUY5a0EwTHFGcVJ4ck93Y0dvRWYzNnBMMFhadDhPdnlNUVNiUUpzMjVXTHZSZ0hmSlV6T2hwSllfaVZsMVVpcmxqdlg5a0Nab0RQREtqUVpV?oc=5"
-   },
-   {
-    "timeVN": "25/12 19:25",
-    "ts": 1798201556.0,
-    "title": "Gold Rate Today in Mansa, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tVjdabzExMkE3YkU1b1VseUZLMU9TMk5nMW5mV3pITlM0VVJNUDdOdUptaEhmM3lkdEZMUzBiejFYc1VadGJzd3RXSThZT0xYYXRhdk1sc3owRWJld29oMFRnU3VGSFczbjhZemZB?oc=5"
-   },
-   {
-    "timeVN": "25/12 19:04",
-    "ts": 1798200295.0,
-    "title": "Gold Rate Today in Pakur, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sQ1RLdy11b1lUU0kwbEhWN2ltaHdHSUVSUElLTy1fQ1Z0LWJ1MjNrUnF1YVBiY0kzR2U1RnczMmc2cTZjLXVYWkJMYnd6Mlc5UGt4OU5YT3ZfLWtuLUxLaEkyLXVobGNrM2xpSVBn?oc=5"
    }
   ],
   "trendInfo": {
