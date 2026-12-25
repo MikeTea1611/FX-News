@@ -1,6 +1,6 @@
 {
- "asOf": "25/12/2026 10:54",
- "updatedMs": 1798170899279,
+ "asOf": "25/12/2026 11:58",
+ "updatedMs": 1798174711467,
  "context": [
   {
    "key": "fed",
@@ -29,8 +29,8 @@
   {
    "key": "trend",
    "score": 0,
-   "status": "Nasdaq 100 lệch EMA200 ngày +0.2%, EMA dốc xuống",
-   "why": "Giá đóng cửa 23/12"
+   "status": "Nasdaq 100 lệch EMA200 ngày +0.6%, EMA dốc xuống",
+   "why": "Giá đóng cửa 24/12"
   },
   {
    "key": "other",
@@ -383,20 +383,20 @@
  ],
  "news": [
   {
-   "timeVN": "25/12 10:05",
-   "ts": 1798167900.0,
-   "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year. - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOHJVczRINmNYVVRlZ2YwYUI0MlZXMUxLbFBoM3ZmY1RpUGh3MFg4V0czVDhxWkJuRzlNZmZNdlU1Z2t6blM1WlBHVVBmZmdqRVlfRmIyVVRZWDF0Sm5BRTJfUTMtUDBna0RLM01UQ1A3NkVPSVV6dzRaelh5VlV2MGtVT0cyLURDOExaNWJ6c0dBTXVCVlBsV1dTR0ZONFBiajFrSWl6LWg0ZGRuaWg3czM4X3lQTnVXVm1yeg?oc=5"
-  },
-  {
    "timeVN": "25/12 09:24",
    "ts": 1798165440.0,
    "title": "Why Eos Energy Enterprises Stock Soared 17% Higher Today - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczNsbTlpLU1DWnJuUE9YblZmMUprV192NzRjZVk4MFpBUDJFLXVUX3dPSGVZWi0wSGZIYWN5YkJ5ckJVQmJTQTBDUlpRQmlDaTRDa2NOOFJPMThJeFdQQ1ZUM2ZyZnZ2YTRRdkRNV1VDLUQ3ZVhVZGptajEzR3VpSzBOVDNSOHMtWjJLVmZPZmk?oc=5"
+  },
+  {
+   "timeVN": "25/12 09:11",
+   "ts": 1798164660.0,
+   "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkeTZHOVlPVkdGd3dCcW5ZSVFLMVRaY2pBYjhpOGgtSDNUeTJrckkwV1FlTk9rbWwtQUl5UnpaWU1HaVNFNUVVbG5Na0VEa1FVZW9oa1BYNGIwTk8wTEVBVnlNeTlaS0FHNDh5WnFnYkgzcXRhTGJHQ3MwVDVYZw?oc=5"
   },
   {
    "timeVN": "25/12 08:35",
@@ -439,18 +439,18 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaW1VOTQxRXRhdEthazNZNlVaZGEtcEg1UExtT0NObXRBTHFtUktsS0toWGNlUms0NjFxempMc25qc2ZPVFU3S0ZrRHFXa01MSVVzWWdWUzhoVmtVMDhIcFNaandGUTBsQ3JwXzNSenZqU2xYV21BUmRBOGJONzJWUVdaaEpjN05UaFRidEJRa21US0o4b25VOE5TWlhxQ3M?oc=5"
   },
   {
-   "timeVN": "25/12 06:13",
-   "ts": 1798153980.0,
-   "title": "Soybeans Fade into the Christmas Eve Close - Nasdaq",
+   "timeVN": "25/12 06:20",
+   "ts": 1798154400.0,
+   "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpOWo2X0hHTlR1cTRCVDBJTklBTWJDbmR2VTRVYlc0R1VSZEdGaVpaRHdNVUZkMk9jUUEzbE1lMEZob1BVd29DcDZmcG9qMW4wUWJwUkJqaUlkVFNfMjZMd3k4Nkc3RTlEcG1uT0ZCZWpPdGM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnZ4dEhrS0h6bjA1ckNaX01pb2dqU3dDTExBeTREYmxFenVPV054czVCQUJDOHF6QVp4TVpaVlhCS2tSdkF1a2g4eXFrcjdoLTdqUUsyS2ZZRVdNaGJLb0NxQnluZ0Yzak43bWFIMU9xd1oxU0dLWTdBVTlZVUZZOG01N0FQZEVfb1JPRnZkeE9yamxGWUU4eDM0V0ZReUk?oc=5"
   }
  ],
  "trendInfo": {
-  "dev": 0.15,
-  "slope": -97.4,
-  "asof": "2026-12-23"
+  "dev": 0.64,
+  "slope": -76.3,
+  "asof": "2026-12-24"
  },
  "gold": {
   "context": [
@@ -493,68 +493,68 @@
   ],
   "news": [
    {
+    "timeVN": "25/12 11:47",
+    "ts": 1798174060.0,
+    "title": "Chennai gold price rises by Rs 200 per sovereign on December 25, 2026; check today's gold, silver rate - DT Next",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQclhBUWhmVG1mVHNzblJmS202Y1UzMTBkRWs4UEtRajdkRnZWbEwyRFhPNkUwM2MwTjJrdXNLQ1lPWnNzazBwa0QtV2J2U1ZPa1JjZEp3N1ZuUGx3eHlxUGoyUUhFUWxNVE5pc1hMX3NMWnFCNjlsWDN1bTB1QVdiWlB6bkExYzJQeU14QXAtNW5PMTlRUUxNWHhyeEc3eV9JekJ4aUR6dzZjUmdTaHZhVUtEMm5XYVJtdWxmR1hEeGhJTHM3R2ZTZy1oR3RCZ9IB2wFBVV95cUxOSDNPQWQzSEY1Z0JvZ3kxR1NRT1FnblBXNllPUlBuZzJaa0ZyNXMxUUxmZFVZaHotR1VraUlwRE5SdWhEMVJQSlpNMWpzMlhBQi1MbWxqMjRRZWh4U3p5cU53OUl1b284aFZkOGw5alVQYlV1ejNKSERvTDJOZGdyYkNTenNTdVp5ZkUtenVhcUhFS3dYZDVTZ1pnWGNEVEhOTGlUd0dzVHVyUldsbjAxTjZnQmpGNzJONU5od0lYWVRrYnM5U0ZBNXViNGFHMUU1RDc3QXk1Z19Jams?oc=5"
+   },
+   {
+    "timeVN": "25/12 11:44",
+    "ts": 1798173851.0,
+    "title": "MCX gold rate today in India down nearly 30% from record high: Experts unveil this strategy for investors in 2027 - Livemint",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTnRjRFZLYVlEalA0MFdGLU9rU0szeENQeGNscjFTaEpVU19QODJWTkJRaDF2MzJvZG5nbWJVXzFmZXE0Y0t5ZDhyRFpzNjdKSi1kYjRGOHBUY05GVTVQY1RTdlFCS2hSbG9KZEZIQlVLbXI1SlJDSVppRWxsTEJYZncybGZoMmJhLTVCd29zcGFXQk9JVUFiZGhQaHk3WHcyQXVhTGZJMk9ZUkQ4UzNUSGhmcFhkQ2N4bTJxVVk0MHhkTHQ4WThkWXNreGRvY3pfY3dQUWNsamxUMThfZnRGWWhZSDdTRWhZS0xqT3dES2FOU1JoU0pBUS1lbllabGtWY0x2RHZKN3VoX08yVkHSAZMCQVVfeXFMTlpvM0cydmFIVVFEc2lwaWk0TV9kZktTb0E1ZjZ2a0d0YUhiOUhRaDh4ZlF2bW55SGtzeTFmaVVWVzNvQzh5YVgwT0dITWNfRUlFYi1CcnNKQ3hVSElkVVVVMHM1VzRyVXY3bG1CR0Y1TFRKQXppR19oNmd0R2dqbzhleFB0UXNpMjdtMmdmWF94UVFLZVJJZjRMYk1HRElvWldiRTBsRHh3NEctNm41RUFzSkNLVkRBYXRMRkd2Y1pZOE5KQ3BCQ0hoaWtULTlLb1JmLTRSb1lMeEZOd0pmaEJOYmZEa3FLeDB6ZVBiWU93NGFzMnItN2hRNHJxUkFWTlBQcGRUWS1nWHJzMWFvNGpDVXc?oc=5"
+   },
+   {
+    "timeVN": "25/12 11:39",
+    "ts": 1798173555.0,
+    "title": "Gold Price Today: Another Hike in 22K, 24K Rates, Silver Turns Cheaper - Dynamite News",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0xRS1RvaVA4TERJanQ0Tjd2MHRuYUFMWkxWaU9YUURFMnJqcl96Y3QwTXRQaThNQmROWm9HWTlXZDc0dktXNDVNenpGOFBieVJmZ3ZpaXhWT3VwbEMxSk9KOFQyQWxWZTN2MVZkLURDdHh0RE4zYzdSVG1kTzU4dUtyNk16RDJsQnBDWNIBkgFBVV95cUxOY0JtLWc3Q2lzZUZoTGI3dTVnc2JXMktLemdOUVRsdUtWLU5vOFFjOWlMYzVVWFVDX3pFZGJsd2JPdnpPUzU0OFNvd29nLVJNTzRyUmN6eVI3ejBCeElDck1CeDBNei1ucVQ3NTlnV3lKa1U0T0RyUV9pOFI5SDJ3OTU5VHEtaGttQWQzaU5iOGRLdw?oc=5"
+   },
+   {
+    "timeVN": "25/12 11:17",
+    "ts": 1798172220.0,
+    "title": "On Her Wedding Day in 1999, a 27-Year-Old's Parents Gave Her 10 Gold Coins Worth About $2,590. Now 54, She Has Kept Them in a Cedar Chest, and They're Worth About $36,577 - 24/7 Wall St.",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVmhaQVNNcm03cEh0TG9vNlBIY1VIeEVnYlZwbE5RUVlhY3h6eE9wbXBUTkpmVGpINkdPYXhqZVh0cldVTVdFdWx3c1BxVHFOdHNIRm5vYzlKeUxTZWVFeHpxZmN2THpUQnZkRG1nRy1DLVlGNVA5cTlmaEJES3ZVNjZOeDhDSjlkeDlxQkIzTzZqUVctcU42R25YakgzYlN1MU42TUw4cGh5Vl9UZlpTZ1VWczNXNF9HQ0hYZ2gzdjc2SExrREROQmhKRGxMYlQyWjJjdzlQS1BoVDdzVzBzV2JzVkZaYjE4aWpDa280OEd2UE02dkNfVWRzSzgyelZqTmtoQUJkbDVzQVBISk1NTGo5WkJLYWNTbWNqTzBKemxiRU93ajB3U0xBSXVhVl93M2ZkMTNn?oc=5"
+   },
+   {
+    "timeVN": "25/12 10:57",
+    "ts": 1798171055.0,
+    "title": "Gold rate today in Vijayawada, December 25, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9teTJYQnNRaUxMSldIYUI0RUZWakFSczN6ellWRktEdDlpRHY3OTFZcWFEQVUzc1c5TWdVRHVRWTdTbDVWNndhdUJielZjeDNHbWFHc3FKZ2I1WHJFd1cxcEtyM0dWc2hsbDhiRTNtRXF1QmtaT0E?oc=5"
+   },
+   {
+    "timeVN": "25/12 10:55",
+    "ts": 1798170900.0,
+    "title": "Gold Retreats Nearly 39% for the Year as Rate-Hike Endpoint Remains Elusive; Rebound Still a Repair, Not a Reversal - BigGo Finance",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsQVJoQWNCNnNodEV1SktZZVJKNHBYalpUQndrVkozeUIwekRrWnRQZ01HZm9zM0ExQlBLRFlKdzJndDYzblhYTEV6NmlLYmVlSE9NYTJpNnotN3I0c3gxLWxVQ0wtTU1tdVVySHdEcWkwdUZRc1E?oc=5"
+   },
+   {
     "timeVN": "25/12 10:52",
-    "ts": 1798170754.0,
+    "ts": 1798170735.0,
     "title": "Gold rate today in Hyderabad, December 25, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TczFPaVNmYVJjT3Q1dUtseG1Od0ZiWGdzQnctcTRmbUl5YzlHZGhxZUgwM0lkTWg2V0M1NGFSRkJYSy12bDhGbF9uTEg0QllOWE95bTdFcEhsWHVRUE5xMWNSQ1NibFF3YUZfN3JNYUZBSE1uZTh1aEpKQQ?oc=5"
    },
    {
-    "timeVN": "25/12 10:16",
-    "ts": 1798168586.0,
-    "title": "Gold Rates Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi - NDTV Profit",
+    "timeVN": "25/12 10:51",
+    "ts": 1798170682.0,
+    "title": "Gold Rate Today in Port Blair (25 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpqVGtqVDZ3TDAxVUdFcHo4N2NHTGhmejFTYjY2VGs0QVlRU0hpNGcya1dHa29aWjZVN2JEdy1qTmtIOW4taWEtMjBzdWZlTTVKcU9rVmxBNmppUVg0dVg5ZUVqRkhEdkY4NXNNMzRIaG1TMk9EblRvckUyQU5JbklQeUR2M05NNXUxNlZ2UXpxelNuclVJ0gGfAUFVX3lxTE1nLTlsNFlBdXZ3eTBnWnZFQ2FGWVE4RjVpTGh6WXhvV2xFWU5sLV94Sy0yS3h3U1pxZEtSQTBHSk5WcFhUbEdPS3luWXlpSEtGcDRsZ3BJSlJKM3pHOXJ5SWg0N1VucmlyRnVBQ0FaRHpsM2xUZWtjXzloQjc0UHlfcXJHS1JiNno5ZTRxVWpxbTFuaExKYjNtbnBJbkt4SQ?oc=5"
-   },
-   {
-    "timeVN": "25/12 10:10",
-    "ts": 1798168202.0,
-    "title": "The Technicals: Support Broke, Has Gold Found a Floor Yet? - SchiffGold.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3I1QXdPdF95VDB1X0xlNjVOdWZ0WVF4UVV6UHlXclFQSEJqSEc1NWJtb0psMHZaYUhKbHp1TkItVzRINlMtejlmblpWUnBLdzByd3NRbFZrRF91dGNieUdKdXBkR0h6QlQtSUVfcHJ2SDEzZ1dMWnh4UDVZWWY1TFBpeUxmVVdWT2pLY3VtSkcxLXN6T2tUd1hoYXlhbEd5U2c?oc=5"
-   },
-   {
-    "timeVN": "25/12 09:54",
-    "ts": 1798167288.0,
-    "title": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas - Livemint",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMjl6cF9JdTQ1c1ltT0kyOVNMUTJHanNYTVJwQVc0OWwzckhISVJ6MWZxZXBlcHlFcVFKLXllQ0hsc2NFYUM1QTk4MjhtX3FFdUMwTGhZOTFOaGlnaGE2cm1haFJPWWdzSk81QkZhUW9qNFFNbzNJYWlvM0U4bXRvX2JVMEFoWm5leFZrZ3pwV0szT084bC12NkU3MkJzYjN4aEVXYjZrOUM1QXNjcDZseGl6WlJTc2o5TXRZOEJWbmJaVm80aHRPVlZ3emZiV010YVNQRm1YZVBraWFXTlpyV1gxYXltVTNHamxMeUhUdXVWSUZMX1ZHMmthUlhORnlqZDdQa2E3MEFYQdIBjwJBVV95cUxPR19STERBU3pGbm52STB4Z0dJSDY2YUYwZFNrUXdSX2RYdU53LWppVEdvSFdybXd4MnJmaGU5SG5Ydmw3RFVDdjVUXzhZclVBLTFjVHhtRF9LNDdwTEVWUmJLdVBkQ0pWZFVTN1JNVmhMRGdnYXVVS2h1dzEwMWhLZFljaGY0NEVuXzZ1b0dwTHNha3hWclc5U290WWJkZE5JZVJaZlZtQzk2LU9jTS1oWUF1UzRJMFctZzJnbEtHUHFSOGlNY2p0Y2NEd092anA1YUo4eVhCbTlwUEszYmtYZXlabURPNUFoNHZqczcxdGdvODE3SnUtVWpqLXAtbXRORTdkMjRJc2o1MVRZLWE4?oc=5"
-   },
-   {
-    "timeVN": "25/12 09:44",
-    "ts": 1798166673.0,
-    "title": "Gold Rate Today, December 25: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbEFkVzIxSGN6OE9oeTUweGNzMWJ0SDh0R2hmeVlndkIzYXZqNjlveGhDVHB4aFR4dTJtQjRiV0xYelowN0JTelJhMW00aUlrUF9IVldneTNabWRSY1RwaEJJdkZ6UDhWQXF6Qi1Fa2IzZTRBVGp1ZW1QUURfb29NQ2k4ekcyLVM5d2R4RnpaS2tnYVlHUU1GUjNHNTlLSDZYODhpZXNUbnZVVkw0RW44bGpBSGNQTU8yMTVmbUdkQUxpQ3ZnM1ZWRWtiTXBiSEFzbmJ0TDY0R2RNa1Z3MVNxQWFvV0kzMXVfOEdZcnd5TU1tVUxQT3fSAfwBQVVfeXFMTlBqZ0g1dXJHcXgyaTNyMlNIelVVcEk0dlhHQUxyS3BkMHJCQVdCY2JleE5rTWd1R0prZGhrWW9XQWlNbkRLRHVtU2xRVEJrRUg5R1pSNk10a1NiT2NQa2d3ekg4bUUyNE5MZzlFRWxpeE5RYmFYX0Jxd0ZzQWYtWVF2bWhOVTc4Tk1VZElHak5WcUFIR2NJQ1V4QW1LWThvaU90dEVrd1JIall1cWlsVVhUY2hQN0tDNFlQQUFLejd4WDFCQlZpRmpIZS1lRWd5elpLSDhfQ1daTm1zMXh5czh2dS1pUGxKZkI0MndQMWFSUHdETnUzeDhOVmQx?oc=5"
-   },
-   {
-    "timeVN": "25/12 09:41",
-    "ts": 1798166495.0,
-    "title": "Gold Rate Today in Kalahandi (25 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5"
-   },
-   {
-    "timeVN": "25/12 08:38",
-    "ts": 1798162691.0,
-    "title": "Gold Rate Today in Agartala (25 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5"
-   },
-   {
-    "timeVN": "25/12 08:28",
-    "ts": 1798162088.0,
-    "title": "Gold Rate Today in Kulgam (25 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dHg1VFBxR1YyenFFcDQxUlVEbmVkTzFvTWwxZEFja1Q1eEp1Mm90c3JRYk5MY1Qxd1lxcmpfVGQ4UmhQal9Mb3dEVmJHcmhQZXZfNFBHakc0QWpUc082VmI5TlJ1UG5FS1YtbVhSYw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5saTFrMU52UWhLb2dkRC1mYVF2Q0hyazViNXdab3EyYUZhQ2tIUlRyQzdONGtWNG1vTXJYX2FTQjBDUGptSkhhRjRUc1B0d2tBV2NQbDAxUHlkWnVhWHVMeG82NF82blBpME9UeElKVmtLOUNJ?oc=5"
    }
   ],
   "trendInfo": {
