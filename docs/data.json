@@ -1,6 +1,6 @@
 {
- "asOf": "26/12/2026 19:50",
- "updatedMs": 1798289439620,
+ "asOf": "26/12/2026 20:47",
+ "updatedMs": 1798292821441,
  "context": [
   {
    "key": "fed",
@@ -383,14 +383,6 @@
  ],
  "news": [
   {
-   "timeVN": "26/12 16:33",
-   "ts": 1798277639.0,
-   "title": "META_TITLE_QUOTE - Yahoo Finance",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5"
-  },
-  {
    "timeVN": "26/12 16:12",
    "ts": 1798276322.0,
    "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
@@ -431,20 +423,28 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVkg0ajY2Q1JsZ1NiV18xRDVmTHoweHVlNzZLV1BDQUdfMFlsVXd4NFRhNXVjM2REQzFnblRJQzZGbHRJQmwzN042aTB2enZBdmdiUnd6Q2RGcllXOWhsT0RJZzVLWmhmVlBlNW1GR2dpVXphM0VuRmF6WDM5bEViRFN0aXJrX010Rzk5VktkblpBTV9iWjZ3dGF3WDFIaFpUTm1sMlZZb3VXNXE4UU5PbDRYNFJ1ZjFmUjJZeUJR?oc=5"
   },
   {
-   "timeVN": "26/12 12:44",
-   "ts": 1798263840.0,
-   "title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years. - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEpEZ1dhb0VSUjJaVUw2TnJqamprUXhPVFZOLUY5Q3FiZTNNQjRveVdDMmdQbC1sQjJuSEF4dWdNWEszUTJRWEVUa1hYU25uQVU3LUY1ZDE4SkdoZFR4NWJmQTBxZG9ZX1hWMV9TenoyMVNjWFl5S1BOZ3hSeTc2azVnd0RLamhZVVJiNlRIWkpmcUJQZmJlUlVHeDNWMEQwUFJUYVdEUUY2SEFRRmVj?oc=5"
-  },
-  {
    "timeVN": "26/12 12:24",
    "ts": 1798262640.0,
    "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzdmOFhfNVpFQlBwNEZ2RXM1N1pvWW5fS2xaUlY0X1pmVGFwWThQcWJrQUlHeW8xNmVOV1JQVE1qa3I0NjVwSW94ZVBZdFdrWDNoYzdhR0JPa3NucGVGXzN0dW0zRTZWd3hTN1k1Vl9wNTZGZ1BudXhZcGRWUGw3TWRhbDVBLW1zNzFHOVVXbTVhWEstZXVjWk1MSk1oYWlDVlNXQ1ZZTXN0TVg5Y0tDVTBaZi1tbW1McUNJU2F3?oc=5"
+  },
+  {
+   "timeVN": "26/12 11:20",
+   "ts": 1798258800.0,
+   "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEU1SnBMMGJwa3U3RGlDS2x4clA1QkgyMlpzSHRLNWRJWWxXdm96Sk1TTjJIVGhFQWZRajNTYVpSTnVHUi1DT3pEVk5lZGdTUjJvOVJ0SEpBaHFxM0IzOG4tVDRCTXVEc3NwdFEyRXVBM1ltNGswcVp2RUlYVmJRTzFTdW9Mdw?oc=5"
+  },
+  {
+   "timeVN": "26/12 10:03",
+   "ts": 1798254180.0,
+   "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3k4ZVptNHExTTlXbTc5LXBSYjJjVG1qMGljZk4xVGFPUkdBRWQ2TEhLN2FLSU8xM1hSdWtsMUxQcW5xWmpHRS1ucG1IUk9MMGNNTXFldGJJSTc2M3pTR3kyaDdMYktPbnhuODBsYlhxMkxFV3hrMlZUNkJXT2dqT1RVbXFxMzludnRuVVNiQVd0ZEQ4RnB6Y0V1a0xEM0MyektrdTJmRQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -493,12 +493,28 @@
   ],
   "news": [
    {
+    "timeVN": "26/12 20:08",
+    "ts": 1798290491.0,
+    "title": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPREQ2OVo4Yzg0M0dyc2FPamhrNTdvdlExZUtCb3N4eXBfUXVKUk9sbFBJblB1eGFTdnhWcVZHaDI2OV9PVldjeV9FU1RDR1FwTTV2eEdmMWFkd0JGN2lXTzN0bTNvR0RPR3UwVmZiZ3ZvaF9EaTd0UkxiMFByMGlqWVUtWkNFSnpMRC1WckZUaHJwVjlhSE1WcDFJbHdwSUE?oc=5"
+   },
+   {
     "timeVN": "26/12 19:49",
     "ts": 1798289368.0,
     "title": "Gold price falls by Rs1,000 per tola to Rs386,136 in Pakistan - The Nation (Pakistan )",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFRtSExuUUxnZVVIQ09ibm95TUtQVDVzMnV0TFBZNmJGaDhTNTVaelRqSHNxQmZFNnMtcjVndVZPZHY0dWZLU2VXWHRSQkxzNGxpeXRYdWRFRU9FckE4cmJyeF9BdTFMYURIaUtnVmpHQ0tGVzRicndOeXM1Q3hWZDNxOFdWRnBqNkZTMWpodmVTZElM?oc=5"
+   },
+   {
+    "timeVN": "26/12 18:57",
+    "ts": 1798286274.0,
+    "title": "Gold Rate Today in Mahendragarh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSVRHMTQ4ZzJZWVJkWE5jRUpfUlVwNzhZcFhzVFk2QXRoSGtiQXJGeUU3NGQ1cUpybk1JN0pRNDBEcVRVZkpRRTlXYXlidlVLUHRmVkRaUjY0OFVNdXR6OUZQSVI4d3ZWTHZDN1dTY29qUkFqUnpr?oc=5"
    },
    {
     "timeVN": "26/12 18:54",
@@ -517,44 +533,28 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10M2tVZnQ2Q3ZCSFFfZjBMRGcxUHl1allpX1JzTEZRZGRsNVdmRWZURkMzRnp2UWVVT01HT1BJcE8wejV5Szd3TF9hWURGZ0t5R0QzYkJ5M0R1Y25acElXQi1xQWIyVWExcm42WmViVU5vcXNPQVRISQ?oc=5"
    },
    {
-    "timeVN": "26/12 17:57",
-    "ts": 1798282641.0,
-    "title": "Gold prices fall by SYP 200 in Syria - سانا",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yckxTR1NmM1N2TXpoRTR0aW9vUnZGWVdXYVduUDRBRVpGZDFOTElaNHRzalUyZ1hDRHZYb2Vjbm5BME9uRFh6N090eXE?oc=5"
-   },
-   {
-    "timeVN": "26/12 17:05",
-    "ts": 1798279507.0,
-    "title": "Gold Prices in Jordan Fall to JD 74.60 per Gram... - Jordan News",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSE5iOEVnM2tGNjFEMlFsSFFlX252NWNkZjBxd1MteHJkdDAxOUp3ai1yX3VSaUcyTUR5OXVKWVJkRUt2dDNIQW84OHhURThpaVdRQ1pIa2hwRFUtVWxXODFnaEpzRHlta3JKOFV1dXZwaTgzVm9laEZRSGt6QmI4d1FwSXpLMl82QVc1eV95YUZiQlQwRWFGRk16ajlHVTNv?oc=5"
-   },
-   {
-    "timeVN": "26/12 16:58",
-    "ts": 1798279093.0,
-    "title": "Gold and silver prices remain stable in a week - myRepublica",
+    "timeVN": "26/12 18:45",
+    "ts": 1798285516.0,
+    "title": "Gold Rate Today in Palghar (26 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0Z1TWVPb0Jwa0hLUWRlQzFHb3RYbHV0ZWFEZFB6U2U2b3pRZGxwOVg5LTdGVEtkVXJQY1RaTWdtQ1B1M0ExVF91Wm5KZDFrdHZNOEt4a1MwelhyWDBISmJoY25xV2pGd2xZZHZZVldwM0RGMmFJbWxLcnNnMFpkUmYzVlBmMTY2QndTTlhQRkl6T09vX3FfUG5NUks4c0RJNGxj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwODFmZ0VwQ1pxb1o4VnlKZ0FSNmR5cFFsaklIRDBxNXAtVGg0WHBiSmlrY191TVRqQ3VGbUR0bmlVUzJqTTZqWVhvZUV4Vkl3N0xYOHBjZW5sWHo1LVZMYXFmZnlLR0l1enhBckdYaUw?oc=5"
    },
    {
-    "timeVN": "26/12 16:46",
-    "ts": 1798278407.0,
-    "title": "Gold Rate Today December 26: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+    "timeVN": "26/12 18:39",
+    "ts": 1798285187.0,
+    "title": "Gold Rate Today in Bathinda (26 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObDRLMGVJNlBES1NjUzRSUHZfaUtCUXY1Vy1uZW5aQ21VMVpvTEYtNmNRcmlhY2t3UmdqVnVGalF5clVvSERBTWtCamFhRURHWXJ2bmlBVDd1U2tMbjZyT0hhd3JlTTlDanAxekM2NXlkS1hSQWlfdkNwcTRueHVmbUpySThHYmVKQ1duT2tWOFBwQW4yeWdjeUpBRHdhTHZxVmM2Z1A1RDdNNXNKMUpJa1RVeFFhSTlLZXgxX2hYV2xXZnVhQnVYV2hleUpPUlFoVndCQUFFN0RyTEQxUUw3OHd4NkxSb2NUaXVuUTRvZEZmYlp4ak9CYWFzSk9aVjV1SGxfNFVnODRWbjZjdnp0TWt2dTZUd9IBnAJBVV95cUxNRU5YMnpDeXJUaEZ5VkJ0TnJ3Um9NYmY3Zk9HQ3VLZ181Z1pzeGJ6VF81VUhLRk80ejMwb0FSZG5Ja1hwR0N4dDRPeHhjMUVOTy1jSGZiZEFiNlNROG9sLUpJNUJiVlNzY1hFQnNDNEFxUlFfN2c2OHRlcWgyaXhTQTFQcHJBN0Z2WDlPQW8xMzFxV3A4cjNKTGNkc1NjTW41Zm8yRjFkSldLbGFlYUJ5U2k3TFpJLWdGVktOUUhlZlQ3SG40QzFJSUtGdGhCZVNBLTBlQVFxbEpUZ0dGc2I4TzZnelMxXzhGSmJjLXE5czVSTVhlTHg1ZklIeEJiR09Ndjg1WXNrRzRUdjBSN2VYbzZtSHlBSHFNX3p2ZA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EVHFOVjdyc0Zud1daWmViaUhIb1MyTXBNNWdQVlFCZHY0dThPWmUteDhMZG1JbFplSF90VG8tbzFOeHZDUXNBVVZGd1FUaGpDSGFFeUhsejJTQnV4Z1puMEQzRnd0UHBrZEdfYjB5TGlSdw?oc=5"
    },
    {
-    "timeVN": "26/12 16:07",
-    "ts": 1798276041.0,
-    "title": "Shafaq News..Gold prices fall in Baghdad, Erbil - شفق نيوز",
-    "impact": -1,
+    "timeVN": "26/12 18:28",
+    "ts": 1798284531.0,
+    "title": "Gold Rate Today in Kullu, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqS1JFMmFSTXdsZ0phQTdiZGVEZENfWHQweV90bloySEVTaVp4clpzTEc5NHpYeFdEWXE1R3ZjemcxT1gwaTRSaUJQWjhVM0N3SElHTHRYSWsxMlhheWxpRmtLSzBPNG5DakNaNjhyWkJjR2hyakE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdEdiRThsTVN2aHJabkR0Y0RNeG1pY3FXZXVnS2hYbHpEbkpHLXBWZlFxTllUR0Jvd1dmYmxCSkRoR1NDaWoxYVA3dk5qYUkxVHNLWU9JSEdxR05xUUZZWXRnRENGU0hNdVlNZ1Rn?oc=5"
    }
   ],
   "trendInfo": {
