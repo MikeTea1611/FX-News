@@ -1,6 +1,6 @@
 {
- "asOf": "26/12/2026 12:44",
- "updatedMs": 1798263846064,
+ "asOf": "26/12/2026 13:57",
+ "updatedMs": 1798268244856,
  "context": [
   {
    "key": "fed",
@@ -383,12 +383,44 @@
  ],
  "news": [
   {
-   "timeVN": "26/12 09:43",
-   "ts": 1798252980.0,
-   "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs - The Motley Fool",
+   "timeVN": "26/12 13:22",
+   "ts": 1798266120.0,
+   "title": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdVhnZmFMZXBzdzRkT0x5NGQ1ZzBkOG4xaENFdEJOQkszTzNfbFVpZUlqMzd5eUxIc1JCOVhSc3MyRjhDUjFQb21lTWR4OWZMZDVCSm1xbmsyTTQ5VWhENlhCekt4NFVneUhtYlJKbTlVeUdCX0ZjclJibi1taFJIT1k0ZmhPbnFFMklxSEQ5OF9kaGx1UzZ5bmsyWlZDbXl1UzJLTTlCc1l5Y203b1B4VGRPT0hmcDlRVFlWVnNB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVkg0ajY2Q1JsZ1NiV18xRDVmTHoweHVlNzZLV1BDQUdfMFlsVXd4NFRhNXVjM2REQzFnblRJQzZGbHRJQmwzN042aTB2enZBdmdiUnd6Q2RGcllXOWhsT0RJZzVLWmhmVlBlNW1GR2dpVXphM0VuRmF6WDM5bEViRFN0aXJrX010Rzk5VktkblpBTV9iWjZ3dGF3WDFIaFpUTm1sMlZZb3VXNXE4UU5PbDRYNFJ1ZjFmUjJZeUJR?oc=5"
+  },
+  {
+   "timeVN": "26/12 12:44",
+   "ts": 1798263840.0,
+   "title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years. - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEpEZ1dhb0VSUjJaVUw2TnJqamprUXhPVFZOLUY5Q3FiZTNNQjRveVdDMmdQbC1sQjJuSEF4dWdNWEszUTJRWEVUa1hYU25uQVU3LUY1ZDE4SkdoZFR4NWJmQTBxZG9ZX1hWMV9TenoyMVNjWFl5S1BOZ3hSeTc2azVnd0RLamhZVVJiNlRIWkpmcUJQZmJlUlVHeDNWMEQwUFJUYVdEUUY2SEFRRmVj?oc=5"
+  },
+  {
+   "timeVN": "26/12 12:24",
+   "ts": 1798262640.0,
+   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzdmOFhfNVpFQlBwNEZ2RXM1N1pvWW5fS2xaUlY0X1pmVGFwWThQcWJrQUlHeW8xNmVOV1JQVE1qa3I0NjVwSW94ZVBZdFdrWDNoYzdhR0JPa3NucGVGXzN0dW0zRTZWd3hTN1k1Vl9wNTZGZ1BudXhZcGRWUGw3TWRhbDVBLW1zNzFHOVVXbTVhWEstZXVjWk1MSk1oYWlDVlNXQ1ZZTXN0TVg5Y0tDVTBaZi1tbW1McUNJU2F3?oc=5"
+  },
+  {
+   "timeVN": "26/12 11:20",
+   "ts": 1798258800.0,
+   "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEU1SnBMMGJwa3U3RGlDS2x4clA1QkgyMlpzSHRLNWRJWWxXdm96Sk1TTjJIVGhFQWZRajNTYVpSTnVHUi1DT3pEVk5lZGdTUjJvOVJ0SEpBaHFxM0IzOG4tVDRCTXVEc3NwdFEyRXVBM1ltNGswcVp2RUlYVmJRTzFTdW9Mdw?oc=5"
+  },
+  {
+   "timeVN": "26/12 10:03",
+   "ts": 1798254180.0,
+   "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3k4ZVptNHExTTlXbTc5LXBSYjJjVG1qMGljZk4xVGFPUkdBRWQ2TEhLN2FLSU8xM1hSdWtsMUxQcW5xWmpHRS1ucG1IUk9MMGNNTXFldGJJSTc2M3pTR3kyaDdMYktPbnhuODBsYlhxMkxFV3hrMlZUNkJXT2dqT1RVbXFxMzludnRuVVNiQVd0ZEQ4RnB6Y0V1a0xEM0MyektrdTJmRQ?oc=5"
   },
   {
    "timeVN": "26/12 09:00",
@@ -413,38 +445,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFdBQ0cxU1FEY3hlT2NzOFBSUUNtc0JLMEVPVnFfWG1HR1EyYUFiTUNMSFJuQThocFo0c2JTVUVYOHZMSS0tV19KaDN6THdoZldqVmtWLVFsX0J6QXVJcFB2bUZxb25SVGQ5QjJqWk15dUNBbmJVQ0pPaVBxYnR6WHdoTlJzWXRGZXBpTlFQYkxxNGg1T3NiZHp5UGhsSDF5X1E?oc=5"
-  },
-  {
-   "timeVN": "26/12 06:18",
-   "ts": 1798240680.0,
-   "title": "3 Key Takeaways Investors Should Know About Riskified Stock - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTJRYVVOQ0tlM09Vb2gwLXNZYWcyY2p0QnlreS1DOWdSYjRHM0pEVWZSTlNXVlNGRTdNWmxzVFNqZHc3RUhYTUI1ZU5McU9aVnZJaFhrQXVnZlkzZER1S2QzdDMxMXQtS0QxaFNKLWZXQnV2SlEwOVJDRTlvQlZfWUlZQnBaejY0X19MV1A0Q3lXdndRcWc?oc=5"
-  },
-  {
-   "timeVN": "26/12 05:50",
-   "ts": 1798239000.0,
-   "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVFqaE53b3liZjZJRndueVp4WjduX1JZeFdUaVVmcmtPa25Sd1NnT3ByYjY3aE5qWFZXRHZTaVB3YTdBbUgyN3RoMTZNd01fSDFYMVVrdXdSOFdjVExWUnhBMGhWRkRqSXNKZ21wRC1XdTNwVmxiY0NuaUljMlhzRjdlZVBrLTAwNjNTVGJlSndJSjRyQWQ0?oc=5"
-  },
-  {
-   "timeVN": "26/12 05:25",
-   "ts": 1798237500.0,
-   "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1ZlUmRUcnBibGhnN2ZpelkwU1lLNE4tSEJ6LUgzVGYwcjg3VkpUTzZkRjJ2YUpONmd6TVVwYV9LNjRGczAzVW9mLWhhRU1TbEswQmZ2dUdvVm82bDI3TzFWMUwxQ19KSHV5aFEwM1J1dG5uYnc2TC1GWXBoYlRsSTBnZlp4MHA1NDNnYzNWOVZFUG1EUXY4dVlLdVA2bm9ZTFJQNWJvXzA1ekdzS283UW1kSHdiRkxfdU53Vw?oc=5"
-  },
-  {
-   "timeVN": "26/12 04:36",
-   "ts": 1798234560.0,
-   "title": "Disney Stock: Buy, Sell, or Hold in 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTlgzWHBjeDdPMnF6QlhFblZwUHRuV3B1M3loTUZmblBrbTJPemtfMVVkajFDcW9sVUQ3VjhKSmQ3VnZYeEl1QzVUTDZzUzM4RzY1dE1xYjNZS0dvTXk5U0xPUGpOcGtDS2RhNVB1YmVfWnB4?oc=5"
   }
  ],
  "trendInfo": {
@@ -493,6 +493,46 @@
   ],
   "news": [
    {
+    "timeVN": "26/12 13:49",
+    "ts": 1798267773.0,
+    "title": "Gold falls for third straight week, but analysts see gains resuming in second half of next year - 联合早报",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0hYc3Rmall0emhfd0lXaUo4dG03R2g3QWh4UC1zc1VDdXBvdGNpczJmSkJIM1c2dzRSZjlmNk9KTmtodkpEVzZjZUtMeHFHX29CTUEyTUlPUFVzUEFKLVhxeFhkMTNkOUFHc3RjX1hxREU0ckZKWGlEWDNkVlRuczVrZHZ2SjdndnFjd3pUN3o3akNIbEJIa1g3OWxGajZjRTRuT2NXSHlFWVA2NHNpWWUtOWptUEhMMTk0dElOQlY?oc=5"
+   },
+   {
+    "timeVN": "26/12 13:49",
+    "ts": 1798267765.0,
+    "title": "Gold rate today (December 26, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar - The Economic Times",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQell1ZEh4YVAzZ25zZjZJYnZzTWdKTWQxdXZ6RVRjZEV4WVBval9yNlVCVTB1MUNSaHBDVFZxYXFPeGlqUlFnT3ZNNVdjNnlTQW5fTTNSZmx6QVRJdjQ1OXNEMVM3Ynloa2poeHBNY2hvQkdMdS10Vjk2U0toVExuWXVhSGR0WDBEUWJlRlVacERLTFVTMjNWUTUwMzlrMlFCV0dtR2prZl9nbERSeFhsSGsxSm9QTGZCbjFubTVEWTY0YVlMV1dsZlpMaW16OUt1d3NtWWpacmt2NzdLU21wblZaeUY2cS0zWEp1Y0lCMXpvUjVWYTl2WTRhbEJyb3RNV2pXTGpoaWFReE0xSi1WM1pFeWZuaWpWUXh1WThiZnpEX01BQk1GbVFuWlRFaUw2cjlDanRuc3RCQm5vOElNNXBR0gHHAkFVX3lxTE5LTDExMW0zQklTWlF3VlBqbUdlTUtoRHMwLTFEYk5LN3pfYlFuMHgzaWJqaVFCd3dkOEVjNWxpZ09TVEdHamt4OG40SWUzaUh2NnJJMkVzeW1SYnNvcFpZMnpEZkcxaWdrNmxSMDVLaDJUZmNPR0JYbFBDY3NwczUzV3lOM0xKS2hUajJNT2JtamlxZkd6NkFTZW84TmllVnNBMU5Qa3hZaWxYMVNtRURFZnpod01FOVFyYWRzZGhKMDY2WmFVd2RWN2d1Y0RSY0NqWF8xazlCSXROQjljQzQ4bDkzV1gyOVUxVDRud29xV0FpeWwwMC1lamdIUGVZa1VvcHNIckdGcW9xUnVXVEdUMnpFVG9FY055WkFHV205SlVTT0FIaVZHXzc4V2JyWjJVdjZVb0FhajlJVzNZTTlwNmVfbGEwTQ?oc=5"
+   },
+   {
+    "timeVN": "26/12 13:41",
+    "ts": 1798267282.0,
+    "title": "Gold Demand Shifted Toward Central Banks Despite a Dip in Total Tonnage - CEOWORLD magazine",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZl9GREJmcUw5S1FvMnVuSjJ6V2x4RlBFaExWck5CRnU1cXpJUkJmZ2ZvUFRvZjJ5dmF3SDJtSmktNm9yVUpzZm1uemNIV3ZIUUk3TGpwWmcxWmhjTGF1SDJFRHBEalR4cm8td1BuaXJvaGd3Vnd4WlVNdFBwMGVuaF94dG5rcWo4TDF5bW1MeDNneUJDeGllZ1U5bk9qSDJpNmpZZ2JMVQ?oc=5"
+   },
+   {
+    "timeVN": "26/12 13:17",
+    "ts": 1798265820.0,
+    "title": "Gold rate today Noida, Greater Noida, 26 December: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams - Livemint",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS0xiSXZpWUVFRXNHSnByNEVHdmVmS1U5ZWVOLTdCOHVBajBVSlFNQWtlMzJab0RHOGJFVTdGZ3RzdVVJOGotaWVPMHprM2ZzenF0RjFDd0xmYjRQaUc1NmV6Y3hLY1dTeXZCSDE3d2lYcW1ySEROX0htNFNVRldyemZKVURKdVhHYU5rcTMxX29HenJNdVIwMzBuNmwtWnVONFRlTXpiWUxhUV9xSWNPblYzdlpjYlpSS3preWNqVjFFcHdfYWlTTEppejZsQUhTT1NoQnR4X1pXYU9KUHVOTU5yS2tsXzjSAewBQVVfeXFMTVNLQU9qMFI4Q0JSMGlTMGszcnBFekdqa3d0M0Y2N2xrU2tSR2FSckI1UUtaYzd2R1Q4aVFuQVM1b1UzX2FBMUxOWE5ZdDJmT0dSQkE3bG90dkdXWWFtZmc1YVRiemc3M2YtYkYzVWpmdkszZ1VHeUowdVZZSTBEUjMxVXd4UlM3NjlOZWhrdWdHby1JWXRXbWpDRzlYeVdEamNQUnlBQ0pVZkptUFM0Yjg2dzlGbUNuVmZnSVMycXhQZUhwM2FGX2RrdzNPWkhCMTd3S1NsTVFJdFdOOUc1VF9ZY0Z0UXY3bWJkUXM?oc=5"
+   },
+   {
+    "timeVN": "26/12 13:07",
+    "ts": 1798265221.0,
+    "title": "Gold prices may rebound over 20 pc in 2027 after sharp sell-off: Experts - MorungExpress",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEdvN3VVMVdvYUV5NXU4Z3U1T0U0eklHQmtkZ0FVS3VIdWNOTUZpbTZ1SmMxVFh4Wmkyd2FnTHlkbWZROVVhUVI4MHlueW9HNzVhWjI2aTU3VFBLZk95QW54Yk44bUYzVWtSYUZ4aUd1S08zbGJreEYyd1g0Q1hfd29DOHRoakhWQTlrbWlWVnZiaThUaVFidm5LblpLU2dodHhR?oc=5"
+   },
+   {
     "timeVN": "26/12 12:22",
     "ts": 1798262531.0,
     "title": "Gold and silver rates today, 26 Dec, 2026 stable in Bengaluru and Chennai, check gold prices of 18K, 22K, ... - The Hans India",
@@ -515,46 +555,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWnZ0N1l1U0I1dnBfX0Q5NWw1SnI0UWFKOVJSLTg0T3pwU29zU2hPUVRpdnpHZUxMdmJCTlJhaTh6SmF1ZkdlbnZRdHU1aDg3MlNnSmk3UG51eTVfeUZlVlhZeXhXaV8zQUZyUXBxRUw0OVU4QkRQa1BlVlNIaEZuSDNVUEV6RnZ4bVFDSjVfcUlWZy1raTN6TmNLU19VZDNiZk9tNTkyUnJyQnVScktFTF8xbEhSeDR6Q2tFQnc0cWFXaTZxY2VVM2NyRlR4VmFKbEs2WVFMSmdBRENRWHM3ajBCRmU0OGZfTnZNcVY2MU1IR0FXc3fSAfwBQVVfeXFMUEpTYmI0N05CT290azBfSUx2SENHbEg3NTRBRzZ2bVFGdWc1RE9Tdi16bHA2ZnFIUEFVcWY5RTNSU3Y2TVJQMHhHN1FHeGtKMy1hanJaQm9EMy1oMzN3OVJHbkY2a0JWaTVOZGo0RVpkSUtVcDFwMkprVmE3MklNR3l1d0FMdzRpNW5jWEczMXotb0RIYmphRmRIN0tjVXNHZS1DS2xRMUVHU3lueXRNVVBlNEwtOGxTTnBhODZRSFdWTFFYYTVoUVBPZDBsZ3BXVGx2RnJfaXp6TUNWeEFuNkFlMzdQeDg2Q3VxN1NhSHE2azlGZ3Z5aHN0Rkhk?oc=5"
-   },
-   {
-    "timeVN": "26/12 12:08",
-    "ts": 1798261687.0,
-    "title": "Gold Rate Today in Tikamgarh (26 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Zb2w2ejZiZE5OV1EzRmJ5Z210d1AyNWVQVUhsckVHWFlEOW1wdWR3SUtQYWNwMTE1RU9ya1N1ZGRxTkN4Mkg3Zmo1OERLOEczZFFKNlIzWkJXN1ZISlQzVlRoTjNlanFpVkJhT2J5ckdNd00?oc=5"
-   },
-   {
-    "timeVN": "26/12 12:01",
-    "ts": 1798261296.0,
-    "title": "Gold rate in Bengaluru today, 26 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers - Livemint",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNHVhOHFXNkM0aldOMHd5UXg5MnZSSlRTdjRzd3RlazhYdkJ4RnRoWGdkeXpLcDJUc2N3eEd1aXdNeF84cTVadzRmdDJYbHdWSmpTYmJlOTRpUGtFZWxVMXdjZXBrLUdlVEplQ2JxenA4eWg2endCWkpaNlg1LUdqalB0WXZQSDZXZS1EdUVmM1p3WkI5MkRGUUVZUFhsb0VSdG85Y3hWaHlmMUZTYlJrcTF5X1UxZ2dRTmtHb0NuOEFsb0YzRHZBZ3F3ZnRfQkJXbWpSdVlOanhiYkxOWjI5amE4NVQybXFUNm1PSVZoMWNSVnNRTFFMT05zempseWlfcWNDOFdxbk9QalNQZS0zUXd30gGXAkFVX3lxTE9YZkxmbERDSGxzNTloQmFTbFA0TTJacWdSZE9SWUQtdTJ5MmhhaF9DUUpxMVlRXzZBYlh1aUhvRWhMMmlTY3pGR2RfWnVFVmRLR2JkemVSUzNVbmh5bVVoamVaUkZsd0FPV04tWF9aSkpEOTlyZ2RiMjh0cUl4a2hnZUl0eXExeUNPdmVtZ1pLOUVPbUF5WEZwRmRMa1VvNGNZeWJYX21fa0dUWTB5RTRvRkJFLW11WTV4Ul9vMEc0UGFhRFhUYnJTb0FIQmNjZVVjRXZpOEJVZTktUUV3REJuWTJQN0dpX2lmMWV4M2t3RmRpX0JaVVVpN1FMSkNRY3QyUzNBMjdIcXE4X2lDdGw5d2ZNa0Iwbw?oc=5"
-   },
-   {
-    "timeVN": "26/12 11:29",
-    "ts": 1798259358.0,
-    "title": "Gold Rate Today in Jaunpur (26 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5"
-   },
-   {
-    "timeVN": "26/12 11:28",
-    "ts": 1798259324.0,
-    "title": "Chennai gold price remains unchanged on December 26, 2026; check today's gold, silver rates - DT Next",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR25SWnI4Q3VBOGVCdHE5dS1Zek0xU0NqX1Vpa2c5NG1hQ3pUVm0wWTMtcjVJSnM1Y1M4N2NiQnh1T3R0YmkxbUVrNk40Y1VOZGhIdERfNzQ1Mnl2MlV3eGltOEdWZ1lfNFBjbVAyU1NWaWZ1U2M1MG0tQWlfcjljYVlUandsZHRSdV9DU1pkc055SUptSWJ6NHZyemNKLU4yeVBMWTRZSFFUMElpQVg4MTliYmZKMnhqMGVSWXdzOEjSAc4BQVVfeXFMTWhqZ2M5OTdZRTBXTXhma19DMzlDZFFzRU9pdXU4MWY1d0djZlA3M1NZQjZjM1I0ZXlUeGZjYUw5bV95aGxrYWRlMXR3cW8wbzJueGhBQ053NVRGVjNmaUs4TW5tdk9XbU9xNHNaYmpXdEFSN3Y3MmZGZWhQTE5vNmtQU1Y1SXU0WHIxbTFreDVScDJKYmh4RjJleUlVQWxDVnB2U2ZmYlZUX0k0SC1SUWtfc3VIMXBSVzN5N05abkZVTGNGVnYxRVlvVWNGQ3c?oc=5"
-   },
-   {
-    "timeVN": "26/12 11:22",
-    "ts": 1798258920.0,
-    "title": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather's Gift Is Now Worth About $18,288 - 24/7 Wall St.",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNR2JSVTB5SGhQT0lxMThZanN5RGt5RXVpMDVzbjRBM1BLWnVvZ0xiWUg3emFmMHRMOENZZTJMWVBIYWg2RXpHVU1Db0NkZ1lPcjUtODFzVEVpdDUwNU95d0VUN3lEWkYwRmxrUDM5aS00WE1Ha0F5Z2p1RlEyem10Q0ZtYl9yUEl2VFRYaTJGRDRJM1BKNkNuai11TVFZeDRoNk52QVRpcTdNRXBFREVkVHpnZ3J2S2hzRmJSdzFiVVFMYkRrY3BWZ1BWLVRHbTd6Z05uRUpKc2FqdHNCRVNibkVFSXFuU0tIMC00QnlQNGlSeUNGdGQwVVpqS2F6ZG5wRE5uT1dvWXI2MV9LaTZyNkEwTG5yVXpqOUtXUEZUU3pVWHc0WXJKWmtXakFRc0lCSmpXbHRR?oc=5"
    }
   ],
   "trendInfo": {
