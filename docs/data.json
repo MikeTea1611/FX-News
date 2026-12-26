@@ -1,6 +1,6 @@
 {
- "asOf": "26/12/2026 16:40",
- "updatedMs": 1798278029617,
+ "asOf": "26/12/2026 17:38",
+ "updatedMs": 1798281507055,
  "context": [
   {
    "key": "fed",
@@ -383,6 +383,14 @@
  ],
  "news": [
   {
+   "timeVN": "26/12 16:33",
+   "ts": 1798277639.0,
+   "title": "META_TITLE_QUOTE - Yahoo Finance",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5"
+  },
+  {
    "timeVN": "26/12 16:12",
    "ts": 1798276322.0,
    "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
@@ -437,14 +445,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzdmOFhfNVpFQlBwNEZ2RXM1N1pvWW5fS2xaUlY0X1pmVGFwWThQcWJrQUlHeW8xNmVOV1JQVE1qa3I0NjVwSW94ZVBZdFdrWDNoYzdhR0JPa3NucGVGXzN0dW0zRTZWd3hTN1k1Vl9wNTZGZ1BudXhZcGRWUGw3TWRhbDVBLW1zNzFHOVVXbTVhWEstZXVjWk1MSk1oYWlDVlNXQ1ZZTXN0TVg5Y0tDVTBaZi1tbW1McUNJU2F3?oc=5"
-  },
-  {
-   "timeVN": "26/12 11:20",
-   "ts": 1798258800.0,
-   "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEU1SnBMMGJwa3U3RGlDS2x4clA1QkgyMlpzSHRLNWRJWWxXdm96Sk1TTjJIVGhFQWZRajNTYVpSTnVHUi1DT3pEVk5lZGdTUjJvOVJ0SEpBaHFxM0IzOG4tVDRCTXVEc3NwdFEyRXVBM1ltNGswcVp2RUlYVmJRTzFTdW9Mdw?oc=5"
   }
  ],
  "trendInfo": {
@@ -493,6 +493,30 @@
   ],
   "news": [
    {
+    "timeVN": "26/12 16:58",
+    "ts": 1798279093.0,
+    "title": "Gold and silver prices remain stable in a week - myRepublica",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0Z1TWVPb0Jwa0hLUWRlQzFHb3RYbHV0ZWFEZFB6U2U2b3pRZGxwOVg5LTdGVEtkVXJQY1RaTWdtQ1B1M0ExVF91Wm5KZDFrdHZNOEt4a1MwelhyWDBISmJoY25xV2pGd2xZZHZZVldwM0RGMmFJbWxLcnNnMFpkUmYzVlBmMTY2QndTTlhQRkl6T09vX3FfUG5NUks4c0RJNGxj?oc=5"
+   },
+   {
+    "timeVN": "26/12 16:57",
+    "ts": 1798279051.0,
+    "title": "Gold Rate Today in Katni (26 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CMG1RQWdGM1J1STZTYTg0dWFmdWF0VE9FUmo3QmNHYlQyU0hQR0FyMkVDUHN4dXMxMGpnSVdQLUwyMTIyQnZlOG5TZ00xdWt1SGJmU2NNZVZZMzNHS1R1LW5WcTN4MGxvYVh5czdR?oc=5"
+   },
+   {
+    "timeVN": "26/12 16:09",
+    "ts": 1798276163.0,
+    "title": "Gold Rate Today in Korba, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTXQ0SHVIRnRfMW1RbnlSbjZuX2VTdFY2REpTcEx6YUZKR2ZOODRscTJjUS1fTmpEaFJxQXhpYTdVNTIzYmNhZVBMb01ZZ1RnTXRGWHFUdVIxMG5JSDRCcGVOUmRQc1AtNlAweW1n?oc=5"
+   },
+   {
     "timeVN": "26/12 16:07",
     "ts": 1798276041.0,
     "title": "Shafaq News..Gold prices fall in Baghdad, Erbil - شفق نيوز",
@@ -509,6 +533,14 @@
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVJObHpuTmJMMm9Kb2dHU1Fkd1J6MGxpSFNZSDZJWndiRnJKci0tRHJqeXlocG5jOERKNVZiaE4yc0lURm9XRWx0LTBOakp4aVdUSkw2RXJtUVBGOUhmVExUZ19SbS1JRzhIZFBsZm9QOHBuN2NqUE9RU1ZEYnhST2tyQWY?oc=5"
    },
    {
+    "timeVN": "26/12 15:52",
+    "ts": 1798275130.0,
+    "title": "Gold Rate Today in Rayagada, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FWW5qTE4tRExPcHNvQ2NVT1ZuRlFnelZJb2cyY0NFelpHdmZiTmRIQUQ4VjRROU9kMDBvaUg4N3NWV0tqOThJZi1USlJwRTBWbmNuRXRJX0Q3X3djWkFNUXhLUElyUGl0aDRuY3J2WUFCZw?oc=5"
+   },
+   {
     "timeVN": "26/12 15:41",
     "ts": 1798274465.0,
     "title": "Gold may gain over 20% in 2027 after recent price fall: experts - The Assam Tribune",
@@ -523,38 +555,6 @@
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1idDlTVzhMZEhXSml3TVJCb1BzX083STNxQmI2bmZuLXdjQmNBa2pmb2NnVGlhbWpFQTg3RmNwdE9DRURvX0FyRHlDdThmWmZRWkUyTVlEMA?oc=5"
-   },
-   {
-    "timeVN": "26/12 15:38",
-    "ts": 1798274301.0,
-    "title": "Gold Rate Today in Sitamarhi (26 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSEVoeTdEUGF0czk3SXpCU3JXbllmdWpGMFVLVTdpaF9nYW04ZDZsYWR1SnhxZWdaS2E5SXVEb2xsS0l5alFaOHR5TllKbUVraHVhZmVLSWo1VDFLSUFncHFtQUFBU3RZM2NGbDFIUHlCTGM?oc=5"
-   },
-   {
-    "timeVN": "26/12 15:31",
-    "ts": 1798273868.0,
-    "title": "Fuel, gold prices up in Kabul - Pajhwok Afghan News",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kU0hib1JMSk4ya3p4S0pOX0hHRWN1dEdUQ0tIdE1SakVqRUpzbXhGTHJBM1pLbk52M3kzYkFkdy1DQXh0NndRTWVKdF90djJDNkNkUWRoaVQ0Qzh5Y1lFZ0NoWGdqMUNoUGp0eQ?oc=5"
-   },
-   {
-    "timeVN": "26/12 15:15",
-    "ts": 1798272911.0,
-    "title": "Gold Rate Today in Raigarh (26 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5"
-   },
-   {
-    "timeVN": "26/12 14:39",
-    "ts": 1798270799.0,
-    "title": "Gold could make a stunning comeback next year: Here's what forecasts say - Mathrubhumi English",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFU4VHZZWUVVOGdQZnM4TG9tQU9sTmRURmlZVldvU2ZUby1RaE4wWndCSlVqTmlEVWNQMmp3dXRWMGFMYjdJQUlkeUxMNkc5YjVwOFBUVFRRaTRJbEhDODhqZkh2Smtja05wTjdBcXgya2RHekQwbnlJZ0VBTlAtTFV1RlZIdEZnb185ZVpPeDZBZVlNdEM4a3RuSE5RSHRjeVBJNnlkWdIBrAFBVV95cUxOZlNCOWlQTzVpcmM2MDU2TkpGZWFWbmRCcS1wZkowaEJlY1VJdXpqdHpfVllLNDZIQWJJMThLMWpHYmljWldjZjZBaTZTOVBVcE9xTUJxdnZqdXlMbTJndmVrdGxtSlZnZTRaZUxoZDcxeFFvbmRfb1g1T1F5NFFCVFFRVGJIUE5QUTBELTQzdDV4MkRnWjJUM3RyMnFKNVU0NVEzczhhZmh5cG9P?oc=5"
    }
   ],
   "trendInfo": {
