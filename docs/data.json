@@ -1,6 +1,6 @@
 {
- "asOf": "26/12/2026 15:47",
- "updatedMs": 1798274856114,
+ "asOf": "26/12/2026 16:40",
+ "updatedMs": 1798278029617,
  "context": [
   {
    "key": "fed",
@@ -383,6 +383,14 @@
  ],
  "news": [
   {
+   "timeVN": "26/12 16:12",
+   "ts": 1798276322.0,
+   "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5"
+  },
+  {
    "timeVN": "26/12 15:20",
    "ts": 1798273200.0,
    "title": "Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity. - Nasdaq",
@@ -413,14 +421,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVkg0ajY2Q1JsZ1NiV18xRDVmTHoweHVlNzZLV1BDQUdfMFlsVXd4NFRhNXVjM2REQzFnblRJQzZGbHRJQmwzN042aTB2enZBdmdiUnd6Q2RGcllXOWhsT0RJZzVLWmhmVlBlNW1GR2dpVXphM0VuRmF6WDM5bEViRFN0aXJrX010Rzk5VktkblpBTV9iWjZ3dGF3WDFIaFpUTm1sMlZZb3VXNXE4UU5PbDRYNFJ1ZjFmUjJZeUJR?oc=5"
-  },
-  {
-   "timeVN": "26/12 12:56",
-   "ts": 1798264605.0,
-   "title": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - www.stonex.com",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVwN3Vuck1UUW5fRF80d3YyOWNxdm9EQ3FTNy03aEtKNTJ2UTZwNWlSc1VROGdSM001SDViZ3JLRFh0VWtQN1NjdEEyWjR2R3NyemZ1NjFyelR5X21FZGxQOF85Z016eHhFMWxjVDZjX3ZyNm43QTQyc0tfV3NPbUxBMFpKTG1QUU9jSE84ajc4YVlpendpUjRNRlNwN0ZmdWpIQU1valN3bkREZGVzM0Zfc1lQU2ZtOTRSZjQ4em1ZV0x4N3hLMnBxZm1NQVVSZ2l5aFBiMmt5dw?oc=5"
   },
   {
    "timeVN": "26/12 12:44",
@@ -493,6 +493,22 @@
   ],
   "news": [
    {
+    "timeVN": "26/12 16:07",
+    "ts": 1798276041.0,
+    "title": "Shafaq News..Gold prices fall in Baghdad, Erbil - شفق نيوز",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqS1JFMmFSTXdsZ0phQTdiZGVEZENfWHQweV90bloySEVTaVp4clpzTEc5NHpYeFdEWXE1R3ZjemcxT1gwaTRSaUJQWjhVM0N3SElHTHRYSWsxMlhheWxpRmtLSzBPNG5DakNaNjhyWkJjR2hyakE?oc=5"
+   },
+   {
+    "timeVN": "26/12 16:00",
+    "ts": 1798275600.0,
+    "title": "#2 Goldplat: Gold priced like waste - Stockopedia",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVJObHpuTmJMMm9Kb2dHU1Fkd1J6MGxpSFNZSDZJWndiRnJKci0tRHJqeXlocG5jOERKNVZiaE4yc0lURm9XRWx0LTBOakp4aVdUSkw2RXJtUVBGOUhmVExUZ19SbS1JRzhIZFBsZm9QOHBuN2NqUE9RU1ZEYnhST2tyQWY?oc=5"
+   },
+   {
     "timeVN": "26/12 15:41",
     "ts": 1798274465.0,
     "title": "Gold may gain over 20% in 2027 after recent price fall: experts - The Assam Tribune",
@@ -509,6 +525,14 @@
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1idDlTVzhMZEhXSml3TVJCb1BzX083STNxQmI2bmZuLXdjQmNBa2pmb2NnVGlhbWpFQTg3RmNwdE9DRURvX0FyRHlDdThmWmZRWkUyTVlEMA?oc=5"
    },
    {
+    "timeVN": "26/12 15:38",
+    "ts": 1798274301.0,
+    "title": "Gold Rate Today in Sitamarhi (26 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSEVoeTdEUGF0czk3SXpCU3JXbllmdWpGMFVLVTdpaF9nYW04ZDZsYWR1SnhxZWdaS2E5SXVEb2xsS0l5alFaOHR5TllKbUVraHVhZmVLSWo1VDFLSUFncHFtQUFBU3RZM2NGbDFIUHlCTGM?oc=5"
+   },
+   {
     "timeVN": "26/12 15:31",
     "ts": 1798273868.0,
     "title": "Fuel, gold prices up in Kabul - Pajhwok Afghan News",
@@ -517,44 +541,20 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kU0hib1JMSk4ya3p4S0pOX0hHRWN1dEdUQ0tIdE1SakVqRUpzbXhGTHJBM1pLbk52M3kzYkFkdy1DQXh0NndRTWVKdF90djJDNkNkUWRoaVQ0Qzh5Y1lFZ0NoWGdqMUNoUGp0eQ?oc=5"
    },
    {
+    "timeVN": "26/12 15:15",
+    "ts": 1798272911.0,
+    "title": "Gold Rate Today in Raigarh (26 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5"
+   },
+   {
     "timeVN": "26/12 14:39",
     "ts": 1798270799.0,
     "title": "Gold could make a stunning comeback next year: Here's what forecasts say - Mathrubhumi English",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFU4VHZZWUVVOGdQZnM4TG9tQU9sTmRURmlZVldvU2ZUby1RaE4wWndCSlVqTmlEVWNQMmp3dXRWMGFMYjdJQUlkeUxMNkc5YjVwOFBUVFRRaTRJbEhDODhqZkh2Smtja05wTjdBcXgya2RHekQwbnlJZ0VBTlAtTFV1RlZIdEZnb185ZVpPeDZBZVlNdEM4a3RuSE5RSHRjeVBJNnlkWdIBrAFBVV95cUxOZlNCOWlQTzVpcmM2MDU2TkpGZWFWbmRCcS1wZkowaEJlY1VJdXpqdHpfVllLNDZIQWJJMThLMWpHYmljWldjZjZBaTZTOVBVcE9xTUJxdnZqdXlMbTJndmVrdGxtSlZnZTRaZUxoZDcxeFFvbmRfb1g1T1F5NFFCVFFRVGJIUE5QUTBELTQzdDV4MkRnWjJUM3RyMnFKNVU0NVEzczhhZmh5cG9P?oc=5"
-   },
-   {
-    "timeVN": "26/12 14:14",
-    "ts": 1798269293.0,
-    "title": "Gold rate today in Vijayawada, December 26, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GdGJsWnIxVUJnQTZ0cjVtTWY1bkZDb0NBcy1lck9mT205OXp5ZEUxa3BiUmF1MDdoMTF5UkNzUXFacy1kcEpSZmdTOXZGMFlJandKMWRTenItRjBOS3NwWUxvaHJXYzV5b19haElnQkg4OWU4cTlGZ1F2UE8?oc=5"
-   },
-   {
-    "timeVN": "26/12 13:58",
-    "ts": 1798268333.0,
-    "title": "Gold Rate Today in Dahod (26 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DT0J6LVRXNHhFRzdLYUthVmNiX0pZM0ZlY2ttaXZMSlMzT1huVUNRR0lQWGF5SGpqUi1fWGtiWDI3X3J6b3d1eWF2cE9DYXUwelZzOXM1MndRQm9PZ0dSNmZpZG10WUlVbTE1dTZB?oc=5"
-   },
-   {
-    "timeVN": "26/12 13:57",
-    "ts": 1798268263.0,
-    "title": "Gold Price Today $3,639: Four Sessions Left in a Down Year - FinanceFeeds",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbnVKY0F3NlJuSEhaLXZwdHM3cWlxdkFhd0k4UzJ6Zzg1V05BSW5fYjU3UFJsYTFKMHNaWWc4UE15WkdsQUtESVJBVERRdXFJcE9yU0FFWWcxam5JcmZ1Qm9US2tXTlFvSmZWWjJtamRablZQMUtkT0xxTmdXZjctOFdvTkVJeWpPRjF2cnpuRGFKZmtKOW8zdXgwbGVuWllaYldzSkVZTnFxR2JaemR6YUJyRFNwOEdqblkw?oc=5"
-   },
-   {
-    "timeVN": "26/12 13:49",
-    "ts": 1798267773.0,
-    "title": "Gold falls for third straight week, but analysts see gains resuming in second half of next year - 联合早报",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0hYc3Rmall0emhfd0lXaUo4dG03R2g3QWh4UC1zc1VDdXBvdGNpczJmSkJIM1c2dzRSZjlmNk9KTmtodkpEVzZjZUtMeHFHX29CTUEyTUlPUFVzUEFKLVhxeFhkMTNkOUFHc3RjX1hxREU0ckZKWGlEWDNkVlRuczVrZHZ2SjdndnFjd3pUN3o3akNIbEJIa1g3OWxGajZjRTRuT2NXSHlFWVA2NHNpWWUtOWptUEhMMTk0dElOQlY?oc=5"
    }
   ],
   "trendInfo": {
