@@ -1,6 +1,6 @@
 {
- "asOf": "27/12/2026 08:00",
- "updatedMs": 1798333231105,
+ "asOf": "27/12/2026 08:58",
+ "updatedMs": 1798336708366,
  "context": [
   {
    "key": "fed",
@@ -372,12 +372,52 @@
  ],
  "news": [
   {
-   "timeVN": "27/12 06:45",
-   "ts": 1798328702.0,
-   "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm - The Motley Fool",
+   "timeVN": "27/12 08:20",
+   "ts": 1798334400.0,
+   "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next. - Nasdaq",
    "impact": -1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHJwc2owbFdiSGRTdGp0aDRsVlJHQUJ0VXB6MGhPdW50bjV2RUNmTVp5VGhXUU1lUmhtVWl5UDBnckN2U0dOMlkwOVFjOTFRQWVlZ0FRRE5mT2NpZEhTdExqaVpiZjU2OFJSclVlVl9DRXpoR21NT0hteGY5WG1URlFvVkZtdEZRbU8yQ1ptdzRGRjNnV0V4cHpteDNtMGZEY3kxZDMwZ3g5VkdxdVE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSm9XUXhBS3prWkF3YXRfdE9RM05FQkVJajNzdXlyUVJDdUQ3VmZhSjJmOHhaeTBrQkw5OHRZUXljcXFObFBNZW9acTBPcTY1cVhEbG9qclJBeG9WLTZVNzRyQUpudnZkdm5sYWJ6T3lncFVIUFRLNXhZNVFZNGVXZmNlN0JhUTRIU003UDlBQ3FCS1ZuLU9NS2dUWjh3Tnkxc0lkb1pLT2dMUQ?oc=5"
+  },
+  {
+   "timeVN": "27/12 08:03",
+   "ts": 1798333380.0,
+   "title": "Why FuelCell Energy Stock Slid 12.9% This Week - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pYzZieDVxS1RkTHBtY0t4NktBUHdBem85N1lGdnZUTlFsMGVyVUt0bXY5b1REcDRlR1RfbjJNZW9zTjdzbXZhNElYSEoyVGFVbWR3ZTFqZ0ExcWxLZ19ueTEweUo3cDBnN3RmMmxCQXAxd3Y4R0hDV1dEaw?oc=5"
+  },
+  {
+   "timeVN": "27/12 07:28",
+   "ts": 1798331280.0,
+   "title": "The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqSWtQcWhLV2lpZmVaZVdyZ3BBa0Y2TFBESGhaQ3htdWVKN0tWZ0NTM3NWSkJxOU14OUxWUzJaUGpfWUZDNTFNUGhyazN0ODRDdnNXeC00OE5HRU1EYlc5end5cmphd3J5QjRaWHhKYzhqblNKN094bFlGZw?oc=5"
+  },
+  {
+   "timeVN": "27/12 07:14",
+   "ts": 1798330440.0,
+   "title": "3 Key Takeaways Investors Should Know About Archer Aviation Stock - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGRaS2stWVVLZXRQQUkzWERGdmR4Y05XU2ZWajVXZWo0bUNpclVpcm1id3EyaVR6azd0VWE3TUtUZ0g5RGs4UU9nUE9IYk52WXk3RzgtNWpnajhhUTJPZnQ4YzBLZFkyck0zV1RaSjQzLW80NHlxbHpoMS1GMktpbUhYUzhqR1FEQ1BsbTFoSkVsaTdzUE54X3ZCN2Vwdw?oc=5"
+  },
+  {
+   "timeVN": "27/12 07:05",
+   "ts": 1798329900.0,
+   "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0gxSjgtWlJvU0lPcXI3SzVQUlpmb3gwc0tDbkhjUzR6SkpLREVSbVRhcDZXVV9WYXV3emtPeG9lLTJvWUNEdXhOZ1o3aFRaWDJvRjB1YWN0NkdvdXF2el9RSmtKcnNnbVdKU25RaHFIWGlfNUJJcDdYQTRRakJpSzNyaTdUajJqWk5McnpuSWs?oc=5"
+  },
+  {
+   "timeVN": "27/12 07:05",
+   "ts": 1798329900.0,
+   "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5"
   },
   {
    "timeVN": "27/12 06:10",
@@ -388,52 +428,12 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUdkUDh5dFRNNGk0cHBRVHlCVzgzbXVNOW03YS1zTzhsWW9Zc1I0UmtMdFNDOWJNMDczZmlSYVVqTXpwUmJfVlVMVEpWOVFyM1QzN3pFRUlLdGdJbjNnS3NkQ0RUNXJkbl9mdFBwVUcwZFE1Wkh5SG53Ym9tTHVQNThvZGo3akVVWWRqSDRiX3BIQkk?oc=5"
   },
   {
-   "timeVN": "27/12 05:16",
-   "ts": 1798323360.0,
-   "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq",
+   "timeVN": "27/12 05:35",
+   "ts": 1798324500.0,
+   "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkoxNWx0bDBkNHU3R2dOY0hfWjF5YUV2MlJPODQ1NFJldlVUMTB2dk95UkF6TzZHVVNPZGtpOFpxUEUwaWFCQTd2X25JeWVOd29OTVRWMV9wNk5OOWlEZEhFX3VaT0pQaWtDQ1gzTXE1Vm5UTWZXX0JaSWxKcmx6d29wUEtqYnZQYTVEbHZoLVFHSEowWHpodm4tT0RBdDFjSE0yV0pLVy1DTkE3eGhCTzZaajM2eEptcTNYSDkxaw?oc=5"
-  },
-  {
-   "timeVN": "27/12 04:42",
-   "ts": 1798321320.0,
-   "title": "What Worries Investors Most Right Now Isn't an AI Bubble - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXA1WmllQU0wLXlDelR0TDJrT05nb1BCanNaRjBneXh6VDlsVDZNVWFLVmNKWlhuN2hHbW1UQVVLNXp2NE80Uk1mamhaak1mYTlMSk5Ba05IWWlfMHZneVhhYnU5ODVXS0xuLUdjS0dOME5fUkt1WldJMG1XYWk0Z2ZnUGhNRkdkcFN3bw?oc=5"
-  },
-  {
-   "timeVN": "27/12 04:30",
-   "ts": 1798320621.0,
-   "title": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds - Yahoo Finance",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1Z2ODk0dE1FWFN3R1VrOWpOYjFNbS1FSWh3ZmxoSV9QOTZNNU5iV3dHd2E4azNMcDk1YVMzMS1EZUJUNXE2emNZbjdsRWVsY1VCeUM5aHBScGoyU2tCYUdSRk9zY19GUlQxSHA5Q1VZV0taR2NUOVFMVlBURHJ2OTJhZ3A2MklvTFdFeU52aWxja3JNVVA1dV82WXQ?oc=5"
-  },
-  {
-   "timeVN": "27/12 04:20",
-   "ts": 1798320000.0,
-   "title": "4 Unstoppable Growth Stocks I'm Buying Right Now for 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0E0ZFJaejg4UEpia1pLSUVoaVU1b3o3Yjh1dVliTW01WWlDbEZlNDRqNkZmUk5TRXdxQ3hydzU0NGFqRGVRQmQxOHVtVmF6ZkVVV1ZTY1ZKdzBzV3BwcDRLWHFUUmlGdW4xLVlhWEVtVFF0cl9YTHAzVlI0dlV1ZUwxLXA0R3N6OHpUSg?oc=5"
-  },
-  {
-   "timeVN": "27/12 04:05",
-   "ts": 1798319100.0,
-   "title": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFBkRFR6NHBDX2RIaW9ycVA2RUNJc1ZEd3p2N05ZQm9PdHdiQlUzUGJyU3NDT0VZN3RvOGpkM3ZCSllXM3V6SkRzYUw5V3JZc3lLV1F4clkzLS1MMW55a3VRSEZYZzhab0Q3SGE1OFFxQmdhdDFvellNRHdMallNa2lOQVVLdw?oc=5"
-  },
-  {
-   "timeVN": "27/12 03:50",
-   "ts": 1798318200.0,
-   "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVVLMDg1bHJSeHZvM1BQa0h6Y1B4cDFDaExtNk1pZUtKTnlPNVllMmNhcEVkMUstMk1yR3JhcGs2WVpETTJGSTgwaVFUOFBkWlBFVzdKUkNVbFhnNG9aZ0ticWNOQ2tSU0FSYmRGQW14RzJnVzJnQktORmxZdHY1X3JzQWJ5aDI3YTliUDVGX0VBem5KVDM1VEJkdzI0TFlnd19ELVQ0SHZSeW9EeE02MzhVd2NEUW96?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3kza0taNVpiVXd6YWhzXzJBTWNNYTEybUJnU192SFZMOGNzaDV4aDNVV0Z2SWlqWW9ZOTB1Y0xMeVRhajNrcmY2OHQtSFZicEFyc1E2TXRtSjNZd0pOY2NiYTBJZVZUN0dXS1JhcElabURTcUl2aHBiRl9XdDdnT3g3NXNYM1F3LVlGdkJMMlNkYVl2SmF1ZHhUNkdLUTh5X2JzOWxuV19BcGZfQlBaOQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -482,68 +482,68 @@
   ],
   "news": [
    {
+    "timeVN": "27/12 08:41",
+    "ts": 1798335715.0,
+    "title": "Pegadaian Gold Prices for Galeri24, Antam and UBS Hold Steady Today - Tempo.co English",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXZKUDVFT19GRFdhdXpfYktzeXJ2ZGxxa21xbVhjRzdUUE5KSXlMWHZCZHZMV01CTGlJOVNoRFRBMWJWaVV3Z1ZnaTNLUENSR2F0RUdCVnVXeUE1Wjg0QVpZS0J1S0MydGotSFRKdXNzTVlLRTMySXdocTdTTmVoR3FPcW1selVSVEM2VEkzWU1YRFBONTRKSFlZSGp5SExR?oc=5"
+   },
+   {
+    "timeVN": "27/12 08:22",
+    "ts": 1798334529.0,
+    "title": "Gold Rate Today: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmFHNC1ZVjVPV1NDdE1lSG9ST0lSREF1d1NvUjdUQjh5ekdWRnZvSzNfajBzUGdZWUtEcFEzRm9kcG1BaDNIaXZ4WlBwbjBGWG5GSlZkYVBhSUdrSE1XbzV0cVhHaDlDalVNSGtuS1llRUVkNTBvLUE3b0p5eXVQVDRqS1dVR1lDdTVDV0hHc2lfU0NlMnNwVnBHaHpZWWdDRzliZm9JSUpFd2duSXA0Z0U3Yms2c0tnZmkxaFRUZV83cmEyQlJIZzdMTGhDNlhRX1RJbU55M3huUmNfZmfSAeYBQVVfeXFMUDdqWFZoT0ZwSEdDRGM5TnVLenNyT0lKNTQ1YV9JMHhXUHBPd01HNHk5MXN5Nmt1ZEtCdUgweVl4djFzYVFocmNVb2daODVUZGtWV0l0S1dMOEZsQlNJUGxZUERBNXk1cXJkVmMzYnVjR3lHVXdNU0R5S09hZzloM2RtRTVQMTlSVVI2azQwSlcxZFZJU3l0OVY2bEw4Y1NRS014dllMM1BmSmZFaWU4R0xnY213RTRuT0RmME13eHN4Q1pSZFp5ZDRfUGxzUldBOUdydzEwTTV1M2RwS21MTnVWTnpqQ0E?oc=5"
+   },
+   {
+    "timeVN": "27/12 08:15",
+    "ts": 1798334147.0,
+    "title": "Gold, Silver prices today, December 27, 2026: Check city-wise rates in Delhi, Mumbai, Chennai, Kolkata and more - DNA India",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTS1KTUNiY1U1bmM2NUxhR1g1N3d1Umx2S3hkLTdEeUVnczkwZDdLTVg4TUZFdEV5alMxRldZTVUzZmxNS0pqSm1IdElxem5MZ0ZGY2JKMlNRLXFBWEpobjVRblNYWVRZclBCalhVZ2hJQmFpUm51RTByNWhYSWFnNl8zNTBTbFQ4TGRDSWRyWmR3cjlPcUdrVHZmb0VZdy00T3ZxeTVuU1pNcVpzQU9BSmltamdNMk5pbDJrZ1dhX2NrVXVybjRKdmZQVGQtUWhHMlAzLTF6UGk3QXFfNkVWZHRsQlFycE5WSDlfUGFhbXpBVVXSAfgBQVVfeXFMTzNPVWxHSFhRZ0JXaF9BS0kxWUx5LU5qTGV0ZUZraDRTTHItajhqMjBhTE5QOTZaVGE5dmZQVy1TTHh3NnN3U0ZzLXdVSDZMazYzMjhUdzA4LTBNbnZJdE5BYW5tSEMzeU54M1dtUlQzNS1qeDZpOG5NeTBpZ2VlTTdtWGxidnAyS1k1WWRCQ1BXVlhaS3JUemFtWGRQczhXNVQ3bHpnY09tV1RkVzd4N2VjZXNsbWI3VWZWbkhFa1pxeS1hWGVVNDB1OW15RnFUSnMzWG9jWEp3TDlqQV9xa3R1Q0pURDZZOGJidG1RUnBHZHFTRTV0WEY?oc=5"
+   },
+   {
+    "timeVN": "27/12 08:15",
+    "ts": 1798334105.0,
+    "title": "Gold price hits 1.01 million won per don before sliding to the 580,000 won range; rebound next year remains uncertain - 재경일보",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RTEM4a0haYzVMcUthWlNJSWctUDYta2ZrYlpoZEduRDBSVDd6akFqMFdod1p1b3RnU0dlaThNdlRuZTA0MXp1VlZ1X0lxX2QwTWJvZzE0NjdyTi1yMXVLSl9B?oc=5"
+   },
+   {
+    "timeVN": "27/12 08:05",
+    "ts": 1798333525.0,
+    "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears - The Shillong Times",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5"
+   },
+   {
+    "timeVN": "27/12 08:00",
+    "ts": 1798333205.0,
+    "title": "Gold Loan Relief: RBI Seeks Ideas From Lenders as Gold Prices Fall - Industry Odisha",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXJmRXlzcHlSSFN5NGJOdlUtdGVfZ0dXUGlHX21LaTg1dmdqcUZ3RGcxQ0ZrYUl4bDFJNEdCanRDTWNmUDFjZ09nMVJTcS1wSW9lNFpFek4yblh1NDlzNG56dXNRTUQ3RHEwX3R2aTdPdXZOandrSTA2RHkxSmV0WFRpVWdNQnJ6anRPUG5sZkV6WHRjNXp1V0hQTG95RTZXWjJnREdCekM?oc=5"
+   },
+   {
+    "timeVN": "27/12 07:51",
+    "ts": 1798332684.0,
+    "title": "Gold prices today, December 27, 2026: Awaiting fluctuations in the final week of the year. - Vietnam.vn",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDg0NUVTck5SS1czeWZhMEFHRGM0eVZIUkMtV1NtVXZpUk50ZEppcGhiVW5nUC11N0hzQ3V6R1VhMjVkOXFGMDRmbGpLV3BVT3NXZHRVOExrTWZTTEp2TElrYjRNV3dZcC1vSmd3b0hyZGZHZEMzVGtUaDlOZUI0SktuWGM3SXFXYXo5dFc5UFA?oc=5"
+   },
+   {
     "timeVN": "27/12 07:44",
     "ts": 1798332284.0,
     "title": "Wall Street forecasts a gold price recovery in 2027. - Vietnam.vn",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BRjNPQ19mR213enduREJRb3F2UnlHeTR6RzNZdjJuUzZGWjBCaG82bmM4ZVpjclMxTW92cDJUcEszT01qOWNRWUF6QWdWVDNZTDZReEZ6R2hTUjlkYmtxRjU2eW52RUllRG5tVXZzRDJHYmtRTzlwNXkyWEdBWkU?oc=5"
-   },
-   {
-    "timeVN": "27/12 06:49",
-    "ts": 1798328940.0,
-    "title": "A 55-Year-Old Put $100,000 Into Royal Gold at the End of 2016. Now 65, His Shares Are Worth About $404,700, and a Dividend Raised Every Year Since 2005 Pays Him $3,315 a Year - AOL.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0ekxpZFZOcXZhNXBNRG9TendzNTNyYmZacU8yZUE0MW5vNVpxa19HMFRzZzhld3hxa1NtSDhWZmVIbE5CSGdHcHMzVmNXcnp5ZHVSb090dld4ZWIyODhzVVNMNXdOdXN3ZFU0QlVZaw?oc=5"
-   },
-   {
-    "timeVN": "27/12 06:07",
-    "ts": 1798326461.0,
-    "title": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop - Yahoo Finance",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVAtVUxTNHlnVVk0d2NDWXV4MHNvZmpJQjEwUjc2azBId1gwdzBBbC13d245a2xKNkplOXI1eW1NbnBpYkVmYkV0by1sLWdZbjk2TkM2MWJjN1dWUG1WVTNuX01nUXoyU1pGTnljSE5ZT2lQbUllcUlNUzlBOF9NSUVaSWttUUZuTC1ETGpaT0ZHY1RQdjEyclhKT3E1Zw?oc=5"
-   },
-   {
-    "timeVN": "27/12 05:43",
-    "ts": 1798324985.0,
-    "title": "Gold Rate Today in Bhandara, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10OXRvNUY2RHlyRFVJZWpkZ0hwVW9sbGtMRlRJQTlNaktpc3FLbzNxZXZ0Z0lUQTRVR3YyMGljWGZRM3YwODJZSEpDdlktSEhxQ1dVWkZUTVhaWXdiU2lXVHV1SkYyQlRCNTFWXzJ6aXdkdw?oc=5"
-   },
-   {
-    "timeVN": "27/12 05:13",
-    "ts": 1798323190.0,
-    "title": "Gold Rate Today in Kaimur (27 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zYkZjaFdVZWxkaDdDYzNMVmJsbUVKb2Njb2VQQnk3RFd5cXo2LW1xWEZ5U2Y1STZ4ZXhyOE5LOXdSaTJwSkJEYVdMS05uRThPeHpRamplUzFBTjhkcmV3VjZuT2EtNXJ1eVBNOV9yVQ?oc=5"
-   },
-   {
-    "timeVN": "27/12 05:02",
-    "ts": 1798322537.0,
-    "title": "Gold Rate Today in Bankura (27 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTUGtBWm9acy1IdWc4eFRnc0dxeElQMF9KRG13bHhibFVBVTJHejRmWWNKb01MdTF4YXNJX1lQdTRoYnJjTUJ4cl9wamtWR1JNeWFJWUF5Z3JMSUxGdXBVcXRESWpnNk1yMFdtMHVSZ3k?oc=5"
-   },
-   {
-    "timeVN": "27/12 04:41",
-    "ts": 1798321299.0,
-    "title": "Gold Rate Today in Agartala (27 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5"
-   },
-   {
-    "timeVN": "27/12 04:40",
-    "ts": 1798321256.0,
-    "title": "Gold Rate Today in Chamoli (27 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MMThUem5lcDJtU0I5REJkb2E1S2JOYlh5WGZEWlNuTGRhY1d0cmRHQzZENXFBQ0Z4Q0V2SUxHX0tvOXF2UFpUY2Vpc19xaVNIeVgxdTNFc1hmay1hMDB0RmdEYmlPWThaSVl5UVI3ZzY?oc=5"
    }
   ],
   "trendInfo": {
