@@ -1,6 +1,6 @@
 {
- "asOf": "27/12/2026 09:52",
- "updatedMs": 1798339943974,
+ "asOf": "27/12/2026 10:52",
+ "updatedMs": 1798343569482,
  "context": [
   {
    "key": "fed",
@@ -372,6 +372,14 @@
  ],
  "news": [
   {
+   "timeVN": "27/12 10:10",
+   "ts": 1798341000.0,
+   "title": "TORM (CPSE:TRMD A) Stock May Look Stretched After Nasdaq IPO Pricing Update - Yahoo Finance",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3l5cjVxT3JIenM0bHFjMG5abVE4aGMzcnUzX3NTdDlHa3E5dzZueTdfUkRoaVpiUVJqaktwekdlQ1UzcDNUMDZLaDJxMENFNXd5N083NW1TbHBEMjhuLVQ1alRhODVZdzA5LXNxbk02cFF4N2FhbWtRRjBoMDdOamlORmE2TnN0VFdWZFhnMlZqczA?oc=5"
+  },
+  {
    "timeVN": "27/12 09:20",
    "ts": 1798338000.0,
    "title": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Nasdaq",
@@ -426,14 +434,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5"
-  },
-  {
-   "timeVN": "27/12 06:10",
-   "ts": 1798326600.0,
-   "title": "3 Key Takeaways Investors Should Know About Embraer Stock - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUdkUDh5dFRNNGk0cHBRVHlCVzgzbXVNOW03YS1zTzhsWW9Zc1I0UmtMdFNDOWJNMDczZmlSYVVqTXpwUmJfVlVMVEpWOVFyM1QzN3pFRUlLdGdJbjNnS3NkQ0RUNXJkbl9mdFBwVUcwZFE1Wkh5SG53Ym9tTHVQNThvZGo3akVVWWRqSDRiX3BIQkk?oc=5"
   }
  ],
  "trendInfo": {
@@ -482,12 +482,44 @@
   ],
   "news": [
    {
+    "timeVN": "27/12 10:03",
+    "ts": 1798340631.0,
+    "title": "Gold Price on 26 December 2026 - Gold Price",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yVHlRaUVqQk5NZHd2S0hpSHR5ak5ZenduTEFMWTNmRkFna1gyZmFMUHEtQnY0YWFwUzVoSUlDaW5WR2QwQTBsdG9MZWVaSWdYcjBlNUU5UUtUelZRRFE?oc=5"
+   },
+   {
+    "timeVN": "27/12 09:49",
+    "ts": 1798339792.0,
+    "title": "Why Can Gold and the US Dollar Rise at the Same Time? for TVC:GOLD by KABHI_TA_TRADING - TradingView",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHVnenF5R0tucFNEdlNINEY5R19YYXNmQ01VRk9DbFlRT1dBVXFjNHhFZUp4YlB3ckZNRV9YY0dZS3gta2FVTzRmSFJyeDdLR3huRTNkQ2pfelJhb0w4WU9VS21HTDh2WjdjcmgzQ2FOMmRyZmRKUlRyb3l5Q2dzVWR6NXdEWVliNDNHNGkxWGFHWTNobk4tcC1yVVFJQ25wOFJR?oc=5"
+   },
+   {
+    "timeVN": "27/12 09:47",
+    "ts": 1798339650.0,
+    "title": "Gold Rate Today: Check Prices In Bengaluru, Chennai; City-Wise Rates In Karnataka, Tamil Nadu, Andhra, Keralam - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMFhKVFBiY0YzWTZYUlZvMHNyMW9uWjdIcXBWR09wSF9ydFRqZnppS3R0U0tRa1QyLUJILUlnMHNKMk1vTndSY2FaUG9PQnduQnhHajRqMS13M1VnYjJQRzRGRlpHRlJjY2tNQnl6U2dVSEVNVXJZcHR3MURVMlI0WVlma2NaRkc2UFVleXZaYjh4WEpiemh3eDhIVzItRzVwNnZMQUZNQlBYRHFWakFXX09IMUUzZHFpU0pmUUFKdGRHdC1KRF9rMXQySXI2SGx3NEhTZ1gwQl9VSjV4RkIxNjZJbU5YaGV3NmxIS2FWeUU1N1hwLUVEemw3dTEtQWIyY3dsRU1HZ0NDUG_SAZMCQVVfeXFMTmkzU1puclM2bGVCcEdXVXp0N0RfaHh1Q1RURkM0VXhxc0wydi1Db185ZHRjWWJzVmZOUkZKS2VhZ3dMdmJTVC12RWptVWhpTk9pX3ZySmRlTnl2R1Yxd0tkdEppN2dlcDhlejJmQWZJY01EZkJIZG82ckNqWl83R2x2RlQxSk53V3NiX29ZVHBSZXZ4ZzU2b1BuaXhFWTZtVTBZWmRiVHlnTWVaMWlZd0RDLXFmaGFQb0VkU2FyYS1kdkcwR2otUUlJWkZid0FBazRJYkcyMERwM1d1NkhaSXV3cWxtTkQ2S3dDbVNrWTZ2cnpjLUFSZ0tDeXpWR1JMVHNmTTBKb3B1US1YRWFwd0Z0RXc?oc=5"
+   },
+   {
     "timeVN": "27/12 09:43",
     "ts": 1798339439.0,
     "title": "Gold price today, December 27: Price slips after 2 weeks, buyers lose up to 5.5 million VND/tael - Laodong.vn",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnh0dzlkVDY1MUxwdTZmN3lRSDlxTHJsZzB4dEE5dXJOeE4wX3JjbzZMbmNvRFNXdWd1N1BEWm15b2dsS2U5RjBWV1NIYllYd19XSXB0RDZheEdGd0sySHk2bE1uT0tVajlRRmNjWGdMa0JNUEV6SEh6MGkyeHBLRGpOb1V3NzhJdzVUelU3YnhTYlVpdWh1QWxOd1dvYV9HZ3BtUGU2aDdSMmFtcnZ4WkxCSHdVVnpMYUlRODN4b21qc1FXbzE5ZA?oc=5"
+   },
+   {
+    "timeVN": "27/12 09:33",
+    "ts": 1798338812.0,
+    "title": "Gold price today, December 27th: Could gold reach $4,300 per ounce in the next three months? - Vietnam.vn",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdlYzR3VYSkJKVzRLN0NhNXhzeWppaDRvdWt2ZHhWV0xrN1dqZWppNlBKa3d0TmdrMzhjMnozY1RCQk9qdUNuOW11UVYyTXZXbVBzQW1YT2RtZjNxejJNeTdlTzllMzdNVDVEcERLTi1LbHltb0V4cWJNdGNxR3ctMHpMMkdwRWF5bzBMemJHMnJLSjhTLVpOdEZRaXVsY0ZZTU9XY0h5MmhnempselE?oc=5"
    },
    {
     "timeVN": "27/12 09:27",
@@ -506,44 +538,12 @@
     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxObVNVMW4xUEVwc2Fnb1Z0UzdvUlFHLW9vV1lvbGt2S3ptZVVEZ1dzaWs2MmJKU3BiazU2dU5xeTBrSUpiVlZ4YWxobFR4WGo1eHJDZTNKRkpBYzFnSTF5c29sSmZBQlFBQ0U5aWU4NlFaMDhWVWhGX3hEOXBsbEtIdU1Sd01IaXRfaGx0cUNRa0FRVVlxX2NIRGhiRUgzVWt0VkdlbUxQTG5MbnlTVnN1QXR4SkdZSnJZXzkyVl9iS2dFQmExRV9zS0w4eWV3Q21NaXcxR3FHZ2k5QWRKeGk2SlB1SFVMVnpRNkF4UW9hbUJyeV94dlVjZ0F2SnM5RVBMX0VfWFZzYVVYYWNfUFR1SDRB0gGXAkFVX3lxTE9jRG1iNXYzRHRYelNHYzdyVnM5UGI0REc0NUpiX1V0NFE4YV9KeGI3LWlvbm95QU9ZOTVQOXBvc2ttbkhELVVIenJTRUgzM1R2dVAxTzF0T2NoSldyMjQ0eE5rVjRfSkVjblU2Zm9vUnM3dTMzOG5WVk11ZEFCM1BQNkZPb081WVh4eVRabExIWF9JSXdjczdWZ0JobFllQ0x2eFRvdUFyV2dqdkc0RmVpMV9XTmJ5cTJiQjJrdFNFME9obC1VWnZGR2hIdnJBSW5qRndMSWp0VW1IcWt4Njd5TWRZT2h3TnZaX1Z0U0UwdVozT29zam9wb2RlR3BDeUNWWTd4b3lkZnlEUXVQZVpfTDJuU0xwQQ?oc=5"
    },
    {
-    "timeVN": "27/12 08:41",
-    "ts": 1798335715.0,
-    "title": "Pegadaian Gold Prices for Galeri24, Antam and UBS Hold Steady Today - Tempo.co English",
+    "timeVN": "27/12 08:43",
+    "ts": 1798335805.0,
+    "title": "Gold Rate Today in Boudh, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXZKUDVFT19GRFdhdXpfYktzeXJ2ZGxxa21xbVhjRzdUUE5KSXlMWHZCZHZMV01CTGlJOVNoRFRBMWJWaVV3Z1ZnaTNLUENSR2F0RUdCVnVXeUE1Wjg0QVpZS0J1S0MydGotSFRKdXNzTVlLRTMySXdocTdTTmVoR3FPcW1selVSVEM2VEkzWU1YRFBONTRKSFlZSGp5SExR?oc=5"
-   },
-   {
-    "timeVN": "27/12 08:22",
-    "ts": 1798334529.0,
-    "title": "Gold Rate Today: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmFHNC1ZVjVPV1NDdE1lSG9ST0lSREF1d1NvUjdUQjh5ekdWRnZvSzNfajBzUGdZWUtEcFEzRm9kcG1BaDNIaXZ4WlBwbjBGWG5GSlZkYVBhSUdrSE1XbzV0cVhHaDlDalVNSGtuS1llRUVkNTBvLUE3b0p5eXVQVDRqS1dVR1lDdTVDV0hHc2lfU0NlMnNwVnBHaHpZWWdDRzliZm9JSUpFd2duSXA0Z0U3Yms2c0tnZmkxaFRUZV83cmEyQlJIZzdMTGhDNlhRX1RJbU55M3huUmNfZmfSAeYBQVVfeXFMUDdqWFZoT0ZwSEdDRGM5TnVLenNyT0lKNTQ1YV9JMHhXUHBPd01HNHk5MXN5Nmt1ZEtCdUgweVl4djFzYVFocmNVb2daODVUZGtWV0l0S1dMOEZsQlNJUGxZUERBNXk1cXJkVmMzYnVjR3lHVXdNU0R5S09hZzloM2RtRTVQMTlSVVI2azQwSlcxZFZJU3l0OVY2bEw4Y1NRS014dllMM1BmSmZFaWU4R0xnY213RTRuT0RmME13eHN4Q1pSZFp5ZDRfUGxzUldBOUdydzEwTTV1M2RwS21MTnVWTnpqQ0E?oc=5"
-   },
-   {
-    "timeVN": "27/12 08:15",
-    "ts": 1798334105.0,
-    "title": "Gold price hits 1.01 million won per don before sliding to the 580,000 won range; rebound next year remains uncertain - 재경일보",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RTEM4a0haYzVMcUthWlNJSWctUDYta2ZrYlpoZEduRDBSVDd6akFqMFdod1p1b3RnU0dlaThNdlRuZTA0MXp1VlZ1X0lxX2QwTWJvZzE0NjdyTi1yMXVLSl9B?oc=5"
-   },
-   {
-    "timeVN": "27/12 08:05",
-    "ts": 1798333525.0,
-    "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears - The Shillong Times",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5"
-   },
-   {
-    "timeVN": "27/12 07:57",
-    "ts": 1798333074.0,
-    "title": "Gold Rate Today in Greater Mumbai (27 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WGI4YXppSGhINVBKa0Z5YTQ4TkdJbjZkR0NlVDFmRUp0clJQYU9DNkFDaU5Fclh4SjY2cTNyelpvcW80TExyeVZMM2RuVFprR2tiTVNJZXZ1YURaNTVHWFp1SnNjN00wOGU2bzB2Vi1pYlhVVUdmeDFn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeVlISmdlTEliNVpndmlDdExiVGZ3a3NGcVFmc2Y5RjlnNVNmeUNyd1V1RHgtdGJ4UUpqZllyLUhKeU5BOEIzQlBYSy04b1Fkb1J6OU9Rdk9fa3FVeFZZaE9GTFk0cy1Ba2lYQXZn?oc=5"
    }
   ],
   "trendInfo": {
