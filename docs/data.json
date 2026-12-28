@@ -1,6 +1,6 @@
 {
- "asOf": "28/12/2026 17:59",
- "updatedMs": 1798455541701,
+ "asOf": "28/12/2026 18:52",
+ "updatedMs": 1798458753442,
  "context": [
   {
    "key": "fed",
@@ -406,12 +406,60 @@
  ],
  "news": [
   {
-   "timeVN": "28/12 17:35",
-   "ts": 1798454100.0,
-   "title": "Alphabet Is Down 10% in 2026. Is It a Buy for 2027? - Nasdaq",
+   "timeVN": "28/12 18:35",
+   "ts": 1798457700.0,
+   "title": "Down 45% for the Year, Is Bitcoin a Buy Right Now? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GM2JFbGs2c0d0UDMyNUp5b0RNb2t6bDVpY3prbGFJZjFYODdFaDN1ME5RQ0FueE42TWZkOTYwcHJWZEpGc0huTDRuM28xclYyOHpfc3R3eTFrcTg4UGJjLXVoVFRpVmNGckJQQ1FJMlVNVmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNHdQcVBFNXVhRkEweE1wUzFPckl4d0dDOXljU2xzNzFIUWhxQjFYWTdHZ3JtWXdXdUM0X2Z2RjNUUmp4YTB1UUdFbkxpeGtIaEVhbXU2N3hEQWZiSUlPbFl6RXE3d0R4UkRuZ3RaYTc0eld4?oc=5"
+  },
+  {
+   "timeVN": "28/12 18:24",
+   "ts": 1798457040.0,
+   "title": "Santa Claus Rally or Holiday Hype? What You Should Be Watching. - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzlsTTRubHhLSkRQMzN2RzJqekZ2NkJreXEzc191QVpDMkRXV1VWbjdIZkd6MDEwQzQ0OU02UXlGeGx5X2JYOU9OSGsyeHBHSjZ6NFpWUXV4ZW5wOXJuS2FvOVN2MlR1bzVvOWN5VWVqZmZpZ002bWxmb0JrcWVGcmdsajc5Z3dsUHNhbUJMaU1jRF9hUXJfRQ?oc=5"
+  },
+  {
+   "timeVN": "28/12 18:20",
+   "ts": 1798456800.0,
+   "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid) - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1RFdWNMQlJkMVh0eGtuV1lqanJrRWxNeEw0N3d5NFdKX3Z4bFdNSE1DZzM2aDJNeUlaSG9yN21Ia3lPRTROWFVKUk9nYmZQbDRiQXNHcEFXa1daYkJYRDdLTWo4b0pFcWxRY0NxbE4zU1haVlBISGFhdHFJdkJmOEFySXFfUQ?oc=5"
+  },
+  {
+   "timeVN": "28/12 18:15",
+   "ts": 1798456500.0,
+   "title": "DAX Hits 6-Week High, Extends Winning Streak To Sixth Day - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbENfWjVyUnVRa3lmaXNoVU9hY1A1Q2thNTVTWUViWlJucDFvUW8tdklzM2pZTDdmR0xKcU5xcEVndnE0X1AzbzZFQmFkSjE1c1JVWk9MUmV2S2w3LUEzc1ltMFpKcFJxRUdvenJ4TWFTUEMyMUdCV3VaSHdvM2JrSkRIS1hYX3pNS2VNMnp3?oc=5"
+  },
+  {
+   "timeVN": "28/12 18:07",
+   "ts": 1798456020.0,
+   "title": "Is Carnival Stock a Buy Before 2027? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYT21ZZExVS29Ndy0tRkhhTkUwb1dmTEFkRWhZWDBHaGJVQnpmSTFzWFE5WUgwWjEzYUduM1pDWFdzazdydTlkVFNfMTdmVkgwX2h1VmluaENuVzhXNWVrMWF0X18zdw?oc=5"
+  },
+  {
+   "timeVN": "28/12 18:02",
+   "ts": 1798455722.0,
+   "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap - Bloomberg.com",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
+  },
+  {
+   "timeVN": "28/12 17:50",
+   "ts": 1798455000.0,
+   "title": "Did the Stock Market Have a Good Year in 2026? My Answer Might Surprise You. - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSFhRX0l5bjNQUWZUWVE5RTd1el82cFJ2N0R3d183TG16REQwMjY1Q0pWYUZyZzl5bFpOb1pZNFNGanJCcmFQV0FtLWl0ZmxoMm1rbHJaQkFQQkEwWTcyaTNYNF83TjhMUC1Bc0F1SXpXQnJuNERDUlZIOXNseGNjVlRzY09HOXJiaWxoNkczR0RfX2xrSTFweE5UOEJzUQ?oc=5"
   },
   {
    "timeVN": "28/12 17:32",
@@ -420,54 +468,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUc0V0l1bHFwQXpkZWtIdUhOOUFwQndJcUNyMi1RUjhhYTVuc1R4NjBHSXVUMlYxM01EWHJjUE9XcXdQdjhUTXZmVjNTOEpna2hKNGNhUWVoaEJ3V2FQOVo0OVNBRm9XTjQ2M3REbFh5N0xqM192clVjVjMyQmRyZ0Z6MHIwYlJmTWNUZG5aS182aTk1YnM4RnhxSjgwSFUydVVwdTFQa082RGMxOW95QTl3TXpZNlE?oc=5"
-  },
-  {
-   "timeVN": "28/12 17:19",
-   "ts": 1798453140.0,
-   "title": "Indian Shares Reverse Early Losses - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwYnd0WUkxdFd0dEVmNXljOFIxOVFMRE56eUQ5RVk5WDdyT0NxTTdCOEl0V184Yll6Z3N2dTBfUFZyam85NGtJNUVqYlk3SEhOV1pzdFh2Qkowcmg1US1zT0NONzlxeklieFVGQkRoeGFOME1a?oc=5"
-  },
-  {
-   "timeVN": "28/12 17:08",
-   "ts": 1798452480.0,
-   "title": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEdpYUZVdVh6U256MGVCeEdSMENxdFE5V2xhamtpeXNDeGdYalpqQUZ5ejdodmUwRmVDSzN6LWswZ2lXZkRWNDVmTWJzMGh0Rm1XTGY0bnpRNkdqc2pZSFpnVXpvZjRXelIwZXNWbmpXWnFWX2NrN25HQlZMbkgxaVdBQ0pOVGluLTRJWmRvZVhYLWNJVy1Uenh1MVoyeTBfQks4dE9rNFVLV1RXU1B6MGFNUEM?oc=5"
-  },
-  {
-   "timeVN": "28/12 17:04",
-   "ts": 1798452240.0,
-   "title": "5 Dividend Stocks to Buy and Hold Through 2027 and Beyond - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMTNlSGJtT1EwTmVNRDBVbjdGVURCWDh1SnFibWo3QjVhNm9kWGFHc2w0T0I2bnhRQzFTYWFWN3VnZW9Mc1k5MDl1LWtLMnhjbEhuYzFRM0RkM0NFcUszQzliMGZJT2RWbUE1TWFNNHFHQU1IRGRhb3RvYWVmX0hRZGNBYXkwQjhLUjdOQkwzSQ?oc=5"
-  },
-  {
-   "timeVN": "28/12 17:01",
-   "ts": 1798452066.0,
-   "title": "Stocks falter on chip worries; US attack on Cuba lifts dollar - Reuters",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
-  },
-  {
-   "timeVN": "28/12 16:50",
-   "ts": 1798451400.0,
-   "title": "What Would It Take for Cardano to Get Back to $1? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uUW9FRTFrNU52MThpdEhleVZtUnJNVUkzdlV5WGV5NnRvblZGX01NeGdEMDMzcGdmVU5OTnJDOVFxQUV2QlU3MDU0NkgzdmFaSUZnOE1mMnNXMWtPTG9jY0EtN0x3TWEwU1ptalg1OU5Odk9ZMkNSYg?oc=5"
-  },
-  {
-   "timeVN": "28/12 16:43",
-   "ts": 1798450980.0,
-   "title": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3pVME9BMmVOYzBaYy1DN3Z1a1BUaXBQZUZ4RmtwaUtDSXg0NmtWZDJNVlpRWUFLSjNOeXpQekREN3hSMllYaV9nWUZaZGVYOGtIaGh6YWFaVWhIZ1drNHRkTXh3Yjl2R3dCRlpRSk9tWnlCYS12blhqeEZYUEpXcVRvdjlRN0RzQXRrcVVpb2NoaldiRTZjMGltVFF6VHJLOFRlNmY4ejhYcjE0MVZlNGU5Q0JyOU1XTmc?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.32, 1 tháng +2.6% (số ngày 28/12)",
+    "status": "Chỉ số USD 106.40, 1 tháng +2.6% (số ngày 28/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,611 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
+    "status": "Vàng 3,610 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 28/12"
    },
    {
@@ -516,12 +516,44 @@
   ],
   "news": [
    {
-    "timeVN": "28/12 17:14",
-    "ts": 1798452840.0,
-    "title": "Gold, silver prices weaken ahead of Fed minutes - AzerNews",
+    "timeVN": "28/12 18:32",
+    "ts": 1798457520.0,
+    "title": "Gold Price Forecast 2027: Top Investor Predictions Range from $3,000 to $10,000 - CoinCodex",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tRlllQmxhUnZ0LVBGVFJnc2pXTUItUnNONmFIOUdaYUFiN2RDX25VY1JJY0xBSUE2b29fTEh6bUE0cENWN3lLb2Y4UXV2TDIwb3JhNlZzQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yaWcxUXhGV3FNT18zbHpGN2wwbER3R2xKeU5DaG1hanN3YURQTF9IZlRSczk5cjUzMzFMRFNNeEd3ZkM4U1JHRFFNYzItZm5qakJUbkZrU1E5WEZvZXJzWjdsOGhMR2d0bTFJZzF3?oc=5"
+   },
+   {
+    "timeVN": "28/12 18:12",
+    "ts": 1798456342.0,
+    "title": "‘Global Anarchy’—Trump’s Cuba Strike Fuels Massive 2027 Bitcoin Price Predictions As War Fears Hit Gold - Forbes",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeGMwRGtkU2JkSDlVbDRLVUlYZU14VmJTaEphZzZwUzN6SzhLUHIzNVBYNHBGa2NzdDFKRElDd05nbEJkX1FaY2ttQmtYNjNaem96MDZvUkdUWnJCbnR0QmxoN0lRVG5sRURwQkhCbkVyR1BPRzIyYUktQXROcG1rNXVoeExfemRMclk1N2lTSHZZNGlDV2ZPWXNOQktGZG5tLUFudWttWDViLXkybVBHM0FuQlQ3b1lCN0QwVnl5enRtVDZJODM1bUk5N0pnUTRlZkd6LVJ6c0w2NG1WSjFKcmw4M1FZbTJQR3pSbQ?oc=5"
+   },
+   {
+    "timeVN": "28/12 18:10",
+    "ts": 1798456216.0,
+    "title": "Gold Price Today on December 28, 2026 - USA Today",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZG5hQzVuU2hQQkwybzFpdDVud05Nb2NJb2pMdkk1LWw4ZnhIMk5teU9vakdud1VQQkI4dGxQMERJWGZBdDUzUzEySlFEN3ZXMTJqRTh1bTlHY0RkbVNYMXp2U3JpcS1pOFYzQ3NRWUVzdEw5LUhsUVQyRFV5N2tPb0lQRFBLZm5pTnYxemFRb3J0QzJoV3ZEVGZIMjlqcXoxc0tJ?oc=5"
+   },
+   {
+    "timeVN": "28/12 18:06",
+    "ts": 1798455961.0,
+    "title": "Gold heads for a dismal end to 2026 amid hawkish Fed outlook, strong US Dollar - FXStreet",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2FsMS1WVmRIVWFwclo4SzdzMzc0VU83TjhnRmFfTHlQM1FsMFFMS29ZSHpuUTcwbzYzWHRxeUNPZG9CSHdhQ3BtV2htd0g3UmRRcDJndFlRZzAzNDQ4c1FqRHJES0tTR3NSUzVlX1V5ZFlTN24wZkl4NlVLQ0pMVXVwZnNOU3ZTWnJQRnJJM0t4VEotcHdqUW5RWEJmUTJMLWo3enpzOWZGX2NKN0ZjSHRxbWxoQ3BFWHJlNA?oc=5"
+   },
+   {
+    "timeVN": "28/12 17:11",
+    "ts": 1798452697.0,
+    "title": "Gold Rate Today in Raigarh (28 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5"
    },
    {
     "timeVN": "28/12 17:10",
@@ -540,49 +572,17 @@
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGxrV3Q3MDJBZUdqWTFoN3g1a01MVm1qR3BnOTE5dmpGOVBubWxoeDBxM2g4b19iVUJpMlBlSjFuUzdSNmNLN1UtRS1DZ2h5Y01meFQwNF9IQlhTZXdvNTdMYjc1cUpCTXdWdTdUVEZaZC1NMjE5UVYyaThJRmRqV2hBNDJnUWpoV29tejNyTHFsVi1TUFc1aXBOVGk5cHdaNWMtejhPWlNXcEhKNUd5Yk1tZlhBMEhjYXJVRi1jLUlFVURoWm1PVDB30gHSAUFVX3lxTFBqMTdvbVd6dnoxNVYzY245VUJST000eVFZVThyeWNCSmZLX3cwUVAyclBoUmtKblNqMGs0dElseDh1dWsybmluUnZheW91NWpxaEZvdU9qanB2VDZRenlsWlhZY2x5UnJhMjBOS3Y3OVBkSHBZYmhldzRvMldmbjNhMmo1M21qbFN2RTFMcThONU9NSE9WZHpONklkUS1vM2Z2TDFUUnI1Z3FYQ3I5UnlMdDVwSzV2bWxrTVVVYTkxeVpCZjdGTkVoazRnNEZEUWhLZw?oc=5"
    },
    {
-    "timeVN": "28/12 16:52",
-    "ts": 1798451556.0,
-    "title": "Gold Rate Today in Khordha, 28 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
+    "timeVN": "28/12 17:01",
+    "ts": 1798452118.0,
+    "title": "Gold Price Today Australia: XAU/USD Tests US$3,600 Again – When Could Gold Recover? - Mitrade",
+    "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52cGctQ1U5dU1nTjlEZDlWYVBPZUhGbFlzUXU3VVFEYm43emVoZW15ZVQ4cWk4akRMR1hWQlp5aEUtbXpOV3JBeTF5X3Y3ZWRpSXlFR3lHTUtWdTJMUEV3TUZmWnhmb0tTZmppZjJzYm8?oc=5"
-   },
-   {
-    "timeVN": "28/12 16:50",
-    "ts": 1798451459.0,
-    "title": "Gold Rate Today in Bongaigaon (28 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XTUludGFXRXQ1SUI0NlBqd0E3ZGU4Q3llZ0tBR3pEVkY4eHZ0X09jYlRwRVU3cnNFdVE2a1NJVWVqbGRZVHh6azBIbXpmbElqd2F0ZGVTcXpDcndjOUxuNlYxX0ptZ0NLbWxKek5WWnAwVEJF?oc=5"
-   },
-   {
-    "timeVN": "28/12 16:46",
-    "ts": 1798451214.0,
-    "title": "Gold Rate Today in Goalpara, 28 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MN0pzaHluZ0ZOTW9hdzhHNndCZThpQ2FDRnBLN1pFcFVOVGt0eGg3LVhkeGVhYVRUUjZndkppenNyaXk3NksxVC10Z0dFNC1MRlA3NUt5SDJsUDFQRy10Z1NETW9pYnZSY3VSZTVKaG5TZw?oc=5"
-   },
-   {
-    "timeVN": "28/12 16:35",
-    "ts": 1798450512.0,
-    "title": "Gold Rate Today in Kulgam (28 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dHg1VFBxR1YyenFFcDQxUlVEbmVkTzFvTWwxZEFja1Q1eEp1Mm90c3JRYk5MY1Qxd1lxcmpfVGQ4UmhQal9Mb3dEVmJHcmhQZXZfNFBHakc0QWpUc082VmI5TlJ1UG5FS1YtbVhSYw?oc=5"
-   },
-   {
-    "timeVN": "28/12 16:33",
-    "ts": 1798450425.0,
-    "title": "Gold’s volatile 2026 leaves investors weighing their next move - The National",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkI1NVh0NmJCR2Q3Y0lkYlRWRFBhbXlFSlVLTlBYQ1EzOE5MaFhudzRYNjhXd2VPNDNnWmxUUE5nZlBVMTNEblpxUGI4ZURCNElDbGRHV2JvUGNnMWNVRFQ5eUlGcjNkem1Fa0xWRGV6YkdqWlRra2FkbVdLYm5CNnhIOU53dlBwS3daQmlYbi14bklHNVRIN1B3WWdhVjZVLWpFOHN5U3N5ZU5DSXZrVVd6b0dBUWJ6UUVfLQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONC1IbkZ6Vm5pN3R6SS0tTVJXZFZ5WENsaGMzWkJNdWdDRDhWOWtHOWMxaGZndTZFSWF4ajJBa2ticnBKR0hhWXRTeGdXcno1dHRnVlQ1S3ZzbV9XYVNFSlR5ampVWjJrdFlvLU5zX0ZLNGxWR3l3bWVfQTJxQnI5NmhuSjJDSzV3ZXhvdjdSa3c2YmFMak5PNVFhUlQ4X0RILTR3?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.4,
-   "slope": -48.7,
+   "dev": -12.44,
+   "slope": -48.8,
    "asof": "2026-12-28"
   }
  },
