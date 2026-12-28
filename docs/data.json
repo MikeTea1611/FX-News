@@ -1,6 +1,6 @@
 {
- "asOf": "28/12/2026 09:54",
- "updatedMs": 1798426456112,
+ "asOf": "28/12/2026 10:59",
+ "updatedMs": 1798430345789,
  "context": [
   {
    "key": "fed",
@@ -406,6 +406,14 @@
  ],
  "news": [
   {
+   "timeVN": "28/12 09:41",
+   "ts": 1798425660.0,
+   "title": "Indian Shares Seen Higher At Open - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vNEpnRGNBcGJKV2h0bGZvM1d5bVMtZzk0bW5KTWw0Njh2d1BNYlhDanE0VXNjS0RHWUZLVDMwb29YWm96Qk9MdkZlazN2UWZjYkVaOHpXSS1jVXY0R3dGZmVNand4NF9Ea0lFNENiYThsdw?oc=5"
+  },
+  {
    "timeVN": "28/12 08:58",
    "ts": 1798423080.0,
    "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
@@ -460,14 +468,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3VSUXpZZkVnS2Y1S0xvcUJxM2U0RGFwbi1WU0U5bmt6UDBKWTJzcnR2cXNzWVllbTBaaXQ4Y0JoOFJ4b1czVkMyMmtoc1RSMnVwWldSUmZoYXktZjZ5eWRYb055ZnQyUVpZMXdNUzFoWWhjZXFpMEk2SDFzVF9JVi1td2ZvRkJxalE0Mm9GS3o3VTBha3FaSVpPWi1UTmQyVUMyX05zMVlweFFCSFNQQ1Jhd0IxZjNlWTQ4WmhCdw?oc=5"
-  },
-  {
-   "timeVN": "28/12 06:35",
-   "ts": 1798414500.0,
-   "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFZJNkE1cS1qVWN3MFV3dGFXQWI0cDVwbVZqMEdQaEFvWDF2N2h2ckpLR1hvbGNhd3FBcGZFWHBRTV91ZUVGRDJ5RUV3c25WRnp5TXpKN0ZkTGZoaUVoNEY2T1kwOUJFRFlmUnJtbHhtcnB3RWVrT0xLTUZUcUhCbFJ3cEZJaFFKQmgtbTZEd1FNUkg4R25XVjYzdmhUYXJsWXRmakgycnpvTXl4WUczcUlDYTAwTUV4MVE?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.24, 1 tháng +2.5% (số ngày 28/12)",
+    "status": "Chỉ số USD 106.31, 1 tháng +2.5% (số ngày 28/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,620 USD, lệch EMA200 ngày -12.2%, EMA dốc xuống",
+    "status": "Vàng 3,605 USD, lệch EMA200 ngày -12.6%, EMA dốc xuống",
     "why": "Giá đóng cửa 28/12"
    },
    {
@@ -516,73 +516,73 @@
   ],
   "news": [
    {
-    "timeVN": "28/12 09:35",
-    "ts": 1798425352.0,
-    "title": "Gold Price Falls as Fed Hikes Expected, XAU/USD Near 3616 - KuCoin",
-    "impact": -1,
+    "timeVN": "28/12 10:53",
+    "ts": 1798430039.0,
+    "title": "Gold, Silver, Small Caps, REITs: Which investments beat inflation in 2026? Only 2 made the cut - Livemint",
+    "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnJ5NkJCenNTZkk5X3M2NFlYQXhhSC1WeHFYb0RLaHZNcC1sYUxkVEtLQ29FeGcycG4zVlBOZ2tSWkQ5WTBnSk5yMFhvbzNPdEVLLTRoRngyVGRsUnVCWm9IeTRHWUpXaGtReTRZc25KRERSUGxJLXNNajVRZTVSenhTQmpJUmRJTl9OakZxVW1Xbldw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSmNWdG5GdUxERzdGajVTaklaVzVHT3NrYlVVSjBHS0k0Qzl6dkJwNjRmamtTdzZwdUtpTnhXOEN4MHA2U3NQMy1KVXJRdWtLTXI1WTQzY3ZQMXdJdF91S1Q2aHVURUtiYm9mOXo0UHZvNmRGMU1rMlFLMmh3MWlBWGtYVDJkNVp4N0RyaWdVR29Ca19uMXpUdm9BX0pGYWgtVjg0b3NZSE1CWWlMM2lmRGhGamNrZHRyYTV1cmRqNjd2T3JnLVBWVjZDaEZWVGZPNEdjWWV4TQ?oc=5"
    },
    {
-    "timeVN": "28/12 09:35",
-    "ts": 1798425329.0,
-    "title": "Gold Rate Today In Pune, December 28: Check 24K, 22K And 18K Gold Prices In Other Maharashtra Cities - NDTV Profit",
+    "timeVN": "28/12 10:44",
+    "ts": 1798429474.0,
+    "title": "Gold Rates Today, December 28: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi - NDTV Profit",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSTFESFFqOFFfX0VvLWEtajFsZjJ5X2t2M29TVVpidG1XMzVNWXZPTWRWS3RUY0Y0dUt0X0M0RkxoWFhvOXo1YjNYZ3VxMTFUSkQ5b2VnWmxtMmRFT3BEdWIzMGJkOHNaYlhNRTlzYUcxRl9ydUpTWnY5dUNtdzFoeUxjb2VCZmY5ZlZNWkJlbVJudVpSR3dQbHEwOTliZzM2UlhLYnRKOW1KampLUGt1eEVST2o5LVI2aEJrTzYzamJ6M3FfeVB1cXBJVl9kbFU3STRZazdmZUTSAeABQVVfeXFMT1ZpYVhtWGFOaWRyaHA0VmN6OXRscXZtcV9BSWplWjNhUk15RUg4UGFSQ2lkNTlsWEZIUkhneWhmUkYtenUxQXEzNVlBNERMTHZ5Tnd3eTlRSWFRTWRSVmFUdUtpMkhtY0JoNURnaTh0MTdFQUtCZ3d0RFd1WDU4VnVvX2ptdEVHWWI3aUY4cF95MGlicG5jMV8zRFRTNWdXWlVrOXdiS2piVkJJa29ZZm1DQml5Mjk4eHdHeWJJeXFHUkgwbmVsM1VrSjVYX041V2pCVDJJaVRJVzBXZ0hQblI?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORzhPTm85MGJIR0ZrUmw5VkpiT1lEQ3JSSkJQVkZDc3Vkb2dWSUl0U0V1OEV1ajAzRktvWDU1cXJYa1ZRQmZTVEkwQVFHR3pIdTR3bVFFNEN3cldSN2p6RmpZY1ZtQl9PUndjcUVOUndIZDVwejRCUkx0U1FUMmNRT1VNbnQ5c0pta085Zk9jZFI1QmI2N3E5NU44aTJFWmU2eUg3V19oaHZ1VUZKRVVVUksxOXhMSWJUWjg1S0hRWVhZRWxTX2pDQVJYcmFNb0JQNzExR1luVjRSeWltZ2RWWlJLUk9RdUhzMDBmaDZYU25sNjc5RDk2d0RkTGfSAYQCQVVfeXFMT2tQWEdBWHh6elBpZ3JwV3lSMEtvZWZpeWpmZExIUjhueGdVY3VMN3hrVFA4WEdPRGtMZThWMlQxaTZJalNPcjBmTGRxblFHQXNBMkNaNzhURjdibGxtbEx0enl3WXdEemhfN0xOVi1tSExWVldSb19rTHAtT1NFdXJYb0tZWUV2UDdHWG9fR0JCMjFlbWI0am4yRGdxX29UODJicWJqZkswTUZyMEVZNV8tbmIyUkZHczd3dHgtMVROWnVLblktTG9hMmM5RUJKYVgwV3dSQ3hpWWNPdXlGQkItRnZsZGhoSmEtc1lhSmw4ZEZXWmViOGhYSk9HUXJJeG4tcjE?oc=5"
    },
    {
-    "timeVN": "28/12 09:24",
-    "ts": 1798424696.0,
-    "title": "Gold Rate Today In Ahmedabad, December 28: Check 24K, 22K And 18K Gold Prices In Gujarat Cities - NDTV Profit",
+    "timeVN": "28/12 10:15",
+    "ts": 1798427714.0,
+    "title": "Gold Rate Today In Tirupati, Vizag On December 28: Check 24K, 22K And 18K Gold Prices In Andhra Cities - NDTV Profit",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWTFibUlsOFVhdkduM3pYUlhVX0NUbzFCVnB0a1RSSlh1RVBNTE1ENXQwV3ZGc3M3ZXNEZGJXNURaakZjdklPd2hCQWpYdm92SENWQWJWQWJMT1U1SzhLenJVSHd0a1dvSERQQ1RUczJ0R1J6aGk1b2lVdGhmUV9Ebk9iU2hCZUp5Zm1XcHA0eGhLUkkwdTJxMS11T2tsSEFlYUt2d1ZiTm9vWlJRZ2o5MkNlcHlHWlFEdEhqb254b3BtVUwzY21WNUt6ZjNQNXItdHfSAdoBQVVfeXFMTjhtTDdON01wZWt5Z0Q3eTJuYmVqSS1CaUFVUjY3VFFVTG40YWJ4VkJIalZWWW5lMHVWaTRwNF9kZlk0QzJnU0M0QXAxOG5nT2F6cDZLakNMNGZzbGwxZHFsUUJMZ3hNdlpldDlRLVhFeE5fMFNTOFVUV2lYS2NTakJZczNrdGZnS3dtUFVHVE1LcTAzNHdRNGpaY2U5cmxEaExqeXJZdlFfNl9mZF92MUJST09pME5EdTBjcU1zZzBHZTdiQjR5X1FXMUtfSUY4WlFSc20yOGJIaXc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlU1eTV0dk8yV0tSTHpiaS12TWJIcmZhYk1yLW1Md0g1MkZRdzZ4MHk2N1AzdTNTVWtUc3R1MEFxclFHTDMzWUs3bTB3T3hEbDdlLWkyQm90TXdrNTlpSXhYcGszdDZwYzRYN2w2eEdzMXlFcnBjZE1SYkFuWW5DSU15RHZCV1I4SWJ4Nlp6SHpiU2d0VjlCY2FqaUVvcjBHNlFfVnctNkN4TXAwTGJ5NDZMNUdvZThPZ3hEdnc0U3BxcnUzUXpCenJ5aW5CZDNGcXJhOXZXZE5DWEnSAeMBQVVfeXFMUGc1VW9xaWlnLTZBeXpiRElXMGJnY29TSFVvTmhldHhpOTlnOWhkbjduMzlnREdjS0NBYmVmYWN1NVRXLXl1Znh0T1VsdHNNR01peXJtTUpNT0sxaFpfV0llZkszWWZ6OGRjeUdMRDhhV2lNRnc3VnpGSUxGUkx4ZERYUERFSDh4TmJzSnBPeE8zaTMta1RpZlIxZmFQSXMxUUo5RUlhZ2tuUGpTeF9fa1hTNnkyQmRYTEN5TnZLUmFqM1hSZFVsdGdwTXN1dTZZY2p1VlVxWWdtLTVaS2ZqZ0tyOEE?oc=5"
    },
    {
-    "timeVN": "28/12 09:11",
-    "ts": 1798423911.0,
-    "title": "Gold slips as Fed rate-hike bets dampen appeal - The Economic Times",
+    "timeVN": "28/12 10:10",
+    "ts": 1798427443.0,
+    "title": "Gold price today, December 28: Fall - Laodong.vn",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakJ4N0Y1RHlpejJrb3pkY21sRHVyWExMX0V5d1ZvZDVuVWFUaS1kc1J4dGVWbndyTEIzTnIxRXJNOVpNMWJvM1N1OVNlSUl0VmJKR0lIeERLLXlCZnFEcm5IUExlUmdWU0lXZDNpb2Z3VExFTTJWc3g4R3RkNHNRVkZScHNYVXBHRlBkVnlvR2syMy1Kbk1WNDRkeGp2WDA0VS0yMlBWbFRaclotMHN0Um9RSnJZRDBhU0lXQXlLeHFwM03SAcgBQVVfeXFMUEIyNkVXNWFGUXRGVExCaDgxUEEtd2pTYmh5VlFlbzh1bTlTdDlnRWgtMHFoZ1lIN2hpT2xuaVBMdkd4X21CTUNmX0E1a25RLVBXZG5DX25HM0xoSkEzaUxWTHEwMzlVc2VGTml2c0huNlZhS0dXRlJtdWNmR1pyMlpPajI1UlZsbG9oeDNsRGkxLVNBRHdDS2pOVThTWkNqTnRKczJ6N3FuU3VmRGJjM3UxUjFIVlBFbWNiZnZrUmktT2hGdHZtOW4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUpUdnJlNHR0YmVMSWlvdVpuVGJfUjJYYnNFdVFLOC1YR1VhaEFHV25sOWx6anRmdW83OWZJX0cxRUQybDFmYlc4ZGhBRk1WNFY1bnlXQ3huRm1TVk8wWGhISy04VXVsczljZXFJZjZXRGJPcXdCUjlvUWk0bnhuWmtfZTJuT0E0?oc=5"
    },
    {
-    "timeVN": "28/12 09:06",
-    "ts": 1798423562.0,
-    "title": "Pegadaian Gold Prices Today: Complete List for Galeri24, Antam and UBS - Tempo.co English",
+    "timeVN": "28/12 10:04",
+    "ts": 1798427051.0,
+    "title": "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUhrdVZObC1WWTFsOU5MUUZPTEpaQS1pYmNOaHNPbnMwWEhtU2dOcWl5MGh3YnZQTUlISkJuNjJKMjlYRjFhN3ZfdlA3aVFtMEtOYm1EaDlaTTVPZ1FoX2g3N0M2Q1ladllwUEtQVHctOGU1NThRdTFSazFnWW92dHBtU0hOVjBjUVF1Z3g5Smd5Yk1tcll4VktaSlNBTEgzd29B?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemFXODdqM3R3ZmZxcXFkMzhGN0tOcjllaV9ja1FoZW9FcEpMamJPNk5KR1pWOHZpdlMwcEJpbzQwYklKZ2Y1T2djdWdRc3EtRHA1SnFJNUItWlhER1pUeldsNVJ6VC01SVlXR01SX2tmb1U3T3I2cVczQWphOE5GMFJEekF5OU5NYkdmY2hQMGg0aWo5UmRQVGhZYjVXMDE4bldXZG4weTBNY2tyNmQ4b2FR?oc=5"
    },
    {
-    "timeVN": "28/12 08:43",
-    "ts": 1798422235.0,
-    "title": "Gold Rate Today, December 28: Gold Falls Before New Year; Will Rates Recover By December 31? Check Chennai, Mumbai, Kerala, Delhi And Other Cities - Jagran Josh",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOQUUxNk1lUXo1Tm1MSkpCQWd2TUNpZy1YU2ZpU0JDeVR0SFdFQ0tORFZSbFVPUVlwZlU4QTRYRGVMS090V25vYmZsWFB3Nld0RllaNE1FcEZKUlVJVVptenFXeEJpV3NYYjNyY25QNmhXRkFWMlBldENYNnd6V1NfWE5FN2ZKRk02T2VaSHJ0WF9WNVVPTFN3LUE2NFRLX3BIS0RsTkd0UWkwTlVJUzJhM1dHRURIVno3by11dWZwSlNMLUdHU2VhWEEzNnpFTzNZejc5MmtTVlNtWXFzS3B5bUkxeS1Yd1R1a01JV2tzc3VfUmRIZThlTllsVkpkVVpaREJwTnpxcTZnbUQyZlBqY3BYTDZiYkJrMjRISm4ya9IBpgJBVV95cUxPUWdLN0V4Z0ZCNkFQUUtJVlBfSmYyLUZhOFdCaWY4elNoalVEUFBlV1NFV3NCcHJ3TlA4Ykp4VUxkSTIzT2FCYjNrVVJyZEtnVG45aTl5ZEFPRDlLS05mM0JjTDY3Q09fbW1mYkp6VU9KYVJYdHM3UHp2QTdEa1dnZTBqTlRaV1ZIMi1fenFzMlE3dWJLTExkaWJFWmR6TDFWcF90WXBEWUdjNVdKTS04Qm5rZVgxUnFlZTl3SWs2Vi1rNHJpeGFYbHpFTGRaMVJCeFZCRjRZWWswZEhObldjaUk2a1I3ZGY0SjJHMWZGa240ODZXMDNKbDByV3JoeUdvV3Z1TlRJa1k5blRlenpCdzhhNkhDWW1PU1lQaFp2dTNxTzVOcVE?oc=5"
-   },
-   {
-    "timeVN": "28/12 08:41",
-    "ts": 1798422109.0,
-    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSjA2NVh2MUFocmRfY2czMXhzX3NLVGFvUmdDZ0lpU080U3hyRkFSYkw2TGtWbU5RR2hBYmprRVRwWV82ZTNhcndKckNsdDF4Q2VoVGUxeUdtVWxuUFdKOG8xaW9QRGY5VFpob1JwSnl1REZCV2lPN0QyamdCeHl4TVp5QmpkYUVYc056bzJBV25UdHhBNlA5bm9JYWYwNjROT1FwX2ZXQ25rLVh1NG5aZU1B?oc=5"
-   },
-   {
-    "timeVN": "28/12 08:40",
-    "ts": 1798422041.0,
-    "title": "Gold Rate Today In Maharashtra, December 28: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities - NDTV Profit",
+    "timeVN": "28/12 10:00",
+    "ts": 1798426805.0,
+    "title": "Gold Price Outlook 2027: Interest Rates Hold the Key to Recovery - Industry Odisha",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTEZuV1ZHejg2NnZsZkVjbVRqRDFKWUg5VWd5MEpHU083NE9MM0VxV2hqZXVxWURwT3BfRWlyTGZkZmM1NDFPLVgzYl8tX3prbVJZQURpVlBSdmNFdzRXMEpzZUFsLUFaczZCOVVfUjE0LWJBNnY0Z0ZjbXFiZ1BTdWJDNTlYTnd6TWhTSGhPYUxsRUJ6dHR0NURhUFJMSTlnQVh5R3VaQXdhZmtxSEx6MTdZQUFzbkRpVWlvTWs1cGFUdVpIV2E5RGFKM0ZqLXQ2TlhmUEpjbW9fMThQUzdpV1N5cmhib3FJYm9mZ28wOFfSAfgBQVVfeXFMT1FlQ3NIZm0zcEo5Q2d1SWU3UTJoNUhUMVgxWTVyZGI5aE5XUkROM0luSUZmbl9Gd3FTRVREWlp6UEtLeTdNS0wyTlF4eGQ1M2lUazNoRFozSS1qeHBHaThSM0NLX3YtTzdmQWh6YnZtT3d3bnZGMkpzX2ZwNWlRSy1lekJvOGFKUUZLRThGal9vSHo5MXpFOHNiX2FCZmp3Z2hETzNxMXYxMjR3bEJHMGRiYlJHTXBWelRxOVpZRGUyWk1KVHRvTFRFSnpueG5ralg0cVFLeW9acEEtS05XLUhqMGg1NktBM1ZGVlEtQTdjRjRGZE1IQmQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2hyb2h4MzVJREpiX0pwWUJwMzNoZmsySGJYREVSU0pCTkVJNENuczFXTUtJdndfdDREcllORDk2WVRiRUVhQ1dXSVhmbGxncVRpaTE2WEpsM2Z0czdmUng0amhwS19SVGFUUmx4TWdQM3VoeFNSX240VG1SVGpuMjBpZkRWaHFWQ0NYWUVFR01sa0NubUdCMmdYTU0xa0MzYnl0OEtn?oc=5"
+   },
+   {
+    "timeVN": "28/12 09:59",
+    "ts": 1798426745.0,
+    "title": "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other... - Moneycontrol.com",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSmFiRkswb1J3YklrUmlpcF9jN2h1eXR2RWw3bDJJTllzSl9GZTdvQ2c1cnFmVnNseXNPWFB3MkY5MURGaE5jZmpjM3U3NjM0WG5mNXdic2tHa1plLTRBY25vc3NhZGlCeVZvYk16Ul9CdkQzY1IydVdxa0NBVVNuZ2J3SUlkdUJuTXc4clZpNEt3SUIyN1JHd3VwZnh0UGNleXMtMUdjckZmOEQyamExRld6aHFldkZZa0JaSHhwNGZ3R1RmRl9fU1EySDQ4dzdQOFpuS1JVUjVwNlkwRDUwemllcmM0YzdveXpPVnpEaG8zTXBOVWtlM0pibndfZ2ViMjlnUnQ2blNmcWd5QnRv0gGPAkFVX3lxTE5KYWJGSzBvUndiSWtSaWlwX2M3aHV5dHZFbDdsMklOWXNKX0ZlN29DZzVycWZWc2x5c09YUHcyRjkxREZoTmNmamMzdTc2MzRYbmY1d2Jza0drWmUtNEFjbm9zc2FkaUJ5Vm9iTXpSX0J2RDNjUjJ1V3FrQ0FVU25nYndJSWR1Qm5NdzhyVmk0S3dJQjI3Ukd3dXBmeHRQY2V5cy0xR2NyRmY4RDJqYTFGV3pocWV2RllrQlpIeHA0ZndHVGZGX19TUTJINDh3N1A4Wm5LUlVSNXA2WTBENTB6aWVyYzRjN295ek9WekRobzNNcE5Va2UzSmJud19nZWIyOWdSdDZuU2ZxZ3lCdG8?oc=5"
+   },
+   {
+    "timeVN": "28/12 09:56",
+    "ts": 1798426560.0,
+    "title": "Global Gold Prices Fall for Third Straight Week; Wall Street Still Expects Recovery to $4,500/oz by End-2027 - BigGo Finance",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fVmF3eDYzRHFkYW1yc0ljNU0tZTFPQUZOLTVVdE1jdFNOb3FPSlNVWjZrZGQyd2tqS1N3T1loVmE4SW1zVUVkY2Q1SmFxc1FYeG5Bd0lWMjg3Wmk5U0pEMERuVEJyQmtqbV9jc2dmeVFsa2F2V1E?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.2,
-   "slope": -48.7,
+   "dev": -12.55,
+   "slope": -48.8,
    "asof": "2026-12-28"
   }
  },
