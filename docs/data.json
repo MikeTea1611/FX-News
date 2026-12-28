@@ -1,6 +1,6 @@
 {
- "asOf": "28/12/2026 16:04",
- "updatedMs": 1798448643340,
+ "asOf": "28/12/2026 17:05",
+ "updatedMs": 1798452317745,
  "context": [
   {
    "key": "fed",
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.45, 1 tháng +2.7% (số ngày 28/12)",
+    "status": "Chỉ số USD 106.37, 1 tháng +2.6% (số ngày 28/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,617 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
+    "status": "Vàng 3,618 USD, lệch EMA200 ngày -12.3%, EMA dốc xuống",
     "why": "Giá đóng cửa 28/12"
    },
    {
@@ -581,7 +581,7 @@
    }
   ],
   "trendInfo": {
-   "dev": -12.26,
+   "dev": -12.25,
    "slope": -48.7,
    "asof": "2026-12-28"
   }
@@ -1348,7 +1348,10 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news(): HTTP Error 503: Service Unavailable",
+  "news('gold+price',): HTTP Error 503: Service Unavailable"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
