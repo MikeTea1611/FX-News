@@ -1,6 +1,6 @@
 {
- "asOf": "29/12/2026 00:50",
- "updatedMs": 1798480254899,
+ "asOf": "29/12/2026 01:52",
+ "updatedMs": 1798483978881,
  "context": [
   {
    "key": "fed",
@@ -406,6 +406,30 @@
  ],
  "news": [
   {
+   "timeVN": "29/12 01:19",
+   "ts": 1798481940.0,
+   "title": "Stocks Fall on Chipmaker Weakness and Geopolitical Risks - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnh0ajFKUEN1N245WTlkWFBCUjhDczZHOWx0enBIejl0Nm9GdDdvamxMbWhWeHJ3MmpKSGswNWFQVnE3ZXMxd2w4MnRDYWM5NU1ZOUtNMkplRG4tYk1IcmxLOXNqUmRJWGp6eHdpaEs4cmRnX2NkM2FENW1OVVc2SXpjZ2I0LXJjNURkTktR?oc=5"
+  },
+  {
+   "timeVN": "29/12 01:05",
+   "ts": 1798481100.0,
+   "title": "NIO's Latest Sales Figures Reveal a Troubling Trend - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNzd3bl9kRkhfMmIxd3g1MVR6bU1PMlVUMWFLWHl2aXpIczlYdENIOElOY3JjLWtlaGRRakYyeVNEZE51dVlkSXpqV1g5TlVTTG96dFhxRTBWOHMydnJXcTJVX2pRX01Yek5aeHRQYVk2RnUxb0tldDM2SkltYm9CR3V2SGY3T0E?oc=5"
+  },
+  {
+   "timeVN": "29/12 00:59",
+   "ts": 1798480740.0,
+   "title": "Exicure, Inc. Enters Debt Settlement Agreement with HiTron to Settle $353,847.89 in Registration Delay Payments - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOTcyYm5Yd3J0aFdNYm9yWmNaMTAtRHhFajVXNGhpRUtzTVZLMHZ2MndaSEs2c25xWVJncjVwV1d2QnZlZ1RxeTQ0MnBNUzJWRFRTQjQ5Zl9yLURuSHIzb1hmNERCQk5aT2Zkejh2MUEtN2hBcjZYMXR5dERZbVA3SldoUHBGVW0xbTZxakpEZnVvbzFvMXJnLXVmWlZaVlVad3BfVHg0YkJsR0h5Mi0tTjY3ZFEzSGxqTkE?oc=5"
+  },
+  {
    "timeVN": "29/12 00:35",
    "ts": 1798479300.0,
    "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027 - Nasdaq",
@@ -444,30 +468,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVDJoNnRGUWk5VnNodVdyU0JGVnYtZm1QV3VpZEh5RU9XWVoyaTdrRG9pVDc2MEZkMW5SNDZ5ZXdwbW85bVZjSlYyNnhPSjByd2JFd0FobW00aUZrS1NJQ0R2S1FyYjdWa19PYWlaUWhvSEM0ZWFNamwydw?oc=5"
-  },
-  {
-   "timeVN": "29/12 00:10",
-   "ts": 1798477800.0,
-   "title": "SoFi Technologies vs. Upstart: Which FinTech Stock Is a Better Buy for 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1JnNzVCSlR4MXFYMHMyTGZzRm5OQWhSbi1WSnB3SU1QYWNXcExGNkp2Tnp3Qm9XM1JfMll4SkNTcFFlOWFYMlEycTBhbkNmMWJ0SzdQS3hNWk11ZEE1a0RoSFBpRjZ4R2FTaTBiNmkwQVNPMHFaOFN2bHdwZlJqeDAtU1VPczVuR1RReDV3UTNJMjNobTdpZi1yWGs?oc=5"
-  },
-  {
-   "timeVN": "29/12 00:08",
-   "ts": 1798477680.0,
-   "title": "Banco Bilbao Vizcaya Argentaria, S.A. Reports Share Buyback Transactions - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUjhyOUNZZHlhcVhIampfNmZ6RTA4c3BVcU9ObzFhZ1REWllJdUVjMWdGWDhiYUtaR2dOREdtUGFFQ1gzU3BZa296YlNNZzRBNDRTVktOcU0wejRTSjQzUFNLUThXNEg1bTdLZmY0aWtTLUc3M2lwUWxNQTR1ZWFRVm1pREdNcFpqMzFjLXY4SV8zVnZ0ZXhCbjFaTnl5cGU0TUdSRTd3?oc=5"
-  },
-  {
-   "timeVN": "29/12 00:08",
-   "ts": 1798477680.0,
-   "title": "Artesian Resources Corporation Announces Executive Leadership Transition - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamNXZzdOSGJFYUttRi15ZXl1aHBzb1FqLXlpZlRZT2hiWlpkSXMxS0g2UEExMG9pc3NObEZnNmpHT1ZpVzZDRHRrOG1fazUzUVZ3UUk5MExtTTBwS2FBd1JDcGlGUnRXVmlzTWJZcG9hU0lBS2lSaWcxcXZtSy1xNElEdjE4TTR2NE9XYmRTQ3ZtTzI2NldOQ2F0bmtGckxlclQ1R1hwOA?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.47, 1 tháng +2.7% (số ngày 28/12)",
+    "status": "Chỉ số USD 106.46, 1 tháng +2.7% (số ngày 28/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,600 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
+    "status": "Vàng 3,599 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
     "why": "Giá đóng cửa 28/12"
    },
    {
@@ -515,6 +515,30 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "29/12 01:30",
+    "ts": 1798482655.0,
+    "title": "Gold tumbles below $3,600 as Fed bets point to more hikes - FXStreet",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDN5eWZpLUJmblV3cXJGM281eU1RWTFWTGZKaWhGWF81SHRLYWR5b3lSN1pDMDNLUGZ4TlVDSFVROEkwVHg1ci1aU3ltcGszSjJ5VHA2QlEzYTB2UjBZN0VMZ0x5Z0hnd2MtWGgyY1VuMlhqcmhMX18xa1hHZjZRRk00YVB5YVZnTU1DM3dQUFR3UnVCVF91MmFEMkRtTlJv?oc=5"
+   },
+   {
+    "timeVN": "29/12 01:07",
+    "ts": 1798481272.0,
+    "title": "China’s November net gold imports via Hong Kong fall 17.8% m/m - Mining.com",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2IydWtOUTZnd3d5TWM3QnVndXBRY1VpcV9JWlY5WTN2bEl3YkYxNGYwNWpveXc2ZnJSTDhOX1lFNFZkWW5VY3JRaFJvRjA5eGVzQTBCclV4VHVsUVdqa0hPY2VDbEE3dE1aVTJGLXFhZU1Xb0hWLTFUMERSR083RjlOT21uX182czlFVEYyVUttZw?oc=5"
+   },
+   {
+    "timeVN": "29/12 00:47",
+    "ts": 1798480058.0,
+    "title": "Gold down but not out: Standard Chartered sees prices averaging $4,500 in Q1 2027 - Kitco",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWdDcVFDNXA2emN3ampMSEx1Nm9VX3hyR1MxNWFoNllLcTlWMEVlQXI2Mzh6dWE0LTc4ZzhEajVwSmZ2NFV5ZmJYSVBjNXZJaXU5X0EtMzF5YTgxVVRVRTdSYlhQSENWVjk3QmVueVVtUXc0UXBnWjNtN3Q2UDNXTlMwTHppN3BjRmRPSXRibTdTaDFDLVlhckRsMFRpN3J3bHg4SFpqd0dYS3V4UUpWR3dCcGR6bC1U?oc=5"
+   },
    {
     "timeVN": "29/12 00:30",
     "ts": 1798479059.0,
@@ -548,40 +572,16 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZG5hQzVuU2hQQkwybzFpdDVud05Nb2NJb2pMdkk1LWw4ZnhIMk5teU9vakdud1VQQkI4dGxQMERJWGZBdDUzUzEySlFEN3ZXMTJqRTh1bTlHY0RkbVNYMXp2U3JpcS1pOFYzQ3NRWUVzdEw5LUhsUVQyRFV5N2tPb0lQRFBLZm5pTnYxemFRb3J0QzJoV3ZEVGZIMjlqcXoxc0tJ?oc=5"
    },
    {
-    "timeVN": "28/12 23:40",
-    "ts": 1798476030.0,
-    "title": "Gold Price Today Falls Below $3,600 Despite US Strike on Cuba as Metal Heads for Its Worst Year Since 2013 - International Business Times Australia",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tSHVCNGg5VkFZTl9CNUo0dU9FcUNnaXZoQktwWWJWQk1YX0lUVGdoT3RaNkJ3SXBaalNmOXhlSE1PN2p2ZmVGS3R2WGxvRV9RR0gxYWRodDM3dkZMRW10VlBkeWs0V2dNY24xbHQ3ZmZ6dnJUSHppODBSZW0xdXM?oc=5"
-   },
-   {
-    "timeVN": "28/12 23:29",
-    "ts": 1798475378.0,
-    "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind - Kitco",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUkzcFpySlQtbEhLWjAyaWJrUnVNaXZ4OFVySnhPRkM1RHZoY2hudS1iUl8xQjRyVXAwWEdpa3l5MHRiZTVON0pYWk15VnFDQkdSdXhZcDhjX2lWV3B1NGVCTnVqSW43QUJBbmtodlJ3RFBwbTE3VmZMWVdMWko0a1A1ZTFZT0puNlczaF9LSFhEZzd5bVhTckRuVTZlZktvYkQtNEJkREctU1pk?oc=5"
-   },
-   {
-    "timeVN": "28/12 23:26",
-    "ts": 1798475179.0,
-    "title": "Gold Rate Today, Dec 28: Precious Metal at Rs 1.25 Lakh/10g; Check City-wise Gold and 999 Silver Prices - APAC Media",
+    "timeVN": "29/12 00:05",
+    "ts": 1798477555.0,
+    "title": "Gold Rate Today in Faizabad (28 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEpKVGlvdC1TZ1Vka0d0dkwzMkVuMVM0UmJDdHg1dm1DdTRrb0pWaHNtd1BQdEpmNWxyUlNTNjhCemVJd09UWnNtNHdMbUtocXQzTHRPRGdKY20weldNdTZ0Y1NsbktfSkF4Qm9JaUk5em5qc2RrMnVmNy00SFdXMGxNVllqTEU1NDFfbkM1bW9RdVJTeGR2WVpyQ1otQXY2c0lGWA?oc=5"
-   },
-   {
-    "timeVN": "28/12 23:07",
-    "ts": 1798474020.0,
-    "title": "Current price of gold as of December 28, 2026 - Fortune",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUXBNaGNxMXRRNHB2eVNxcl9XNldmRzNOcllLcWllQWIyT3MzU1NNSGdEekxHWWRYZWR4QlN3MmhYOUMxeXZ2dDYzWjFLZVR1SGc0WElaQzJDanpRNHdjXzlCbXNRTnNmVTU1YzRR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRXQtei1xQS0yN2xoUTZHbEhpV3hGVkVTcTFKbE90b0pNRW8xdHJqR09UbGlMQ3FpQUVBc3hWRUtCd0lyUzBtUF9HNDZkSGY4U3loV2RYUlZUT3NoelluN3B6SE1pbWpma2tWR1pJVGtFUQ?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.67,
+   "dev": -12.69,
    "slope": -48.9,
    "asof": "2026-12-28"
   }
