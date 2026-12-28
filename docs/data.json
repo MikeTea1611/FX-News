@@ -1,6 +1,6 @@
 {
- "asOf": "29/12/2026 03:44",
- "updatedMs": 1798490698451,
+ "asOf": "29/12/2026 04:42",
+ "updatedMs": 1798494155068,
  "context": [
   {
    "key": "fed",
@@ -11,7 +11,7 @@
   {
    "key": "yields",
    "score": -1,
-   "status": "10 năm 5.02%, 1 tháng +0.10 điểm %",
+   "status": "10 năm 5.04%, 1 tháng +0.13 điểm %",
    "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
   },
   {
@@ -23,7 +23,7 @@
   {
    "key": "ai",
    "score": 1,
-   "status": "Nasdaq 100 so với S&P 500 trong 1 tháng: +2.2 điểm %",
+   "status": "Nasdaq 100 so với S&P 500 trong 1 tháng: +3.6 điểm %",
    "why": "Đo sức mạnh nhóm công nghệ/AI bằng chênh lệch hiệu suất"
   },
   {
@@ -406,68 +406,68 @@
  ],
  "news": [
   {
-   "timeVN": "29/12 03:06",
-   "ts": 1798488360.0,
-   "title": "Hogs Look to Monday Trade - Nasdaq",
+   "timeVN": "29/12 04:22",
+   "ts": 1798492920.0,
+   "title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aOExuTFdQOUppNmtLZlJTQjFPVldlU0FjMHZkQldpMDRjZ05scG5VOG52aV9RZ3VDaGhKV0hEM3paREdoQnFFNktueHM3UnQzWTdJc3AyTHM0N2VyQkZPUmNuRXdhNVNQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkpHdmQtRzdIZTdHNEZScDNiZGNBaGdQT1FmdTVpZDNWWnR1Q080ZGVwNGcxcHlqRXplaWdGbDBXNC1ocjlHaWcyOHFZMnV2MjktdGJlUl80UDlXaGJSSU9OOGNEZG1hSTM2TTVaMnFFbmJiREdrTVZSX0REQ3BURk5FQ1dmWmlMNTNIeGFzclVnNHNNZzVFNXF3?oc=5"
   },
   {
-   "timeVN": "29/12 03:05",
-   "ts": 1798488300.0,
-   "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEhESlJFVUFEUzgyZjk2QWpGQjM2OE1leWFxSGwwMm1adFg1ZTF5VHA4RmJJOVRuOFNEdFlFNmZFenoyb2ZhSTlCTERyWTNUa3hTZVBONXFQcEhLbGlGWEtLM1pmbng2Ym5zcTVkYVlTQl9hMjF0WGpZbkRIYjJJZmRvdF9OcDJ3dE1yRzAtQ2lOdW5MZlo2cGNn?oc=5"
-  },
-  {
-   "timeVN": "29/12 03:00",
-   "ts": 1798488000.0,
-   "title": "Hogs Facing Monday Pressure - Nasdaq",
+   "timeVN": "29/12 04:18",
+   "ts": 1798492680.0,
+   "title": "Materialise NV Reports on Progress of Share Buyback Program - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02cU02MWlaMjRaZElwd1AzM3E1RHN5RnlqMDF4UnAyRkZBcUdUcDNqYU91RmJLOXRjUVMzT1NZdmctTXpocHJqSEt0Um95SzFiQmVTc3lWbDFqdHhnbG94LWxyeGlZTG9kbEpv?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTTAtd0JIWXd4QkNCNW55VzhUa0EtS2J2LWJPb1FqT2pKTFpBRVhNUXBKYnhlMUZpUVIzcnBPUHVBS1pydlJZRkdlTHlaYTB4T1hnNEtUS29DM0V0N25VTlJKdTN6OHJTci1HZ0hWdzI4cTAzS3ozcXFqLVg2LWJOLXhjcnBfdFU0eWFVTkRn?oc=5"
   },
   {
-   "timeVN": "29/12 03:00",
-   "ts": 1798488000.0,
-   "title": "Cotton Falling the Limit on Trump Comments - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WV1pnVkZZSjlOR0FPbUxkZWJxa0pDdmI3clZmeDNLTWNFRHlCM1B1eTBNNWdBN3UwV2RwMWJXV0FOTkppMjZrcUc3QTFnZVZPSWhKbDJVOUtFbVB1VUJIcHpIVjkyQnlSal9DMWducFBrZjNIdnc?oc=5"
-  },
-  {
-   "timeVN": "29/12 03:00",
-   "ts": 1798488000.0,
-   "title": "Wheat Fading Lower on Monday Morning - Nasdaq",
+   "timeVN": "29/12 04:18",
+   "ts": 1798492680.0,
+   "title": "Maison Solutions Inc. Adopts Corporate Governance Reforms Pursuant to Derivative Action Settlement - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10V2tWOTgyb3QwYXBheWVqcW5hMzhrZV9wRnU1enU0ZklrdUZ4cWZtVnRXYUw3RVdqNFdQZUNjRnhZVzJHdkk0ZkRPWkFMeFZPbi10bk5VVzZlZjJrdmVjQmdfZkYybVg0ak5qZWJld0dXRVk2c1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUlE1YWJJaGVkR1duOGZtTmpGRDdtV056NFdsSmVyVVd1T2U0Qmpqb20tQXhXckU3OW8zbU9vMzRORURIbVNiN3owckVmbVU3TElWdUY5NUphdGhMeTFUUmlxRTB3Q0R0QkUyb2VLcXY1MXRFdTg0M1FCTjdpX25COC0zY3ZqeW4yWU0tZ0ljM0hKM0YtSWppSF9iVm1tQXV4R2J5OUZPVmxuWGVOczZtR0ZZeGZTQQ?oc=5"
   },
   {
-   "timeVN": "29/12 03:00",
-   "ts": 1798488000.0,
-   "title": "Soybeans Holding on to Monday Losses Following Trump Comments - Nasdaq",
+   "timeVN": "29/12 04:09",
+   "ts": 1798492140.0,
+   "title": "BancFirst Corporation Increases Share Repurchase Program Capacity - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcThTeExBRzFYaE1QbEVwaF95UWhzMlBHejJWUTlYOS1vRC15WGRwYU9RNUNrWEhYaU1Qd053UnBDQkZhX3FkNHpMVG5lUkhYeXdRUTlIODk2RUc4RFVCUERnSjBGaEpZTkg5S2dWMUstVWhLVWhYeTZtbEZELVdpTkUzSkhjMzI0S01NSm9TVmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVJMUkVqXzltd0s0ZHB0bzh3ekZ5Skh4cmhuWWI5MDZfMktfaThCMFVobW1JLWpvT1RoQ0V1WDhtZVM1UXFtVlFRN3lpOHVhWllLeGtLVlhJa2FYUmo0MHVYZFZHMjRQNXdKempacWhFU2JRT2hCd2gwaFNJZDVkS3VSd1Vvamhla1doM3puVDVWNnY2azBIVzdxbjhEZw?oc=5"
   },
   {
-   "timeVN": "29/12 02:57",
-   "ts": 1798487820.0,
-   "title": "Babcock & Wilcox Enterprises' Series A Preferred Stock Yield Pushes Past 10.5% - Nasdaq",
+   "timeVN": "29/12 04:09",
+   "ts": 1798492140.0,
+   "title": "ONE Gas, Inc. Expects to Settle Forward Sale Agreements and Receive Net Proceeds of Approximately $41.5 Million - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ19LT2RDVGJGdnZucUdyY19GRW5KalRrNEhSWXJVYlpVVlpEY2NiYVFhM0JTb202LW5ROUt2S29NWnhSMG93bEJHcHRzVkVtc1NLb3p2RF82c25iWlBKM25HenRzVUhLaWRUbG9hWDA3MW9kUUZ5UWY4dnZwRHQ4Qko4bXVQNW43Rks2RUtqWVZGaUVOeFdHOTYxSVRjemFDQlI1eWI4Q3kzRjU5dFhEcXAtNkdvLVZBWjhhS1Vn?oc=5"
+  },
+  {
+   "timeVN": "29/12 04:01",
+   "ts": 1798491709.0,
+   "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite - Reuters",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+  },
+  {
+   "timeVN": "29/12 04:00",
+   "ts": 1798491600.0,
+   "title": "Stocks Retreat on China Chip Curbs and Cuba Airstrike - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjBrb2lfQjdpOTZPaUtHNGhGR1pWenRRUTVWOHFZZTdpTkhxWHNRcFpDNmlSaXYydGRoVXJTWVBiYWx4bzJfQmxrN3JFUzAwMlVFR0t3eDNDNEtaNG9NekU2bUdka2hvZ1J4UGJhYlNBY3lJVWlVVE1JNWNXZ2NJS3NPU1Rva2dqdHc?oc=5"
+  },
+  {
+   "timeVN": "29/12 03:58",
+   "ts": 1798491480.0,
+   "title": "Lunai Bioworks Inc. Appoints Co-Chief Executive Officers Following Executive Resignations - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0FYRjQ0MjNnVkx4bG1PVHBvT04xbGl0ZWRJRm1tY0R2a2M3cldMWWRuSmpJaDFUQ3A2dktjclVmZTRjZDdqZnVFQUR6M19BTUF6VlBxTEIyZ3FVZWN6emNrT0JaOFcyWmtmdU5QZzNMNnBkdWYtVnVDT3FZdXZDc1NNV3lTRFEydWxKVlNOdHpOcl8wa0RfbXRHblZLSzlMclhveVJB?oc=5"
-  },
-  {
-   "timeVN": "29/12 02:50",
-   "ts": 1798487400.0,
-   "title": "Here's How Investing $400 a Month in VYM Could Take You From $0 to $252,000 in 20 Years - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWpXY0puSVNHUjE0dzJWeW81QnlyNUE3OEdrWDJ1WkxWR09BZTRUQldBZGFOMTFhLUJid3hFT0duUDVBVkMxLTg2MnZ0ZHlmSXplVVhZRkVQSUEyR0pzcGdCVTRyMmEzZkhld1ZvMVNYNWE0RzRMOTNTaEs1STdnVXpuQmN6VjgtZTJQVzc5OEdRSFdZMlN6aUZLN1JzOHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOEdfZm54Nk1zNXhSbVdsUklMQzQ3VGdqODViSllsaXdNWk0yX1prdURWbnJOZzBpMmQ2V3puX2NOOFlKZTFJRndwMXc2OTk1RndIbTZlbVFkWEVua0swX3FCdFBFdVRhaU5lemY1X3J5ZzdTX3FSVG9jbm4xRHkyMkxQZE8wbXpvN2ZEX29XVnA2M3Y1ZVZCb3g0LW9nQVZSQkxJRlNPNm9OOHFoOGpTLThuLTdOcGpVN2xxaA?oc=5"
   }
  ],
  "trendInfo": {
@@ -486,7 +486,7 @@
    {
     "key": "yields",
     "score": -1,
-    "status": "10 năm 5.02%, 1 tháng +0.10 điểm %",
+    "status": "10 năm 5.04%, 1 tháng +0.13 điểm %",
     "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
    },
    {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.43, 1 tháng +2.7% (số ngày 28/12)",
+    "status": "Chỉ số USD 106.42, 1 tháng +2.6% (số ngày 28/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,605 USD, lệch EMA200 ngày -12.6%, EMA dốc xuống",
+    "status": "Vàng 3,607 USD, lệch EMA200 ngày -12.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 28/12"
    },
    {
@@ -515,6 +515,38 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "29/12 04:33",
+    "ts": 1798493625.0,
+    "title": "Sherritt shares nearly double after US strikes Cuba - Mining.com",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVndSc254WHJFTlZ6Y1dZbV9iZ05FdXJ2QWVOc0RsQ1BwMTQ3TzFGaS1nSFlKbXpBb0hKNVlWajhBcVNBZ2E1cWljUklVQUZpYUFoSjVFTXZlNVpHbnQtOXQzeHB6OEVGSkprU3B1bF9tRkhkSEUxZ2xBajV2YnpPQw?oc=5"
+   },
+   {
+    "timeVN": "29/12 04:04",
+    "ts": 1798491840.0,
+    "title": "Gold Price Today on December 28, 2026 - USA Today",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZG5hQzVuU2hQQkwybzFpdDVud05Nb2NJb2pMdkk1LWw4ZnhIMk5teU9vakdud1VQQkI4dGxQMERJWGZBdDUzUzEySlFEN3ZXMTJqRTh1bTlHY0RkbVNYMXp2U3JpcS1pOFYzQ3NRWUVzdEw5LUhsUVQyRFV5N2tPb0lQRFBLZm5pTnYxemFRb3J0QzJoV3ZEVGZIMjlqcXoxc0tJ?oc=5"
+   },
+   {
+    "timeVN": "29/12 04:00",
+    "ts": 1798491600.0,
+    "title": "Goldman Sachs offers clear advice to gold investors for 2027 - TheStreet",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmlFR0lhTkEzaHY0Mk15b0s5TTY3aXh3ZlFkcHptSFFzOVYzNjFRbHVleEVSQWVyT0otbWpSMUVzSEgtYktIeFA1cjg4eVhSS0VtSlN2aC1DT015OTFkSVVSZGgzOUxwNl9QdDJpbG9ZdlJ2endfVkJRcjh2dkprRVV0UUw5bkVoWERNUVloNXQtRnF0bjdEc2lvc0k?oc=5"
+   },
+   {
+    "timeVN": "29/12 03:22",
+    "ts": 1798489369.0,
+    "title": "Gold Falls Below $3,600, On Track for Worst Year Since 2013: 8 outlets compared - NewsCord",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFlnVEJtQTM1UUs5QWZrNXJPcDFfc09wVXd3c0ZTaHd1Q01Ha2ZRQlZQdzdlYkJDRWRNb0o3OE5uUXM1T2VZRWJZN0ZZcENkckEzbkRfZ3RLODNoMHNDQndrai1WOV9iNE5VYlBMMDRSU0JOOVdocUtPTVgyRTN0LUh1THhsNk1OT2hKTEhaWXJ5TFZpeXJNLW53M2hHWmZyMU1MYWpLS284RkE1dVE1Rm0zMVE4ajFzZlh2MWV5cFdzM2VUUVB3Rk1B?oc=5"
+   },
    {
     "timeVN": "29/12 03:05",
     "ts": 1798488300.0,
@@ -540,48 +572,16 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSmtmQWdkRHBidlRCRGhjSE1fdkpMQzJINENvbFJlb09CWERBTDdCaGlTeXNjamo5c0lSZzByQjBtMmd6XzZ4a0RsbGVpTTk3cHV6S0V6OU9rNUNHQXM4MFAyY0RTcnQ5RzBIdkdBTHY5akpHYVRYelFtdjItMk9zVmhEUWNubjBnbVBKSENQWWtSTnhxdk5JTTdJVWhNRXdK?oc=5"
    },
    {
-    "timeVN": "29/12 02:38",
-    "ts": 1798486680.0,
-    "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027 - New York Post",
+    "timeVN": "29/12 02:45",
+    "ts": 1798487146.0,
+    "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh - Reuters",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYTZYcU5SWTlsWXpuZlN0N3hIc0tObWVIQVNNLUhqY2hfejducVFUM1B6VTNLQVhLdTIyWVhKMFVRUlQxbFNmYkNteGJVUUtUYy14b2MwU3BCanZmNno1LTF5U3QzODBXek04ajdpcnZ3Z3NwSW1hWmxfUTlfUzN4VzBoSF84d0dGZS1vSmxpV29DbVJBQjd5YnNGck1jZUhxTE9hQnJEa0pLWV9CZVFvZHM2ZkM2bWtMemp2M0pJM1JHdUFS?oc=5"
-   },
-   {
-    "timeVN": "29/12 02:17",
-    "ts": 1798485430.0,
-    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses - TradingView",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY2Q2N25UZ3VEY1BCamZsMFQtWHVXVkszSlJSLUhzTmlqYTM3dHI2aU9yc1kwVVlWWFpzdDI1MWJCd1U4OUxtUWxXVDBoXzRQVFpNZFhfUUhhOUh4VEtrb0RvNy0xSU54ZkYwNWczVGlmejM2RmZGQmNQSW9NNU94SjZ0MGZKcTk0WTZOQVA2T2NseXRsQmpWTE02aDhCd0piZGp2NnN0MTNHdFNibzVhb1V1VkdLZFJjaUVpbnNpbG9qd2cybGJMMW9YajRFVDlSRXN0S1E2aEhIQQ?oc=5"
-   },
-   {
-    "timeVN": "29/12 02:09",
-    "ts": 1798484940.0,
-    "title": "Gold Price Today on December 28, 2026 - USA Today",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZG5hQzVuU2hQQkwybzFpdDVud05Nb2NJb2pMdkk1LWw4ZnhIMk5teU9vakdud1VQQkI4dGxQMERJWGZBdDUzUzEySlFEN3ZXMTJqRTh1bTlHY0RkbVNYMXp2U3JpcS1pOFYzQ3NRWUVzdEw5LUhsUVQyRFV5N2tPb0lQRFBLZm5pTnYxemFRb3J0QzJoV3ZEVGZIMjlqcXoxc0tJ?oc=5"
-   },
-   {
-    "timeVN": "29/12 01:43",
-    "ts": 1798483380.0,
-    "title": "Gold Prices Slump Amid Increase In Value Of U.S. Dollar - Nasdaq",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObDlRM09OLUVXek5CSTBsSGt1bGRNeW5peDRadjJwZlJObTVSZ0ZoUjFFa0UySVNFRFJvRVlqVVcwRUNQd2xpTXFFanFtcnVZZ2dYcFJjWUJYZUZnd2oyY0tieUVNTzJVSndqb3hrMGIweG9lSlFfdHZXM24xSXloNjlxX3BLQQ?oc=5"
-   },
-   {
-    "timeVN": "29/12 01:41",
-    "ts": 1798483265.0,
-    "title": "Gold Rate Today in Aligarh (29 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZOTVPcUdtZHhDVV9SZ1dwYW5GN2tBdzYtT0FVWTFWUGRyaUJGaFprNTI4WHlrcTZDMFdMVmhBaHV3M2NrR3ZMN3RJYnBBbmgydG5jcy1qVzNrRkhhS3NrM05McWcxaDlQU0FXUGZGWlo?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.55,
+   "dev": -12.51,
    "slope": -48.8,
    "asof": "2026-12-28"
   }
