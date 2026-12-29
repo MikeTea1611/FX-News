@@ -1,6 +1,6 @@
 {
- "asOf": "29/12/2026 16:55",
- "updatedMs": 1798538126886,
+ "asOf": "29/12/2026 17:55",
+ "updatedMs": 1798541703008,
  "context": [
   {
    "key": "fed",
@@ -406,6 +406,46 @@
  ],
  "news": [
   {
+   "timeVN": "29/12 17:31",
+   "ts": 1798540260.0,
+   "title": "Indian Shares Decline On Geopolitical Tensions - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS1hneHdCSk9xUWdPZ3JMa2NpamhpakswTGFValRQcWtJMVBrSERlLTNvZFBxTWFlNmduYW1ZSlplYWx3N21ENk84emIxblNDMktJd2JJTlp4cE1uYWlyRUZvWFhfR0tudlNsS0FVRGdwM0FJMTRWVGJGV0hlb3d1Rg?oc=5"
+  },
+  {
+   "timeVN": "29/12 17:26",
+   "ts": 1798539960.0,
+   "title": "This Dividend King Just Offered a Superb Buy-the-Dip Opportunity - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmtNUFc0RjJRUHdhT2MyTlBKSDFmNFp6aVhUZmhEVDJJdVJJS0hicndBRUVQSG4yQzNtREV1bklHM0p0elJjeDZ1WlV2N3hOOTN6Rl96WEtPSnVvV1Ixb2pISFZ1ZXRGOGR2Mlc5VUFCcHZnLU9KX2dwSnJxbHh5VTJWNWJTbFZQR2JzQTdR?oc=5"
+  },
+  {
+   "timeVN": "29/12 17:21",
+   "ts": 1798539660.0,
+   "title": "The Stock Market's Most Pessimistic Strategist Sees the S&P 500 Plunging by 33% in 2027 (and History Says He May Be Right!) - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWQ1ekdqdEwyMWZhcUhoUGU2Qzh2a2hZYlNDXzdVT3dQaDhjc1BWbHhFT3NxUFhCbnlJVDFfWnRYTzl3ZG00QnAxUEtZYnhCMEw1YktTSE9YZnJDRjV6ak14SWNxZjB3NHIyZGpqX2pwUElmOVhKcnozdUF2a3ZLTldHbkZza1NaVEtOWnJRRm1Gcnlyenpja0Y1dEdMaEJidy1YRF94dWdfeUFUc1JFTW5JT3JrekVHRHpjQlVvOA?oc=5"
+  },
+  {
+   "timeVN": "29/12 17:13",
+   "ts": 1798539180.0,
+   "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUpuLURib3lrYzFhdFU2WVl1NDFvcmFmZ3ZldUIzaS1PRUNHQkZReTk4NkttX2RhTVpoTEJIQWNyOFl5Vk1DcVhuUVR3d2tDc0FkWGFaT0hzR0d4ZEswOWRsNHRJRENZb25rdnZZXzRRc0lDdWNmampxdzhfV2NVc3RuTW5RM0dMSkRCcy1vUzRFbmtCNlNsVnJqaWZTbzlVUUJGMy1ha2ZGLWc?oc=5"
+  },
+  {
+   "timeVN": "29/12 16:50",
+   "ts": 1798537800.0,
+   "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHh3OU5BLTI1a1JvdTVfSFVpVHhBQ0tNMFJvdHFjVHRsU29qSTI0ME9lNFhQcFYzZmVGdk0zY1JGdTd4b3VrRzdRTGxWQzMxY2hyZ2g3Qm9lM3NRTU9IdHhoMHB3QWtQR3A2NjQzazBhSTZUZURYQnp3TllaVjBoQmpHc3UxdFI4Vnpqc3paUkdWSTg4NllKNEp2ZlpobDZEcFdrTE1QWmpqaTEyZVM0M0FNekh4akpVb2NaX0lmSQ?oc=5"
+  },
+  {
    "timeVN": "29/12 16:17",
    "ts": 1798535820.0,
    "title": "Nasdaq Futures Follow Asia, Europe Higher - WSJ",
@@ -414,60 +454,20 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5"
   },
   {
+   "timeVN": "29/12 16:12",
+   "ts": 1798535520.0,
+   "title": "Ambros Completes Merger With Werewolf, To Debut On Nasdaq Under Ticker 'AMBX' On Dec. 29 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQME55ZVJOSVVQV2pkTjdFWldIX2pkc1JLNXBWekpfbGE4M2wxNHZTcW5yMG1zNmNZTVVZRFgtbGpEQkwxekxDNXRfbzU1b3VUbk5uR1gxTmNsNm9vMjhfVUtiTVBMUGMtem5PUVdyWUdaZnZWUzEzYzA1ekQ4TlMyNEN6QVNRNFhZaTBBYmlpbWo0eGZCWXJkSEg1MjE4RWtXU3c2Tg?oc=5"
+  },
+  {
    "timeVN": "29/12 16:01",
    "ts": 1798534860.0,
    "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzZ1QXhGeXA4bHJRTXZucmtHdGlBRkhLMm4wT21kY2w5NjJfMTIxTHhiWVJMVXIzRXEwemMwLXpxcWtxTGdiRVlHSFVsREZ3Q3FHRV9nNEpuc21oVHRFMzBIVnBoRHlvZDBUY2d4UTNOX2hzam41MmRDVVlVdENscXZabHd0ajRZbUt0UlFJNmVIQ2xoY1FwMWtTNDFycVJFalVMNlNlQzJuYUstYkpHQXA0Z28?oc=5"
-  },
-  {
-   "timeVN": "29/12 15:50",
-   "ts": 1798534200.0,
-   "title": "Investors Dumped Travel, Tourism, and Cruise Stocks Like Carnival After the Cuba Attack - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDZNbEw4Y1pRY2RDemlHanh2eGIwVmhSNXF2b0dlNHFhSTZ0aFBESW5FTDZiRm1helR5aV9UVi1xWFh1Tk9RMkJhQUJZYldRdHVYZWZONll6RElFOHRxWHFFNHNkVVppc3h5SlJFS0JYczZxWlpUWWJaVlpfVDNPVEVHckVOMURjendmVXJxSXJzTWhycHRhYUdkZFktdkJjemRFNjJ4RTgyMDFv?oc=5"
-  },
-  {
-   "timeVN": "29/12 15:40",
-   "ts": 1798533600.0,
-   "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX0tuMWdJZndYSUlsSjE4NTBVZ2d2WE1zaGo1ZEtHV0hIUFhDV1pPd0lmX3RtT1VZQm1nVE1QR1ljWTlxVWVlY3lZcGg3R2k5UDZQSExrbF9hTXQzVExFelZUY2VXenlYd1B2T0xYV09KX2hFelZuWHVxSVFXWU9lckdWaTQ?oc=5"
-  },
-  {
-   "timeVN": "29/12 15:37",
-   "ts": 1798533420.0,
-   "title": "Asian Shares Advance As Tech Stocks Rally - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yeTNKRm92Nl9GcnNjUFUtN2wzeEtxR2lDRTY4SmNXUG1XMV9WWUF6N1lwWUFDVVBnVWpRSnFxMzYxOG9tWVpMWDFTdVZJQV9sbFZfUjVWcjB2RXBQaWZSMnhxZTJCd1hmem45MXNPTGpGVF9sYnphbTVR?oc=5"
-  },
-  {
-   "timeVN": "29/12 14:50",
-   "ts": 1798530600.0,
-   "title": "Bloom Energy Stock Soared 150% in 2026. Here's Why I'd Still Buy It in 2027. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUJHY2FTNDlrNE9MR2h6UXV6d21qWUhOSzNkdU1TbnJiemZ2S09Na2Q1OTdDQ214cVZJS3Rtc1ltdUlnMDlEb20wZF9kNjYtejRSS3hQb2JoZXFPX0k1TG5yREZfTTJmbnNpb19xN2l5TlVDWUhyUENBNFJhTVc0cFZCV2xSbDgzZTlKdnJRMGpOVUVQQ1lzWnQweUtvZw?oc=5"
-  },
-  {
-   "timeVN": "29/12 13:51",
-   "ts": 1798527060.0,
-   "title": "VERAXA Biotech (VRXA) Repays Remaining $9.25 Mln Debt; Stock Up - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZF9WeTY4bUxGUUdtQXBTaXNPS3EwX2owRURZTlN1QnNzdmdBRGtXbmdiekJjLTY0RHRPV19wU3IyOWxWeEg3ZVFjYkRaQ2R2Vzd2NzFZclcwY1BLVU9JakRuM0dZdUlTLW5GOURXd1lmS0FBQ0NJTlVER0dab2ZvYWp6aDh4eWlMMXc2aW1oTjk?oc=5"
-  },
-  {
-   "timeVN": "29/12 13:49",
-   "ts": 1798526940.0,
-   "title": "3 Key Takeaways Investors Should Know About NuScale Power Stock - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVpaUDFIUE1NYVl0dWJ5VkVMbkQwOUpqRHNXMFpUSm9BMzQ5QlBNUEJXX3NLcGt4TFJzdFZiM3pIcDYwMnctcktkbl9uamFFM1dIc1BTVHBraGlxU29hVUhRbzE3SHhzVGZKMHdQM3NhSTBkUW1RVjJsd0hnMlFYa0hURE9HY1lDUTE1U3BCSjRTZG5Dc2M0djJzSQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.39, 1 tháng +2.3% (số ngày 29/12)",
+    "status": "Chỉ số USD 106.41, 1 tháng +2.3% (số ngày 29/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,623 USD, lệch EMA200 ngày -12.0%, EMA dốc xuống",
+    "status": "Vàng 3,604 USD, lệch EMA200 ngày -12.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 29/12"
    },
    {
@@ -516,73 +516,73 @@
   ],
   "news": [
    {
-    "timeVN": "29/12 15:49",
-    "ts": 1798534172.0,
-    "title": "Gold Rate Today in Jaunpur (29 Dec 2026) - Kotak Neo",
+    "timeVN": "29/12 17:46",
+    "ts": 1798541186.0,
+    "title": "Gold price in India vs global markets: Why Indian investors lost less | Explained - Livemint",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS0Y3cXd2RFhKT29ZUFlHdFl2SktDTUUwMUppckZGZDNBWTFvN0o3Z01SVjluUG41ZFNJZ3hOcDBHZjlnNzJLQ2xHOEozZ0JXOUxLNTk3RjhKbnNuMlNELXA0S2RsNFNOOVo5Z2h6TVBCMEhPODJ3Q3dxa1g5cWU4cTJmNS1JUUF5bXR3ZFlQNy1QRGdveHZCT3hXUzJxSlBBclczLTFGdTlaNk80WVdvM3ZnWV9qUnQxNndRODZ5QXpXNUd6TnZlUjdpekVjdm43bFhDMngyZ2FoTEZWTkxz?oc=5"
    },
    {
-    "timeVN": "29/12 15:47",
-    "ts": 1798534058.0,
-    "title": "Gold ticks higher with market focus on Fed minutes - Reuters",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5"
-   },
-   {
-    "timeVN": "29/12 15:21",
-    "ts": 1798532482.0,
-    "title": "Gold sticks to intraday gains above $3,600 as Fed hike bets and bullish USD cap upside - FXStreet",
+    "timeVN": "29/12 17:34",
+    "ts": 1798540489.0,
+    "title": "Gold Prices In Freefall? Emkay Warns Of More Downside As Dollar, Fed Turn Against Bullion - NDTV Profit",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNS1fR3R3NTk3d0NLcHZMZTduNlBDS055YzllQmt6V3hfeGEybHpSMkgzRnJvV1VXUWZoa3NwZFlQb1dZeWpxZDZxWXZWWHh3X2dSNGlNdTVPaGVZcXpWTV9QQTIwNlFqWkJaOXVzTkZVWFE2ZHA1cGpJNnQwS3dlcVMyRTYxbnhtbGpkc1lsaUFJUmI5eU5XSHJvczJRUVd5WHJaQXpSbmtlNjNVMzFDVg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlBocXNfdXlReGdqT2x6c1dCMlV2NS1lQUNCTmJSdWk1RHFHcHE4R0pTRzloVnBhelRUdkFHSVdaZDh1Yk5qbzRmem5aX2V2aWNuTW5OT3NXc2RmUXhFaTRuVDgtUEp1MFhRb21uNk5FMlN6ODBjaVNqX2JIci0tbkVhUV9DOXFneERFYmY1VXdRY3Y0NzlVaElfaVc3YkdVUmVjcHlwZl9xbW54ZW9haXRVVnNDRzVOMjBOOHlkZWUxRU1VbXZvVXBPNNIB0wFBVV95cUxNTU1faUM0QXJjcDkwUVhDQWhtVV9hX1RCdGU3LTA3dEhYOHZBNEhlVUJhMEtHWEM5dm05aW16eUNXbU9iUFhsdEdwWHlNRFl6SjROdmRHN0VCcktjdDlMTUxpX3ZYWVRfWUxYbjJpVTdRZzhDczY4T0Q4REhGZGMzTDlTU3Q0WW5NbG5MWVJqdWZNVDZJQ1BYNlB4RXpNVmtRYm5Eb3QydFhzd1djUkpBWTIyYnB2YmNhNkV2ZFl3UmdLcU5XZzNkVWZOd3d5alBjLUgw?oc=5"
    },
    {
-    "timeVN": "29/12 15:12",
-    "ts": 1798531979.0,
-    "title": "Precious metals open higher as gold, silver rebound in Indian markets - The Financial Express",
+    "timeVN": "29/12 17:33",
+    "ts": 1798540437.0,
+    "title": "Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates - Livemint",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWZwdXJpV2NSUUlGWWZ2cWVTRGg0UnR0bWpNa1U4N0wyZW5nVl9NempPc1dlRlRqaEhPUE9iYUtzOUlHU2NvaUpXR0RSTmVVRXA0eHdwWml2akxtMFFZc3JzYmtoYnAxWE1BV25LZjhWQ1FEWW1kUU1pbmg4cFR4b09hM1NQbjg0NjliNE9iSTE3TkVGOTlUYWp6R0FNYVQ4Ukx2Zm5mbElZdTB3Rlg1QnNPckplM2FOMjlvUk1GZVFtbTZNcUttRktXa3hNRmJET0tRTHF30gHcAUFVX3lxTFBNWTNpZDhWQms2ZmZWbUo1YURvSTNUVmpEQWtSakpBNjdQOERQeTJkTk1UU2JvOWp0bXNQbHp5SjdOMEZYY0ZtZkc3ZzVBcEtQbF9TV2tobTJMVkFlTjQtSnh4QVJHT3ZQdDNlanhjd05WZ1l3Z2dLN2JvMlhMaEx3bEdMbmhBZVc1MXA5S1Z4bnBuaDVkSGlTRnBnZnc5d1N2RGdhS2c0OGtNNklSMFJaWXlfOUtSS3dDZzRrblduMnpTZndBWE00YUExQnZNT1l1RGgzZ2tUdFY3c24?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUGJnTkkzeVh2X1FnRVQyR0hOaXhfSlRfTnFYLUdEMnlBSVpGbWwxd3lLZzJXckd5NEVIMUdBcUowbFB1c2h4aHlSelNJV1lDSDZDU21leDlfN0IxaHZoZ2FFMWhjYnlDQkI3TXVaZEpNUldEQUx3R3NTNHIxb1NDU2xfa3lhQkp3SlRUQ2JvLTVsTXFnUGRSN0psUS1fZG1LRV80VGVudmZ3c0cwZFhtR0s5YnNwUDU3RzI1eGMzQURnSU8yUXh5OTdnUmhQbk8tb0czT0RsWmNLVHRUR1JPVVF1bDJIN0pOUEU3T0hOVDlLNTlGNWVrV1ROMmhZSXhpcElKYnNrZnZZd9IBjwJBVV95cUxQVmJRMzBfWE1Xd3J5UUprQ1FEWWh2UzRqNUl0d0l6XzVGaUdBSWJvUE93MW45b3hldmJRSWl5dEhQby1OZWlaTGVVbXZ5dUpjRGhRdFRLLTBqQWdKRlkwSzhPUGpWMVZXekt4R0REdXVYQVA4OGtWby1GN2JsMGVHbC1teW1JTmt2Vm5HVk92c08tX0ZHNmlKb0JHV3gtelJhUGxYRnlacURsVVJ6RGFlNWJldVZRVWk5VUlWWHhmU1JQZ1VCRzRBN2J3MWUyRWFFSHBhTzg0Z0NkS2dCTjJXZVlaenRidHptMk05ZGVyal9Vd3Y3dHRzdGVoZTl1WUFVdnhPWm14bVFTclZtaVpn?oc=5"
    },
    {
-    "timeVN": "29/12 14:37",
-    "ts": 1798529868.0,
-    "title": "Gold Rate Today in Aligarh (29 Dec 2026) - Kotak Neo",
+    "timeVN": "29/12 17:33",
+    "ts": 1798540417.0,
+    "title": "Gold Rate Today In Bhubaneswar, December 29: Check 24K, 22K And 18K Gold Prices In Odisha Cities - NDTV Profit",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZOTVPcUdtZHhDVV9SZ1dwYW5GN2tBdzYtT0FVWTFWUGRyaUJGaFprNTI4WHlrcTZDMFdMVmhBaHV3M2NrR3ZMN3RJYnBBbmgydG5jcy1qVzNrRkhhS3NrM05McWcxaDlQU0FXUGZGWlo?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc2RWLXZaN2VwYmpWdGFOMEVkM29jcndXNmJRMjFzRl9iQjE0bktJUGdjMldBQlUzaTU5Mm1ld3MzQkxpZ2g4OWlMUW5ubEd2Tno5bUVzQzd1TDRLRmZaZWdIU3RYZmNPUDRoTm1GX241Smh2N1ZOR3NHYUZXNGFhMjJTM3pSRXd6OGV0elpHNzNqMkQyTDFZWWZ3SVVTbEN6ZC1PSTRDTnd4cEZyNXRRcVNVMmtYbDBITmtrejl5TU5RZzkxY3ZJdF91Y1Y5MWZnbHZ30gHbAUFVX3lxTE5RaHk3NDA0Zl9fUERhdk5EVXpGTi1Ucko2VDNjM3pIYjE1RTlndVhEc21DbV9ZbHN5QnNXZTFma3JwWUNRckdST3dxX0FUVU1WOV83TzZocnJxT2QxaF92amhrcUtqREU3eDUtRFFTRjl1V2lTNGxpWDRPMHdiaFdLcmlMelYzd05FNXVPZnV5cjhpTTRNU1hEdzZlSVRfd3ZwN2t1VkZYRlhLRUV1TnJWSWVXMzYzTERJdTlWaGVRSWp0MENCOGtIYkdmNzg0MFpoOVlyWl9aaUluOA?oc=5"
    },
    {
-    "timeVN": "29/12 14:26",
-    "ts": 1798529196.0,
-    "title": "Gold Rate Today In Patna, December 29: Check 24K, 22K And 18K Gold Prices In Bihar Cities - NDTV Profit",
+    "timeVN": "29/12 17:25",
+    "ts": 1798539945.0,
+    "title": "Gold price today: Why is bullion rising ahead of Fed minutes? - Invezz",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa005MU40S2Nwbk91bHVFLVJNYU1UemQ3bFhETnFFeUFfMF9SenE2aF9TblZrM1dtWUpGOWNMaVQ2VVh6YWpSOTFKQlRLZ2ppSzg0RHFETkN5Y0xyMVhGREcwODcwejB4TTFtZjdSWlhXRGJUVHQ4MHNWeG00VU1ORThRb3BlQXoxZW8zZUlXSGpINThSMlk1R2tCaTR3TWlrQ3pjVy1oOVh5S2VDb084ZWNiZS1PdXVDMWVTSXBXcjNVMHJ2R2RIZDJ30gHSAUFVX3lxTFBYX3k0WjM1VXk1d2hIZW40STk4MnVmNVBkNDFqUTRSN3hBbXdzMXBhU1JFUExYNWNUanJUNk9qRldkLWphOS1ramNyNXNYX0NoZmVqRGViV1I2WUxpX2FVUkNfYS1wWi1FVURfX0xBS3FYRHhGZEpHUkJHRFByaUxWVVQ3ZDdEZFA2eVIycjVzemNzRHdFWExuYUhQd2d1V3pWQTBzTkpJcnBoVFZldXZ1YWJCVVRzQUZxamZQSWtlX2JYRzJuRXhmY0x4dE5jMFhZQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMC1oNERmWjAzS19rZzh2MmhwQk5wN1FzWmlrczJsMGk1N3pBRDNDUjRQczI2Y3VHYWhyTmItSFRFc2dRaHpWMFJEWjJPTjRFNm1NZlFDWWJDNVBfMmNNMUVYbWRLVUtfekpwd3ZyUUNaWWswMGhpWG1sUlh4aEJPUndLX0p2VHFIX1ZBQTFiWEVGYjJVV0ZNS0RlYktzVWM?oc=5"
    },
    {
-    "timeVN": "29/12 14:02",
-    "ts": 1798527745.0,
-    "title": "Gold edges higher as Fed rate hike bets cap the upside - PrimeXBT",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1Q0enZJLVk1NTdBMk5EeVhzVXdNbGdkMXh4Ni1PVDdRSnBKQ2NPX0tWMjRucGlUcmxRbnl1VXJVWVR0ZUZ1ZmhnZ1BqaHpfVV9Eb3czaWw0NGNCQWFQaUNpRVU4ck51VDRoODRSYVJwVm9Ia0F4T1d5ZXlJbzZ5UVBGX3pJeEV0?oc=5"
-   },
-   {
-    "timeVN": "29/12 14:01",
-    "ts": 1798527660.0,
-    "title": "Gold Rate Today in Boudh, 29 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "timeVN": "29/12 17:14",
+    "ts": 1798539240.0,
+    "title": "Gold Edges Higher On Dip-buying; Fed Minutes In Focus - Nasdaq",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeVlISmdlTEliNVpndmlDdExiVGZ3a3NGcVFmc2Y5RjlnNVNmeUNyd1V1RHgtdGJ4UUpqZllyLUhKeU5BOEIzQlBYSy04b1Fkb1J6OU9Rdk9fa3FVeFZZaE9GTFk0cy1Ba2lYQXZn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGRQMkcycm40TV9KRkZ0NXlsTDdGVDFqY1JmNEhXSy1WZWdMWHRMdEVOSDZuWFhSdGk1NDJwNFNvZGxPVFdleHFYdHdyRXg2MmpNbklDTUo4WFRGZkJlMkNHc3NsYUxtNFZpRHlqY1pFQnZFWnRXeUFobjNaQUpKek90Umg?oc=5"
+   },
+   {
+    "timeVN": "29/12 17:01",
+    "ts": 1798538519.0,
+    "title": "The Lesser-Known Side of Gold in Asia: When Family Wealth Becomes Collateral - The Dark Side Of The Boom",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbnU0N2xkMFRqb0RabXMzYUFwTzg1UU9BUU5qUFVGYW5iTHhlalNISFhWaTB4TDlhTzJDTEIwZFR0aFloalZOdk9JSUZ5SnlJd3c4NmIydkR6OFVoLVJKcV9seVAwSU0tTFRvMzlIcUVNVHFWbV83WG5HaFVGQkl5STB3?oc=5"
+   },
+   {
+    "timeVN": "29/12 16:49",
+    "ts": 1798537740.0,
+    "title": "How a softer gold price dragged ASX:EVN down on the S&P/ASX 200 - Kalkine",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUwwMEdxREd1RDIwS1RkOHdpMVVma3ExN0MwdmxFRWpqTWk1UHFTUnljQUtJUDBfWW9wNk9WM3p1TjQ0SHlBdmJwbGFsRFVWSEI3VmNRMG80RzhzUmJ0TG9DY2cwN1hYaFd5Q3g2TktHWWh4M0RCOFJiMVRjUWZiSzFaZFFBN2tnNjNBY2JmRExFTWFxOXJnUWNDUQ?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.01,
-   "slope": -49.0,
+   "dev": -12.48,
+   "slope": -49.2,
    "asof": "2026-12-29"
   }
  },
