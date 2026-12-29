@@ -1,6 +1,6 @@
 {
- "asOf": "30/12/2026 03:48",
- "updatedMs": 1798577322391,
+ "asOf": "30/12/2026 04:44",
+ "updatedMs": 1798580676476,
  "context": [
   {
    "key": "fed",
@@ -11,7 +11,7 @@
   {
    "key": "yields",
    "score": -1,
-   "status": "10 năm 5.04%, 1 tháng +0.13 điểm %",
+   "status": "10 năm 5.04%, 1 tháng +0.19 điểm %",
    "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
   },
   {
@@ -406,6 +406,30 @@
  ],
  "news": [
   {
+   "timeVN": "30/12 04:12",
+   "ts": 1798578720.0,
+   "title": "Woori Financial Group (WF) Shares Cross Above 200 DMA - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEd0b3NXT0Y0aGRlaFd5eXFmRWc1S3pWRlp3ci1MXy1RamNTWGJXRlNNXzJIVWZiRVhkSDlBVUlhRkdSQnpCdGZkcVpWZGNXcFd5S0ZtTFltQm5nSkRxTk1XRUlpUzRGbnNJUXhISTU5dTNyUVk0WVdpaXZFQy1fOWwtelFrTV9xMHdR?oc=5"
+  },
+  {
+   "timeVN": "30/12 04:05",
+   "ts": 1798578300.0,
+   "title": "2 Stocks With Important Catalysts in 2027. Are They Buys? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeHZLU3dmcEJnZDYxYl9xZUJzRE02UkVpOXV6dVQzdXdJOHg2Nl9ZalFsSHRvZ3lEeFRuX0F6dkxuWm9TSFRlS0tFY0NZM2dtTnJ6Sjg3VHlkOHZCQS1Ua1pQd1Y0UmF5b2F6TXIxUVNueWJOZWlXX3VhTmZ3UmptSzdKTU9PUQ?oc=5"
+  },
+  {
+   "timeVN": "30/12 04:01",
+   "ts": 1798578099.0,
+   "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution - Reuters",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
+  },
+  {
    "timeVN": "30/12 03:29",
    "ts": 1798576140.0,
    "title": "Mid-America Apartment Communities (MAA) Shares Cross 5% Yield Mark - Nasdaq",
@@ -438,36 +462,12 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV2Yyb1lfZmhWQ0Q2bkdRd251b1I3UlJKdnE1U0lDS0NBUFRLUk5xU0dVQThEazZNWm5UWDBRSF9HejFicnY4ZndxcFZlUklDdEd1ZmwwUWVPZm4wZjB5ZUJzWkllazdkY254UnR1UWp3a2NjUG1CUzdOQWFBZlRBX2oyNmFyTlZNVFpMTmdRa2x0Ri1mVVh2WkI2WFdPSXdyQXpFZWtvQQ?oc=5"
   },
   {
-   "timeVN": "30/12 03:10",
-   "ts": 1798575000.0,
-   "title": "Cotton Extending Losses to Tuesday, with Outside Pressure - Nasdaq",
+   "timeVN": "30/12 03:17",
+   "ts": 1798575420.0,
+   "title": "Cash Dividend On The Way From Redwood Trust's Series A Preferred Stock - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSW83S2JaT25SWWUyblh2SkZvdHVRRkNqLUNZcFpmOUpxZnhVdkg5aUJVN3pnYTd2UW5QcnZheUJfS05TRXYxRzRzM0VoMVhxUFpWMFl4ZTAzVXZ4c1ktWFI4SmNOSklkUlFRbHM4dEx0bzk2RE9tY28zWFNnV2xJUEtZTDlzMjg?oc=5"
-  },
-  {
-   "timeVN": "30/12 03:03",
-   "ts": 1798574580.0,
-   "title": "Hogs Fading Lower on Tuesday - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyRk1laXFGMm52ZW1EclRZUkFQMTJPcWpXYlVtWUtNYTJEY002X0JscjhmNzZ6Xy1iV0pnaXJWVVpwZnBITzExN1ExUEpMVDhBTTZuWnpwdng4ZUw5dHloZklUNFZPS1Q3?oc=5"
-  },
-  {
-   "timeVN": "30/12 03:03",
-   "ts": 1798574580.0,
-   "title": "Corn Holding onto Tuesday Gains at Midday - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5neGYyUUQ2aHZpTjRBbGU3dlhGM2NITF9ON0dxYndwS3pnNmhqMDNqeDNweEJzMXdtYWM3ZkNNeDNkSzlUa2VNX21iRXJyRklYT0RHVmtEQWwzMm4tTkNEc000TExiSWU5S05QT3dhQVVqUUU?oc=5"
-  },
-  {
-   "timeVN": "30/12 03:03",
-   "ts": 1798574580.0,
-   "title": "Wheat Getting a Bounce on Tuesday - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zWTVJSUlGQjI4VnpudFlaSjVWNWVJQ0xQTEpfZVY3VW9zOUFLVkhaN1F4SkhPd3gxN0NQLWR6X0E4MWFhcV9fdVhzRXVGa1pDS2VxaUF2YmhveHRFN2NNYXJxdkVHaUtxTFA0aw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGJyUlVObVlhZkkzYnVoZWh5a1ZOWU1ZYjRpSmwtWVMtMFpINTdTZUZ5OHhLVXlQejRCWWZmME1tRGd4cVJNdWFtSXJ5X0xsZFE0eG9yOEZOX3hpTUZTNVdGT3QyUk1ibDZRUnE4SGY5Z3BucUZBcXJXM1Fla0tjS19Jb1ZleUdKRWNtVUMxbFk?oc=5"
   }
  ],
  "trendInfo": {
@@ -486,7 +486,7 @@
    {
     "key": "yields",
     "score": -1,
-    "status": "10 năm 5.04%, 1 tháng +0.13 điểm %",
+    "status": "10 năm 5.04%, 1 tháng +0.19 điểm %",
     "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
    },
    {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.80, 1 tháng +2.7% (số ngày 29/12)",
+    "status": "Chỉ số USD 106.79, 1 tháng +2.7% (số ngày 29/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,555 USD, lệch EMA200 ngày -13.6%, EMA dốc xuống",
+    "status": "Vàng 3,556 USD, lệch EMA200 ngày -13.6%, EMA dốc xuống",
     "why": "Giá đóng cửa 29/12"
    },
    {
@@ -515,6 +515,22 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "30/12 04:10",
+    "ts": 1798578600.0,
+    "title": "Before You Open a Gold IRA, Check the Markup – A Gold ETF Skips It - Money Crashers",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6S3JuNWlhc25UX3o2ejNSM29kc29sSkRTQUFaUjV3eU1TRE5tMzJ3dDJGSFBGVHhiTVpBbS1aa0ViWmhYcGhiMmYzYnhwWjQwak9EdEVXRUxpQQ?oc=5"
+   },
+   {
+    "timeVN": "30/12 03:43",
+    "ts": 1798577000.0,
+    "title": "Gold Rate Today in Jaunpur (29 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5"
+   },
    {
     "timeVN": "30/12 02:57",
     "ts": 1798574234.0,
@@ -562,26 +578,10 @@
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDBxbEhXNUtpM2ZKMWlLbGZkcE5oOUdiNC1MeW1ob0paWnY2MG10dzFOX1h4YlNSTDd3RFFreDNPZmE1MnhiMG9FQnB5dV9JcV9uUUtMRUVLaGJtR1F6ZVVNaTIxR0l5R1BfUkhla204T19hdVlGeUZ1ajhlRWxZakpVU2s2OVcwRnd6WTZEX04wWHFoMGlydjBIbzBZSVZ4VmNV?oc=5"
-   },
-   {
-    "timeVN": "30/12 01:10",
-    "ts": 1798567800.0,
-    "title": "American Express: A Platinum Business At A Gold Card Price (NYSE:AXP) - Seeking Alpha",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQamtKT19xWWxfZ3BPS3ZDV0xHUmRLS3JxYVAtdjEtcVlvZk41aTN6UWR0WjNDaFNGVG11YUtWYmQyR2wxNEFFNW5Cc2dPakNUWjZXM2JhN1o2cEJuYVE2Mi1LWFVGZUtOTWZKaGQ3c3ZTTXlia1RUOGJuLWt1WHdiZTNXandxNmQtYlY0LTBHd0o4LTZkcG5rVDdKQjIwWU0?oc=5"
-   },
-   {
-    "timeVN": "30/12 01:09",
-    "ts": 1798567790.0,
-    "title": "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFVUalZ1WGJDNHU5Q3gzMThKUWlwbW1hRTZJREN4VjI4RmE3a0lmXzJyZXlsRGJIN2hyTjBuVkZxcEJGTGx5M0dLam45SG9wbzhVV0RSZ3RPcXNqdGx6ZkhRbktJZjdVU3dXSDk4UlllclowbnpQa29qTkNldTYyblRnZzVMcHA5V2xnTFRmdDFrODlsVURWd0c4VWdfSnY5eC1qdUtrc2g?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -13.64,
+   "dev": -13.63,
    "slope": -49.7,
    "asof": "2026-12-29"
   }
