@@ -1,6 +1,6 @@
 {
- "asOf": "29/12/2026 19:57",
- "updatedMs": 1798549058242,
+ "asOf": "29/12/2026 21:01",
+ "updatedMs": 1798552905762,
  "context": [
   {
    "key": "fed",
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.47, 1 tháng +2.4% (số ngày 29/12)",
+    "status": "Chỉ số USD 106.40, 1 tháng +2.3% (số ngày 29/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,602 USD, lệch EMA200 ngày -12.5%, EMA dốc xuống",
+    "status": "Vàng 3,605 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 29/12"
    },
    {
@@ -581,7 +581,7 @@
    }
   ],
   "trendInfo": {
-   "dev": -12.52,
+   "dev": -12.44,
    "slope": -49.2,
    "asof": "2026-12-29"
   }
@@ -1353,7 +1353,10 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news(): HTTP Error 429: Too Many Requests",
+  "news('gold+price',): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
