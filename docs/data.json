@@ -1,6 +1,6 @@
 {
- "asOf": "30/12/2026 00:48",
- "updatedMs": 1798566484163,
+ "asOf": "30/12/2026 01:55",
+ "updatedMs": 1798570515140,
  "context": [
   {
    "key": "fed",
@@ -406,6 +406,54 @@
  ],
  "news": [
   {
+   "timeVN": "30/12 01:19",
+   "ts": 1798568340.0,
+   "title": "United States Commodity Index Funds Trust Reports Monthly Account Statements for November 30, 2026 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEVEWHVQQ2pabkw1Wmt6aEpMN2NFQlJMWGpxMDNiRE0xNlY2WFhGQlJxUi12aDVLd1ZRZUhuMkExLVZxemlBam91S2JJUlgyNWVuMEJ2ajhsZ1l2VVZ5S0gwM3ltTW5QRk5OMFdXYklacWRHNjlOUms0LS1FR3c2SUEwSkZyZGpoT0RwWnlQX0I3MUw3LUdEd2RPald3Y2g3bU1LVmpZUTh4ekp1VVVIemw4UURMMkwtTE9rMg?oc=5"
+  },
+  {
+   "timeVN": "30/12 01:05",
+   "ts": 1798567500.0,
+   "title": "Tuesday's ETF with Unusual Volume: SFTX - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wcWFXN3g5MzFEeE04aV9mclBvNHA3c0s5dlliMFYyVWUybUVreG9KVGY1VWNCQWdHc3lPNFBlaW1pdGQwX1JKWEgxS2pnTVNZZExGMFJpdXR3VVE5eTlpYkVBVUZ0cGpJM0stZGx3OWFudw?oc=5"
+  },
+  {
+   "timeVN": "30/12 00:50",
+   "ts": 1798566600.0,
+   "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOczctazdZX29vNUl3UHBPNXFSMEJ1c3hnM004ODVsQmgxT3l2cWh4bGNYNWRWWUhySzdtVENkTVRESDVLMjY3RTBST3JMM3hTSkYwWUQtaUxPbVJFSDI2eWYyYkkwZVVSby1halJzektjSlVXVFlkbzRHcEVRN2JNV05hOUl3dXpnNnJRNkhuQ3N3SWhDZEE?oc=5"
+  },
+  {
+   "timeVN": "30/12 00:50",
+   "ts": 1798566600.0,
+   "title": "What to Expect From Emerson After It's Latest Earnings Call - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVpxUDY3YlpacWZ2V1lCamNOVWVSVWl2dHlLN3lBVDdIX3JreEp2Y24wTkF6d2pocmhKOW1Wa3g1SFBkOVNZXzc0MGduSkpjeFM0ZlZIS3p5LVZnWXo5OG80RDFHdGsxb3ctT0ZMMnRoNElMRVRwci03d21nQ3E5VTZscjE3S2k5RGc?oc=5"
+  },
+  {
+   "timeVN": "30/12 00:44",
+   "ts": 1798566240.0,
+   "title": "Stocks Fall as Chipmakers Slide and Bond Yields Climb - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGZMN0FpUzNob2FYXzFTYldlNDJqMGRLbnhyUWhDX2R5RW5SQXBIR2VSanJLS0haV3Y3LTllblQ3aUxlMmQ4SXJ3QjJsQkxPVUhDRDFLSTFhWWZCWVFZZld1MEMzSF93SUt3azJCUlRMTHUteGRoSEw4Vmw3cUR2UE1KNE9lOE9XRVE?oc=5"
+  },
+  {
+   "timeVN": "30/12 00:35",
+   "ts": 1798565700.0,
+   "title": "3 Things That Could Define Adient's Next Quarter - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Z2dYLTFpeGh0T2dkc3ZWcG5HaWZ2SXUwR1ZHTTJrQXFKeTNyTDZkSm94dVlQdVBxMGRGVnctWEllcVdLLUd4bVhBTlo2QlBkc1Jaa2dpdmp6TUZ2LU50NWY0SjZnZjlfMzN0V3RSX1pLblJ6ZFdxOXJRVGQxWFE?oc=5"
+  },
+  {
    "timeVN": "30/12 00:34",
    "ts": 1798565640.0,
    "title": "Dollar Slightly Higher as Stock Weakness Boosts Liquidity Demand - Nasdaq",
@@ -420,54 +468,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXladklFT3hNUmdWUnVyZzNuZjkyY0pkMllLSEtsOURnMEc5OW9iZWdBYmp1Rk1rckFZZ0RPV0FTc1dpTWpwM1NWVXN4MUs1V19kdE9EOHAzMlEyTGJ5YXhJeU0wcHlxWFVMNEc1WTBfeHhfbkVyTVJqN0YxZjhCdXFqTldBQXBuSFhoWTl3X1hST3d1MGhuMEZFekxNT25SOFJaWGZn?oc=5"
-  },
-  {
-   "timeVN": "30/12 00:08",
-   "ts": 1798564080.0,
-   "title": "WidePoint Corporation Appoints Zeesuon Grace Park as Chief Financial Officer - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmg5NHFNYXVIUE4tYWlqSllNVGltYXhhQVlmVjVtUkU5ZDhwYklhVTB5RzF3MnFFOHJGYm5aWVotcWwyWnZ2c1VBRk9wZUlNbzdwMXVxTXBNWm9LMmthOU9NYXlTSFVRVHB0NlpGdlhoZS1SNXZkVk1SeUdYdkpjT3lJcDJMOUROejNSdUM0V0s1cGk0UWw5SEwxb0RHRjJFOWp3SEIxeGg?oc=5"
-  },
-  {
-   "timeVN": "30/12 00:08",
-   "ts": 1798564080.0,
-   "title": "United States 12 Month Oil Fund, LP Issued Monthly Account Statement for November 30, 2026 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHN4YjRVWDRNNE42NWhBY0o5STRJUjlldW1rdzJwODhRTVh6U2JlZjU4d05jSnpJVVI3NmxFbUZnaXNPeTUtODRUdXBJR3pTNnJRczYwck5FbEJQM3h5dFMwcVR3OWJXanRpalI4YkF5Tkl4akxua1ZaSXhqX1ZzY3hDLUpVR2JJZWFLQUhFSUVFT3h4Y244dHdFRmdZMXRNM1NMNTZHMXg1Qlg2NzRjU3F0em9pZWs?oc=5"
-  },
-  {
-   "timeVN": "30/12 00:03",
-   "ts": 1798563780.0,
-   "title": "Why Critical Metals Stock Popped on Tuesday - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0za0o1NWc4QVRoSnFTYjBQSnhMR1dDek9sUmtRNHdaTGhoeDRGSzhsMXFtclVVcU9Xa1A5b0F0QjhqbUYwaGlCdXc4SUFrTE9fZk40aXZEV0xYV0hLTFN0TkZscjlZTXFuN0NTYmNIVFEzb1BaeTVVaVBNeHU?oc=5"
-  },
-  {
-   "timeVN": "30/12 00:02",
-   "ts": 1798563720.0,
-   "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5"
-  },
-  {
-   "timeVN": "30/12 00:00",
-   "ts": 1798563600.0,
-   "title": "Tuesday Sector Leaders: Shipping, Oil & Gas Refining & Marketing Stocks - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjdaRnVQVktNLUE4QlBsOWlRUE43dlB3VG1HckQ4dnFLV0RqYkRYTUN5WHRpdFd4TlpwUGxGQ0xSZmZLeG5ERS16SzVqNW1JREVsSjJlUnNvaEJLakYzWWRzVzVwMy1ETFUyNUNIU2tjbmxpSW5QeXFZUnZRZ1JwaXRBNFpXbi1xQ2l4ekpueXo5b3JtUmJZYWZuWFNPUQ?oc=5"
-  },
-  {
-   "timeVN": "29/12 23:50",
-   "ts": 1798563000.0,
-   "title": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWRRN1VRSTlOUHIwck56TWlvUU9ESnk1T1dLSGhrTDJmMXA4RUlpSjYtUEdISkxUWEZSRHh1dDdsNzk5R1ZJYmk2U1R5X2JLWkRLVmx3dk5kYjRBbXB0U28xbWRQRl9GaHdMRkVTMXFwT3BIMkdjam5WNkhNZ09nQktGaXlrY3A2WFk5Wk1nX2xTSk0?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.69, 1 tháng +2.6% (số ngày 29/12)",
+    "status": "Chỉ số USD 106.77, 1 tháng +2.7% (số ngày 29/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,567 USD, lệch EMA200 ngày -13.4%, EMA dốc xuống",
+    "status": "Vàng 3,560 USD, lệch EMA200 ngày -13.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 29/12"
    },
    {
@@ -516,28 +516,52 @@
   ],
   "news": [
    {
+    "timeVN": "30/12 01:10",
+    "ts": 1798567800.0,
+    "title": "American Express: A Platinum Business At A Gold Card Price (NYSE:AXP) - Seeking Alpha",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQamtKT19xWWxfZ3BPS3ZDV0xHUmRLS3JxYVAtdjEtcVlvZk41aTN6UWR0WjNDaFNGVG11YUtWYmQyR2wxNEFFNW5Cc2dPakNUWjZXM2JhN1o2cEJuYVE2Mi1LWFVGZUtOTWZKaGQ3c3ZTTXlia1RUOGJuLWt1WHdiZTNXandxNmQtYlY0LTBHd0o4LTZkcG5rVDdKQjIwWU0?oc=5"
+   },
+   {
+    "timeVN": "30/12 01:09",
+    "ts": 1798567790.0,
+    "title": "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFVUalZ1WGJDNHU5Q3gzMThKUWlwbW1hRTZJREN4VjI4RmE3a0lmXzJyZXlsRGJIN2hyTjBuVkZxcEJGTGx5M0dLam45SG9wbzhVV0RSZ3RPcXNqdGx6ZkhRbktJZjdVU3dXSDk4UlllclowbnpQa29qTkNldTYyblRnZzVMcHA5V2xnTFRmdDFrODlsVURWd0c4VWdfSnY5eC1qdUtrc2g?oc=5"
+   },
+   {
+    "timeVN": "30/12 00:37",
+    "ts": 1798565850.0,
+    "title": "Gold prices slip as US-Cuba conflict pushes yields higher - Mining.com.au",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHBPdTc4UTdVQ0ZDZl9tOXZfajdqM256U1NMdmtJYXRydjJFLTEtZGtJdHhndk9KQXo4Q1NZMEtWOHo5RUdLcFc0RUFmbnZ4VnpTdll3Q2MtaUFYUE8xUTZ1bTVpS2lfdmkyYVdNTTlWSlpvcDZxWk8xcDBpek5sdUhjWjNBSWs?oc=5"
+   },
+   {
+    "timeVN": "30/12 00:32",
+    "ts": 1798565566.0,
+    "title": "Gold Rate Today in Shahjahanpur, 29 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxVlltaFB2bHYzNEJSSFJCMkdDOGtoR1F6Q0xjZk9Jek14bDlWVmN0c0RTZWk4eW1qLUdGXzg3VXlJRlhOWUFWdEowZkEzSXZ1Unh1WUJKUDAtanNrcVBabmpITHJYM1ZGVHNwVjhRNnFkZUttVkR3?oc=5"
+   },
+   {
+    "timeVN": "30/12 00:26",
+    "ts": 1798565196.0,
+    "title": "Gold prices have fallen 17% this year. Here's why. - ABC News - Breaking News, Latest News and Videos",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmNqU3dieVBaRWpfSnNvT0lDcWZxbUllLXU4MXZVZkhRalQ4SVJMdTZUMmhkeVhNSEYxeUkyLXlQa1RpamlBR28tMU5mbVEzU3Q0WkJYeGhGTmZmam5BOU5mZEdOelMyNi1kdXh4MFhNR2lQUWt2RU1ZVWUtR082ZtIBhgFBVV95cUxPOHktS0tBMW9WWktQLWY1M21OeGpHU0JlR2RoYmZSa19FMTNLR3l0ZTVpblJoTnBhdzIxQXpRbm5hbkZCUjFDb1l1YW9ENEk0d1NTM25XZ3pMdllQUENob1RRT3NxNEZMYlBDUV9WN0hZWDU4RnlwZGlfWUhfeHZaQnE5MVA4Zw?oc=5"
+   },
+   {
     "timeVN": "30/12 00:13",
     "ts": 1798564416.0,
     "title": "Gold Price Forecast — XAU/USD ($3,602) $3,827 Upside Target on 25-Month China Buying and 5.1% Yield Tes - TradingNEWS",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRk5VOVpFSWQ2ZkJ0eHdxd0lOcG9WeHUzU19vd2NFay1EZF9HcHotZlp1NVdyRkV2M3N0ZXpTVk9qUHZ4Y1NOMDhvZVliMHhZenBLZzRUNDJtWlJyYjNqMGcwM3dZRld5blpjMC01RWRLRXVVRVBSc3NUNUlFU2VqYVZaSmxnVVJIMEpyX085ZWZrR2hFel9KOFhtMU5HZVVITzVMbDhmTXRUcVRyTnlkd0R4TnVTd2tkdEJ2NEZ1QndfTGM?oc=5"
-   },
-   {
-    "timeVN": "29/12 23:46",
-    "ts": 1798562789.0,
-    "title": "Gold, Silver Rates Today, Dec 29: Precious Metal at 1.25 Lakh/10g; Check City-Wise Gold, 999 Silver Rates? - APAC Media",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlHcEVjeFQzNGgtS2czQzBWRkt5S1VMVDYweG1pRXNvYlpwWkpqbXNBNUFGMWUtUmZTRW40d2JCR2ZJVC16bzVfWjFFdXZqeGpXT2xzd1ktbTFrc2ZWR0JITkNGUERyNE8zSmU1QUNXcFpOeFB3NTJ3Rkp3UXAzWjBzd3R5WUxmRlN6ak8xMjNBSXRINUZxcFJpREJqOGNGSVZxWG1CWQ?oc=5"
-   },
-   {
-    "timeVN": "29/12 23:21",
-    "ts": 1798561280.0,
-    "title": "Gold prices slip as US-Cuba conflict pushes yields higher - Mining.com.au",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHBPdTc4UTdVQ0ZDZl9tOXZfajdqM256U1NMdmtJYXRydjJFLTEtZGtJdHhndk9KQXo4Q1NZMEtWOHo5RUdLcFc0RUFmbnZ4VnpTdll3Q2MtaUFYUE8xUTZ1bTVpS2lfdmkyYVdNTTlWSlpvcDZxWk8xcDBpek5sdUhjWjNBSWs?oc=5"
    },
    {
     "timeVN": "29/12 23:21",
@@ -554,34 +578,10 @@
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmJEMWZxSzZaUGdKcnF0R2tNazJqRllsWTVwbzZIbW40QWMzNHNKNk04Ni1TbFBHVFgzVXgyVXBrMF9FOUZPdVltbTB2ZTByTFFlNnJBQ3hJNTV6dHRVbHo0YTdKNnBZVHVDWVlGMUx5SmxXeXFNSDZuZ09RQ0VnQ2JrNWduQUppc2c3M0ZaNWtSWmdNTUpPMVQ0WWcxM0EzRzFCckhR?oc=5"
-   },
-   {
-    "timeVN": "29/12 23:18",
-    "ts": 1798561132.0,
-    "title": "Discovery Mining: A Record Quarter At A Gold Price That Has Passed - Sell (OTCMKTS:DSVSF) - Seeking Alpha",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFV1TDZvaFdNOHQ1QVRLZEN3TU55MUFjLU1RVjBNZEl5TmpyMzQyRldHXzRPSTZZb0k2ekhrbEZIZkZLaWZZMnVkVVpYelBEM1JlR3BiQmFISTVQVFBuUHJYLTNJaWxaWlJWOThBQzlhRlRCZ2NkOWdSbDZMdENWSGt4dVJZUDYyU3FheGMtTGF4a2N5MWtiS1V2cDBWcTU5SlF2OXNQTFZiUzc3YWZGVQ?oc=5"
-   },
-   {
-    "timeVN": "29/12 23:02",
-    "ts": 1798560152.0,
-    "title": "Gold extends losses as firm dollar and Fed rate hike bets weigh on bullion - PrimeXBT",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEZmY0Z4bnZtQnJKMFZ5V0RwbVM1OTRsRUk4Q29iNmJ5ODZEMWJFRU1NX0VZaFJMZnJQandnTE80SHNENktpZDNFUW9zcEtkOFNRdEU0MUhJQnJtWEtjSGFKc0JkMHdsa1Y2ZVZ6cUQ5WFU3SHV3Zy1VcmM1dVhfYzVTOVFWN0dUTjF1YjNuRml0NkVka1ZIMER3Y1J3dU5IaTZz?oc=5"
-   },
-   {
-    "timeVN": "29/12 22:58",
-    "ts": 1798559892.0,
-    "title": "Gold price today Dec. 29, 2026: Live spot rate and historical chart - Yahoo Finance",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFM4cVoxSTliVTUzZ1FEZDZJakJybC1sQ09SMEZLS3k0MUZLeXNlWHdCamxRRWY0V2N2YUg3SU4xNVRFSm5HeXh1M3REVmFONVIwQWw4Umd0cTFMekQtQ0V3cHM0VzIzakJDVHRTb2Jaa2Z5TUFqZUJ5OXdRQXZPZGRwbGNldV9NVFlXV25lOVdlbV9YWmV5bA?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -13.35,
+   "dev": -13.53,
    "slope": -49.6,
    "asof": "2026-12-29"
   }
