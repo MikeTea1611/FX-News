@@ -1,6 +1,6 @@
 {
- "asOf": "29/12/2026 14:22",
- "updatedMs": 1798528928741,
+ "asOf": "29/12/2026 15:58",
+ "updatedMs": 1798534696025,
  "context": [
   {
    "key": "fed",
@@ -406,12 +406,28 @@
  ],
  "news": [
   {
+   "timeVN": "29/12 15:37",
+   "ts": 1798533420.0,
+   "title": "Asian Shares Advance As Tech Stocks Rally - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yeTNKRm92Nl9GcnNjUFUtN2wzeEtxR2lDRTY4SmNXUG1XMV9WWUF6N1lwWUFDVVBnVWpRSnFxMzYxOG9tWVpMWDFTdVZJQV9sbFZfUjVWcjB2RXBQaWZSMnhxZTJCd1hmem45MXNPTGpGVF9sYnphbTVR?oc=5"
+  },
+  {
    "timeVN": "29/12 13:51",
    "ts": 1798527060.0,
    "title": "VERAXA Biotech (VRXA) Repays Remaining $9.25 Mln Debt; Stock Up - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZF9WeTY4bUxGUUdtQXBTaXNPS3EwX2owRURZTlN1QnNzdmdBRGtXbmdiekJjLTY0RHRPV19wU3IyOWxWeEg3ZVFjYkRaQ2R2Vzd2NzFZclcwY1BLVU9JakRuM0dZdUlTLW5GOURXd1lmS0FBQ0NJTlVER0dab2ZvYWp6aDh4eWlMMXc2aW1oTjk?oc=5"
+  },
+  {
+   "timeVN": "29/12 13:49",
+   "ts": 1798526940.0,
+   "title": "3 Key Takeaways Investors Should Know About NuScale Power Stock - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVpaUDFIUE1NYVl0dWJ5VkVMbkQwOUpqRHNXMFpUSm9BMzQ5QlBNUEJXX3NLcGt4TFJzdFZiM3pIcDYwMnctcktkbl9uamFFM1dIc1BTVHBraGlxU29hVUhRbzE3SHhzVGZKMHdQM3NhSTBkUW1RVjJsd0hnMlFYa0hURE9HY1lDUTE1U3BCSjRTZG5Dc2M0djJzSQ?oc=5"
   },
   {
    "timeVN": "29/12 13:09",
@@ -452,22 +468,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONktORjV4UGkxeFlkb1VHRlBXUTgySWFJZ2FjZm1FMnVidVlCd0JYbV9ub0lNdnBRMXNBTjRaXzczSG9NTTFlamY3OE9ONDRoV3ZDaXNmS0hTZXcza01FWWtza2oxamxYeVNmY01OQXVhblF0aGk1VlhuTGJlc1hla19kZDhkS09nXzdmNUJQQWtZQ1NiZ29SSXVBUFFWdw?oc=5"
-  },
-  {
-   "timeVN": "29/12 11:15",
-   "ts": 1798517700.0,
-   "title": "Stocks Settle Lower on US-China Tensions and US Strike on Cuba - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNS1nVEJwdXZxWUNvMHBGQWRyUWlZQTUyTzBvWU9rZ1lhamZSRTFLOGFyRHdSQkpsOTVjc0pHWUlhQ0JlVWxYc1BqZmpXVVNJTUFBOXprV0xDcV94VE4ta0FVTDNKUjlKMjBhY3pKeHAybEpKc25jNjZuQ3JMMkNyOWU4Mmt4V0xjM2F6OG9UZkg5dw?oc=5"
-  },
-  {
-   "timeVN": "29/12 11:15",
-   "ts": 1798517700.0,
-   "title": "3 Things Investors Should Know About Ashland’s Q4 Earnings - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0U1TUdTem1qczFScWtUN2xPYkltcFRzVkRqeHZGWFBKcXF6VVNEekxzRTIwSTViQ1FLdWpqdXZQNnhzdTFLZlh2eHVrb3FkZ3VTdzE2U09hRDBTY014M2JBLUV1RTRMRHBpVjFKRlRpOUo4eG1HTHFlR2FPVHJSUUpUVTk1YlBDOWluUXI2VHMyUXM?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.43, 1 tháng +2.3% (số ngày 29/12)",
+    "status": "Chỉ số USD 106.34, 1 tháng +2.2% (số ngày 29/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,632 USD, lệch EMA200 ngày -11.8%, EMA dốc xuống",
+    "status": "Vàng 3,633 USD, lệch EMA200 ngày -11.8%, EMA dốc xuống",
     "why": "Giá đóng cửa 29/12"
    },
    {
@@ -516,6 +516,54 @@
   ],
   "news": [
    {
+    "timeVN": "29/12 15:21",
+    "ts": 1798532482.0,
+    "title": "Gold sticks to intraday gains above $3,600 as Fed hike bets and bullish USD cap upside - FXStreet",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNS1fR3R3NTk3d0NLcHZMZTduNlBDS055YzllQmt6V3hfeGEybHpSMkgzRnJvV1VXUWZoa3NwZFlQb1dZeWpxZDZxWXZWWHh3X2dSNGlNdTVPaGVZcXpWTV9QQTIwNlFqWkJaOXVzTkZVWFE2ZHA1cGpJNnQwS3dlcVMyRTYxbnhtbGpkc1lsaUFJUmI5eU5XSHJvczJRUVd5WHJaQXpSbmtlNjNVMzFDVg?oc=5"
+   },
+   {
+    "timeVN": "29/12 14:42",
+    "ts": 1798530144.0,
+    "title": "Gold Rate Today in Agartala (29 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5"
+   },
+   {
+    "timeVN": "29/12 14:37",
+    "ts": 1798529868.0,
+    "title": "Gold Rate Today in Aligarh (29 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZOTVPcUdtZHhDVV9SZ1dwYW5GN2tBdzYtT0FVWTFWUGRyaUJGaFprNTI4WHlrcTZDMFdMVmhBaHV3M2NrR3ZMN3RJYnBBbmgydG5jcy1qVzNrRkhhS3NrM05McWcxaDlQU0FXUGZGWlo?oc=5"
+   },
+   {
+    "timeVN": "29/12 14:27",
+    "ts": 1798529265.0,
+    "title": "Gold Rate Today in Moradabad (29 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1Q19pS3NTemRvS1h1SmpoanI5eHdFYmxnUlpObmhuaGVWZlZrVGs4V2hrSmp2WHItRHRWSXRKclV6cEpER0I5cXdFejZFU0ttVk9DbkhLV2RyR3R2UDRnWnVndi13S1NmdW0wZWlxMXpaeXc?oc=5"
+   },
+   {
+    "timeVN": "29/12 14:26",
+    "ts": 1798529196.0,
+    "title": "Gold Rate Today In Patna, December 29: Check 24K, 22K And 18K Gold Prices In Bihar Cities - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa005MU40S2Nwbk91bHVFLVJNYU1UemQ3bFhETnFFeUFfMF9SenE2aF9TblZrM1dtWUpGOWNMaVQ2VVh6YWpSOTFKQlRLZ2ppSzg0RHFETkN5Y0xyMVhGREcwODcwejB4TTFtZjdSWlhXRGJUVHQ4MHNWeG00VU1ORThRb3BlQXoxZW8zZUlXSGpINThSMlk1R2tCaTR3TWlrQ3pjVy1oOVh5S2VDb084ZWNiZS1PdXVDMWVTSXBXcjNVMHJ2R2RIZDJ30gHSAUFVX3lxTFBYX3k0WjM1VXk1d2hIZW40STk4MnVmNVBkNDFqUTRSN3hBbXdzMXBhU1JFUExYNWNUanJUNk9qRldkLWphOS1ramNyNXNYX0NoZmVqRGViV1I2WUxpX2FVUkNfYS1wWi1FVURfX0xBS3FYRHhGZEpHUkJHRFByaUxWVVQ3ZDdEZFA2eVIycjVzemNzRHdFWExuYUhQd2d1V3pWQTBzTkpJcnBoVFZldXZ1YWJCVVRzQUZxamZQSWtlX2JYRzJuRXhmY0x4dE5jMFhZQQ?oc=5"
+   },
+   {
+    "timeVN": "29/12 14:23",
+    "ts": 1798529001.0,
+    "title": "Gold Rate Today in Jaunpur (29 Dec 2026) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5"
+   },
+   {
     "timeVN": "29/12 14:02",
     "ts": 1798527745.0,
     "title": "Gold edges higher as Fed rate hike bets cap the upside - PrimeXBT",
@@ -524,64 +572,16 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1Q0enZJLVk1NTdBMk5EeVhzVXdNbGdkMXh4Ni1PVDdRSnBKQ2NPX0tWMjRucGlUcmxRbnl1VXJVWVR0ZUZ1ZmhnZ1BqaHpfVV9Eb3czaWw0NGNCQWFQaUNpRVU4ck51VDRoODRSYVJwVm9Ia0F4T1d5ZXlJbzZ5UVBGX3pJeEV0?oc=5"
    },
    {
-    "timeVN": "29/12 13:55",
-    "ts": 1798527316.0,
-    "title": "Gold price prediction 2027 in India: Check rate forecast by UBS, Morgan Stanley, HSBC, Goldman Sachs, Citi, JPMorgan - Livemint",
+    "timeVN": "29/12 14:01",
+    "ts": 1798527660.0,
+    "title": "Gold Rate Today in Boudh, 29 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTVVaTGNBTXFWX091WjJtTFYxZ21PNjczY1NfTnVMVFpySWxXYVo2N3N3NmFaTGNnc3l0bEhRR0FXSS1KQVRsbTRLMEZkYlVhQTFLdWdkbUhGQnUzbVlDNHpuZE82R3ZHYVh5MkJBVUYwYXBSV1g2a3Y5eExjb0xfS1FZRC1KbDBpVDBJX1NoeU9sRWl0WU9ZcXdaOXFjSnp0Qld6WlJRZVFqNXNpcVBWaVNReUZqa3dobGRGUkQ5WW5KSVpKekpsM1NpM1BFcG9JOEhFa3V6N3JES3VjNExTRGUxejRnUEFYWXFMOHRJSHFCYW1hbElDYTZiOVVibU1uOXJ3S2Y1ZXhtZ9IBjwJBVV95cUxPVlNLN1ZfYm1POEpFY0cyeHlNNk9DeEdScFVUNWVNcGE3bUkzUnhyc01qdThyeXVYQWRDaVJNQVh1RmM1MFRqWnJiMlNmOFpNaXJkdjJDMTRwd3JqM2lrLVVIVHhRaDAtRkV3ay1xUzFnRHJSWlZfVUs2dU9pVVYzM0lOOGQ2TVhiQWxpeHVuSHBiTjJLZG5MdFRGNDIyRmNFeUx0OFkwZzJqaU9vN1JidkFlV05LRmt5UUJjTFdXaEcwS19keV9DeVBTaUVXcWRsZ3NfTXJ3M3dIQ3NTRmxmd1Znek0yQUVEUWd1VVdXeUxKQ0l4ZGpnd3ZZZE54ZUNuY2szQ3o3VURHMnd0WWRV?oc=5"
-   },
-   {
-    "timeVN": "29/12 13:37",
-    "ts": 1798526257.0,
-    "title": "Gold vs silver price prediction 2027: Which precious metal to buy for higher returns? Rate forecast by experts - Livemint",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFRGVWs4WGFpMVdyRWFyenlhSzcxb1ZWVk8ySlJ6eWNDVHFJTDNJM3BBeXFvQ2NKb1MyVU96YlZrMWdENFgyd3NCTGwyRmFaaDZmRGFEcC1pNEZuUk5xdHIwUExKaXNYbHRVTUxsejdNby0zVUdzLXJFM3VPWncxT1BvTWdRYUlBQ1JRZmFZSXpvMEVnaVRyN1g0cF9uWlRiaGYyWUpFb2JBXzRDMVpaYVF6SXNfeU1zV1VUVXdvcFpIdWVsQkwwLVI5RGlHRzZ3ZDlOeTRyU1p4VjltZkhKRC1Ud2htX1NJRkFEeXp5X1ExLU1VWmxCWS1VUXJGR0xpWmc?oc=5"
-   },
-   {
-    "timeVN": "29/12 13:31",
-    "ts": 1798525881.0,
-    "title": "Gold, silver likely to remain range-bound amid US rate concerns, firm dollar: Report - DT Next",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYkx3SkFCb0o0MEZaWTN4eWotQi1OSjdTS2VzUkZUT3oxZnFiS3pzcDBEWG5TTjdXMVFEZFM1azdiLXBjN19pZlo3YkQyRlpQWFk3dTZGM0JoLXNaSVRRSl9NYlVNZDA1eEZHMEJpSkQ2NS1FY1prdTItSkpOOEkzRF9DMVRHY0NsV3B3T1FxLXZyUTlOclU1RTFFWHlqUTlsUWtIV3lzbFVpeHNxelVqQXpPeU44eGJ50gHGAUFVX3lxTE9GbkZIcnF0QzZUOFhQWXlGc2h4dWNIVVQyNjJRdHhsNEhnYzR4NWhLeFpPX0U3WkhlZ1o2Rkc2eERPWm1pVjBuZWlfMTlYQlJxTGNHTkRMeHZkdHVXYzI2emh6d1F1bXhtNkNyNU1reW5zYm84R3l1cmlPbHpUYl91Z015b2dBUXNjMm0ySnR4NUhzcl9yYmJZVVM0OG5PTFhoY0pFemZFT1hNNEF2M2F5dko3ZEJJeVZCUVFRSjRyWWliZVFRUQ?oc=5"
-   },
-   {
-    "timeVN": "29/12 13:30",
-    "ts": 1798525800.0,
-    "title": "Gold (XAUUSD) & Silver Price Forecast: Hike Odds Ease to 83%, Silver Eyes $43.02 - FXEmpire",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVUtQ09WMWhiQmZwRnpjc0QycEc4a0RqREszNDhEaHlBcGthYzRDaDBSaVZGYm5weWlUNGVWNnVCMmNtX0ptcFBMUUJldmMwTWpMQU1LLXlsR0JtdE03MXV6UnQtNlhLaVM3ZnF3YVFrRF9sdDJqUHBVZzlicmFHVmZjNEctc0FWbmZGWjdSTFdtS1ZvMmpGVXBwS0xCUXJRTmcxcDhicEhXTkJQd1ZpeHhFNGtUTlJPb1dlaFNSTzg?oc=5"
-   },
-   {
-    "timeVN": "29/12 13:29",
-    "ts": 1798525744.0,
-    "title": "Gold rises on bargain-hunting; Fed minutes in focus - Reuters",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5"
-   },
-   {
-    "timeVN": "29/12 13:28",
-    "ts": 1798525680.0,
-    "title": "Why Is Gold Going Up? Spot Price Rebounds 0.5% to $3,612 - Gotrade",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JdDFwWkxGclRrYm1FaTVGQTB4YjhLZm11TEFhc3FycEkzT29xTzJTWnBGUUF6bmJEbEJRMHNnbzZoYllEZTUxZ0Mtb0gwbHpKT1NDelZaekRWSC14ZmItYk1rcWpaNU0?oc=5"
-   },
-   {
-    "timeVN": "29/12 12:54",
-    "ts": 1798523699.0,
-    "title": "Gold price rises by Rs 2,500 per tola, silver by Rs 60 - OnlineKhabar English News",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BRTRUVEVyWUhnZlJXZmYyQVE1TVE2bGdqTHNOUVIzMlFnVll5cVczbU93UGQ2Rk5hdzhSbVVrdS16ajFLYzVDTVlSd1FpcmpiQS1JSndxemNySFFMWU5hejV2aEQxdk0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeVlISmdlTEliNVpndmlDdExiVGZ3a3NGcVFmc2Y5RjlnNVNmeUNyd1V1RHgtdGJ4UUpqZllyLUhKeU5BOEIzQlBYSy04b1Fkb1J6OU9Rdk9fa3FVeFZZaE9GTFk0cy1Ba2lYQXZn?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -11.78,
+   "dev": -11.76,
    "slope": -48.9,
    "asof": "2026-12-29"
   }
