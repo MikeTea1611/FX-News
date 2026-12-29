@@ -1,6 +1,6 @@
 {
- "asOf": "29/12/2026 18:48",
- "updatedMs": 1798544918535,
+ "asOf": "29/12/2026 19:57",
+ "updatedMs": 1798549058242,
  "context": [
   {
    "key": "fed",
@@ -406,68 +406,68 @@
  ],
  "news": [
   {
-   "timeVN": "29/12 18:20",
-   "ts": 1798543200.0,
-   "title": "Crypto Theft Doubled to a Record $10 Billion in 2026. Here Are 3 Ways to Keep Your Crypto Safe. - Nasdaq",
+   "timeVN": "29/12 19:28",
+   "ts": 1798547280.0,
+   "title": "Haleon plc Announces Transactions in Own Shares - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVlQxWjVNaU5VY2RyTWdNSGwwc3NjOGZSdTZjY0NSTm1qNFdoRjdEZXdEeEh2b29fSnVZN19zbDJMSzk5d1NRUm90VHRBMTVsRHFsZmhNTlhvaExhZklBTWh0bVZrdXo4NTlkSFdVTGxQUEVDMFdmY2Y0czdNOENIUS1fZTg?oc=5"
+  },
+  {
+   "timeVN": "29/12 19:28",
+   "ts": 1798547280.0,
+   "title": "Tuya Inc. Grants 54,000 Restricted Share Units Under 2024 Share Scheme - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZDE0djJzeVhWWHdmWHA3TThOTXAzOWM1QnIyTU84VVJRLUNpdnIxZjZtTEdRblZfcG9faFVLMkpPbGJqcG94SVc4Z0Nhd1BnelIyQ3JyNlFkRkhtTXI0M0VVaFF2QXN0eF9LOXVqTEtGUEZ3emtKVmhZMEk3c2hRUXRtREdBZFhzOTRxMFRTalRuUloxSG04ZzRQcm9KTTB5b3c?oc=5"
+  },
+  {
+   "timeVN": "29/12 19:20",
+   "ts": 1798546800.0,
+   "title": "Where Will VDC Be in 20 Years? Here's What History Suggests. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzE1cjFldmJtcDZnRnR4bDBWV2tGX0hmNndHZlYwWjJFUFdzcEJyQ3dWdFBZSVI5NkVLdXFZRXBZNTdfNXVRbXZkYzl2c24wbWFzbWR6MzE4VEYwTW9pdzRveFZQUW9ac1VnWVFFemZzX083Qjg4REFZN3ZzZWpuTTBZRng1YVhBUGZhZWVBSQ?oc=5"
+  },
+  {
+   "timeVN": "29/12 19:18",
+   "ts": 1798546680.0,
+   "title": "Vista Energy, S.A.B. de C.V. Repurchases Series A Shares - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFM4LVBsckFSV2lqOGZpRHdXN2s4OEtMRmwzZFpYRnkxLWxUa3pwRU01UTVMZDExVUtYbWd2eGhLT1JlMGQ1NHhiMGZwX0FYZlhrV2hhQTlEdmp0LWRJYkl2cE5nTkNnWTNlaDBxektQUV9ERXFnZjhDS3loOWxRTGp0NnNWUUhoRmc?oc=5"
+  },
+  {
+   "timeVN": "29/12 19:11",
+   "ts": 1798546260.0,
+   "title": "1 Unstoppable AI Stock That Could Soar by 59% in 2027, According to Wall Street - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHZXZnFVb3hRVXhSS1ptTTAwMm9xQV9OOE9GUWFULUpSYzk4NVNPcUZCQkxUMWhwVWJmZjcweGdsUHFxd3pjYnVVNWNtMUNvWXF5UllhbnIzVFEzVU5EWHBvUFBHUmpuR2VYR3BsaW9MaWFkTHBINk1qTHFQN1pON3pKUGNMaUpsM1ljTVhmVHhHOXdEZ3RKMzY2cw?oc=5"
+  },
+  {
+   "timeVN": "29/12 19:08",
+   "ts": 1798546080.0,
+   "title": "American Resources Corporation Regains Compliance with Nasdaq Listing Requirements - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWs2bzk2LWExYkUwVmw1MXhfUDhaMGIyU096eVpnYjlLelQ2T1lUaVcxM25tQ2NialJWcXI0VjMwcXc0SFE5Mk5qZFQzdFE0dGt2YjRiMnhDVWdkZm9jRW1USG1MMHk2dy1WOTk0bE9jVTlydVkyekVMOUlPbjJHT0ZIdFZudHZKWFNyRVZXcWRndC0xQ1haWmoxbjVta0JObTN6SU82MXhxWmpXVDFwTnk5Yw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEFFNlpXUTBzU25EckRGaXZuSndXYVpab0w1V0daUWRiNlJnX3FoVGd0WUgzUms0YzRGV3V3NjBUemVzZndLRWJmQW5vMzAwc1o0Q1ZUOXJqWlAyZFZWV1duQjZsdHBzdzNDODJTRWFXMUpVVmJWTXNwY2xiVW5kOFJJTmk0SmFfZi1nUEMtaHBVV2tGdjlXekVlZWJaQzhfYnV1aXQxdHg2OERxLVE?oc=5"
   },
   {
-   "timeVN": "29/12 18:19",
-   "ts": 1798543140.0,
-   "title": "Kiora Pharmaceuticals, Inc. Reports Director Resignation - Nasdaq",
+   "timeVN": "29/12 19:08",
+   "ts": 1798546080.0,
+   "title": "InterContinental Hotels Group PLC Reports Director/PDMR Shareholding Transaction for Jolyon Bulley - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaW9jRWh4eksxNWxIbUxwbGRIOXcwZGtYY1FkMGNrMXdtbFRwUWRoaUlVZkhXcG5NS2o0Q2RKNkxGWlRzWUxPQS15MF9Fb0hBbFY2ZlZDbFBFZVVHMjZrQzhBNUg1SUdVVlJfcWxVcWZpbmh3aFRjSUpuTnFCWFpYSV94bzg5dGpnRG9tVUtEQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmM0LVpqczhkUmlEM0tUZGY5Vkk2VjZmYVN1djh1aTBkOVg2QUlmME1GbkI4OWJMLUVQWDFSV0VhRUpZMDVmSjlUV2Y5TFBnRjVwYTBiUXdwb3RJZW1HcnNZNk1wVFIzekpBcWNKSjJDY1pFSEVjTHVTTlFxa20yaV9icEViRkp3Qm5IZGZyajF3RjM1RVhteHNpejBSSEZXUG5hTFdOdjROeUg0cmxTLVNQc29kWnRWWmVv?oc=5"
   },
   {
-   "timeVN": "29/12 18:19",
-   "ts": 1798543140.0,
-   "title": "AirSculpt Technologies, Inc. Enters into Settlement and General Release Agreement with Dennis Dean - Nasdaq",
+   "timeVN": "29/12 19:02",
+   "ts": 1798545720.0,
+   "title": "The \"Magnificent Seven\" Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS3l6bW5yeTI3UXB6MFBxX1ByNXQ3eXJneHpuSjBldGNidTd0MWxnWFhxZHI1M0ZkVlFaWjIzRF9DSkxXWmMtelphakNRRWdZektNOFlNbDNRYzN5ZElhZ2NZQTNwcXdhOUs0UEFiSmtMcVQxNUd6dW9OZXpmNGlDYVo4c3M1bkFCOGdvWGxPME5jcWVxV0NMX0p6MVp1RjlneTZpVDBaZzRqVWxIS0hSWlotU1FseTNjVXc?oc=5"
-  },
-  {
-   "timeVN": "29/12 18:09",
-   "ts": 1798542540.0,
-   "title": "News Corporation Files Daily Buy-Back Notifications - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXVtOWRkUWFSTFdDVTBGV2tCX0RrZnpseUlPTlZyWXpUNmptMWJYamEzc2ZEYWtFSksyME5nOHV1NnR3WUluMkxHLWczYTZiMGRKdWNuMHhtVWk1WnNRUVF1aDBpbmpZY0ZNUXhLckRiX29zN29ZeE1jTzhhWVprVm1OMEplQ181Ymhj?oc=5"
-  },
-  {
-   "timeVN": "29/12 18:07",
-   "ts": 1798542420.0,
-   "title": "The 3 Best Telecom Stocks to Buy for 2027, Whether You Want Income or Growth - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWZBWFBiZ2l0aE9NVVkxOWhnbmpXYlVaSlM2OEV5c0RRWndLUjdDazVXa0NON0RZUUt0eERMdHdFNXFwY081dXB6a3NHVUVLNW1nY2VnOUl0aEt1bmI5ODk4MXp2NVNpWEJ5NDZkR3h0Z0NhcmFnajA3YURIWXdwRUVSX3N0bEoyNFIwOEtIVTBMX0JYY2syRkstSVk?oc=5"
-  },
-  {
-   "timeVN": "29/12 18:06",
-   "ts": 1798542360.0,
-   "title": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1g5bzk0UkoyWWJGYndjQnJiSnpKNDFtaUU3TTBRY2k1X3pCOXdvMEdsZFFNR0l1bGtnQnBYeV9aQmlMclkxUElIRlAzN1B0MmNmYTNvalVGd1p4UlF2ZDFpaGVIaTFxRGhMcGxCbjd2VG5tXzQ5dkNzWlJYSjl4MXVhNlI2d1QtMVNCY29iOEZDZ0d5R0I1bUpHcmZMal9uQkM4OFJWV2R2QWc?oc=5"
-  },
-  {
-   "timeVN": "29/12 17:55",
-   "ts": 1798541700.0,
-   "title": "If I Were in My 30s, I'd Anchor My Portfolio With These 3 Dividend Stocks - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcE9IbW4teE1JV29kelRKY3pDcWR4ZDVVamVjUjA1dm9Da2o1RmJXS2pjaEJ2ZENGdVdpZTJJZ21WUlpfZ2VkSVExT3JscGpzQVMtNDl6Uzc0YUVpNjNIWEpwWnh6MDdIQ3lFQ0dTbHZpUUlOMTRaancwVW5OQXo5SF9ZaDRwbnc4YnR2anJ5bzlSVUZmbnc0MllQOA?oc=5"
-  },
-  {
-   "timeVN": "29/12 17:43",
-   "ts": 1798540980.0,
-   "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGpneXZSOHpFSll3Z3drSE9XMlQyOXl5LWl3a1BrdDlUZ251NEVSbXM0dGVlS1cxdEUwa0NxM3BrRVdzbGdUajZsb1QtNzlBYnA0cWpndDJoeE11aUVFMnR6b0xsU0dxMjlramRDTkRKSTQ0N295U1NwelRLNVM2dXFCTXlEc3NCdkhzQ3FoWV96WF9reWdnQjlVTkhzR1EzNUE3QUFkQmd0WlNiNDVWNnpLRGhFZkZQZmZF?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczVvVl9QRDBJZmM1anp0c1p5eUhOOC1JTzJUT2xvc0UyaTNzNGdGZUtKZW5qSE5FcTU3RUZlZE1ZdGEwWVpjc0RXLUFWelo0RXRLSWYybF9XS19hRjUyOGlLV2xtRFg4MEZ0bG1nelJoUGo3YkVWX3NFd1M5aVRhallaT2ZZSHBRS2hiU0RJczhFR3F4dzVoUFJtZWF6eVFOTHZPWkpNdzZLcVlVQTRFOGxaVQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.30, 1 tháng +2.2% (số ngày 29/12)",
+    "status": "Chỉ số USD 106.47, 1 tháng +2.4% (số ngày 29/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,607 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
+    "status": "Vàng 3,602 USD, lệch EMA200 ngày -12.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 29/12"
    },
    {
@@ -516,72 +516,72 @@
   ],
   "news": [
    {
+    "timeVN": "29/12 19:53",
+    "ts": 1798548812.0,
+    "title": "Gold Pares Gains as 21-Karat Price Slips Back to EGP 5,600 - Sada Elbalad English",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12ZWt6dG1WS1pRZ1F5WktFZHctaEMzV2ZaNGtRUTVib0ZWTGpWNzlZVGVQOFZVLUlUcC01dE5lZW8xb0pJcjBFdkRFaUJrQmhsVm5MWGtic1pJVHV2aUxJU0ZtS3VEYTZSWEZpenFnOFV6dWJfTml2TnlwbW9kRW8?oc=5"
+   },
+   {
+    "timeVN": "29/12 19:38",
+    "ts": 1798547892.0,
+    "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels - Livemint",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRF9SUGh3YkJpZDhlWkZHemIzQTkxc2p4ZHRGbGNSclVVQkdwakV6X3R2V3VuNEtaWnNPSTFMOVhXTXRGam5WenVyUXRzYkNja3UwbjVzSUR5UHhUSDJJY1g4dW15ajdQZDdkbm40a0FfbWxPSVA1YnpPSGZMaFk1d2NCT0NtTnFBWDlXYUdzZGFQT1V6aExoaXhJQldycW8zVzZtTjhuUTA3ajE1YXByMExrXzktUk1VYlgwOHVGdDNYTmMya2ZIWHdfcDVWeHFsaTJoV2JaMENVLWp2a2tRcEY1LW5fRmdGU09FWEhnMUExT1prbFBodC1HV0FwekNvVVU5S1V2S1lKNlpn0gGSAkFVX3lxTE50Z3RxaDVaVVhEemkwYjNPQ2JhejJwLUZ3dmlJRWhuR1FIUUdMOVE5T3U2REgxemdxMzFBWl9xd3dPVk5Oa2dzSHVBejlNYXJZemFwSE1WWEx2MHJ2STlEbGlxSEw0bldaVGZ6X3FTd0tnMXhsYmMxa0xERGVaUkdnNmpLMnI2VEdKSjhUcjdJeG44eWM0OHp4eS1PVDVrbE80TC1iSmt6Y3pCQ2Y4cndRbnA1LTdPRl9pNS1FZTRTU0Z6SjVCcEZycUxLUWdSNlNOZFNUcmpiaHJlQVFvS0VBdGoweDVRTUx1QzdTSzI1N3FDMWJUS2lZV01xNmFzNEs3c3VYZElYUlEzd1g2Q0x4RXc?oc=5"
+   },
+   {
+    "timeVN": "29/12 19:37",
+    "ts": 1798547850.0,
+    "title": "Press Release - Mining.com",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqMjNTLUJScVVyUnNWT3dWdGJrLVVLaUxHd3RXNGlhc3Y0RnZtaElUak1uZG1qYXAxSjJMak1NeHczWWZKYkt6dUlEcWVQOTl6d3k4dXlIR296cGc4dGQ3UkRJc3Zqc1NMVHQ1TzM0Z1pKZw?oc=5"
+   },
+   {
+    "timeVN": "29/12 19:36",
+    "ts": 1798547764.0,
+    "title": "Gold price outlook: Technical indicators signal recovery towards $3,825 in 2027; key levels investors should watch - Livemint",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUnBMTXE2Ty13TzFPR19NYnRXOC1DTmkzOU9tYVV5ZjNQS1J5Vk1NWE0tSVAzS0U1NkxzSlU2WEszVGxkYmE5TEticUtPYXZSc0RkaU5pMXExMmpvMmhpd2Y5aWthdEdCb2t4c0Vsa3JSandjMFA1cUNZTUpHeXBMei1lV0dZd0hqYmFHWnBtLWxvZzNyY0o1R2tTTjJURnNfaDBjUGVBdDRkRlM3SmdPX25tSzJsWEdBSkJZUV9ZakN5OGt2Sm1keGNVRHZETER3bnlVU1ZYb3p6Q0VsWTBUQlRhbFkxSU9ybFAwRmpHVExmdGI0Si1GeFNqVlRwd2RpRndleFdxUUs1M2vSAZACQVVfeXFMTXZTT1FfOGs1Q3dld3pWRnhvSDJwdlNyT1BZLUVtLXdOU0NWZjFvUl9NbXl3UTNhYW5maWpFZEpXZzhfemtvTktpc2dtZTlkOFIzUFd0MUlWR0dBYUNaeXkxMmdxZWxCWE1lUklxb1ppZHFiUUZBRllESDFiSnVnejRVUUpsbWY1NTB2bW1ndjZIOFpnWktTOW53XzVaZDlmbEEyRERiMTUxZ2dDa1pJM01WV1l4RUFtd2ZYMXpDeXUtT2pTWFVCYnZvSk1sOFM2anpwN3RLamRMTTNlWDBPbVUtUUlyTjVNa0Q0MnZCV1h1bDhIc19aUF83NGg4VzRvbEtfU1c4SmlQZ0RialIzV18?oc=5"
+   },
+   {
+    "timeVN": "29/12 19:17",
+    "ts": 1798546663.0,
+    "title": "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in - Livemint",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYXI5MWZESllOTUU3Mmx5NGo3VkRpWkt0ZEZUOENPM1JCY1BMeEtvRlhDTzhFZGdna3NxeE1maDFYVFlod3IwaWtjaE1WRDJFc3lrVVpCdzZDSUx2UGtXUzBXQzh3aXhSZHdaYV96UVRQWEdBamNnR3ZBVGdJbjNtM1p5TGhST29qeFMweVVVV3dQN2VEazBpbFVXNHFrbHZpbmxyYnVoYmQ5MzJyMTFSQWs3LVJ4X3JaY1p1MzIxdHYzVWhNV0tYRnZnNlFBcHRpM24wVWloY0lFa1ZXelRjU2FLaVJXWkgxUjlqUXZuQjZNci03X1pLQlBtVTNZYXhoN2Vvb3ZMUdIBjAJBVV95cUxPNW5QV1ZVcFNrSHB5OVRGUU15VzZIWVNLeHptVWR6R25FYjVtU1o1R3RieW9PdjR6Y084NXNkbmMyYlFkMEVQMHZSV21naEhOVUVfUzZNdXl4cnVvTHNWUFJxWU50VmtMaXRvYmxidVZJSlQyRXhXNk5rV0NiODlMV2ZfM0R3TjZSVlJxWTYyREdDWi02YkFEZ1lsMWV6TGdnTlFPdHp2emszOXpEcnBuWjM4WmN6UmIxbWxjYTVRaFRVTkVPWGZwZkdnWlVydFVhT3dDZzNmSEJTZi03THJXZHNUT0tIRXB2TzUwS1VQOHNxb2JBSkhxZjdzSDgxYllCam1ZTHgwR3A2emRt?oc=5"
+   },
+   {
+    "timeVN": "29/12 18:55",
+    "ts": 1798545309.0,
+    "title": "Uzbekistan Gold Production Target Set at 175 Metric Tons for 2030 - The Times Of Central Asia",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hejVYYjVjUEsyTVBJdk5OT0ZnaC1WOHVaVk9PRGlXb3lHQ01mNkFuZGNURHZNeDlJcGRSZHJ5OFRPQmZMd3JmXzE1SDhWeGFYUU9ZcnhZV2pmRFR4NDlIVlZn?oc=5"
+   },
+   {
+    "timeVN": "29/12 18:54",
+    "ts": 1798545299.0,
+    "title": "Silver Bounces Back, Premiums Unchanged - Gainesville Coins, LLC",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BTnhrX2pLN1hJOXdlZmNISTFJRVl4bm9tTFJ4Mm5RWHh3R3ZTVTJzX0dMekpnTzczMlhScUV6bjlPd2k0YlQyWG50a091NUt3aDBUT2hiWWFPMTAxZ0lTZXFzQ0gwVHpXVTUybUN6TkliQ1FPTkNkSVFvR19ZZjQ?oc=5"
+   },
+   {
     "timeVN": "29/12 18:41",
     "ts": 1798544480.0,
     "title": "Gold Prices Slide as US-Cuba Strike Triggers Global Market Uncertainty - ChemAnalyst",
     "impact": -1,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlJ5cXFWSzlCUDJNZTVoRXhlQmNfZ1VSVmt3TDU5SlBVMjhuMlVWc3FuQlVWaEJkRjNFQjZrNlVHQmREVEw2MXUzaFROdTFHVmFrRFgtOENOX2RydWppOHdhZHVjam5YNGhzZHQxSHlCUmRKbjBkbmZPRUZSOW1Bd0gtU0o4RzlkYThLZVBZTVI4ems3aFZLaTFGb1FONzQyQ2w1d1lLeVJPS1pBVTk4dzZFTkhRcUZw?oc=5"
-   },
-   {
-    "timeVN": "29/12 18:24",
-    "ts": 1798543450.0,
-    "title": "Press Release - Mining.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZFkxajItWDFZZUJxc0o3dHhRY1JpdTQ0eEdhVzBuYktWWkU5LWdVZ0psYjhRbGdZdUlxMlBTR2l6ejU1OEN1SENhZnJYdEtTZV9ZTlNQYXUwZUQzNWJwc2VfWlZjYk5DVmNGbnY2Y2VZQQ?oc=5"
-   },
-   {
-    "timeVN": "29/12 17:58",
-    "ts": 1798541909.0,
-    "title": "Gold price today: Why is bullion rising ahead of Fed minutes? - Invezz",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZnM0THpBeWxfcHBPR2ZZLVdWdzU4dnprbWtpNE0tMUtGMXA3algzUmc4SUdmd25ITkFOUnBIWVgza0xrTTVYX3ZlNmhXeGRVOGgyVkp6S19jTzlqSUJVeXF4dkNRYXNBS0Q2a2dEZkxFWkVYMmI4MTRwS08xM0ZDTGZwTTBuZFJTUlRnaF9abTZqaWdGUFVzTG5uV2tOV1dmakJz?oc=5"
-   },
-   {
-    "timeVN": "29/12 17:57",
-    "ts": 1798541869.0,
-    "title": "Gold Prices Under Pressure: Emkay Pegs MCX Support At Rs 1,23,200. More Downside Ahead? - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdG5scEQ1MXVEQ2JYcUZIcEQteER4N0VuU0RwU3pDQ0VLT2hjZ25GNnhOcDFGT290ZzhidFhYOGlaMkJ2ckpObG5DdzdFV1ljY04yUjhsc1pWLWxnVlB1TEplb2ZrM09IX21tWU8xdkc3Z2RzTGFqTHB2QkgzRUtvOUkzS2ctd3RWTnI3clh3SjBELUMxREZlajM0aTVqOUFiQlZqTGxJNjNwNnVybVBWSk0xV3V5U1JnQWtxMkdkcHJ2azRlUHlF0gHPAUFVX3lxTE1zS3FuLUZoQ1dvS29KQnVTRnROdmx0R1BObVUyTXVvWVpYS2FMV3ZZQVpoOWJydDYtWmtsT3M2MXg2bVZmLU5EVlpPSUhQWEhWQzA2SlBZbzNKWTNuSjBDX3FnQjZRMXpNR3VEdkNrZXVIWnJ6ZWUyRjJsbDZYZGFmSjVyT200ZThUQ3AtdGpEakJhbFdDc0Y5VXlSdkVoRldBbEMwRy1YbXJrSUVFbmhYYUlJaFNRYVBlYmxRSnBHVE53ZUl0WEVVX2xaR1JDZw?oc=5"
-   },
-   {
-    "timeVN": "29/12 17:46",
-    "ts": 1798541186.0,
-    "title": "Gold price in India vs global markets: Why Indian investors lost less | Explained - Livemint",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS0Y3cXd2RFhKT29ZUFlHdFl2SktDTUUwMUppckZGZDNBWTFvN0o3Z01SVjluUG41ZFNJZ3hOcDBHZjlnNzJLQ2xHOEozZ0JXOUxLNTk3RjhKbnNuMlNELXA0S2RsNFNOOVo5Z2h6TVBCMEhPODJ3Q3dxa1g5cWU4cTJmNS1JUUF5bXR3ZFlQNy1QRGdveHZCT3hXUzJxSlBBclczLTFGdTlaNk80WVdvM3ZnWV9qUnQxNndRODZ5QXpXNUd6TnZlUjdpekVjdm43bFhDMngyZ2FoTEZWTkxz?oc=5"
-   },
-   {
-    "timeVN": "29/12 17:43",
-    "ts": 1798540998.0,
-    "title": "Gold ticks higher with market focus on Fed minutes - Reuters",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5"
-   },
-   {
-    "timeVN": "29/12 17:36",
-    "ts": 1798540616.0,
-    "title": "South Africa’s Rand Hits Record Correlation With Gold Prices - Bloomberg",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5"
-   },
-   {
-    "timeVN": "29/12 17:34",
-    "ts": 1798540489.0,
-    "title": "Gold Prices In Freefall? Emkay Warns Of More Downside As Dollar, Fed Turn Against Bullion - NDTV Profit",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlBocXNfdXlReGdqT2x6c1dCMlV2NS1lQUNCTmJSdWk1RHFHcHE4R0pTRzloVnBhelRUdkFHSVdaZDh1Yk5qbzRmem5aX2V2aWNuTW5OT3NXc2RmUXhFaTRuVDgtUEp1MFhRb21uNk5FMlN6ODBjaVNqX2JIci0tbkVhUV9DOXFneERFYmY1VXdRY3Y0NzlVaElfaVc3YkdVUmVjcHlwZl9xbW54ZW9haXRVVnNDRzVOMjBOOHlkZWUxRU1VbXZvVXBPNNIB0wFBVV95cUxNTU1faUM0QXJjcDkwUVhDQWhtVV9hX1RCdGU3LTA3dEhYOHZBNEhlVUJhMEtHWEM5dm05aW16eUNXbU9iUFhsdEdwWHlNRFl6SjROdmRHN0VCcktjdDlMTUxpX3ZYWVRfWUxYbjJpVTdRZzhDczY4T0Q4REhGZGMzTDlTU3Q0WW5NbG5MWVJqdWZNVDZJQ1BYNlB4RXpNVmtRYm5Eb3QydFhzd1djUkpBWTIyYnB2YmNhNkV2ZFl3UmdLcU5XZzNkVWZOd3d5alBjLUgw?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.39,
+   "dev": -12.52,
    "slope": -49.2,
    "asof": "2026-12-29"
   }
