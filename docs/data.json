@@ -1,6 +1,6 @@
 {
- "asOf": "30/12/2026 12:56",
- "updatedMs": 1798610168928,
+ "asOf": "30/12/2026 14:08",
+ "updatedMs": 1798614486922,
  "context": [
   {
    "key": "fed",
@@ -406,12 +406,52 @@
  ],
  "news": [
   {
+   "timeVN": "30/12 13:20",
+   "ts": 1798611600.0,
+   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV24xakN4TmJKNXplVnpOSW80TTJudTJZc2ZLX0ZqdDR3c1pKTHFUZDZLYXFXU2FJdUxoa0hOeGJLRGRhQnJxa3lnS3Q5UzhqbnlCck9SZjVLcU14ajNGazBZMldheEFzUnJ1bXB5OEx3ampodVhBTEpRUURKeC1pX3NLREFFc3VLTEl0dUpTNXYwQkt3SXNlYTRrMmlBNnc?oc=5"
+  },
+  {
+   "timeVN": "30/12 13:17",
+   "ts": 1798611420.0,
+   "title": "Cotton Falls on Tuesday, with Outside Pressure - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LMW5EWW5KVXFkSTJIdVVReV83ZmZDT21LSkpKS3JhbWJBN3MyZE44c0hEcE9iX0pIUjhDMThycUI4eTNGTzZxaF9MUDBCUm1oSlJsd18zWS1nMjk0empOOEtGSFhrQVdiRDhSWG9FNlM5b01rQTJ5bg?oc=5"
+  },
+  {
+   "timeVN": "30/12 13:14",
+   "ts": 1798611240.0,
+   "title": "3 Key Takeaways Investors Should Know About Hertz Stock - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFhmN2g2UEtIaVl5TzhteGVyUWJ6cjZxd2k0X1NSODVMNWpCcGgzeVhKSXZBdVlEdUZyOWRacThleE1hY2FacFBZV3Q5aDFSbkxlZU5xaFFfaWwwVDRLR21PemtNejRzX3NvbjRNMkxxU0UxNG5GX2lkTUdaYVZlQXlqc3RDZlBZaTFxWDgzUmw?oc=5"
+  },
+  {
+   "timeVN": "30/12 12:50",
+   "ts": 1798609800.0,
+   "title": "2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM196cGdLUHZjWEowcGZqOXBQRktVSjFDMElUTnk1SUFOWGxXd25kRjV5QS0zS1RpajE3TmxKcFdlRDV1VHpzaUpTRFVJOER5SndvVVNyV0Z1YW0wWGpoZWt1c0tFeDk3Q2V3clVUQ213ak4xMk9rcVhTSUlNQnNDcU1GWHdobl8zaU9QX0VoWXVFQnlaOWc?oc=5"
+  },
+  {
    "timeVN": "30/12 12:42",
    "ts": 1798609320.0,
    "title": "European Shares Likely To Open Higher Ahead Of Fed Minutes - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1E0Rl9QbE1iRzdnTmwtZlUxMFBweTRMRmFPaVNhTVFQTjVNaEJoNF9ZTVR0YzJYTmVWRHJLdE9fdjlRS1RTZGdFaWhNUTNQWjM2VGVzeDFUQ0tYS3RveFNiQnIzbEhwWUNEb2RaN2NKT2Y0M1RmMzJEa241WDQtd3NjVDBlamg2dEFURQ?oc=5"
+  },
+  {
+   "timeVN": "30/12 12:20",
+   "ts": 1798608000.0,
+   "title": "5 Stocks I Like More Than Nvidia for 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSeVdWdjhnVlZtX0hUY2VMRVg0bFVYRElUNFNtZTNaX2NuSmZIV2tpM0JJSHFXSnhTTWFsZTR5aFlEOXdheGV2bE8tOFJpTjlFWXVzRXo0aFdzLUVCNW83czB1ZEFvSEhDZ0lR?oc=5"
   },
   {
    "timeVN": "30/12 11:28",
@@ -422,52 +462,12 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlU5VWhjT25mcncwVDI1RHpZeEQ4QmJPY2xKeU83a2lrLS1mQWpMdUlFV0FqV2pUaGFXV0p2SjdmNDlWcFRVZThLSGRGU3FwckJkVUU5cmJxdjNIaUxqMENmbmpsclZuQTl4XzVoQTQ3dkdFcjFRZHB0djZ1WkRpRk1PZFRic1h6LUFnVTd2dGljbXZNbll2SXo2NF8?oc=5"
   },
   {
-   "timeVN": "30/12 10:05",
-   "ts": 1798599900.0,
-   "title": "Matador Resources: 3 Things Investors Need to Know - Nasdaq",
+   "timeVN": "30/12 10:11",
+   "ts": 1798600260.0,
+   "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYVZhTlRpdmp1Q1h3QmdrZG1QRlNIcnJLaU1Ec0l1R3p1S3YzN0gzem9qYkxQZ01iTkhScmRpcG54ZDFiSG9aRFFLcTJXSWxxQXNrZy1jekNzNzF0VklrbXA0OEZ2ZUh0VjJ6OVFFRHhuZ0hOZGdzcmM4QlZvQ3JvWURPVXg?oc=5"
-  },
-  {
-   "timeVN": "30/12 10:03",
-   "ts": 1798599780.0,
-   "title": "Asian Shares Mixed As Tech Stocks Fall On AI Worries - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHBMNmpIUG9Ja2xNRlh1aFk0RTlBaUhjWnEyUk5UX0M1MENiUHBmVDJET2VDWVg4TjF5ejBWV0lmendZbGZ0WUR4Ujc0WXJKQzUxUXdIdGZpSU94LUlOejNaQjhZNTZqWVRRNUFSQXZLZ0twWk9pd1JDQUlzUk5hc3FkSGs?oc=5"
-  },
-  {
-   "timeVN": "30/12 09:55",
-   "ts": 1798599300.0,
-   "title": "3 Takeaways From Everus Construction's Latest Earnings Call - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUVlSDYtakMyaGZVbC1KMGFCVGIwczRaTzdacUVBNUpURXgwUldPNF9faVRnWE90R3FNbjAwQU9zVzB2OGFzREV5Z2JMbzN3M04tcHVabFp5dmIzb2lkeVhHQk52VnhYM05VQ2RTRmVNdVJ3U0VnV1RESEZtVnhISFVsVWRsdnBUTlVma1h3?oc=5"
-  },
-  {
-   "timeVN": "30/12 09:46",
-   "ts": 1798598760.0,
-   "title": "Q3 Earnings Notes For VolitionRx Investors - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4aWFMUE9UdTlOUjBuRmd2QzgtcVo1cFNWUW12d3FtRU5mV2I1Yl9KZzdnNXcxNDB2R3VLMVd5Q2EwLTN3bExybXpCVmc2SDR4TVZ1X3F4WHA4WUk3SlcxMnpNUktMdUczV1Q1ZENUT2VNVGs3QWI5eC1B?oc=5"
-  },
-  {
-   "timeVN": "30/12 09:36",
-   "ts": 1798598160.0,
-   "title": "3 Earnings Notes from SM Energy's Q3 Report - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuR2dyajcwMjJ5cUwxN2gtWXpWWE5xdGpKcURfWWM4SkVhdUVfWFEyRXVFck9veHBjRjJNNFE4RlYtUWFvOUtpei0zZEtxU3ZQam0zcEpjTjlYZTlUUUhLeUQ5WHczLUNLRi1HSXJ1ZGU5SVRUSEVqcw?oc=5"
-  },
-  {
-   "timeVN": "30/12 09:04",
-   "ts": 1798596240.0,
-   "title": "Thai Stock Market May Open In The Red On Wednesday - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5eUNCMXBFZXBic0hUVXR6V3J5UFV3dW91WWVTbGdxeXpvaWZnX1dXZVFOLUY2c1F0dmxrTDlTSUZTRDJmSkI4TlNmdlh3b0lOaE5PU0Y1VmJ1R0dJV0IxNEVUSzFWbjB5a1hfcWttaDdBNDJibVVBRHdER2VvMFk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHlnLTcwWkpiUmFzZlktTDFnNUNMWXNCZkI3NE96c2ZOeklTQkRpaC01a3J5NVFxQUFaYlpxOGdGYTZGVDA5c1MtTHlaSEljSUFjMnF0dlJqWUotbzZtRDFhOGRGTTY0TU04bW5ONzBETndVVHRycFVYYkNmaU41OVQzUlMtcmRWWndQY1dIQk50dw?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.76, 1 tháng +2.3% (số ngày 30/12)",
+    "status": "Chỉ số USD 106.80, 1 tháng +2.3% (số ngày 30/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,577 USD, lệch EMA200 ngày -13.0%, EMA dốc xuống",
+    "status": "Vàng 3,578 USD, lệch EMA200 ngày -13.0%, EMA dốc xuống",
     "why": "Giá đóng cửa 30/12"
    },
    {
@@ -581,7 +581,7 @@
    }
   ],
   "trendInfo": {
-   "dev": -13.0,
+   "dev": -12.99,
    "slope": -50.7,
    "asof": "2026-12-30"
   }
@@ -1358,7 +1358,9 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news('gold+price',): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
