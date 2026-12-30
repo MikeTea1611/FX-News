@@ -1,6 +1,6 @@
 {
- "asOf": "30/12/2026 09:54",
- "updatedMs": 1798599267581,
+ "asOf": "30/12/2026 10:55",
+ "updatedMs": 1798602958395,
  "context": [
   {
    "key": "fed",
@@ -406,12 +406,44 @@
  ],
  "news": [
   {
-   "timeVN": "30/12 09:33",
-   "ts": 1798597980.0,
-   "title": "Indian Shares Set For Steady Open As Oil Prices Slip On Surprise Inventory Build - Nasdaq",
-   "impact": 1,
+   "timeVN": "30/12 10:05",
+   "ts": 1798599900.0,
+   "title": "Matador Resources: 3 Things Investors Need to Know - Nasdaq",
+   "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVc3RFFjUXdoYW85d051aHcxUDFyOWJXeHZPWWVyZ1JlMFE3TzVVcERTNzg0SzhJeG9lNkVKbDV0UkVQbjdFcVd6WDRhbDVsb3hmRzg2MVZweU50U2ZQMU13Nk5HNGMwSGJKdXNpN0hiVHdoNzB0ZDg1bTc5YlREUi0tS3ZwNTJFSEpZak56eC1OaDh3ZzhSV0xyV1hkWENKR2pEWg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYVZhTlRpdmp1Q1h3QmdrZG1QRlNIcnJLaU1Ec0l1R3p1S3YzN0gzem9qYkxQZ01iTkhScmRpcG54ZDFiSG9aRFFLcTJXSWxxQXNrZy1jekNzNzF0VklrbXA0OEZ2ZUh0VjJ6OVFFRHhuZ0hOZGdzcmM4QlZvQ3JvWURPVXg?oc=5"
+  },
+  {
+   "timeVN": "30/12 10:03",
+   "ts": 1798599780.0,
+   "title": "Asian Shares Mixed As Tech Stocks Fall On AI Worries - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHBMNmpIUG9Ja2xNRlh1aFk0RTlBaUhjWnEyUk5UX0M1MENiUHBmVDJET2VDWVg4TjF5ejBWV0lmendZbGZ0WUR4Ujc0WXJKQzUxUXdIdGZpSU94LUlOejNaQjhZNTZqWVRRNUFSQXZLZ0twWk9pd1JDQUlzUk5hc3FkSGs?oc=5"
+  },
+  {
+   "timeVN": "30/12 09:55",
+   "ts": 1798599300.0,
+   "title": "3 Takeaways From Everus Construction's Latest Earnings Call - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUVlSDYtakMyaGZVbC1KMGFCVGIwczRaTzdacUVBNUpURXgwUldPNF9faVRnWE90R3FNbjAwQU9zVzB2OGFzREV5Z2JMbzN3M04tcHVabFp5dmIzb2lkeVhHQk52VnhYM05VQ2RTRmVNdVJ3U0VnV1RESEZtVnhISFVsVWRsdnBUTlVma1h3?oc=5"
+  },
+  {
+   "timeVN": "30/12 09:46",
+   "ts": 1798598760.0,
+   "title": "Q3 Earnings Notes For VolitionRx Investors - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4aWFMUE9UdTlOUjBuRmd2QzgtcVo1cFNWUW12d3FtRU5mV2I1Yl9KZzdnNXcxNDB2R3VLMVd5Q2EwLTN3bExybXpCVmc2SDR4TVZ1X3F4WHA4WUk3SlcxMnpNUktMdUczV1Q1ZENUT2VNVGs3QWI5eC1B?oc=5"
+  },
+  {
+   "timeVN": "30/12 09:36",
+   "ts": 1798598160.0,
+   "title": "3 Earnings Notes from SM Energy's Q3 Report - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuR2dyajcwMjJ5cUwxN2gtWXpWWE5xdGpKcURfWWM4SkVhdUVfWFEyRXVFck9veHBjRjJNNFE4RlYtUWFvOUtpei0zZEtxU3ZQam0zcEpjTjlYZTlUUUhLeUQ5WHczLUNLRi1HSXJ1ZGU5SVRUSEVqcw?oc=5"
   },
   {
    "timeVN": "30/12 09:04",
@@ -436,38 +468,6 @@
    "impact": -1,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LMW5EWW5KVXFkSTJIdVVReV83ZmZDT21LSkpKS3JhbWJBN3MyZE44c0hEcE9iX0pIUjhDMThycUI4eTNGTzZxaF9MUDBCUm1oSlJsd18zWS1nMjk0empOOEtGSFhrQVdiRDhSWG9FNlM5b01rQTJ5bg?oc=5"
-  },
-  {
-   "timeVN": "30/12 08:00",
-   "ts": 1798592400.0,
-   "title": "Corn Posts Tuesday Rebound - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZY09aTnE3eE5UbUhTbVdiNVJ4VVpiWnFueDlzZXRWYm1oclFmckNGM1hpU24xR21JWkozaWZNc2lVRjhOa29pMmExQTJJRmJoMzRNUFlmT213X1hDdFYzRXBTNkZBNEkwd3c?oc=5"
-  },
-  {
-   "timeVN": "30/12 08:00",
-   "ts": 1798592400.0,
-   "title": "Soybeans Hold Tuesday Gains After Reported Chinese Buying - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVF9aNFVPV1ZndlNscEx1d0V1MlBnRk03MDhZZlBONXR3a2R5dldBbW5iX1pKUWJaQ0tUUThMZWhJRmVuQUh4VEtlQnVhUm9vUmlYSmRnMWs4ODZMZDljSTdXVmp5enVzTmluaEVpNmNkX0dpQUdEY1FyRFhVQ2E0RmI0RzgwVUZiUWRSLXpoQmoyR1U?oc=5"
-  },
-  {
-   "timeVN": "30/12 07:54",
-   "ts": 1798592040.0,
-   "title": "Hogs Fade Lower on Tuesday - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15TXZMZ2NEYnhjUmVsemFNUTJCUEFHTFQ0TlVTaWUzV0p5MTBwdW13bi16UEsyd0ZuU0sxM1lCSVFSeUJDSDdRd0EwelpXZW1jS0Jwcl9EUmtrWE05ak5BS1Q1UmxDQQ?oc=5"
-  },
-  {
-   "timeVN": "30/12 07:54",
-   "ts": 1798592040.0,
-   "title": "Cattle Face Tuesday Pressure, as Feeders Lead the Losses - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUER4NUItTkotX1FVSUNUVkJ6T0QxU2dpeE8wUXNDY3lCa05fd0d4dEZWWDBLeXRtTWJPTUN1WmhsSjVzQTVETW9McEJwNUh0VVUtbDRMNWdSMFJGcEhfMTB6X0stRS0yMmVldHpyaXJSWmhzNkhHbjRUN2psb2wwUFBNSzl5aFE?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.78, 1 tháng +2.3% (số ngày 30/12)",
+    "status": "Chỉ số USD 106.83, 1 tháng +2.3% (số ngày 30/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,559 USD, lệch EMA200 ngày -13.4%, EMA dốc xuống",
+    "status": "Vàng 3,560 USD, lệch EMA200 ngày -13.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 30/12"
    },
    {
@@ -515,6 +515,46 @@
    }
   ],
   "news": [
+   {
+    "timeVN": "30/12 10:34",
+    "ts": 1798601672.0,
+    "title": "Gold Rates Today, December 30: Coin Vs Jewellery Prices Vs Gold Bar In Hyderabad, Bengaluru, Chennai, Mumbai, Pune, Delhi And Kochi - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMm84dGdqVWFSd1kwOW02RXBhWWg0aWlyWVgtenhnWFU3OEJGYnV0OGdacy1TZXByVEtGdWNubXhWNTZTOEhwdTFWSFNjbEk0R0RMa1VkMlZ1NEN0U2FQcWg0bUFGbWVSZXY5cHV4WXgwOHFWOHozTkxMNHlsU2szYWtrOENkSUQtd04zNEJiNDg3eVl6andTdUFTSVd0OE5MdlNfS192U25TdTY2WVVRTTNHd1JNRUpQVWRqekFiNnI2STQ3dkRwRUV5eHNUczY4Mkh0VWIxUHZCWGpVV1RHcUdWM1Brekh4NEp3aDJnOGx5U3VFR3V4ZHhTSljSAYQCQVVfeXFMTzFENVhtYVVuNlRidm1yaHZMa2JMMDJycFlfV0MzTkE1M0toUWtvNG5vYU1GazB6X3pNOHkwZmlGVjk0OENhNHgzSms1anc3NzA0ZTlYcFFYZnRtZEJRbWhxZHNDRE1SNklwR0t1VkVXckdfTnlfdDU0T0JTVnlUS0RuM3JGLUJlNGdvYV9DSklxdy1rR3ZqLTZFSk5GS1VPdnNDdmZUTGhZamNmb2FxSHU3NUtKOER5WWVSRndFQjRXWE1hSHZ5NG1FR29vdG1FTElUeWtJVDc0WlpLYVVCcGJ0a3FIanR6Q3JPeEFvbjBVc0x5S2Q1TkdDaWNwX0pyWXZsMHo?oc=5"
+   },
+   {
+    "timeVN": "30/12 10:31",
+    "ts": 1798601501.0,
+    "title": "Gold-silver ratio jumps from 45 to 87 in 2026: Why it matters; how should investors interpret shift with 2027 forecast? - Livemint",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQY29wbG9CTzQybzJKRVAxRi05ZGY3Z3RfLWI2dlp2LUo0b0hNdHJobXN6T2lpOTJpc0pNNWlkcjhNSGlKTU1DeW5Ed2xYNnBoY3JHUVE5WXJ6MU1SNk9uU1lHblB5MUFjRF9yWklPQVROb3JWTUx0RHRQd2dfc2hxRGtMNnJ3WnJEQmtGakFKcVctZVVEQjg5QXROV010V19uQjR3bmxaemtJYnl6WkFCN0liektTdlJKckVkak1zYnA1QU5xcXdCY2ZRZlJaSUlZNHB2OTNvOVVJRGt3UlcwRllRQmNLdEt3YnBScWZiV0g3enF4UlhkTE1tZndyMHBpRDQ5QVB1R1lLZnZ5dDZfTtIBlgJBVV95cUxQLWdnc1NFd25wU0IwMTJOaUxhVzBlMnVCMk42eHp3eG5kYWdWaC1uOVhCQzlfNFhIZDVfSFVsRzlUcDIxWHZnZ2V6ZTRwekh0TVpNcDQyX1hHczNfY1ZwR2tLbmpqNVlxb3pDdnRKc2VVRFpuczhpVk5mVERhalREc0pxZURZelM4a1FZNE5GMUVTSWFOQURhLTltXzNROFZJM2RuQ21SZl9zSXE4T2dvekp5RlpxYjBHMENYRkxTRVFiYXBfcEdMNFRpbHE3S3VwVEJmT2lSTWtmUjhTcWZ6NkFtcHEyNkczcS10bXVwZW1IRjJkYmozS1pJRFRrYk00c1NvMkJNdHR2TWx4OTNEbU53elE5QQ?oc=5"
+   },
+   {
+    "timeVN": "30/12 10:27",
+    "ts": 1798601243.0,
+    "title": "#2026InReview: How jewellers navigated record gold prices and shifting consumer priorities - Exchange4Media",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOME9kSkJkak1XTUxiODFScVd1Tm9ZVlptNWRPb1ByT2FJZzVtX053QlBQT0dMb2hTdDd2dmpLWHJiQWtwRGx6QzhyTHpCUTNtNU5OOGtzeTR5eXZROU5sc1FhY3FmTFdheDFOR05MQnhGVDdtZXM0ckQ4cGI1R3RlV3ZxOFBCLVVtYkJCZlNCQ1kzMmJpN2dJVFRNeFpPUC1OZXpVYUhRUkhDdHhyRTUzQjNfZHp6N1lWdEJ4enVhRGVmM2VWYUUwT3lPOVJVUkZscGd6WVA5WmNqS21fUk5V?oc=5"
+   },
+   {
+    "timeVN": "30/12 10:17",
+    "ts": 1798600674.0,
+    "title": "Gold and silver prices in India on December 30, 2026: Check city-wise rates - Mathrubhumi English",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTzVzOFZDbE50YlQ3YTNBYUpqbkNqandmQ0dZZWFhZzJyOTllQVlsM1R2T2VCNXY0TkxER09mOXBFYXBXaTVSOWQ4TnhuSUtYOTZXNk1rZG9nb3ctSnpwM2VCc1R5WUNpclRsa0ZUcU1FdkVhU295OXRlSE03VHdZcVNsamNvV2JhMi0zSWdKZFFzSkEtc0NzMl9oZ1lTTDlTOU1rci04dHdiV3dxYmJ5bmROOTHSAboBQVVfeXFMUDctUWgwbG9wYjRFUU5FblhlZUxoYnl1dk9fUzNkeEhvbVJEaHFzRVAyUXRsaVdRVjYwRW9NMzN4TWdoZVFocjNEMVU4cFpSczFWd2NQcUZQcnhYR0R2bzkxMEtLUFdLQ0c2VUJQaUMzX0dtWGVWSXB4UXRxWkpaQVVvTEFXdnp5aVhLa2dCTVBrMEVLaXFETWIwSFVEbDJnS1pWa1ZES0Jib2dKZDVKVTRueDJfRC1sTHpR?oc=5"
+   },
+   {
+    "timeVN": "30/12 10:17",
+    "ts": 1798600664.0,
+    "title": "Gold Rate Today In Tirupati, Vizag On December 30: Check 22K, 24K, 18K Gold Prices In Andhra Cities - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSGhCWTZFUFFaNS1QYTdEaXhNdW5MTVZ3elBSalVlWm93SURCS1pOY3hqaHczRzF3UzJSeHl3QVZLc3dkZzBaNEw3bnppRjB0RlJfR1lRd3BZb0YteE5ZNF90ZkY0LTVsTDBCUWRLUlpZQmV3OXV0UWl3c0g1dlpCcmNQYkZDaVpKeGZxUE5CMkpkR29abjlZU1ZPWXBsQjRhVWljYjMzXzRlbmxkWGdIdTFSdzN0cHdMU2N4c2JiX1MxREN1Nl80MWhERDlwNUFFeVk3LXNB0gHeAUFVX3lxTE9oVVNMZHR3Nk5SbnZyT3p0dGxTajZ3Y19JdnM1TGVUWjJhaklyeUNBZGtkbGd4eFBMT0VjWTQ3YVFxQ2taQ21uWGVtemdYZ296dzk1UXctd2NFVXRlQ196cFZVWW9jTHZ0VFJyeFowM0hTX3YxZ2FwaC1nUEVSTHROZV8xQzl4ZGI2eEJGTzl2VUJqclRoZWZhU0JsY1pqZkg5TmhUdEtrQWNnN3FFOHdGaDFDVFpfektjUS1NTllqbUVSZ3VuT1hKRl85aVk0Yi16QlNZZjl2dXhYcEJpUQ?oc=5"
+   },
    {
     "timeVN": "30/12 09:45",
     "ts": 1798598758.0,
@@ -538,50 +578,10 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0c2dlotM1RRUmpGc2FKaVFpeVcxODdFUFBIUndCekpHS25Bd3p5ZTkzbTg0c0tVb1RMNWw5VVIwbEJCQ1NNN3paU3ZwUGNJbGNPbTFUeE8wTG1KTEIzUXJkWFNXdWljN3UzZlk1X3YyVElYX2NNbGxGQVVGMUdCdC1FMV9HNkg5NkdwSjFZN2xaNlJrN3YxUGlZNi14YjAwTGUyMzFMc2xNYm9xQV9OM1ZpMVg4UnpIUjk0cTJnSjFnaGVGRUNTNzROeWrSAdQBQVVfeXFMTjdpLUxicTlaV2o0QVp4ejVMbGIxRnk4NEcyMGx2cFFyVl82YzJsTlVHS3BSR2FYY2I1UXN3TnNUU00wd2pRdEplV3FDZVRVVjFOY1UtRnppSDN1aS12bHlhQXJXQ1lmaUlMRUU0TlAzQmdjSU5SQzBfTmQ3OHJDcjZUUHBiYUhENDBNa3p0YzhLTXJjd3JoN083TmpONHR6SGpoQjJ1NHhKSm5qN3JuamwyUzlfQm9RYnRhb1ZQLTJPMTNfS2RTNDNmdlV0LVFrcXh3aWs?oc=5"
-   },
-   {
-    "timeVN": "30/12 09:05",
-    "ts": 1798596356.0,
-    "title": "Gold (XAU/USD) Price Forecast: Wedge Breakdown Threatens Deeper Correction - FXEmpire",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2ZLNzdqOUdyRUk5dmpUc1NRZ21ORHRzTnFsbThhWUktbHZSOEE1b2Y3NkhYNkU0eHBWZEhYdGxtMDVqT21IeEJRSXg0WlNzX2wxUlR1U1V4enVCWkJoN3V5dUdDVlhxQVc3M2haMU53XzFmTVZpaTJ6ci0zbDFhcG9URkl6VlRUUnNIcW1hY0RXTUdoRF82RkZyVnI2R0N1MjlPanNxWlFGNVVaeUdjSUlWMUpRTUVfRDZEUGdtYw?oc=5"
-   },
-   {
-    "timeVN": "30/12 09:03",
-    "ts": 1798596186.0,
-    "title": "Gold holds steady as markets await Fed minutes for rate clues - The Economic Times",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHJLSUp2VF94UVh6RVM2R3pWRnZFVUJ3dmtVd1JVbGFLQ194eFJDazZ5ZTQxU3hqMnFnU0RtdmFnVHpKbmZmSHdJRXVaTnhWV3U4UE5rUjZ3OFR1cnRXamdaQjFLQjY0OGhZLUFBWkhTakh0aTJjUWExeXdMNGFUNEY0N0pNSG9neUc2RlQwcHZUSWpNZ043c0dIdl81WHhTTkRPY0VpSVRodE5vaC1aY1dmU3RVWG00NW9nRWJEc1Nvdy1XRFN5dUl2b2xHYlhMeF9WUjExONIB3AFBVV95cUxQZnNqbXJueldPejZHc0lyQTM3N3g0Rl9EZ2dDaE5nVzNVcUFJM3Z4QTNaTThQZ241eWR6NGhiVTlZRHZBQWtSTFB4ckl4ZEcwTlhRWi0tdS1Eb1RacHNmREJydk4wRmszb1VoZVRjVGkwZm9GNmE1TmFYVW5JR29mX2M0T0VuUU5LS2xrc0xfNFVfQTdiNlI4S3ZZdThRQkVUUHV0ZXdZdEh5aVQyNmFrZC1JRVZIVHRxNW5kVEg4SDE2M0NIOWJfRXFoa3lxVXVCa1QybkZ4cGdieV9D?oc=5"
-   },
-   {
-    "timeVN": "30/12 09:02",
-    "ts": 1798596138.0,
-    "title": "Gold Rate Today, December 30: Check 22K, 24K, 18K Gold Prices In Hyderabad, Bengaluru, Chennai, Mumbai, Kochi And Other Indian Cities - NDTV Profit",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQ3ZSRFlnZ0hGelI4ZEhQeGo1MURlMnJuX2g5LWpUX1ZFQnhIazUzcXhackFOLVZ3NTNmNFAtOE9VdHpRY2ZQVnQwMjhPbTFSSWotRFdOeEFUNmduNE5NQWYyMWdUYnd6dDZqeVZheUlJRWZCZExRQVZwZG1rczNfUUExM2dBR0kwa3RYeWhqS1Bpb2NYS2Z3LWdGVHNpNkJXWndEdVpBZFhLSDRVZE1ua2N1T0I5M3ItYVZ2ckMwUGxMX0FuV1RpUHNFYVY4TG1vQy1IVTBpU08yeU1mM2FFRUs3LXBjMGJjY25GQ3d2UG1yTVlYWHZJQU5rU3ZnQdIBhgJBVV95cUxQQ0RyZG8xb1dDQmtaY01BeFB0V2duZGlveUFqRUp6a1Q1eEloNVN1OTBac2VyY2d3aG5PZ1BsNEg4bloySGs5UGVXZjJLWlp1RjNHNk83SGRFeV9aR0F0eTNQcGQwdVpVRGdKSUx6X21uamhSN2hvYWY2VFYyNHZaTkg2UGJtRzB1cVRPWlFsNVhBX2hXREtlMjJ2Z2RYcmR3WXBXMUR4YXZxZXdscWU3VDFncWRoM2xoZmJzbzJVYTdjZjJpYVJXNGp4QnhKNzRaemVwN0xfd2wxVDI3UkdUcFMyaGZlemlBaDJrYnZNdG9UTnFHR0ljUnpHdmh5ZlpxVjVzVkFB?oc=5"
-   },
-   {
-    "timeVN": "30/12 08:56",
-    "ts": 1798595772.0,
-    "title": "Gold Could See a $5 Billion Buying Spree in January. Will It End the Crash? - Yahoo Finance",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVEpXaUJ0NFZ3LTdFN3JTN1g5bmlJQ1VSYzhrZEx5MVhIWDNzdjBHWUtqMExHWVVIc1NpNFhLRlpXVS1iNGFibEFLbEJ0eDBqVkFWcXhINjNlc19Xa1pxbW1yZGJnMUU2Z0JwSUFBWVI2NmNKNUtweG9NSW1BZkd2WVJXd201YVRMd25ieG5xeUpHV2NGVHAzN1Z3?oc=5"
-   },
-   {
-    "timeVN": "30/12 08:36",
-    "ts": 1798594571.0,
-    "title": "Gold Rate Today in Jaunpur (30 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -13.43,
+   "dev": -13.41,
    "slope": -50.9,
    "asof": "2026-12-30"
   }
