@@ -1,6 +1,6 @@
 {
- "asOf": "30/12/2026 15:56",
- "updatedMs": 1798620971214,
+ "asOf": "30/12/2026 16:52",
+ "updatedMs": 1798624375815,
  "context": [
   {
    "key": "fed",
@@ -406,6 +406,38 @@
  ],
  "news": [
   {
+   "timeVN": "30/12 16:16",
+   "ts": 1798622160.0,
+   "title": "European Shares Extend Gains In Cautious Trade - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaENCdFN0c1dXTHZLdWt4b2lfZ3FlUlVLUDVJOVhUVmtZLUNLQXNRSlFtSE5qdXRSTkt2emJia2k2ay1XYUhVemsyV29MUGVGOEhIcEJzQXRxY2I5Q2JsNkw4bjZfMV9mRERWMHlFWmMzN3BXc1NadkhWUlp1UmRWbw?oc=5"
+  },
+  {
+   "timeVN": "30/12 16:07",
+   "ts": 1798621620.0,
+   "title": "Stock Market Today: Nasdaq eyes gains as tech stocks rise, but Dow and S&P 500 called flat as Treasury yields hold recent highs with Fed minutes on tap: live updates - MarketWatch",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5"
+  },
+  {
+   "timeVN": "30/12 15:55",
+   "ts": 1798620901.0,
+   "title": "The Nasdaq Is in Correction Territory. Here's My Top Nasdaq Stock to Buy on the Dip. - The Motley Fool",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUdSZjk3SFVFbnNsdGppeTJzc1d3eGdxNVQ2WndxY2xDWjBCa0lLQmxNMndUXzVSUkViQlJsWHc5Nlk2MllIMl9ORVZqSEl4TmtVbjlfbDVMZFM4aEpvR0ZUbWNndVE0Mkp2N3ZCY3MwZHc2eVo2Z1R0UEN4Q0ZsZHA0dWw5ZzN3MHcyejJIUzFLN1RxODVzMW90ZTA4ZER0YV9lRDNuZmFUSm5CR0RqbzgwWFh5bFV4TnJSaHgzeVlSZw?oc=5"
+  },
+  {
+   "timeVN": "30/12 15:39",
+   "ts": 1798619940.0,
+   "title": "Asian Shares Mixed As AI Worries Mount, Yields Climb - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaUVGR3RMYlBoajBGOEIxa0d6dmNpYWdaUXl5S1c3azk4LXN0SlZ4czUxdWhVYWJyS1FUcU93TWxqejFzNEpJSzRVWk50NTlTVk9qN0VQMHBMeDBHRVVzRkw1elFSX2pldWxGLUVXa2c2djZzOWRNTGdXUUZUV21NYjBubXBfQjQ?oc=5"
+  },
+  {
    "timeVN": "30/12 15:20",
    "ts": 1798618800.0,
    "title": "Before You Ask a Chatbot for Stock Picks, Read This SEC Warning - Nasdaq",
@@ -430,44 +462,12 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQU40X2lTMzF0bzJZYUdIZXBRd2lQQXJ2dF9vVWoxWWNnSG5aWW94S2ZPRXgxYm1tQjE1SlhzNExiN1pXcklMTUlYaWF0dVVwWi0wbWQyRndvQ1dGWW5MTFROSHhwN1dkSks0bUR3NlFZRTF5Z2pWbkJKUVVUMkdSM2RrX0g?oc=5"
   },
   {
-   "timeVN": "30/12 13:20",
-   "ts": 1798611600.0,
-   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+   "timeVN": "30/12 14:13",
+   "ts": 1798614780.0,
+   "title": "The Zacks Analyst Blog Highlights Shoals, FTC and First Solar - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV24xakN4TmJKNXplVnpOSW80TTJudTJZc2ZLX0ZqdDR3c1pKTHFUZDZLYXFXU2FJdUxoa0hOeGJLRGRhQnJxa3lnS3Q5UzhqbnlCck9SZjVLcU14ajNGazBZMldheEFzUnJ1bXB5OEx3ampodVhBTEpRUURKeC1pX3NLREFFc3VLTEl0dUpTNXYwQkt3SXNlYTRrMmlBNnc?oc=5"
-  },
-  {
-   "timeVN": "30/12 13:17",
-   "ts": 1798611420.0,
-   "title": "Cotton Falls on Tuesday, with Outside Pressure - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LMW5EWW5KVXFkSTJIdVVReV83ZmZDT21LSkpKS3JhbWJBN3MyZE44c0hEcE9iX0pIUjhDMThycUI4eTNGTzZxaF9MUDBCUm1oSlJsd18zWS1nMjk0empOOEtGSFhrQVdiRDhSWG9FNlM5b01rQTJ5bg?oc=5"
-  },
-  {
-   "timeVN": "30/12 13:14",
-   "ts": 1798611240.0,
-   "title": "3 Key Takeaways Investors Should Know About Hertz Stock - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFhmN2g2UEtIaVl5TzhteGVyUWJ6cjZxd2k0X1NSODVMNWpCcGgzeVhKSXZBdVlEdUZyOWRacThleE1hY2FacFBZV3Q5aDFSbkxlZU5xaFFfaWwwVDRLR21PemtNejRzX3NvbjRNMkxxU0UxNG5GX2lkTUdaYVZlQXlqc3RDZlBZaTFxWDgzUmw?oc=5"
-  },
-  {
-   "timeVN": "30/12 12:50",
-   "ts": 1798609800.0,
-   "title": "2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM196cGdLUHZjWEowcGZqOXBQRktVSjFDMElUTnk1SUFOWGxXd25kRjV5QS0zS1RpajE3TmxKcFdlRDV1VHpzaUpTRFVJOER5SndvVVNyV0Z1YW0wWGpoZWt1c0tFeDk3Q2V3clVUQ213ak4xMk9rcVhTSUlNQnNDcU1GWHdobl8zaU9QX0VoWXVFQnlaOWc?oc=5"
-  },
-  {
-   "timeVN": "30/12 12:42",
-   "ts": 1798609320.0,
-   "title": "European Shares Likely To Open Higher Ahead Of Fed Minutes - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1E0Rl9QbE1iRzdnTmwtZlUxMFBweTRMRmFPaVNhTVFQTjVNaEJoNF9ZTVR0YzJYTmVWRHJLdE9fdjlRS1RTZGdFaWhNUTNQWjM2VGVzeDFUQ0tYS3RveFNiQnIzbEhwWUNEb2RaN2NKT2Y0M1RmMzJEa241WDQtd3NjVDBlamg2dEFURQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2dWdmVmZTVHRlEyZldzbXY5QW9DSHlJV2R0N0k0Mi1EbGtxYjdzODE1MVppNUp6dklYTk1qN1NlM2hyaWMyUGoxYVJORWQ2dnRrWTVGNXlhRVVkbzlEM2VrSFhDb2gtS0M1Ty1VMFAyeFdWcmRGcnpZZWdVUjFWR1lxalJZTVpXU1JsZnVFcWVXUQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.87, 1 tháng +2.4% (số ngày 30/12)",
+    "status": "Chỉ số USD 106.89, 1 tháng +2.4% (số ngày 30/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,566 USD, lệch EMA200 ngày -13.3%, EMA dốc xuống",
+    "status": "Vàng 3,561 USD, lệch EMA200 ngày -13.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 30/12"
    },
    {
@@ -516,12 +516,52 @@
   ],
   "news": [
    {
+    "timeVN": "30/12 16:17",
+    "ts": 1798622249.0,
+    "title": "Gold price outlook 2027: WGC sees possibility of 15% fall or 20% rally - BusinessLine",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0ZKNWxWdHdxbGYtcjZNc0NWb3dDX2VQQjJHNlhRT0MxWDBFaWNfQ0lsOWRuYUNaaXlhX1FvaGp1a3ZoUkZ2WUhac2diMHNlQlhuYVpuaHhFUkVsV2F6Y3dicEFETVlpb1Q4aU9jUVRlNFZhdklTY0dvUHg0VkhDYTMzMVcyU3dMU2hpNHM0THZpUUdob0VfbmdNWXprVjVRNTVUbm1WVUxxTEhRQjIzal9naVlRNmVhX18tbTljMkxBcXFQbnU3edIBzwFBVV95cUxQWUREY0VNa3FfZXBoWlY0NDZyZjROOUtMUF81VUxyb2NfckNJT1Fnb3ZycV9TUXctUzhQcURLUTB3R1FveGRPeE5XaEFnREZ0eWhWR3M5U2ZEWVJZaTVtVU9KbkVIR2I2QXFuZXoycWsxY1FTS3lKZHlzbXRzaXVJZnpoNUhxOTVoU25QSVNmdFNIdEV0a01ncUZ4ZzFGODYwSlZBQV8ydHhsbjVfRVBnYndVdDJQcVJLN0pCNWpDTURrdFk5QWpGTEVGU2J1U1U?oc=5"
+   },
+   {
+    "timeVN": "30/12 16:07",
+    "ts": 1798621651.0,
+    "title": "Gold price remains subdued as seller pressure limits upside - Traders Union",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUldseVpPTHZmWmZiV0Ytb2JNVGRYSVkteER5N29GSE1GcVFZUmx5dGpKQnpfODRJakdoNzZqQ1FuQ0Y2WXZqZk1kQ1l6NWR5NFpMZEFQM0dOc3dZV2lkQ1gxUkVsVTFkLVNYMHlZTmk0b2tybGszMTZ4Q3htZjRmS1ZwWlpWaG9JWmNHMQ?oc=5"
+   },
+   {
+    "timeVN": "30/12 16:05",
+    "ts": 1798621535.0,
+    "title": "Gold Price Outlook 2027: Looking Back at 2026 and the Road Ahead - Investing.com",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWi1BdzJBZXEzd2pEa2syWmFxZlFWS3dnMXJHR01rQW1lOVlMRktaT1hmczd3empZN0s1VlVaWjZodjVXY2tpc2l6LWh2eUE2WHVSSklZNjRhUUtaamhxaFdPVndITWNxUW9mYXZyYmdEU3Y5YVZQRXh1VC1ycUMxeURnTlNOenpMNE5OdXRUWUlxQmxZblkzMEpaQ1JXTHdJa1I5cnljTENXMTA0LXc?oc=5"
+   },
+   {
     "timeVN": "30/12 15:19",
     "ts": 1798618787.0,
     "title": "Why do gold and silver prices rise or fall, and what factors play major roles - Free Press Kashmir",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3pLQVoyRFZRTWZ4eG9UMDZ1a2ZUVnhiVDlQSTBOUi1DbXpRZTlXQk5qQVF0bEh4WUUxV3FOY1h0X2xWOVdSdFI2cEU3LVRUSGFzVk5uNVBMaTdaRlpnVkVDT0FCRllrQ1kwVWhUei1PSnMyZ0Jva2N4OVNwVFVDd2RkRzcwTWkxSm9OUkU2d284S1QxamRxLVpaVVBrdFR0OFJzUVlJTzlXM3RwTzNtSm9fbG1idnlxUkHSAb8BQVVfeXFMUHZjYUJxbERWUzZkLTNMS1Z5T0lFRU5hMVNUQnlaN2JvaEhuT0tOd1F6S0g1Rmp4UW1qQmxROURNUmdZSW91LTV5UG5ON2pNU3ZNQ0lIUWhCOXA3RERZZGQwZFlETHNlSDhzOWphUDlRM3VHdWkxZi1tYTEtVWVOV3BWZVpIZF9YTjEwekRwUUllS05wRnNqZV9qRU51ZVdnZjNaWm9IVVpxRnR6RWdtMGhlakhxZmlGNXBheTBvSlE?oc=5"
+   },
+   {
+    "timeVN": "30/12 15:15",
+    "ts": 1798618524.0,
+    "title": "World Gold Council Forecasts Potential 2027 Gold Price Volatility - Mena FN",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTnRiT0xaQ1k3a1J4bVc3dHI4R2ZlWFVoYnB4MGVfdEVVMUpBN1l0UGlGbGZ1VE9nRl8tbmpkekhxR2YydEVtSVJpeVNXNnc3MkdWRGtOc2VqSXJFa3hNTW9DQ3JGQ1FwNDlBYXlhSE9NS3lwdUo1RlZGZ2FxbEZWbmlmUllSdmZIZ2hVY2tuRFlJZF9nSkEtdDB5QQ?oc=5"
+   },
+   {
+    "timeVN": "30/12 15:12",
+    "ts": 1798618333.0,
+    "title": "Gold, silver prices in India show mixed trend as spot rates slip, futures gain - The Financial Express",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmIyT2NDZWFRNkJObE0xNDVvY1QwWUxrQUdtNHM4ZXcycGtCcmJjUXY3T1BEQ2ZVVnhyMDNDLTBFeERiZEc5YkZnajVNRnBKcnVZbmowaEZ4Mkhkano5dFhRbHZMU09ENUhSNXd4cEJxZ2dLZUd6ZVVMTkx4V0Z3WFBRRlpIQ3g4cEpWXzhhcFVaSHVjekNhN2w5emM4TERFX20tenRIcWp5b3QxZ3lYLWhGaEJMckVfRlFJdUJhVnF1TWkwU0JRTjVUUm8zamvSAdYBQVVfeXFMTl9EN1BPbGJpOHJLZlBTd3ExVG9TVE9CbE44cDFSMlhkTkxaNGRaMk5pdkw1LU9lR2duQ2JiWUJubGVtX2lyeWFzZ3l1a3NGRzdyQkltalloRTI1ZVRJU01icTBUdzZkR0UzQ21TcnpTcWozdW03YUtMRnRJSVlMV19ZOVZpUDR0QUpFTUZ0QTl0WHFWWXpYdmRfLXRnVV9VSXJmT0l6bU1vNXROMmV3ZThIWWZqa2RGcWxGOEZDUVpwdFB4aElrbUVFTk4wbVUxRklmY3lzdw?oc=5"
    },
    {
     "timeVN": "30/12 15:07",
@@ -538,51 +578,11 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzdXYndTMTNoM0xpOHdtN20yNHRqd0NGVnlfMkxGdmJqeHFPTWJSWHRWSmM4bTJXRlg0eWNRaWhmaTlZNXhhbGVVd0ZfZ2M2WHNtME80RmJaYVB6OHhjZ0hTc1ptUmdSRWJGQXlKZVpVdWR5Wl9XWHhzeUN2R0xJTzJGVVJtWWZ5cjYw?oc=5"
-   },
-   {
-    "timeVN": "30/12 15:00",
-    "ts": 1798617645.0,
-    "title": "Time to sell your gold? Prices forecast to bounce back in 2027 after rocky year - South China Morning Post",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTnBYeXhCMURyOTUxUE1KYjBsdHBHbE5BWTM2UjlNMzE0SGtRc1FvN0VLUmI4U2ZRT2lkbUd3Nzg0NkkwVWc4ckZmS2N6SU9JZGhyZWZ2MHRva0NoUHB5Skd1S3lDWlQ1QXd2QVFNc0VmcGg5TVY5LTF3WExjaWcwX0JnUWxRaC1tTWZMWXAzVkJ5SWtXMC14RW9uN2VzNUN3UVJKT2Rubm1RbkF3OW9VQWJkcWltc0FQY0HSAboBQVVfeXFMT3JnREllakp1Wk5VS0hQbThpYzdFTUpVdFlfZV84dC1wNHZrbGZjTTRZNElJS3BzOFBlekNxVmIyVzdQTDdZTW9MN0UySHdKSGZjVFFJeUxNRGRpRzJNQlI2ZTliWDRGZkZVZzlPTnZGY0VkTGhIaHdOWVhpNERVYUt3Y3hVZDdUVFhXTG1nM1FXWHRXZDgtRXRRcUpQUmVXQjJCM2lsa2tGbDByYU81SWVUNmY5YmJxa3FB?oc=5"
-   },
-   {
-    "timeVN": "30/12 14:53",
-    "ts": 1798617200.0,
-    "title": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdE1ncERiQTJjME55RzJxamlkYUxTOGZkUVBFaXpLYk5hdDNpNU9kLTBYelZRT1NSamVuSUF1RmpKU0M0RHU4aVF3QmVqOEJVUzJQQ1V1NFBRb2gyUDRSZGwyZmhFd3ZHazh5OWJrT0Y2cTcwUEc5SUNQMEh0OGlYcml2SnVWTTcwRjRzdllJLUYxUXE4LUlGOXIxLVptbUM5aXFlal9mc1pxV3l3THJkRTg5UEFtQQ?oc=5"
-   },
-   {
-    "timeVN": "30/12 14:48",
-    "ts": 1798616882.0,
-    "title": "Gold Rate Today in Boudh, 30 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeVlISmdlTEliNVpndmlDdExiVGZ3a3NGcVFmc2Y5RjlnNVNmeUNyd1V1RHgtdGJ4UUpqZllyLUhKeU5BOEIzQlBYSy04b1Fkb1J6OU9Rdk9fa3FVeFZZaE9GTFk0cy1Ba2lYQXZn?oc=5"
-   },
-   {
-    "timeVN": "30/12 14:36",
-    "ts": 1798616180.0,
-    "title": "Gold Rate Today in Muktsar, 30 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sMy00RURQT0x3d0p4MW9lcDBPanh5aThWMzBoMlZvTjhmZENxN2JPT2pyam92aXEycWZfNWItRXVaS0MwaVBLSkFBTlYyQUd4MlJDMUt3RDVWT0tzbzhic0ZVSWhFdVd2VlhmN0poX3I?oc=5"
-   },
-   {
-    "timeVN": "30/12 14:02",
-    "ts": 1798614157.0,
-    "title": "Gold edges up to $3,565 after two-day slide as investors await Fed minutes - PrimeXBT",
-    "impact": -1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjlXMlJNUFU4djRPX0o1andQaGRmdU5ZckpqRmV4aW1EdkF1Nkh3Y0J5dnFQZ0h1ZXV2blUwa081X3NrZGFHYjRCVW13Y1JVMmtmdHY3eU5aUVROZkpOUkx6SW9aYmlXejdBY1R3ZFM5YnllNmYtSVVzbzhGYmlfUHpxX1dTYTJERDJkcHVSMzZjNF85WWJaTWZQRFFiMHNF?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -13.25,
-   "slope": -50.8,
+   "dev": -13.39,
+   "slope": -50.9,
    "asof": "2026-12-30"
   }
  },
