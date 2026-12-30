@@ -1,6 +1,6 @@
 {
- "asOf": "30/12/2026 14:08",
- "updatedMs": 1798614486922,
+ "asOf": "30/12/2026 15:56",
+ "updatedMs": 1798620971214,
  "context": [
   {
    "key": "fed",
@@ -406,6 +406,30 @@
  ],
  "news": [
   {
+   "timeVN": "30/12 15:20",
+   "ts": 1798618800.0,
+   "title": "Before You Ask a Chatbot for Stock Picks, Read This SEC Warning - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQejBuSFJqM240MEV0LVktZmdLZXY1bVU0dUctSUd1UXlfQ3Z5V1F2TGxLYmd6cmFkT1lQcXduQWpKZkhQeUJuR29RNm9ESjJiUkQ0cnhzV3B4di0wT2hvSVczMUJtak1rci1wUkZNTHlWSHdkeFYtd3RxWnZ4S1l4dzdn?oc=5"
+  },
+  {
+   "timeVN": "30/12 14:50",
+   "ts": 1798617000.0,
+   "title": "Starlink, Explained: The Engine Behind SpaceX Stock - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNnZ2ckFjVkFIYUQtc2VFY2JLcGJxQlh3MlFYZTlmRl9rLW83cFNPQ1VpRHlfd25JTFd0RWt4N2ZrSFp5TDc3ZVZaLWRKVDJVcWJRZ0JZeHlSdUR3WU5DOEJWck5WcGswTWRrZ0RoMjBid3lRV2tyR1pEOExkclhhOGZjaw?oc=5"
+  },
+  {
+   "timeVN": "30/12 14:20",
+   "ts": 1798615200.0,
+   "title": "5 AI Infrastructure Stocks With Massive Upside in 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQU40X2lTMzF0bzJZYUdIZXBRd2lQQXJ2dF9vVWoxWWNnSG5aWW94S2ZPRXgxYm1tQjE1SlhzNExiN1pXcklMTUlYaWF0dVVwWi0wbWQyRndvQ1dGWW5MTFROSHhwN1dkSks0bUR3NlFZRTF5Z2pWbkJKUVVUMkdSM2RrX0g?oc=5"
+  },
+  {
    "timeVN": "30/12 13:20",
    "ts": 1798611600.0,
    "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
@@ -444,30 +468,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1E0Rl9QbE1iRzdnTmwtZlUxMFBweTRMRmFPaVNhTVFQTjVNaEJoNF9ZTVR0YzJYTmVWRHJLdE9fdjlRS1RTZGdFaWhNUTNQWjM2VGVzeDFUQ0tYS3RveFNiQnIzbEhwWUNEb2RaN2NKT2Y0M1RmMzJEa241WDQtd3NjVDBlamg2dEFURQ?oc=5"
-  },
-  {
-   "timeVN": "30/12 12:20",
-   "ts": 1798608000.0,
-   "title": "5 Stocks I Like More Than Nvidia for 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSeVdWdjhnVlZtX0hUY2VMRVg0bFVYRElUNFNtZTNaX2NuSmZIV2tpM0JJSHFXSnhTTWFsZTR5aFlEOXdheGV2bE8tOFJpTjlFWXVzRXo0aFdzLUVCNW83czB1ZEFvSEhDZ0lR?oc=5"
-  },
-  {
-   "timeVN": "30/12 11:28",
-   "ts": 1798604880.0,
-   "title": "3 Key Takeaways Investors Should Know About USA Rare Earth Stock - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlU5VWhjT25mcncwVDI1RHpZeEQ4QmJPY2xKeU83a2lrLS1mQWpMdUlFV0FqV2pUaGFXV0p2SjdmNDlWcFRVZThLSGRGU3FwckJkVUU5cmJxdjNIaUxqMENmbmpsclZuQTl4XzVoQTQ3dkdFcjFRZHB0djZ1WkRpRk1PZFRic1h6LUFnVTd2dGljbXZNbll2SXo2NF8?oc=5"
-  },
-  {
-   "timeVN": "30/12 10:11",
-   "ts": 1798600260.0,
-   "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHlnLTcwWkpiUmFzZlktTDFnNUNMWXNCZkI3NE96c2ZOeklTQkRpaC01a3J5NVFxQUFaYlpxOGdGYTZGVDA5c1MtTHlaSEljSUFjMnF0dlJqWUotbzZtRDFhOGRGTTY0TU04bW5ONzBETndVVHRycFVYYkNmaU41OVQzUlMtcmRWWndQY1dIQk50dw?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 106.80, 1 tháng +2.3% (số ngày 30/12)",
+    "status": "Chỉ số USD 106.87, 1 tháng +2.4% (số ngày 30/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,578 USD, lệch EMA200 ngày -13.0%, EMA dốc xuống",
+    "status": "Vàng 3,566 USD, lệch EMA200 ngày -13.3%, EMA dốc xuống",
     "why": "Giá đóng cửa 30/12"
    },
    {
@@ -516,73 +516,73 @@
   ],
   "news": [
    {
-    "timeVN": "30/12 12:39",
-    "ts": 1798609174.0,
-    "title": "Gold chart of the day: The $3,500 mark is starting to look a little too close for comfort - investingLive",
+    "timeVN": "30/12 15:19",
+    "ts": 1798618787.0,
+    "title": "Why do gold and silver prices rise or fall, and what factors play major roles - Free Press Kashmir",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDJBWHBKbURpalBVS01oRVZwODJhMWZTT1ByU2tvZ204MkZXM2pLLWVqODVfWUluM19NVlN6bHRGUjkzQTdZbVZLdWpYYmxtLTI1bnBlQVliRl9idDlRcWI1dVNabVRPeDNfRFdMemVPWExuazVSOXlhXzM5eXZCX25mTlJWM3ZFeWt0b3dLMWlQc0pwS1gyeEFqaXhacDkwbG9Ndy1rN2tPX09qMUpCYlpoblBqdVMxUWgwVmRoSjVJS0lZ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3pLQVoyRFZRTWZ4eG9UMDZ1a2ZUVnhiVDlQSTBOUi1DbXpRZTlXQk5qQVF0bEh4WUUxV3FOY1h0X2xWOVdSdFI2cEU3LVRUSGFzVk5uNVBMaTdaRlpnVkVDT0FCRllrQ1kwVWhUei1PSnMyZ0Jva2N4OVNwVFVDd2RkRzcwTWkxSm9OUkU2d284S1QxamRxLVpaVVBrdFR0OFJzUVlJTzlXM3RwTzNtSm9fbG1idnlxUkHSAb8BQVVfeXFMUHZjYUJxbERWUzZkLTNMS1Z5T0lFRU5hMVNUQnlaN2JvaEhuT0tOd1F6S0g1Rmp4UW1qQmxROURNUmdZSW91LTV5UG5ON2pNU3ZNQ0lIUWhCOXA3RERZZGQwZFlETHNlSDhzOWphUDlRM3VHdWkxZi1tYTEtVWVOV3BWZVpIZF9YTjEwekRwUUllS05wRnNqZV9qRU51ZVdnZjNaWm9IVVpxRnR6RWdtMGhlakhxZmlGNXBheTBvSlE?oc=5"
    },
    {
-    "timeVN": "30/12 12:35",
-    "ts": 1798608929.0,
-    "title": "Gold rate today (December 30, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar - The Economic Times",
+    "timeVN": "30/12 15:07",
+    "ts": 1798618029.0,
+    "title": "Q1 2027 Gold, Silver, Crude Oil, and Bitcoin Forecast - Investing.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQckVuR1VIZ0xGbndrU1pEVFZMYllDRUVhNVV4THRhN05Hcnp0Q2NPbGhxbWZoNnMwMl9WdUFaQm1wQVR1NnE5Z3pLME9FYnQ0ci1IVU4zYXdtYzRNbGtJN19mUnhKcHY2QXhzZU5BeWEwMVZsTmtWQWlibkdPU2NpRmUtWnkzYVJhQkJtTkxQSlI5azJ1YTdyZDNiRWQ4UHdsMFpHclB0dGFrUGNFRzRfLWUzWUtoV0M4YUdIbk1HaG9BeHV0LU8xWWtueE5YN0VWakdvZjJhZ3lfN2RnamVMZ1poWndkeWxyUmp1NllnS1hBX250WGZqUDZKMjYzT2ZFTk1TcUVKakhzbGIySUl3bEJKNkx1QmpSS0k5OHRTd3B3YW9oUjJsbG1yczVaa2JoTUVxcExrdmQtY3NydWZ5UUd30gHHAkFVX3lxTE1wZGtrd056eFg4T1ZHVHFLTWdBQTNZVXFXdnMwM2RlOENYSkpfaTFBWGVSeURaWTZzaXRacTZwSWFGcUVsREV4STgtUkJ4dEpHZXZrVVIxeWY3X01yUU1pcDBiSGN2Y3lJUTJhVXZZdUxaR0Y3aDBKdldRek5TS0RHektnVmgySldaUlVuZVF2cE42LW9HcDIwcEVFVGM1c19ac1FOSXlSNEZPYjE3MzBWN1Z6VldvcEVrSjdBNlJzMTM5c2pId01XbTdzcm50X2R4OHNiMjN0RkdTQm9jUkpPUlQ2bVBsODFDZXNRR19ybldpMnh5a3BUMmNzakp1RFg2bkgwWGhwaGsxMk1CODBFNVdnTS10U040QlRvOW4tSHhVekdGMmoyOGJ5SVpqVUZIdGwxYVVSbl93eXRNQnQ1bXZQMmtIYw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1MyMzg1MFJTUVNXNC1qc3JYSzg2cTJFbWVSYzFOcGcwODEtUUNjOW51bFhjS1Z1bHEwTXBkYnd6Q1duOWpjMVVyVURyOFFrX1VNX0dRY2h2YlIzSU04SWtMRTJ0eWFsSGUxNW9ub3lpTy15bXY0R1M1UnFENUpkTG1Cd0xpMGtyNllBSEVpSUx2eTBrbmNzejA2bw?oc=5"
    },
    {
-    "timeVN": "30/12 12:30",
-    "ts": 1798608620.0,
-    "title": "Gold Rate Today In Patna, December 30: Check 22K, 24K, 18K Gold Prices In Gaya, Muzaffarpur, Bhagalpur, Darbhanga - NDTV Profit",
+    "timeVN": "30/12 15:02",
+    "ts": 1798617759.0,
+    "title": "Gold Trades Below VC PMI Means With $3,520 Support in View - PrimeXBT",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVZjazFwMVBnSlQtbk1vejc4WlJmNU1EaV9yYXlBdkFPdlhfV1ZtbG9Sa3B1M3BnbnI1MFNtY1A4Q3JyQ2wxVEFjUjhXak52VFJJZnpnVXhwallBcW5ObHBMYzFpUDZfeDFGQnZWQ3NaczVsS1F3bGtjMV9QVGYxb00yWVI4ZERDc0dMbnJhd2pTMGstUXpPWGtGdWxDUmJQWFR3LWVKUi04Z2pVTjR6TTdMTWRyQWpFTnZ2NXhCY2YxaHM3alBkZld6VEt5OHloaGtRV0V3S0lPNVRLWlUxVVVhYWXSAewBQVVfeXFMTS1vMWRNY0ZzQTJURGtPWG5BRGZWWEVMNFNwTXI1SFRkbmVjeWxpcEtMVzNaaG93elhxYzhueHBuTElYMmpLWEQ3d3lwQjBWV3ZYV1hvb3FUWXJpeHg2YW9GRXAtQmJ4NTZSZnF4OFhILVVFOVpKUXBsOG5ZWUk5OHU4RDl4RXdocnFrenptSHN2OFI3aFF3U2V6ZGp5WXZ6OTF5X3J2ZjZkallyT1BvWmZqNklGc3dqb05TMUttT0h4RTJjWXVxT0pMSUFQX2xCRHRicG1hWWZPTWFDTnp5SFNqdUNUSzlXTk5JU2Y?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzdXYndTMTNoM0xpOHdtN20yNHRqd0NGVnlfMkxGdmJqeHFPTWJSWHRWSmM4bTJXRlg0eWNRaWhmaTlZNXhhbGVVd0ZfZ2M2WHNtME80RmJaYVB6OHhjZ0hTc1ptUmdSRWJGQXlKZVpVdWR5Wl9XWHhzeUN2R0xJTzJGVVJtWWZ5cjYw?oc=5"
    },
    {
-    "timeVN": "30/12 12:30",
-    "ts": 1798608601.0,
-    "title": "Gold Rate Today In Bhubaneswar, December 30: Check 22K, 24K, 18K Gold Prices In Odisha Cities - NDTV Profit",
+    "timeVN": "30/12 15:00",
+    "ts": 1798617645.0,
+    "title": "Time to sell your gold? Prices forecast to bounce back in 2027 after rocky year - South China Morning Post",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYWhVOURlYXg3SEYzMElwOW5wNHBDcVlNZHJsX2g1YkY4dmhJUWxUTXJ2aTlHTUViN01aU0FYZG05NTRKbXVxdUdicFFjSEd0Q3lmbkJkOGVlbFJVbmI0d0lQbTFyXzMzb2dsWWVlb1FnSmRGSmY2em1nVkRiMGQtSTRQY04taXhJYklaR1RXXzlLVVRFNGZQSHgyRUVvYmVyY1B1WEFWZHhjS1VuTDNxZTJYZUoxT2ZCZ0R6T1piN21zWEFubVRWZGZSWjgwZ9IB1gFBVV95cUxPZ0Ytc0t4NjdXVE5YbFJjWF9wdE5MdjhBNF9JX1dYUExxN2FmOWlodm1lVW5PREg2S1I4dlVkT25tejlVU2VZSnNwS2FhZndxYlh5aF95SW5VSlhJX3hTWW5HRnk5R01ycXpPVEdZNnFrZmFXRmdnR1pES1BJeGhCR2plSWp2QW94NkhxNXVkcGxKSGRvY0xGVndVbGdjWVc5czNQZ0xfdzI5ZmhFRkV6cFc0V3dYRS14d2tRTTRBZmxrQ0FNWjRxUjBMZVVoZkpnS0ZpUmZ3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTnBYeXhCMURyOTUxUE1KYjBsdHBHbE5BWTM2UjlNMzE0SGtRc1FvN0VLUmI4U2ZRT2lkbUd3Nzg0NkkwVWc4ckZmS2N6SU9JZGhyZWZ2MHRva0NoUHB5Skd1S3lDWlQ1QXd2QVFNc0VmcGg5TVY5LTF3WExjaWcwX0JnUWxRaC1tTWZMWXAzVkJ5SWtXMC14RW9uN2VzNUN3UVJKT2Rubm1RbkF3OW9VQWJkcWltc0FQY0HSAboBQVVfeXFMT3JnREllakp1Wk5VS0hQbThpYzdFTUpVdFlfZV84dC1wNHZrbGZjTTRZNElJS3BzOFBlekNxVmIyVzdQTDdZTW9MN0UySHdKSGZjVFFJeUxNRGRpRzJNQlI2ZTliWDRGZkZVZzlPTnZGY0VkTGhIaHdOWVhpNERVYUt3Y3hVZDdUVFhXTG1nM1FXWHRXZDgtRXRRcUpQUmVXQjJCM2lsa2tGbDByYU81SWVUNmY5YmJxa3FB?oc=5"
    },
    {
-    "timeVN": "30/12 12:12",
-    "ts": 1798607553.0,
-    "title": "Gold and silver: from record frenzy to plunge - finews.com",
-    "impact": 0,
+    "timeVN": "30/12 14:53",
+    "ts": 1798617200.0,
+    "title": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire",
+    "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUE2MGw4c2VDRmozWG90TFgwQ3g3Yl96OGJrdVFoWDA5ck15OVBpWTRPbTM4WkZBT0ZVaVBHSHphd3dHSnFlazFFVEZRYlZHaGRmN3BRR0dBaFljSEhQNlJkaTV4Wmx4Wi1FMXVYTk5kMlJLeTEtVzV2bkxJWW15N05QX285WVdxdFh0NXJrZHk2S0IxTEFYTFNuTXZjU3dxT0Jjd0J0VFY2RGlZQlBsOWkxU01qdzZLM1Z4WXltdTdhQ2hBQlE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdE1ncERiQTJjME55RzJxamlkYUxTOGZkUVBFaXpLYk5hdDNpNU9kLTBYelZRT1NSamVuSUF1RmpKU0M0RHU4aVF3QmVqOEJVUzJQQ1V1NFBRb2gyUDRSZGwyZmhFd3ZHazh5OWJrT0Y2cTcwUEc5SUNQMEh0OGlYcml2SnVWTTcwRjRzdllJLUYxUXE4LUlGOXIxLVptbUM5aXFlal9mc1pxV3l3THJkRTg5UEFtQQ?oc=5"
    },
    {
-    "timeVN": "30/12 12:06",
-    "ts": 1798607188.0,
-    "title": "Gold (XAU/USD) Price Forecast: Wedge Breakdown Threatens Deeper Correction - FXEmpire",
+    "timeVN": "30/12 14:48",
+    "ts": 1798616882.0,
+    "title": "Gold Rate Today in Boudh, 30 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2ZLNzdqOUdyRUk5dmpUc1NRZ21ORHRzTnFsbThhWUktbHZSOEE1b2Y3NkhYNkU0eHBWZEhYdGxtMDVqT21IeEJRSXg0WlNzX2wxUlR1U1V4enVCWkJoN3V5dUdDVlhxQVc3M2haMU53XzFmTVZpaTJ6ci0zbDFhcG9URkl6VlRUUnNIcW1hY0RXTUdoRF82RkZyVnI2R0N1MjlPanNxWlFGNVVaeUdjSUlWMUpRTUVfRDZEUGdtYw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeVlISmdlTEliNVpndmlDdExiVGZ3a3NGcVFmc2Y5RjlnNVNmeUNyd1V1RHgtdGJ4UUpqZllyLUhKeU5BOEIzQlBYSy04b1Fkb1J6OU9Rdk9fa3FVeFZZaE9GTFk0cy1Ba2lYQXZn?oc=5"
    },
    {
-    "timeVN": "30/12 12:06",
-    "ts": 1798607176.0,
-    "title": "Gold and silver rates today, 30 Dec, 2026 slashes in Bengaluru and Chennai, check gold prices of 18K,... - The Hans India",
+    "timeVN": "30/12 14:36",
+    "ts": 1798616180.0,
+    "title": "Gold Rate Today in Muktsar, 30 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSmQydmI3cXZvblBDNDU4MUU1Qk1sWmQtOHJrMWtLM1N6VXQwSU5OdXh4di1vcWRZNHBDY2xSc2cxWUh0LWVrQ0xXOHFCeDhSdUxONGJacy03TGdJMFNCZkJJbjRqbk94VFFwUlYzOVN4RnFfTjc2b1pmVkJTU1g5d29yOG9ZaTE4V1p3WFBYb2UwZlVSVUtlSkpVYVVFY3NoMzBBTFl0QVA2UkozOWpaVzBiYjVDVkFlM05pTmlyNDNqbmE4cVI3T0o3b0xTT3M2MUNOSFZuQmxPcWRFR3FtRnpHOVlsQdIB6wFBVV95cUxPU1NoY2tqVnl1RkRIel9vMXJzUzN1am1WRWk0LWxacERIVU1GS3pIeFdoS3YxZm1HZkJiZWlKT2ZaMnVhZWN6U2VfV0VqeDhlTlNJSDFKaUJHTFBBNU9FMzZJN1Nkb3FCSEw2eUJEYWdPRkNBWkU5V2lBX0FscWxqakp2aWNRd0hfU0x2RXJIcllyR3hIZ0JXc2hQdldUbTctR2pBSk1ZLURhRlhRRmk2SFJyTS1TcElSakNpaHUxRS01OFM5M2hqaE5NMUIyTWRTTUVNREEweWg0WVNkYmR0QzdGU2xhMTBpc3c4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sMy00RURQT0x3d0p4MW9lcDBPanh5aThWMzBoMlZvTjhmZENxN2JPT2pyam92aXEycWZfNWItRXVaS0MwaVBLSkFBTlYyQUd4MlJDMUt3RDVWT0tzbzhic0ZVSWhFdVd2VlhmN0poX3I?oc=5"
    },
    {
-    "timeVN": "30/12 11:53",
-    "ts": 1798606391.0,
-    "title": "Gold Rate Today In Kolkata, December 30: Check 22K, 24K, 18K In Howrah, Siliguri, Asansol, Durgapur - NDTV Profit",
-    "impact": 0,
+    "timeVN": "30/12 14:02",
+    "ts": 1798614157.0,
+    "title": "Gold edges up to $3,565 after two-day slide as investors await Fed minutes - PrimeXBT",
+    "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQllBUUFBcGhLX2VkYTg4bWxIV3VhSzBuckh0eDhQVk5TSVpxeHBaMk5pRW9Xc0w0ek5aMWVyMXROQ2FPREdiRy1CQjdtVmdkYUlDMlVvUmY2MUhDVzhtbU1QVWR6bG5xZDk1Rzdxd2dXYWc3bVZqRzE4eEJXQ0J2RkpnRUppVnBFRWtvWTRHdjdtOFA5bmJRTzFnYWN2dzZWREVSdTlNalhxTl91Um5mTFFubTVnZ3N1Xy15UzF3d3g3X0x3dXh1UWVET0RrN3Z6ekZxaWJvQ3RHMDRHTnd6ZXVB0gHqAUFVX3lxTE95bEdPclhuOTNkbnl4RUFka0tpVHRxdFFmTktQWXJCVlUtNTBsX3JucVV5a1pkYlp6Sy1ha3lEdzFSLWxKOW41bG5hRExkcEN2Q3V1Q1lFdFd1eXg4bWFEb0JKNUdJSkJzS3BEVjFObFVkbGhyYW9wN2o4ZDBHckxELW9BYTZTc2dqRWx5VFpqdlJOaU5mY09EbFlYQUNfRXJvZmkzVGJud1RRaTBBZl9udXRJWkZkSGxkQ1Y0OTZoanRRTHA0bGQ2M1lzV01KNGFZN1Zob3dsUzdNcm9DODhuWGF6dkhSWjJLdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjlXMlJNUFU4djRPX0o1andQaGRmdU5ZckpqRmV4aW1EdkF1Nkh3Y0J5dnFQZ0h1ZXV2blUwa081X3NrZGFHYjRCVW13Y1JVMmtmdHY3eU5aUVROZkpOUkx6SW9aYmlXejdBY1R3ZFM5YnllNmYtSVVzbzhGYmlfUHpxX1dTYTJERDJkcHVSMzZjNF85WWJaTWZQRFFiMHNF?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.99,
-   "slope": -50.7,
+   "dev": -13.25,
+   "slope": -50.8,
    "asof": "2026-12-30"
   }
  },
@@ -1358,9 +1358,7 @@
   "changes": [],
   "pending": []
  },
- "log": [
-  "news('gold+price',): HTTP Error 429: Too Many Requests"
- ],
+ "log": [],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
