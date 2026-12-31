@@ -1,6 +1,6 @@
 {
- "asOf": "01/01/2027 05:41",
- "updatedMs": 1798756896698,
+ "asOf": "01/01/2027 06:39",
+ "updatedMs": 1798760341856,
  "context": [
   {
    "key": "fed",
@@ -1309,7 +1309,10 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news(): HTTP Error 503: Service Unavailable",
+  "news('gold+price',): HTTP Error 503: Service Unavailable"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
