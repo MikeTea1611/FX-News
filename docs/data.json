@@ -1,6 +1,6 @@
 {
- "asOf": "31/12/2026 23:51",
- "updatedMs": 1798735916268,
+ "asOf": "01/01/2027 00:48",
+ "updatedMs": 1798739322344,
  "context": [
   {
    "key": "fed",
@@ -40,65 +40,6 @@
   }
  ],
  "events": [
-  {
-   "actual": 25,
-   "date": "2026-12-10",
-   "forecast": 25,
-   "key": "FED",
-   "name": "Fed quyết định lãi suất (bp)",
-   "note": "Đúng dự báo",
-   "previous": 0,
-   "time": "02:00",
-   "move": {
-    "nas": {
-     "up": 0.95,
-     "dn": -4.35,
-     "net": -1.39
-    },
-    "gold": {
-     "up": 1.85,
-     "dn": -3.89,
-     "net": -1.62
-    },
-    "done": true
-   },
-   "manual": null
-  },
-  {
-   "actual": 0.2,
-   "date": "2026-12-10",
-   "forecast": 0.2,
-   "key": "CPI_CORE_MM",
-   "name": "CPI lõi m/m tháng 11 (%)",
-   "previous": 0.3,
-   "time": "20:30",
-   "move": {
-    "nas": {
-     "up": 1.37,
-     "dn": -3.86,
-     "net": -1.29
-    },
-    "gold": {
-     "up": 1.53,
-     "dn": -3.62,
-     "net": -1.48
-    },
-    "done": true
-   },
-   "manual": null,
-   "note": ""
-  },
-  {
-   "actual": 3.7,
-   "date": "2026-12-10",
-   "forecast": 3.7,
-   "key": "CPI_YY",
-   "name": "CPI tổng y/y tháng 11 (%)",
-   "previous": 3.7,
-   "time": "20:30",
-   "manual": null,
-   "note": ""
-  },
   {
    "date": "2026-12-15",
    "forecast": -0.1,
@@ -406,68 +347,68 @@
  ],
  "news": [
   {
-   "timeVN": "31/12 23:18",
-   "ts": 1798733880.0,
-   "title": "Reminder - Encompass Health (EHC) Goes Ex-Dividend Soon - Nasdaq",
+   "timeVN": "01/01 00:22",
+   "ts": 1798737720.0,
+   "title": "Thursday's ETF with Unusual Volume: USCL - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUl9hUkVWbmFieF84UjZiRDlXMjgyclFRamFVSUhxM3FuWUZtODhYWWdTRFdOQTFDdi1Vc2ZiVElQbWx0aEVYb1NTZWVYSEZLUzVjYTNnU3A0UEJQSHJHOG9SYWtmNFYzRHJRWkVFSk5xRjQ2cEQ2RFJPaEtGRnBCUTdtY2Vsa2lCVU9B?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSm5kWko2NFNUcEVLb0JkYmk4V1pOeW9WQmNRMUl3dTJfSEtqTndVT1ZXbUtlN0VHbFpsM0xsSnlCZkJBMEM2b1Fjcm90TFZGakwzSTlwOE1QajhScDB3S0dpYzJ5Yy1lOWg0eWtwakJ4am8?oc=5"
   },
   {
-   "timeVN": "31/12 23:16",
-   "ts": 1798733760.0,
-   "title": "Cyngn To Change Name To Material Robotics, Adopt New Nasdaq Ticker MTRB; Shares Jump - Nasdaq",
+   "timeVN": "01/01 00:05",
+   "ts": 1798736700.0,
+   "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5"
+  },
+  {
+   "timeVN": "01/01 00:05",
+   "ts": 1798736700.0,
+   "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXFHaFZQMEFqTVg2WDRnek9mdzhkOTVzVlI0cVludG9WNzh5S2hrTjFsMXFLeVBYcnBEd3lVeTFnUnhOUFlXSjEySzlOTi1qN1RQNWlUVmFSMzJjWW1WVV90cmlFNUNudEpPR0dxWTVNMEd6TXRwZkQ1SlRkd1pJLWU3RW5XbVBCNXRZY0c3SjdoT1FnbDIwUA?oc=5"
+  },
+  {
+   "timeVN": "01/01 00:04",
+   "ts": 1798736640.0,
+   "title": "Stocks Retreat as Crude Prices and Bond Yields Jump - Nasdaq",
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkJrSGMtZ0luUGdpRlFuQkRFYjFlSGlqMFhpSFhlZE9NMWlxZWNUSi0ySU1aQ21jLTBmaGN4VFY5WXpDV25HcWV1dlpBS3U4M0E0a05USVlBMGhHTnZJZVBPbFZIWDlTRFNCb2JCZUlodVFnNDNKVmxyYTZodVlrc2RpU3NHQXRTeFJ1VlFfejVpVlBWLWl0SEM0d3U2ak1UdXYwSkwyb0FKUV9G?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUFQaWpHZHg1SEIwRUtIQXo3aFZhcmgwc2Zxcm9TQ2ZRMzFXSDdGY2V3czZyV3l4d1BrZFRyV1dmN3FRVUt6XzFwUjZyQmhsNkY2dVRGOUVwQ3kwYnhSRW9aMUhrWngtRXZ4NDF2bjFmbmh4ZUFNaDFrX2FEYkVCN3pSVnJZdEk?oc=5"
   },
   {
-   "timeVN": "31/12 23:05",
-   "ts": 1798733100.0,
-   "title": "Honeywell Technologies vs. Vertiv: Which Industrial Tech Stock Is a Better Buy for 2027? - Nasdaq",
+   "timeVN": "31/12 23:50",
+   "ts": 1798735800.0,
+   "title": "Caterpillar Stock Is Down About 45% From Its High. Here's the Price Where I'd Start Buying. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVVhYd1ZybHJ3S1JOYTBnRElrSUd4X0hqSmxoeVZmX2ZIN0toMlByZS1OVjQ5eV9yS1VfRjItdks0WUlhSDN6NWp2RVhBQ2xndEdNU0FXUjNDUklfRzRLTEREWC01aG9La1R6SkFqY2JkMnVaa1hRbV9Xc3F6Nnh5UURwaHJmM2ZETlRiSzFqTi1TZkx4S0NkMnJCZzc1NlEyQ3A4Tm1YSjRoWVh0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmhxU0huQ0p1bmNNTG9wYVFxT2JwR3p1TVc0NUlEVkFrWEZoRGZ1cWtrSVpRak94VklaSlhIZnRjTm9TMy12dFhTLUpTdktyY3JmTFJ0QlRQZnR1Q1QtMDlJNjU1dWFaVFJpaUVYWS1Oa2ItLThJcVBfdExOTHZCcDVydzg1YzVFdk4zTHlZMHVfbWlNcUdHa2FfTEZBaGlRRTQ5VUxUeFZMZw?oc=5"
   },
   {
-   "timeVN": "31/12 22:50",
-   "ts": 1798732200.0,
-   "title": "Is Nvidia Stock a Buy Below $145? - Nasdaq",
+   "timeVN": "31/12 23:42",
+   "ts": 1798735320.0,
+   "title": "The 4 Best Dividend Stocks to Buy for 2027 With Yields Above 5% - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UVDdZQ1V5ZGtRMDVHLU1fbTRweWw3YmNwZkIwMHNaZ2h3RnBlakdydGJKMDRtQjBQXzc5Q2p4RGRZeFBGa1lYWnZseC1uZVppZXN1TTVONUJKZGlmVnNBRnk2dEVxbjE5eVE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2lqZGY3bVNfdllxU2lfeUdZa21MTTd6SU11QlJPTU1XNDJVMy02NzQ1N0dNb20yY204MlpXZGxmR0ptR2IwRTB5TlBjcnctaW81WGdESjVPNTVuNTcyZjUxd1VsNHRSWVJMdDB1YU9XcjN0d2hLT0lKblJxbnRoVjdpWWE?oc=5"
   },
   {
-   "timeVN": "31/12 22:50",
-   "ts": 1798732200.0,
-   "title": "U.S. Stocks Extending Recent Pullback As Crude Oil Prices Spike - Nasdaq",
+   "timeVN": "31/12 23:35",
+   "ts": 1798734900.0,
+   "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ2prN05jZGdFSmYtQm80TVVXeXNRVC0ydE9jTzg0alBtemhIYUZpQnFFcXVENElnakkwZVBSRjNvMWdjRmpyeUtoZDNGU1cweUJCUE5DNmxFbVJlZW1hTENYY0tlZVh6b2hkOW01cmRINWpTZWo2bm1HU2NhR0lyckZrQmZRRHM0VEpJUmhUaW8wS2tq?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzdzZVVZa2ZyZF9SWVZrXzl3enBNRmFLUVNtX1ZyS0FZRjNVUmNfV19pMzgtQkNReEpwNFlsS0NJUjV6ekVSNmVIbUVtaDlGX3RrWUtRMFBzdEwyVkRsUDk4ZHdiVlJCbWd6Nl9Ga1hiTzRSdUdjbVk2czZvN2ZlTE5iMC1ma1B4a1NwYk9kRERMUS0xby1vbWJKSQ?oc=5"
   },
   {
-   "timeVN": "31/12 22:50",
-   "ts": 1798732200.0,
-   "title": "Lucid Is Down More Than 99% From Its High. Is It Time to Sound the Alarm? - Nasdaq",
+   "timeVN": "31/12 23:32",
+   "ts": 1798734720.0,
+   "title": "Canadian Market Down Despite Rising Commodity Stocks - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmV0bGg2WFlTV1JuTmdkU193b1NYWEZjY0xKeE1RUTF6ai1yZE1jOXdYRk8tYlVqdFN1TTZ1d2x5MW83U1NISmtYcG9INFFJdjRoYkRLMldnUU02c2FkbVd0UmZsc2dKT0pKRzFhVHNXaFNQbFVnMFRuaGRwbG1TUDJsSnEyUQ?oc=5"
-  },
-  {
-   "timeVN": "31/12 22:33",
-   "ts": 1798731180.0,
-   "title": "Here's Why Sandisk Could Have the Most Upside of Any Stock in the Market in 2027 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSkVIX2FPRnlfdnE0ejZlN3N3enpoeEQ3MHo1bmU2cURHN08yWnp2SEZrQWlQUTdpVEsyZTB1WUxuc3R1WVkzWDNxTmliMjNZN1VWU1NsUk9XSTMyenJDdW81ejEycF9jS045YWVoOHF3dkJqSGNnVVlNeVJrWEUxcTd3WkxWcjNnSEl1UlhrLU9ZdlVrQmNxc0dn?oc=5"
-  },
-  {
-   "timeVN": "31/12 22:20",
-   "ts": 1798730400.0,
-   "title": "2027: The Year AI Debt Passes $1 Trillion? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RanhRM2tCeWg1N0Q0aXJBdnlDdmlFRVVwejJXS0lkaWtnTVNoRUJ4Q0QzeUdEX0c4QmhOd3BrS0ZnQzg4WXFrdldtdlF4OWF1cmZucjJ5TzFsOVk4OEhPeWhkcFBPN3R2YzNsN21Cd1FjSEJVbEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXI0VEM5YzJESy03RDlaTnpNYnpFSEJwNTJ0SnRMT0dLbDcwazdNRjZIbWhBaFlyc1p1bnFpRF96YXBiOENaQUt5Z09UV0lqeVZLVF9MNHZnZFlVSmw5MU8yUnhmaXNhTlp6aTA2aTNaVGNSQTRhU1l0SE1ZZUJvYXdxUXZ4eVRGSzdJVA?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +439,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 107.35, 1 tháng +2.5% (số ngày 31/12)",
+    "status": "Chỉ số USD 107.43, 1 tháng +2.6% (số ngày 31/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,582 USD, lệch EMA200 ngày -12.8%, EMA dốc xuống",
+    "status": "Vàng 3,594 USD, lệch EMA200 ngày -12.5%, EMA dốc xuống",
     "why": "Giá đóng cửa 31/12"
    },
    {
@@ -516,6 +457,46 @@
   ],
   "news": [
    {
+    "timeVN": "01/01 00:14",
+    "ts": 1798737277.0,
+    "title": "Gold Price Forecast — XAU/USD ($3,552) $3,669 Upside Target on Iran Strike Risk and 2.90% Real Yields - TradingNEWS",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2xERTRFd0FZQkFCbDZlRXNuUE1CTkZVZXlVaDFtNTJOeEpwNjN2SFVCVU0walpPcFBPZVNJR1pzM1BmcnI2THhaWUtJd09MZVFkVllUZXc1bHRRbWxLZS1ueGpRWHJmNDRkUFB0dExhbHV0MG5EczY3RExqQmhqR3l5V3VNUkNGWDZSTFQ5T1dwNGNIZlhFaEVNQ1ZzcWJhLVpvSXVnd1o?oc=5"
+   },
+   {
+    "timeVN": "01/01 00:10",
+    "ts": 1798737057.0,
+    "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5"
+   },
+   {
+    "timeVN": "01/01 00:08",
+    "ts": 1798736880.0,
+    "title": "Gold Price Today: Gold Rises 1.60% on December 31, 2026 - USA Today",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTJ6NFVaUUY4QmRqOWVFMWI1SnpiNTRnX2lpcmh4UzA5WmdMaDNYRDh0VUNISTM2cmlZYTlBbGEwbzkzbDJ5Sk10dlpPMTZOTk8xRW9oV0gxT1pyeWtSQWxBMTh1U0Itc2FfY2FGTzVDUXpFY3lESF9ENjRRM21NdW9TZmxNaF9MT2ZKUUM5RTRldzZiZFRUbFVuVnh1YVpSbmJn?oc=5"
+   },
+   {
+    "timeVN": "31/12 23:53",
+    "ts": 1798735980.0,
+    "title": "Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes - Arise News",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcy1OQ1FUOEd4X0ZadFJVeV9MTWlVT0lqQmhYZkdyNWVpQ2pNMUxqdkdMM1hwcVJVV0RfNEtONGhKLXBYaUhiRjVaSDU3czA1ZUdPa1JWR3lmSVZYQXdBVnpuaUQtNEFCR2pFUy1VbWZDZzlrUEF2ZzAzTE1RTjQ5YTY5OWpiUUJYWnFqOXBtMFNQSzFqNXpWY2dFNjM?oc=5"
+   },
+   {
+    "timeVN": "31/12 23:50",
+    "ts": 1798735819.0,
+    "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013 - Mining.com",
+    "impact": -1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5"
+   },
+   {
     "timeVN": "31/12 23:03",
     "ts": 1798732989.0,
     "title": "Oil Soars, Gold Sinks: How The War Upended Markets In 2026 - tovima.com",
@@ -526,63 +507,23 @@
    {
     "timeVN": "31/12 22:44",
     "ts": 1798731852.0,
-    "title": "Sandvik to invest €80 million in Tampere factory expansion - Mining.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzJwQVZSNUtINkNfa1NUWHpvYjNUSmNuaTYzdXEwbDhaLUZoZWJNa1FodjZ3dmNHZ0NJdGxkc2YxbFdneFpCbS1hdE5NdUpmLWJYMFcyeDdWdGV0ZTlDZ3hyZkM4cnZoejNEQ3VFdmczQ0N1NlBDOXliZkFoQ1pnLW9RMHo2bXNodkE?oc=5"
-   },
-   {
-    "timeVN": "31/12 22:42",
-    "ts": 1798731749.0,
-    "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5"
-   },
-   {
-    "timeVN": "31/12 22:26",
-    "ts": 1798730806.0,
     "title": "Gold price dip spurs buying in India and China - Mining.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5"
    },
    {
-    "timeVN": "31/12 22:20",
-    "ts": 1798730407.0,
-    "title": "Press Release - Mining.com",
+    "timeVN": "31/12 22:44",
+    "ts": 1798731852.0,
+    "title": "Sandvik to invest €80 million in Tampere factory expansion - Mining.com",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rdDNTY1Q5Yko2ZGxXS2tSQnV4Y2EzWjFVQmxZTGUtRHNubkswMXRJZnAxS19PQmJTUXVPVFJVUE1YVVNreWVnVjY5bmltc0NCSWJFampBZXh4QWJzcXFYLXA0ZmFwMU5JblEwZE9ReHl0UQ?oc=5"
-   },
-   {
-    "timeVN": "31/12 22:11",
-    "ts": 1798729860.0,
-    "title": "Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors - 24/7 Wall St.",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHZXY2FKb1NSc2VuekszMGtCWlJOUlVUQk0yTm5NZ0dqTWQ5WTdFYnpGcGdhb2NsUGxfSVQ2LU14a3lQcVRpWTQ5ZDhhM192Q1RVS0dJX1dlS3MtZFFLeUxFc1ktYnh1WExSNWFTaEdQT0E5SmE0SmI5X0NXckI5ODZGU19WQXFvd0g1cHl4SXR2S3RDb0FJaFktNzI5dzhJNDFGRkI2N19zMHpjOWVMZXg0SU9NV2gtUkhF?oc=5"
-   },
-   {
-    "timeVN": "31/12 21:58",
-    "ts": 1798729080.0,
-    "title": "Current price of gold as of December 31, 2026 - Fortune",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiakpvVEdzMkRJaGV6VDRXWE9KQi1LWlZwY3pTN1hoZVNkUVpCLUVXalNEWjZWTUliTlR0c0V5WGtDanBKT3pnSVV6dnI0NjhEbWVYU3dIME5DMEhiMEQ4cHRCTW1wcEkyaEJOMDN3?oc=5"
-   },
-   {
-    "timeVN": "31/12 21:42",
-    "ts": 1798728143.0,
-    "title": "Gold Rate Today in Sultanpur, 31 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZQ2lrWVBYMFZZRFpiMXJncDdBZ2hwblRyc1doU2pkeFB3VWJzcEZ1TWlBbGZ4MjZhNkVPU0JxSkNpV1ZzRXJERkItZHVldnVuSkRHeWNjUnFDaHlraFRwY1ZRQjZNMTM4dEFQX2hoeWx0RXM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzJwQVZSNUtINkNfa1NUWHpvYjNUSmNuaTYzdXEwbDhaLUZoZWJNa1FodjZ3dmNHZ0NJdGxkc2YxbFdneFpCbS1hdE5NdUpmLWJYMFcyeDdWdGV0ZTlDZ3hyZkM4cnZoejNEQ3VFdmczQ0N1NlBDOXliZkFoQ1pnLW9RMHo2bXNodkE?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.76,
-   "slope": -51.2,
+   "dev": -12.48,
+   "slope": -51.1,
    "asof": "2026-12-31"
   }
  },
@@ -1354,6 +1295,11 @@
   },
   {
    "date": "2026-12-31",
+   "ctx": -3,
+   "gold": -7
+  },
+  {
+   "date": "2027-01-01",
    "ctx": -3,
    "gold": -7
   }
