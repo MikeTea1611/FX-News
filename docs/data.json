@@ -1,6 +1,6 @@
 {
- "asOf": "01/01/2027 03:43",
- "updatedMs": 1798749807909,
+ "asOf": "01/01/2027 04:40",
+ "updatedMs": 1798753223703,
  "context": [
   {
    "key": "fed",
@@ -11,7 +11,7 @@
   {
    "key": "yields",
    "score": -1,
-   "status": "10 năm 5.07%, 1 tháng +0.13 điểm %",
+   "status": "10 năm 5.06%, 1 tháng +0.13 điểm %",
    "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
   },
   {
@@ -347,6 +347,30 @@
  ],
  "news": [
   {
+   "timeVN": "01/01 04:20",
+   "ts": 1798752000.0,
+   "title": "Coupang vs. Uber Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3cxdXFwX0QtVjJRYkx4N2xVazdxVkRKckwwMnNCWUVxT1lCWFhnYTlRMjJMWnZubm1yX1RHbkdqS2x5N3d6RS1seFRMamo3RFlRZTdKcmo3Z01qcF9TWS03WU9WTTFEd1B0VDVEZ2FLYVU2emg5V1FSNkR6UVMtVTZtdTZSUnlFNkg5dW8zYXlVdw?oc=5"
+  },
+  {
+   "timeVN": "01/01 04:14",
+   "ts": 1798751640.0,
+   "title": "U.S. Stocks Finish 2026 On Four-Day Losing Streak But Post Strong Yearly Gains - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa010RmpseVcxLVBhc1dOLTlCNHZiOXFRdjdZZVREOW04dVptbFNZREJ0SW94aG1BY01KNFdQV2pJTVQ1T0J3NnhlTE9OZXdWRFVwS2JaMDZOai1YaWk5anEyanVCR0NFM3VmSTMtWjFSRWVqMnM4SzZ6WWU1a3FjZVRXTXNjM2Z1VV9lbFBzWTFNRWNXRS1udUJRREN1NUpKRlhr?oc=5"
+  },
+  {
+   "timeVN": "01/01 03:47",
+   "ts": 1798750020.0,
+   "title": "Palantir Stock at a Record High: Strong Business, Steep Price - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2xzRm9CYzFieS05WmJCR0dtOGVUN1JmcFU5VE9JaFhnVDJJMVg3SVdYdm5KOU40UVltWVVDMVBxQU4zT0kzb29PNktLb3NRaGRJNlFRRlU3MlVpWW9CcVljempMTzBENWFwY29YM21nN3lhLVZQNVZNRWp1OVpLUnJGY3ppU0F5YUxLOERSMA?oc=5"
+  },
+  {
    "timeVN": "01/01 02:42",
    "ts": 1798746120.0,
    "title": "Cotton Holding Mixed on New Years Eve Trade - Nasdaq",
@@ -385,30 +409,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9waFA4S1BSQnhfbXNQU3NnSkNaYS1BWW4zNzZJVkp1RWpWS1dhWFFPamJVOGVGdnFFbnJkYmN4bE15OUdJVlladWc4bmdXcFBfMjR5eXpMMUdDMVMzcFpnXzQ4ZTczQkRwVnlKU013bU5kMzdxWHc?oc=5"
-  },
-  {
-   "timeVN": "01/01 02:37",
-   "ts": 1798745820.0,
-   "title": "Soybeans Posting New Years Eve Gains, with Bean Oil Strength - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYjlFSks0R2VUYVFYS0I4WHZQVlh5QWh6ekpQcW9BeXdhUHZ5Y0kxQnF4RW5POEc2blFXbVhvSGhwQXNRcFFsQTM1ajhMVHRXU1Y3M2JoNWVoNjZQSkNpQzZOdW0zejFMYnR6aUtfT1cwalNNWUhYS0lPSW1ybGkwazUxS0VFQ2kxYklETE1zUQ?oc=5"
-  },
-  {
-   "timeVN": "01/01 02:07",
-   "ts": 1798744020.0,
-   "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWNrUm5MZmdkRUQ0M2RWdUlidXBOWjBTaUlBMTRJempNaEZRUHQ3bzlmT2loZUtHcE9JeHpncUNmVnl0VGQ4elJJRWRDbmNwMWw1Q1kzNVgwbDYyS3B2X0JwSnlOUmhvcWxLbGpWVGRDdEhXRHlZNHJDaG43SkxzSW5aNUlxbGZLUnBOcERldFZUOUZVZjFLZzdSeXJNbU9FSlpsRzRTT1F3VkE?oc=5"
-  },
-  {
-   "timeVN": "01/01 02:07",
-   "ts": 1798744020.0,
-   "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead. - Nasdaq",
-   "impact": 1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2dPTEVXSGNJWnYxajVnVWZoby1LYld2dUM1NFVyTEtMamdwTThCNFQ5M1NMUENXbi1oTU5jcVNGZy1QNHR3R2M1VjRMamUteDZ1dEpFbWd6X0lOaXlXeVViMmsxU0ZlaDd5WDJxWlhHOFluNUNWbGRERXJOdXQ1UzUwWEhHbUdzSGt2Q3J3VDNYNEZGYXIzR0Z4empoQVBZY1ZVTUQzWTRvaDdKYnVtTk5iN0UzdXdsczRHaEF4QQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -427,7 +427,7 @@
    {
     "key": "yields",
     "score": -1,
-    "status": "10 năm 5.07%, 1 tháng +0.13 điểm %",
+    "status": "10 năm 5.06%, 1 tháng +0.13 điểm %",
     "why": "Ngưỡng 4.0 / 4.4 / 4.8 / 5.2%"
    },
    {
@@ -439,13 +439,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 107.47, 1 tháng +2.6% (số ngày 31/12)",
+    "status": "Chỉ số USD 107.48, 1 tháng +2.6% (số ngày 31/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,588 USD, lệch EMA200 ngày -12.6%, EMA dốc xuống",
+    "status": "Vàng 3,585 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
     "why": "Giá đóng cửa 31/12"
    },
    {
@@ -457,73 +457,73 @@
   ],
   "news": [
    {
+    "timeVN": "01/01 04:11",
+    "ts": 1798751468.0,
+    "title": "Gold price in 2027: Structural tailwinds meet monetary headwinds - Mining.com.au",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aX1JmT2I5M0hVSGxTc1AxcHVMZEpnc2ViWnBHX3Z6ZEpUdlR6RkYtSWk3STVpVXlxOGlLdXlwc045VzgzanNQU29TWXRfMThmcUFwYWNTOTRIc3ZjdEpJZQ?oc=5"
+   },
+   {
+    "timeVN": "01/01 04:09",
+    "ts": 1798751355.0,
+    "title": "Press Release - Mining.com",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81NF9KYm5TamM2bzFSNzRRNHZISXlKSjZuVlpjdzZRbEp4ako4OUl1TG9lV25xbVB0UVBBeWxWUXFTOTJoLTNVdUdXSnVKWkdxRXdvbVZVd2dyTzFrNEs0MGtmY3hrdlpPei1sZVp1UnNBdw?oc=5"
+   },
+   {
+    "timeVN": "01/01 04:02",
+    "ts": 1798750925.0,
+    "title": "Silver rebounds toward $42 with gold despite higher yields - PrimeXBT",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSlBHbm5MWWg4bTFLWllORW5XNFhRRXFiZUYycjQ4OEpqM2Q5bVBRa2pKVDdlODc0blIzVENRRUYxeUJMZ0g5UEo1SVpjZlhtanFadTNGbkd2OE5LQjJ1N3dsNnZwWGJDSkVHMWcxOTg1MkJpMHhJSDQ5ckxQMEIzRXBlX3lMVlR2eXBv?oc=5"
+   },
+   {
+    "timeVN": "01/01 03:16",
+    "ts": 1798748200.0,
+    "title": "Gold Rate Today in Korba, 01 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTXQ0SHVIRnRfMW1RbnlSbjZuX2VTdFY2REpTcEx6YUZKR2ZOODRscTJjUS1fTmpEaFJxQXhpYTdVNTIzYmNhZVBMb01ZZ1RnTXRGWHFUdVIxMG5JSDRCcGVOUmRQc1AtNlAweW1n?oc=5"
+   },
+   {
+    "timeVN": "01/01 02:49",
+    "ts": 1798746542.0,
+    "title": "Gold's December Low: Can it Rebound from US$3,541.89? - Investing News Network",
+    "impact": 1,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMmthN3dwSjE1aWhQZ0lTSU1uVDc1TFdDLW94ZXJNbUVPWnd5anMySUZuUGJrSjdvalpJN3Jqb3daZ0FsZjIzckVQZ3F3Mkp3ZGNRQlJpdEdDdFczMHE3SmstYUo?oc=5"
+   },
+   {
     "timeVN": "01/01 02:43",
-    "ts": 1798746206.0,
-    "title": "Gold Rate Today in Goalpara, 01 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "ts": 1798746207.0,
+    "title": "Gold Rate Today in Jalgaon (01 Jan 2027) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MN0pzaHluZ0ZOTW9hdzhHNndCZThpQ2FDRnBLN1pFcFVOVGt0eGg3LVhkeGVhYVRUUjZndkppenNyaXk3NksxVC10Z0dFNC1MRlA3NUt5SDJsUDFQRy10Z1NETW9pYnZSY3VSZTVKaG5TZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UVFBkVWZvcGlCMEFJaGZfQkJPT0RaOXdEYW0zTjJTMFRuQl9ELVA3WTBZM0pFM0VBUnV0MXQzRmRiSnpRS053dU9hV2tHS00zaXotMjRENXZKUkVPRm9FT1FIbkJuQ05PWEFmOExna2g?oc=5"
    },
    {
-    "timeVN": "01/01 02:10",
-    "ts": 1798744241.0,
-    "title": "Gold Rate Today in Kozhikode (31 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MMEg0NXlPWjBWNmRselh4clVzenotcnFnY3pFR0R0Y3h0Ukdoa01PX25iN0xhN1J3NWx5WDZVY29EQ0ZEdEItTms5YUJaYkdmNDY5RzJ0Y1FybnpoaTJnRWp6cFpHMkw3S0NvbUNSb2I4alU?oc=5"
-   },
-   {
-    "timeVN": "01/01 02:08",
-    "ts": 1798744080.0,
-    "title": "Gold Price Today: Gold Rises 1.62% on December 31, 2026 - USA Today",
+    "timeVN": "01/01 02:25",
+    "ts": 1798745122.0,
+    "title": "Oil top gainer among commodities in 2026, precious metals take a beating - Mining.com",
     "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTJ6NFVaUUY4QmRqOWVFMWI1SnpiNTRnX2lpcmh4UzA5WmdMaDNYRDh0VUNISTM2cmlZYTlBbGEwbzkzbDJ5Sk10dlpPMTZOTk8xRW9oV0gxT1pyeWtSQWxBMTh1U0Itc2FfY2FGTzVDUXpFY3lESF9ENjRRM21NdW9TZmxNaF9MT2ZKUUM5RTRldzZiZFRUbFVuVnh1YVpSbmJn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVF5amxDRWhNaTVYMVZHS2VFM25fM0tfYU9YZUZnY1JkNGtvam9mQ3RiZVFSU0xsb1pxVk0xTVM2V2VVdldNM3N0MTBWdzFDOFFrUmpxeHM4ekZ0Si1tX01Fd3NQU3hXSEc3SEtvVDNCSHg1dnJpejRTM0ltRWxTbFpLM1lvUGUtV3pSUURhckFSSGN2RHlleGdwbkJKN3RT?oc=5"
    },
    {
-    "timeVN": "01/01 01:41",
-    "ts": 1798742460.0,
-    "title": "Gold Soars As Traders Opt For Dip-Buying Amid Rising Middle East Tensions - Nasdaq",
+    "timeVN": "01/01 02:11",
+    "ts": 1798744266.0,
+    "title": "Gold Rate Today in Kalahandi (31 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRGxEVWJzVzZ6ZE1fWjRRakdoV29SNkdjSGp2R3JiWlFTZHNvd0E5dlRlRDRLTmtpLU5udmkyNU1uTWZ6RDA2cE1ONHRodzNiOGVMUUFTdlo3aXlCVEZ5U21vb1p4VHNYWEdrY0dueEZwZWxPYnd2aHlkSG9wN282eUpSYXRiZmVTY1AydUl6dWE2VzhZWVBsaU9oRFMzX00?oc=5"
-   },
-   {
-    "timeVN": "01/01 01:38",
-    "ts": 1798742316.0,
-    "title": "Gold Rate Today in Barabanki (31 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mN2ExamxDQlE1RXZaeDlfVFJYTjRlRVhocjdqSEJLT1F5OTlSQS1VVTU2bFVvWUtiTUFBdzI1QzBSQ3hRTGNidHRsLXppTkJMMnJNdU0zeXlfVkhHX1p4VERqNXFiejhJMFowR0NveWtFMVU?oc=5"
-   },
-   {
-    "timeVN": "01/01 01:11",
-    "ts": 1798740672.0,
-    "title": "Gold Rate Today in Mahabubnagar (31 Dec 2026) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCdWlDMzRXak1TU0g5dHBZdkZhQk5XRW1zMi1HRVpSMGNsNVBDeGdBc1hsWk1McjJPUHVJSUdwRGgwelU4dC1ram85cjIxbnFCVEdUQjhyeURIUm1kWVF0X2hzRlBNQ0gwblowRkFnam13Ql9lbGVZ?oc=5"
-   },
-   {
-    "timeVN": "01/01 01:02",
-    "ts": 1798740132.0,
-    "title": "Gold Rebounds After Hitting 3540.53 Target as Platinum Reclaims Channel Line - PrimeXBT",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnpwTjRpZWpUdXdxeDV1X05wUEgxVVVfLVB0QjFOU2dNTTNsZGI0ZXhrUFpEMEpTYUUwRl9pSXdwRjd0VC12SXBOUXNkR0NuZ21Uby1YYWVlYXkyZVN3QXlHbEhibEp4VmUtbi1PM3RXeUptOUZieHkyMzl0OTQ1WWxnamRPbFdzYWZzVFoxMlNGS2YtZF9DVzZKQjlZSkhUS2FQUA?oc=5"
-   },
-   {
-    "timeVN": "01/01 00:14",
-    "ts": 1798737277.0,
-    "title": "Gold Price Forecast — XAU/USD ($3,552) $3,669 Upside Target on Iran Strike Risk and 2.90% Real Yields - TradingNEWS",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2xERTRFd0FZQkFCbDZlRXNuUE1CTkZVZXlVaDFtNTJOeEpwNjN2SFVCVU0walpPcFBPZVNJR1pzM1BmcnI2THhaWUtJd09MZVFkVllUZXc1bHRRbWxLZS1ueGpRWHJmNDRkUFB0dExhbHV0MG5EczY3RExqQmhqR3l5V3VNUkNGWDZSTFQ5T1dwNGNIZlhFaEVNQ1ZzcWJhLVpvSXVnd1o?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5"
    }
   ],
   "trendInfo": {
-   "dev": -12.62,
-   "slope": -51.1,
+   "dev": -12.69,
+   "slope": -51.2,
    "asof": "2026-12-31"
   }
  },
