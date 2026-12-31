@@ -1,6 +1,6 @@
 {
- "asOf": "31/12/2026 21:55",
- "updatedMs": 1798728931683,
+ "asOf": "31/12/2026 22:51",
+ "updatedMs": 1798732292636,
  "context": [
   {
    "key": "fed",
@@ -406,6 +406,54 @@
  ],
  "news": [
   {
+   "timeVN": "31/12 22:20",
+   "ts": 1798730400.0,
+   "title": "2027: The Year AI Debt Passes $1 Trillion? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RanhRM2tCeWg1N0Q0aXJBdnlDdmlFRVVwejJXS0lkaWtnTVNoRUJ4Q0QzeUdEX0c4QmhOd3BrS0ZnQzg4WXFrdldtdlF4OWF1cmZucjJ5TzFsOVk4OEhPeWhkcFBPN3R2YzNsN21Cd1FjSEJVbEE?oc=5"
+  },
+  {
+   "timeVN": "31/12 22:20",
+   "ts": 1798730400.0,
+   "title": "Prediction: $1,000 Invested in CoreWeave Will Be Worth This Much by 2030 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakZ5YjRiTVprRlZkV210NGNjclBvSFVkUlhwNWpTU2laMFZlYTdwbWtWa2s1VWM3Tkx5dzNEUmVYY3FxVVBuZkVhM3ZPTkZjVjVNeWtqYk5Sb2hZT1JhdC1tdFd6aGJzZmZWdDAxdnR6cGp2V1JIMWRZQVFjc245b2NEOXc2QTBQQUhBZUllWl9fQnFH?oc=5"
+  },
+  {
+   "timeVN": "31/12 22:07",
+   "ts": 1798729620.0,
+   "title": "Corn Starting New Years Eve with Slight Losses - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xZW5OYjBzMzY4R3ZBcUFjazBWX0d2ZDJQaU9GRktoZVN4VzdscUc3ZHJLZEI0eTdaRlcwb1hpOTlsUDlfbmtwNzBMRWlxN3VMLUdlZXo5VHVaNEI1TTAxSF9XSWdRdE40N1ZYZFJMWEd5cEE5RTROdFBWV1NRdw?oc=5"
+  },
+  {
+   "timeVN": "31/12 22:07",
+   "ts": 1798729620.0,
+   "title": "Hogs Look to Round Out 2026 Trade - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtNjMyakxfYi1neTROc20tc1NrVXpVRUR1ZG5rVjVTMVNuYW00eWdzLUdHUFF1SEVCLUI0NHduRVg3cTQ3NWwyNEo0X0RIUkRXVmFrcTNuQ1dWUVMtWmYycXJ3Q3lXMEh5WXppYUMzYw?oc=5"
+  },
+  {
+   "timeVN": "31/12 22:07",
+   "ts": 1798729620.0,
+   "title": "Wheat Kicking Off New Years Eve with Modest Losses - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUNktaLS1WU2I4OVVVYXYtMnhOQTRKTnp1RjRya1EtUGZoallGSGhKX014TGZ1RzBKTk5YblFUNUhDZGZsZVdPZFFrN0QwRXZPSUVqb1pLWjhDcTNvVUg3WFU2eHBJVjFFN1BuUjFCcTR6MGpyaC1hOC1WUVR0dw?oc=5"
+  },
+  {
+   "timeVN": "31/12 21:51",
+   "ts": 1798728660.0,
+   "title": "SoFi Stock Is Down More Than 50%. Here's the Price I'd Pay. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hbkFCczFOY3JRVk1mU2hLT0dfa1FyN05HYlYxU0JDMjlxQWFhaGdEQmVLc2F2Y0pyaFdJX0lBTm5CWHkwR2hzS0NKWnh4dUVyODJtRGhERjhmWnVZTlJKSU45UUZBOS1MOFZqc3N6U21ZVkhfb2VwTldBaG02enc?oc=5"
+  },
+  {
    "timeVN": "31/12 21:41",
    "ts": 1798728060.0,
    "title": "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027 - Nasdaq",
@@ -420,54 +468,6 @@
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmlmVUZfVXd6c0tlc0MyRnQxb2Z6TVJQaEVZUkppaC1YTVVjM3h4dml5MXBwal9rRkZSS2JjVWlnMzRUeG5BM3BPYXFheUFuenhSUXJFNVJhUEd6c01NT3lwaldMaGFHOTN3WndDR0h4Z0J0NUdWM2dYdERIUnF6aXpvOUNmMVU?oc=5"
-  },
-  {
-   "timeVN": "31/12 21:09",
-   "ts": 1798726140.0,
-   "title": "Canadian Market Likely To Open On Cautious Note - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtczZXUnNiYmdnZDhjbk5XMERyUktNckRlczE0c1N2TkE1bl9hUlk2RVZLMjJnYlR1MHVueXJiaWhNQTVOYmlXTnlxZHEwZi1vLWdLRnNTUlpjVXNseHUwQzZQdGJDdGFURENZZ1h1YklNUVA2VTJnX0FpYVd5Zw?oc=5"
-  },
-  {
-   "timeVN": "31/12 21:05",
-   "ts": 1798725900.0,
-   "title": "Could 1 ETF Build a Million-Dollar Portfolio? Here's the Math. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVdxN0pydGp3cnpicDFvQXdVQ0EyVnlhbUpVR0xfdjVTc2dnUjV3YzlGUUNKSWFVX3F0dUcwME9hZmhTS3VMNXJqbVBab2c1c0FUbnZoS1hNZGQ4RnZZTjFjdDJKNGdOWmRYMVdXSEFaT0tqZXdFelU5c20tY0x2ZUxSSFBJU19LSkl6YzBR?oc=5"
-  },
-  {
-   "timeVN": "31/12 21:01",
-   "ts": 1798725660.0,
-   "title": "Taylor Devices Q2 Profit Drops; Shares Down In Pre-Market - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWVgwdVR3OTMtcXU1ZHY0bU50R3ZGYlFxQzF2UzM0OGF3aXgyWlFtUExmdnppQUwwbm9LSDFSRkxJdDZCRTQyVHgxQWNfUzhhVzdSajZ5cW5oY0lLNUJqeU8zUDJmUTNwZGJmM2dkaXNRQXZKdjZmTWt4X0U3LVV4YWUzSXZOc0tuX0NQSkd3?oc=5"
-  },
-  {
-   "timeVN": "31/12 20:50",
-   "ts": 1798725000.0,
-   "title": "Soaring Crude Oil Prices May Weigh On Wall Street - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU2pwUGd4ekljenZDOFBSUm1lUFhGdUhoM3ctRGg0dlpWVmF1aTAxSUZ4Rk9LMWFQV1RsRkgyVVVTWHdBQnBOWm5FN1F5c3hVZGo1bGYzNUtGMGdyUVhxaGpXdVpHMmdkYjZxXzhMQ1c5OUVHeGEwME1udWVUXzRHd1c5Mk8?oc=5"
-  },
-  {
-   "timeVN": "31/12 20:49",
-   "ts": 1798724940.0,
-   "title": "Applied Materials vs. ASML: Which Chip Hardware Stock Is a Better Buy for 2027? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakhmV1ZyekJuM0E1ODlxYUxwSmlPUVJhNEExUHgtdlhBTnRYaExrOURVZk52dGdnQUs2RTUyaF8yRmxoc0p3OUwxSEY0bklEWTMxSGtDQVQ5TTVKZDZleXYxRmJfaDZUMWZMUWgyTUFOX3EwWmN2WlMyYzFUQ2hLal8xM0hSc0xQaF9pZ2M0R0F5cDFpTGZqeGtFQW1GY3Uw?oc=5"
-  },
-  {
-   "timeVN": "31/12 20:39",
-   "ts": 1798724340.0,
-   "title": "If I Had $5,000 to Invest for 2027, Here's the \"Magnificent Seven\" Stock I'd Buy Instead of SpaceX - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSmMxNjdJcmJpd0h5X1NzeXNmdXNiOVludVdodE5HVnIzYkRGb04yWUFxWVI1cmJTOGVFU0J3RUF6b01UNzcwTDBEcWh6NUZOelE1eEowa3BudGlHMUxGR01wNHV2THo5UFRWanVRSWxUWmczSFBBRktYLWVOekRudkNtVVRmdGdkQ21UVEd2MXVDQWxKUEd3eWZGLTZRdXZQU1pjMXFsYnlneU03V0E?oc=5"
   }
  ],
  "trendInfo": {
@@ -498,13 +498,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 107.21, 1 tháng +2.4% (số ngày 31/12)",
+    "status": "Chỉ số USD 107.19, 1 tháng +2.4% (số ngày 31/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,584 USD, lệch EMA200 ngày -12.7%, EMA dốc xuống",
+    "status": "Vàng 3,603 USD, lệch EMA200 ngày -12.2%, EMA dốc xuống",
     "why": "Giá đóng cửa 31/12"
    },
    {
@@ -581,8 +581,8 @@
    }
   ],
   "trendInfo": {
-   "dev": -12.72,
-   "slope": -51.2,
+   "dev": -12.25,
+   "slope": -51.0,
    "asof": "2026-12-31"
   }
  },
@@ -1363,7 +1363,9 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news('gold+price',): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
