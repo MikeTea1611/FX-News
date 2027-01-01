@@ -1,6 +1,6 @@
 {
- "asOf": "01/01/2027 10:57",
- "updatedMs": 1798775820263,
+ "asOf": "01/01/2027 12:01",
+ "updatedMs": 1798779695035,
  "context": [
   {
    "key": "fed",
@@ -29,8 +29,8 @@
   {
    "key": "trend",
    "score": -1,
-   "status": "Nasdaq 100 lệch EMA200 ngày -1.0%, EMA dốc xuống",
-   "why": "Giá đóng cửa 30/12"
+   "status": "Nasdaq 100 lệch EMA200 ngày -2.0%, EMA dốc xuống",
+   "why": "Giá đóng cửa 31/12"
   },
   {
    "key": "other",
@@ -395,26 +395,26 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VUVRFRThkdE9rVTZIY3RpOHd3djc1bHRaR3I1MGU0UnRodF9tU0lGSWRyV1dzQVhnbS12Mm5TaTRQclNYS2t4WThublU2eEJ3Vi1Ha0hXSWYzU2ZLcV83bUJtTQ?oc=5"
   },
   {
+   "timeVN": "01/01 08:51",
+   "ts": 1798768260.0,
+   "title": "Wheat Falls Lower on the Final Day of 2026 - Nasdaq",
+   "impact": -1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xc0hFaG5SYjlKWTZYcGpxQUwwRlJGR1BNdHZRZmxmQ3YxcTlCSVlUVU9FODQ2V0E2NjZKclkyRFE2VFRKR2owdGRzYUx1cHJBakZhRVJWMEo1cTBfVjZYR1VMdUxfMnMzWFVNVWJLa0JkQQ?oc=5"
+  },
+  {
    "timeVN": "01/01 08:30",
    "ts": 1798767000.0,
    "title": "Why JetBlue Stock Dived by Almost 14% Today - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NX1dCdXljMy1iT3Ftd2NMOHZ2NUVrRXVvdlN6TzdBVnQzWmRGb1VLb1k0Z1R6X3BGNlpWRGRibG51cm1oQXYxVVBlUVNtUGFNdm51N3g1VUptNFBITFZGQzRpQmkzNWtadGFxQUQxajdVT1NMNmxMUW50QQ?oc=5"
-  },
-  {
-   "timeVN": "01/01 08:20",
-   "ts": 1798766400.0,
-   "title": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFpCQVFFczN5bTdHU1VMZ3BjUy1ScUtwY08tUWZXc1AwaDNaZXMzSjc3cDJWQXU5OUlZMUc3Um5uYmxPUWtuektYWGhoTWlGVDc3N3NlM2lab3JfQzhxLU9oNWdsQUxjSzZXWDIybGRHNFdZV2lNOVJnWlgwWFdBV2cxXzIzQnVRTnow?oc=5"
   }
  ],
  "trendInfo": {
-  "dev": -0.96,
-  "slope": -22.4,
-  "asof": "2026-12-30"
+  "dev": -1.98,
+  "slope": -12.1,
+  "asof": "2026-12-31"
  },
  "gold": {
   "context": [
@@ -439,13 +439,13 @@
    {
     "key": "usd",
     "score": -2,
-    "status": "Chỉ số USD 107.45, 1 tháng +2.6% (số ngày 31/12)",
+    "status": "Chỉ số USD 107.44, 1 tháng +2.6% (số ngày 31/12)",
     "why": "USD mạnh lên là bất lợi cho vàng"
    },
    {
     "key": "trend",
     "score": -2,
-    "status": "Vàng 3,589 USD, lệch EMA200 ngày -12.6%, EMA dốc xuống",
+    "status": "Vàng 3,597 USD, lệch EMA200 ngày -12.4%, EMA dốc xuống",
     "why": "Giá đóng cửa 31/12"
    },
    {
@@ -522,7 +522,7 @@
    }
   ],
   "trendInfo": {
-   "dev": -12.59,
+   "dev": -12.41,
    "slope": -51.1,
    "asof": "2026-12-31"
   }
@@ -1309,7 +1309,9 @@
   "changes": [],
   "pending": []
  },
- "log": [],
+ "log": [
+  "news('gold+price',): HTTP Error 429: Too Many Requests"
+ ],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
