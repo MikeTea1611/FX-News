@@ -1,6 +1,6 @@
 {
- "asOf": "01/01/2027 18:45",
- "updatedMs": 1798803914037,
+ "asOf": "01/01/2027 19:55",
+ "updatedMs": 1798808127532,
  "context": [
   {
    "key": "fed",
@@ -347,12 +347,36 @@
  ],
  "news": [
   {
-   "timeVN": "01/01 18:11",
-   "ts": 1798801860.0,
-   "title": "Prediction: Here's What ASML Stock Will Be Worth in 5 Years, Now That Its 2030 Sales Forecast Is Within Reach - Nasdaq",
+   "timeVN": "01/01 19:20",
+   "ts": 1798806000.0,
+   "title": "T. Rowe Price Stock Is Down More Than 50% From Its 2021 High and Yields 5.5%. Is the Dividend Reason Enough to Buy? - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEstbFY2cFd0T3l1V1dpWklKalFLZE1vYkVxSjBCOG1iMm1SSFBodTBFWGZPWExsSWxveGxYeTljdlV6aVpzU1hjZUlQQ1ctSHJGVGZ6elFZTW9jbVliWkc5RlQ3TjlMejVOTExrem9GckZBejdLUklWaFFwaUxYODVnZlZWcXBhVnprZGdheDU4RVdBWG5FeGhxalJhT1hTbnZjZ1drZGIxQlVvNDZSVDFxRXFSMUVxZjdQRDZn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHl4MG1FTTBCd2M2YlN1TERoRHFhaHZwYUZ5LW9wRElRLWFCSGZKLVcwTkFzSXc2VnJlX25GUVhycHVvU1N6dVlyRXQ1SDlSS29ZT28yZGw1S0c5eDBqZzU1YWJhaDVFRnQ3dXZNV000QXBqSUFwQ1FJcjg5UDZ4bVRXSVR6VDBIMnhRb3pOMVNJX1RwZWl2VFM4andBQ25senJrWExRdGxYYXFTNmtXanBsMjFhenNGZWc?oc=5"
+  },
+  {
+   "timeVN": "01/01 19:20",
+   "ts": 1798806000.0,
+   "title": "SoFi's 17.1 Million Members Equal About 1 in 20 Americans. How Much Room Does the Stock Have to Grow? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm1jUHdWZXluMXd2dTZLLUcyZUlnNVhieXpGZzRoMmdoVVpHdU4tWlNobk9saHppMHFWZGlQbk51TXJWYUVVMWg0ODBQanNHSUxscnFiTUdnMy1JRGp3NUZ3Nm5qZVFzcVdEUDJyN0NTQ2dyWVpuWG5xVFAwN25sM3FLQV9yOEZLVnNNWGUwMjk4VWZycjd3MTlTSTJkUjZJdUZ3Z1lrOTl3OWw4UnAwb2RVM1RMT1RuT0VN?oc=5"
+  },
+  {
+   "timeVN": "01/01 19:08",
+   "ts": 1798805280.0,
+   "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUdsSkxhamVVek9DNVVhckhwckVBQnJXdXJBSElwZWlkS2JiUUpNbzRpeTQtMmpzNkEwSEVvWEFqM2RsS2JzSkJyRVBYazl4NDI4Z2otMFdEZzNBa0RfVXJQS2ZVQTR5RGx4ZmwzRFJWLTBweDd5aE1OT3F1VGRyb3VCSnAwUDNqbG1jSE1wWG5OLXBQMUFJUzczT08xS253MUwzNmxWTnJxeTNzRlJ2c1pSQmVESk5SVV9aUGQtMA?oc=5"
+  },
+  {
+   "timeVN": "01/01 18:56",
+   "ts": 1798804560.0,
+   "title": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFkN2RzMHczeWVRYm5mX2J6Z19Eekx1ZEZfT2NQaDhnNjVpYjhRNFA2a280OVdhOXMzd1g3c0VTZWpLbUNLVXFybkU2Z3JXcjNhOERYQm5sWjhLOVE5NXcwYXotRUlwMUx0MWJfNU0xUHRRbnJuZjdHSS1wZ05pRGVnLUxfa3pmWm5yeWk2Yw?oc=5"
   },
   {
    "timeVN": "01/01 18:11",
@@ -361,6 +385,14 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzcza0lkMngtZ2k2UXF1NkNmd1lIdzh4TUlDZVRiM1hoQTFnaVAxWkI1c1U3ekk3SnpZb0hROUlaTHQ4cjRpVHZpUHBUT0VtQmdLNC1jX2F3enZma2xLcHMtdlEzQU1obHBqNWNwWHR6VzJrR1U1di1DY3AzaV8wWWJGeWRjS28xRE41Tml6S0QwNVJHdmttWDBXVlpFZktWZ1pZbnUxdmdGTFZJLVpUVk1n?oc=5"
+  },
+  {
+   "timeVN": "01/01 18:11",
+   "ts": 1798801860.0,
+   "title": "Prediction: Here's What ASML Stock Will Be Worth in 5 Years, Now That Its 2030 Sales Forecast Is Within Reach - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEstbFY2cFd0T3l1V1dpWklKalFLZE1vYkVxSjBCOG1iMm1SSFBodTBFWGZPWExsSWxveGxYeTljdlV6aVpzU1hjZUlQQ1ctSHJGVGZ6elFZTW9jbVliWkc5RlQ3TjlMejVOTExrem9GckZBejdLUklWaFFwaUxYODVnZlZWcXBhVnprZGdheDU4RVdBWG5FeGhxalJhT1hTbnZjZ1drZGIxQlVvNDZSVDFxRXFSMUVxZjdQRDZn?oc=5"
   },
   {
    "timeVN": "01/01 17:58",
@@ -377,38 +409,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUtEa19aSUlESGVHdFdJOUhheEN6LUFHN0xoOTU3RXVEUjdmUUswd3RUMTM4UDhiOG1ZLTRFVTJIS1pIY2dKaTkzTlpsck00ai1oeVBhTmhiVF8zZ3VINzByZmRMUldoQ3FYTXNUa1o0QXh3bHhJSEF4dXR6OHlHT0ozYw?oc=5"
-  },
-  {
-   "timeVN": "01/01 17:17",
-   "ts": 1798798620.0,
-   "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ29vVDBqSUhYVE9jaTZDc0hxSEYtdmhnb0pNX1dlVXJiR0IwcEJlMk1OMHN6Q3Rfenlqcy1lTGVpbW1zUzl1SjBTXzNqazh3TnRHS2RjVXVhS1V1WmhuTWdOUE40MEFoTXpLazJRR1lQa2s0ak1JSldGWHgxeTd3XzVpVm1EOFdZZ2pkaW1yTXRuUDBDeHc1RHVzV29Gdm44RTlQTzRQUjhyUUlHSkFzYVNxZHlDblU?oc=5"
-  },
-  {
-   "timeVN": "01/01 16:26",
-   "ts": 1798795560.0,
-   "title": "Is Anthropic Stock a Buy Below 170? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTZG1wcHZmM2tqWVpnUW1HTVdtU3lSWnIyRjdqREJ0Yl92c3pLdnVnT1VhTTUxdnlFTHY4bVlLTjM2V3JRM0RDSGpuSTNsQnBuempmUS1QbFVITzVUZXFvem9iMDE5dFlLMWNNR0Fn?oc=5"
-  },
-  {
-   "timeVN": "01/01 15:35",
-   "ts": 1798792500.0,
-   "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc19FbFdlNUVRZExqVWZsWUJPbG94bFVQLTctQjVJY1VONkFvM2dJOHFPZlVpd0NMQ1Q4S0syZ3IxSnM1XzhiNlE3MkV6endoUDdSSlpLZjQwaUZXckpmVEdyWUw5MVl2cGJsa0pqaUUtdkYySHYzelo1S3FONWw1cHNtRzhsXzhGYTgtdkdadldYcEI0WXc4M1N2d3RadlJBZmdZ?oc=5"
-  },
-  {
-   "timeVN": "01/01 15:30",
-   "ts": 1798792200.0,
-   "title": "Bear of the Day: PulteGroup (PHM) - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IcUpRVzdMUzFuQTg0Y3FFcDV5N3g4YUhKclRCOWE1R2d2eGw0SHlOUGJsUGVvT0FueFNoeWdqV3lxcEdxY3czMHVqNnZ2eXZiVmU5UklTV0JWUlRINkVuNFEzVjVqU2JB?oc=5"
   }
  ],
  "trendInfo": {
@@ -457,12 +457,28 @@
   ],
   "news": [
    {
-    "timeVN": "01/01 18:13",
-    "ts": 1798801982.0,
+    "timeVN": "01/01 18:52",
+    "ts": 1798804348.0,
     "title": "Gold Price Prediction: Central Bank Demand and $5,000 Target - Coinpaper",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXVvQ2dqN1pZVl9xYzNSVUgtMk9MalE0TjFWVmJvbFoyQzBxUGFadjE3bzY0enEzMkgzQTM2cGlWSU44MjNpb3Q5SzRBcHRZU09kN0FzVGNWbkxTVG9CZkVUbHY1dmZFMFliel9TLWlpYU9oLXVUTzQxZnU0b2dnYzFWTC1zbDgwNS00NTRlVVhoSTAzRTZkQlVn?oc=5"
+   },
+   {
+    "timeVN": "01/01 18:02",
+    "ts": 1798801352.0,
+    "title": "UBS Maintains $5,000 Gold Price Target for End-2027 and Forecasts Silver at $90 as Precious Metals Recovery Expected - Yahoo Finance",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2poaVFIUENQaGEzNHdoVkpSRV9NQTBxcndFbkIxa1dEdmhqd0Q1aURUcDdCdTkwMjJyUWhjRk51aUlyMm1Ibm40Vm0yMXdtUl91Y1RFc3ZpQUdJTlZUbGVJdnlZUG5ZUGdRQXJWUms5MWw5b3JhZmFQVHcyRHg2RkNpZFdDdWVPbEhZMHE5NVl2MHljTk50UklR?oc=5"
+   },
+   {
+    "timeVN": "01/01 17:49",
+    "ts": 1798800552.0,
+    "title": "Gold Rate Today in Maharajganj (01 Jan 2027) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4cERMMjBuN0UwcXlBY21nWGdZV3A5bENHZGR6SG5jbDd1dU93S241YVlVc3Jqa2ptaUd0elZlcEp5TkdFNUZXYTBUTWZrbWEzdjJBcmNjS05FcUNDdElZUklMc1ZJMGFzbjg1WkxKbW5ZMGlKRHc?oc=5"
    },
    {
     "timeVN": "01/01 17:02",
@@ -503,22 +519,6 @@
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqM0U4ZHN2T3daZXF2NnJ0Wjk5TWg2UEo2eDJRTV8tcG1aZGhkMzV2MXZJZU04TURKTHNZVi1NRmVHYTBQaHdWZk01bDNac3UycEtEb2ljM0VMMUhXOXYwYXBYd3NUb3Z5V3ItYXREVDdBNXpZWHc?oc=5"
-   },
-   {
-    "timeVN": "01/01 16:10",
-    "ts": 1798794654.0,
-    "title": "Is Agnico Eagle Mines (AEM) Undervalued On Barnat Pit Uncertainty And Gold Price Volatility? - Simply Wall St",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN1pVZGtrUzFETEhWUjJ6SmNPVWItcDVCSExJM0ZsUmpHRXFqb0dGd3BNczlqZ2RWWlhlcVdiRzN0ckxHdl9nMWcyY3R5YUJwcWJDaDJab0RkdjAtZ1d6Ty10akhBS1Z2LTBaUjczVHpsalhTV1JmTTlIbk00U2VvQmI5RUxRMjNoUXlYMU1KSmJmQlR0YUdQZEtISVI4Q2lwRHoyVzQ3TDRJV2d2VnBoYU5nWlEzVWZuMWo4SkhwZUpSVVZiZVlHdFlVYXhKYjlQ0gHWAUFVX3lxTE56Q2trWGhVWXBBMmVNeHA4dGFMMHlXSFQyZXNSVmFETHZQSlJxdmotekFSanljTnZQNU5rMV92TTh4aDBtTzhSNHZDX2taZnZjSk1jR2FhNkFWelEzd0hwVDR2Q3VvRGVXR09CV2VRa1JDY2ktSU1YcHN1Qi1tYTc4N3pUUmdxeHcxZ3VONEJOcTBUeVJTTnV0dWJuMXZrdWV4b0pob2xINDdFR0pHTDJBV3BZU0wwanY5WXdsaVhZY0dEZWZRcTN2NVFaZ1ZXUnkxZWJsUVE?oc=5"
-   },
-   {
-    "timeVN": "01/01 15:53",
-    "ts": 1798793639.0,
-    "title": "Gold Rate Today in Giridih (01 Jan 2027) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91ZWNNZ0FlRVBXTW5td3lqQ2JGaVV0cTdnQlZnN1pKZTB3dm9ZMkNSZHNFdFBzNFdYX0ZmamxyOFl5MG9ERC1PZkFMTWQ4SmhOcFRTNVo3Vzl2a2Y2WFVDWGVMZTR4d0dPUFdpNnQzeVk?oc=5"
    }
   ],
   "trendInfo": {
