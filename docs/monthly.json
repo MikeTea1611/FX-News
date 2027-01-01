@@ -1,5 +1,5 @@
 {
- "generated": "20/12/2026 02:38",
+ "generated": "01/01/2027 09:19",
  "rows": [
   {
    "month": "2026-01",
@@ -1169,10 +1169,10 @@
   },
   {
    "month": "2026-12",
-   "partial": true,
+   "partial": false,
    "nas": {
     "start": -3,
-    "end": 0,
+    "end": -4,
     "startLevel": "Nghiêng giảm",
     "factorsStart": {
      "fed": -1,
@@ -1186,17 +1186,17 @@
      "fed": -2,
      "yields": -1,
      "inflation": 0,
-     "ai": 1,
-     "trend": 0,
-     "other": 2
+     "ai": 0,
+     "trend": -1,
+     "other": 0
     },
-    "ret": 2.81,
-    "range": 8.16,
+    "ret": 0.74,
+    "range": 8.84,
     "hit": false
    },
    "gold": {
     "start": -5,
-    "end": -5,
+    "end": -7,
     "startLevel": "Nghiêng giảm",
     "factorsStart": {
      "fed": -1,
@@ -1212,36 +1212,36 @@
      "inflation": 0,
      "usd": -2,
      "trend": -2,
-     "other": 2
+     "other": 0
     },
-    "ret": 0.33,
-    "range": 4.8,
-    "hit": false
+    "ret": -2.1,
+    "range": 7.59,
+    "hit": true
    },
    "test": {
     "nas": {
      "A": {
       "score": -3,
       "side": -1,
-      "ret": 2.29,
+      "ret": 0.22,
       "fav": 5.43,
-      "adv": 2.33,
+      "adv": 3.36,
       "dirOK": false
      },
      "B": {
       "score": -3,
       "side": -1,
-      "ret": 2.29,
+      "ret": 0.22,
       "fav": 5.43,
-      "adv": 2.33,
+      "adv": 3.36,
       "dirOK": false
      },
      "C": {
       "score": -4,
       "side": -1,
-      "ret": 2.29,
+      "ret": 0.22,
       "fav": 5.43,
-      "adv": 2.33,
+      "adv": 3.36,
       "dirOK": false
      }
     },
@@ -1249,26 +1249,26 @@
      "A": {
       "score": -5,
       "side": -1,
-      "ret": 0.68,
-      "fav": 1.59,
+      "ret": -1.75,
+      "fav": 100.0,
       "adv": 6.25,
-      "dirOK": false
+      "dirOK": true
      },
      "B": {
       "score": -5,
       "side": -1,
-      "ret": 0.68,
-      "fav": 1.59,
+      "ret": -1.75,
+      "fav": 100.0,
       "adv": 6.25,
-      "dirOK": false
+      "dirOK": true
      },
      "C": {
       "score": -5,
       "side": -1,
-      "ret": 0.68,
-      "fav": 1.59,
+      "ret": -1.75,
+      "fav": 100.0,
       "adv": 6.25,
-      "dirOK": false
+      "dirOK": true
      }
     }
    }
@@ -1276,22 +1276,22 @@
  ],
  "summary": {
   "nas": {
-   "months": 11,
-   "signals": 9,
+   "months": 12,
+   "signals": 10,
    "hits": 5,
-   "avgRetBear": -2.37,
-   "nBear": 3,
+   "avgRetBear": -1.6,
+   "nBear": 4,
    "avgRetNeutral": 4.52,
    "nNeutral": 2,
    "avgRetBull": 1.25,
    "nBull": 6
   },
   "gold": {
-   "months": 11,
-   "signals": 7,
-   "hits": 4,
-   "avgRetBear": -3.72,
-   "nBear": 3,
+   "months": 12,
+   "signals": 8,
+   "hits": 5,
+   "avgRetBear": -3.31,
+   "nBear": 4,
    "avgRetNeutral": -2.58,
    "nNeutral": 4,
    "avgRetBull": 2.02,
