@@ -1,6 +1,6 @@
 {
- "asOf": "01/01/2027 12:01",
- "updatedMs": 1798779695035,
+ "asOf": "01/01/2027 12:58",
+ "updatedMs": 1798783136974,
  "context": [
   {
    "key": "fed",
@@ -347,6 +347,22 @@
  ],
  "news": [
   {
+   "timeVN": "01/01 12:01",
+   "ts": 1798779660.0,
+   "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015? - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1B3ZFZtSEdzanpTaTV0TmczbkpfTlFMSmQ0V1dPN3NMdVlpdk9PVTU3a3ZGUHFzQXpKSFhkSEdUS3R2eFFUZEg2Ti1nWHZaNFZfNVp0S0hpYTA2Qml4WWl1LTRORVRRZGpSNDVOLVkyaE5XQ2ctaE1mVlNTVjlRVjF4VGlJSmhrckFSZmZIT3lSU1hKeTE3Sy1NY2Q?oc=5"
+  },
+  {
+   "timeVN": "01/01 11:35",
+   "ts": 1798778100.0,
+   "title": "A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHNRd2JaQWEtalAtMHo0Nmw4QlhjYWUtS3BnNTdUMnUwTFhlVy1abnZCc0ZzVmRIa01WdlVzaDJ2Rmg2c0tJM0dTWFNFbXdxQm5vcEZKdHdidnVMMzI5Rloyd1BPS2l5WW9zM280OTM1ckFyeExiT3NjUy1GOXZsMjJ0RjgyRlNxZzZxd2lHU3ZMUnlsQXJ2dTZoV1pqaXpDcjNKbm1aSFNYTzZ3SjZTck16VEEyUQ?oc=5"
+  },
+  {
    "timeVN": "01/01 10:06",
    "ts": 1798772760.0,
    "title": "Indian Shares Look Headed For Weak Start - Nasdaq",
@@ -393,22 +409,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VUVRFRThkdE9rVTZIY3RpOHd3djc1bHRaR3I1MGU0UnRodF9tU0lGSWRyV1dzQVhnbS12Mm5TaTRQclNYS2t4WThublU2eEJ3Vi1Ha0hXSWYzU2ZLcV83bUJtTQ?oc=5"
-  },
-  {
-   "timeVN": "01/01 08:51",
-   "ts": 1798768260.0,
-   "title": "Wheat Falls Lower on the Final Day of 2026 - Nasdaq",
-   "impact": -1,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Xc0hFaG5SYjlKWTZYcGpxQUwwRlJGR1BNdHZRZmxmQ3YxcTlCSVlUVU9FODQ2V0E2NjZKclkyRFE2VFRKR2owdGRzYUx1cHJBakZhRVJWMEo1cTBfVjZYR1VMdUxfMnMzWFVNVWJLa0JkQQ?oc=5"
-  },
-  {
-   "timeVN": "01/01 08:30",
-   "ts": 1798767000.0,
-   "title": "Why JetBlue Stock Dived by Almost 14% Today - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NX1dCdXljMy1iT3Ftd2NMOHZ2NUVrRXVvdlN6TzdBVnQzWmRGb1VLb1k0Z1R6X3BGNlpWRGRibG51cm1oQXYxVVBlUVNtUGFNdm51N3g1VUptNFBITFZGQzRpQmkzNWtadGFxQUQxajdVT1NMNmxMUW50QQ?oc=5"
   }
  ],
  "trendInfo": {
@@ -457,68 +457,68 @@
   ],
   "news": [
    {
-    "timeVN": "01/01 10:46",
-    "ts": 1798775203.0,
-    "title": "Gold Rate Today In Tirupati, Vizag On January 1: Check 22K, 24K, 18K Gold Prices In Andhra Cities - NDTV Profit",
-    "impact": 0,
+    "timeVN": "01/01 12:36",
+    "ts": 1798781766.0,
+    "title": "Gold price falls by Rs 600 per tola, silver remains unchanged - OnlineKhabar English News",
+    "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSF9sSjhhTnNodG02ek5vZmxCc0NHendfbjRJT2dKbWo5S0ZTUTNjc3BMTHR3MFI1dzRYd1dSQnRKZ21WZThwVC1Gc2xwNDFwM0VkX0tXbTgtcmQwMnlseDc2WERGa1UtcVd6T3puWkh2c2NZYlREeExoN1hPNER3MXV0ejl5SjY0VURxY3ZHYllJUVJDN3dBVzJuemdEeExRTDZ0Z3Bud3ZQaWRZOTlBTlNab1V0ejVXSEdDS1p6RnBENFg4amlJZzdYRWQ5ZzRsUEJn0gHbAUFVX3lxTE91VVBWSGlXVmI0WVBIOFlYMUpXTFgzYjVRbXR0Z2pmYzl1M0IwRG9VdGk5RVh3TjB6U1RmZEFwbFAwZm4xWENpVTh2Y1dvRDNKU19kSG9WaEFHZ244N2xybEtEOTUwcEgyNXZIQ0ljVDAydmxVWWR5OUJWb2pnY2x4VlpiV1E2WUZ2LXZ0Ylo4bW05RDR5d3RjLTRmYTg3YVFyLUxDWHFNMk9qMTA0aG8ySDI5LW50QnlHMHg0eHM4dGNTUXpJVi1CR3k4N3ZBRGJHN1NXYnlxOW14TQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yajNCUlhuYURQTnUtZ1drUlFLeVJ3a1hiR2VnejR0ZnB3c3JqV3ZScXpWeE9jcC1oVGtxNDFhUkl6YjZkeThZQ1djaGxtcms3NnhETm9PZGdYZ0locC1HQlpJSUxCTE0?oc=5"
    },
    {
-    "timeVN": "01/01 10:23",
-    "ts": 1798773830.0,
-    "title": "Gold price steadies ahead of Fed minutes as annual losses mount - Indonesian Mining Association",
+    "timeVN": "01/01 12:35",
+    "ts": 1798781702.0,
+    "title": "Gold Rates Today, January 1: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi - NDTV Profit",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclp3SnJLWDIwLXdaa05DSlZJcHBHYnVRRGlEQVpTX2FBSVptVkNJbW9YakJ6emZKOHJjaEVIT21qSE90dHJlUzNsZTh4emROQUNwNEFya3VnMG03UzdmLUJGeUg4YTBLeVNYeTdqRUhVRk9Oek5oV2JKdDlXaXdFaW5TRXRqZU1JTWxQaA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVENZMi1uREhBN0o3Y3o2SkdvU2o3ZmxKcGlSTDlRd0hqSDM4a3hVTkNNeERQSE1feTd1RDNzeVRoYlkyalZyX2RWd2llN2xjVnljMG0tQTEyQnZJV2hLa1hRbWRtaDFLMElTOXhqMU1FeVRucmlVUWRHZXBtRlExdjNKYXo5M3hYSHFILW5kQjY0ckQ3c3RUeGl6QmtNX1EtNk0zVjdlbHJoeGl5WkdlZ19fb1FrTzN2aTNtWUlOYmZZNU5YNFFLSVAweVJIRXktN3dsZUhSSTljSjhaM0gtZTJGenRZSTF0OFJBTVpvUVpuaXREc2pNQjNn0gGCAkFVX3lxTE9hUmJTS0VUNHRZcTR1ZGFDSW44eTJJZHQ5UURqOFBIRDFCa1NXRVFZSlZ5b0I0dHY4MGhDX21YcElCQ2w0YkNRUkk1b0JQNTBaY1dQVVotcWhHWEhyRDNkdno0WTU1Y3hKLTFCNnIzbEpQR3RKT0Q1Zm9xUEpmYU50bWQxLUZ2WllTaDE1OE1LVEc3UWVJRVFfWm4wSlRkTXNRbV9JOF8tWXA3VVE0b1owVjFuYm0zNkdfOXFaVlZ1REY0cEFjM3g4VHJCRGd5OWJONTFUWTBQRDZ6Sm9Zd1lUSE1PRFV2MU5jQmxFNnA1WDhyTWhsdUdsd1lMLU53SlRLZw?oc=5"
    },
    {
-    "timeVN": "01/01 10:06",
-    "ts": 1798772762.0,
-    "title": "Gold (XAU/USD) Price Forecast: Support Holds as Bearish Trend Persists - FXEmpire",
+    "timeVN": "01/01 12:30",
+    "ts": 1798781401.0,
+    "title": "Gold Rate Today In Bhubaneswar, January 1: Check 22K, 24K, 18K Gold Prices In Odisha Cities - NDTV Profit",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1luQTRSdGJwRWdwc3hLLUc1djE0RlVrOGFOS0tLQ29MM2FLY1J1b0lVa1RsblhXU1BpX0F2NENQUmZjQ2xBZms4ZzFKOU1jVXhzTlBYX29VNDRyelpkMWNXaG9paUZSTkIwNVZRMlVsZHFsbmVlRXA5YU9RZUFJdUdORDV6SFBlZEN2Q2dFa21VWDkydS02ZTdjVzYzVlpvanh0V05VTTVrRXdfVkduZVNKTHlQcE1JS3c?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSXN2TUtyZkpnM05DUHpZUUVETkpCTkRzYkpLWGU4YTdwU1ZXdnhCTk5EZDZRYVAzUXVtcUdYMXBWMWtLQkFEYVdPUGFkOGRpYUlIMUVmU0U3aFhhNEdCLUs4a1BiaFJkWUVsTkJwRFZkLXp6QVlYQk9iRFVYTXBVekFkR01LNnBwWnZmU21XZ0E0Nm50ejVmbnAzSXNXamtmRzB4ZmdyRlBHRTVVSmJEWWkxRmdYbnBGY09PN1I4Z09teHNoaFRITEVjUdIB0wFBVV95cUxQcnhDcHQwWDRNb09qa1BLLXhhdVhzZzA2ZkpsNmtYLWJKMndpeDBnemhsUzlUSFdmek9RaExvTkpxT2ktLTlfNzVIT3NWZTVGVnpNSUFVcFVIME9kUk82c1FBM2xNR092cEtmS2U2enNwYk12X0RoY01idzhwZ29QekY5ZFltOXBnc05HbUlvSlF5dWFDbXZmcGpJVHV2Uy1PMlk4ZVVFS3N4NElvYUlMdmh2SklKYld6VVhKdldPWmFTVXlUMnZFRU9sdE5nNkhZVEc4?oc=5"
    },
    {
-    "timeVN": "01/01 09:57",
-    "ts": 1798772222.0,
-    "title": "Gold Rate Today in Raigarh (01 Jan 2027) - Kotak Neo",
-    "impact": 0,
+    "timeVN": "01/01 12:22",
+    "ts": 1798780944.0,
+    "title": "Chennai gold price falls by Rs 120 per sovereign on January 1, 2027; check today's gold, silver rate - DT Next",
+    "impact": -1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMG8yYUQ4SG9iTmRocU5GRmZCc0tYeDBnbmFGcno2Ukp2SDBtU25vMWFlSDAzMnlwZ2Z0QlFFbHN1ZzNlZ09jcUhOOUJLU1B5NVkxRVhCNWRKeTBTaUc0cUpIQlpaNU9Ba3lNSi1tc2pUYXF5N0dPWUpUN2NkVnNsOWpvRXdPbjZ5ZEowTVFTWXVhcFBpTVNRVW15OXVCbDdfNm9rdjBXaHN4TU5Pa2F6VEpXN0I0VnBfREJ4TEh1ZDhHV3dmWnd5ZTJB0gHXAUFVX3lxTE5JN1ROV1hyWGtLM0Zuekx6TzBqSG9HYkpiTmYwS0c2WGx2UEZwRmZOdHpZci1WdTlpYzJMNzc5aE9yM196UjdaS05FQXFnS21qZ3kzV1QzTGRDakZiVkVsVklWNktMOEFvZ3E5dlhDZEZpYmxRdkJyZ3NaNjV3Q0I2bW5odHdJSms5OVIyZ2V3TUR3NGVmVktTcE41MFR6OEJoZkVlNjdhMnJTOVBWRmJlamZpdEdmbUJrVEozRlBXc1Y0NjJVRzBaaGYyeVJKdW0wS0g1NWZv?oc=5"
    },
    {
-    "timeVN": "01/01 09:50",
-    "ts": 1798771801.0,
-    "title": "Gold Rate Today In Keralam Cities, January 1: Check 22K, 24K, 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More - NDTV Profit",
+    "timeVN": "01/01 12:14",
+    "ts": 1798780458.0,
+    "title": "Gold Rate Today, January 1, 2027: Is Gold Cheaper Or Costlier Today? Check 10-Gram Rates of 24K, 22K and 18K Gold on New Year's Day - Jagran Josh",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVFR5Smw1UGlTckhVNnRiV0lKLXlRMFVpVHlPeDlZS3hqTXh0VnIyTUdaRkNodXRCaElNOE5Rc3lRbDFWWjItU3ZHVW9ha3Jvdmp0Rm5pQjA5VkpXTnRzMjZGa0NlNEdfc3NFY1haSkJJVlBqU1FxeTJxVDQ0b1kxWUdaNUR1M3lnaFNreERVeG9jTzFZcUY4dlpyeUlMMW54eWxlbGVicVEzaFpON1o1SnlSLUliNkw0dmZ3V1pCZVlGeHRpOE9sT1AtTXZERktFaGgyeExOdnpmVnZNblM4ZThvSC1qNm85NTI4WnZWdHhDdE1XeXfSAf4BQVVfeXFMUFlBdmIxelJmSTlSUHdhQmg2a19IOGRfNGRpeTloaFMtNDNLcGU4VmRuSWdXZUlYbHh4bjFLWnN0S2lGTHFGV3g4VmxQb0ZsdzVmeUtpT1FHMjBoYmg4QVVILVh5aWdndk90ZHZWUmxMX0xPWUNLdHkyd0hKXzlPTGNyM1d1dzJITzZvajZFQ0s0TzB1SWxta0ZmamIzbV9YdE55LXFuVVBLZ1BOMkc2ZVdCYmdSOEprMm9lQThLS3oycVNKZkpPSGZEVllHVEZwRWhsekl4SmRJNjliZF9VcTFyZU5DRFVMWFRnMEhtbUNIWE8yMDliQ0w0aVhTQXc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORGY0aWpMeFBmN3hGV01hRzlkQjk4ZmpOczc3Mm9ZcExYZlJLT3pkeURrRXZ0MjhaakZyNUh1ZXZzY0U1Y3UzTFlVTnZ3R3F6YURZeVJjNHNHdGtWWEUtZW1sVzJ0ZFRvYjVIOU4weVlvN1RYdzhiZU1CT1NsYTY2Y2h1eUpNZXFReVpqTkVyZkxzXzhrNmRKQU1XLVNWWGw1bFRNaG1ndnZSSy13elNocnE0MENoZVlYbnhtc3VRc0RlTk5HTTlVaVJwaEczR1FHQTJNcHVMZVlFQUJEUTBNS202WkFLeXRMc2IzVm5QT0hfc3p3TlBPUmo0OU1MejVURW9BVUVEampZQkN4VWVn0gGWAkFVX3lxTE41WnNyM3lwRDBvWnQ1ZmpETnpxZU5tc0gtNlM5MjFCS0NNTU9xeTkyQ1ZfOVAycldIUWVKdWpXUXhQTjJFNlNRUHNLRUZOX3dIbURDZ0NCdm9VQ01UcFhFVl9NRU91bXlqVDRKWmU1TlM5M0QxeUhjd1hhNUtibjVhR1dETFVVckpoMVJpcXAzTnotcGFLcHRsNTU1c3k4d091eERDYVlvMnZnUlhlRU1aRjl0cnI1WF8wUmJfRVpCUkUxcWI3WFdzdE0xVFdKY1I2RGRxaDZ3dkVheXA5SEFlU3VJUWxlOHlHSE5seXdXMmZEbjBuLW4zNUhDQzd0Z0RxaERLSVp4RHVPSUg4aWJoSXJkNHNB?oc=5"
    },
    {
-    "timeVN": "01/01 09:29",
-    "ts": 1798770576.0,
-    "title": "New Year gold rates: Tanishq vs Malabar vs Kalyan vs Joyalukkas; check 22k gold prices in your city on 1 January 2027 - Livemint",
+    "timeVN": "01/01 12:09",
+    "ts": 1798780174.0,
+    "title": "Gold Rate Today in Kozhikode (31 Dec 2026) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQOVdHSF9qaDdSeDYtR2piXzNGTGRkN2R0dG1HV1dxTmRRalVtM2M4TEtzQ3prblVTOTd3R2Z4aW0yTlZlaXNRbnlWLXU4eGtsN0F5TERabXlLOU5vX0V6V2JzVXZES3JPVUZwdWJiSjhBakFZd21WQWlTempqTFYwcE9HbG1GYmRSa09zU2ZVM0JZNktZV21tMGxUQ2Q1MWRDWkUyaVhqdmdwbXpCelo5WW1OeU11Ry04U29FRkZDU1doVG1NOWgwQUFDaU1McFU4SHNnYW45MXBDcVl6S0NoRHA1bGJUNkdqdWZZSlU3c3JHWU5mdzhUSWUyQ2ZleXpuQS1rN1FwTHlpSGd3YmNsX9IBlgJBVV95cUxNLTNhUUlOM0QyYXJ5QXZaWlRKNm5UWUFITDc3TVlOcnRqX0pzR2hVbjdoOVVKQXE0X3F2SXRKRHIyQlpqQTlOZ3ZaWUI3TFpKZUFwc282cFJBVFpjWHNnbkQ2SG1JS0hQazRlVGI4YWhJX1VBamZwX1h1NkRXa3V2TDUtbXlsRHc1TXBEOWVSVl9fZHhZUENmcWZibFdsb0FTQzFfbEc0UWdqVi1kT3pvamwzUF81cm84TVVpek1pS3FWN09pUGxGV3JMY1VWeDgyOENiVUg1cEk0VlE1OERoSUg4TUdIX2l3SlZ1eVI0aDkzd1FnOTBrMThKQ093OWsxazBQTzNRZmZHOW9VZWpnZ3pYTE9Idw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MMEg0NXlPWjBWNmRselh4clVzenotcnFnY3pFR0R0Y3h0Ukdoa01PX25iN0xhN1J3NWx5WDZVY29EQ0ZEdEItTms5YUJaYkdmNDY5RzJ0Y1FybnpoaTJnRWp6cFpHMkw3S0NvbUNSb2I4alU?oc=5"
    },
    {
-    "timeVN": "01/01 09:18",
-    "ts": 1798769909.0,
-    "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high - Investing.com South Africa",
+    "timeVN": "01/01 11:59",
+    "ts": 1798779579.0,
+    "title": "Gold rate today in Vijayawada, January 1, 2027: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1F0Z3U5Y0hYZmM0UG5TenhPUXZ1bWNDUTZjNnRFT1ppdDllM01RLVNEU2dQTGM3Qzd4dkhXRHc0aVk4b2JjS2QzRFE3YjFZOUZrU3U5U294ZHJFU2JrOGJCUFN0V1lWUWJiYWMxc0g1RkI0ZWNPX2ZtMU9hUm55Q3pHTWFxYm5qamZhSjUtT3psMnlEeTB4SHZueHVLeGh2aTg1dlhLckRDeXdSZDRIeXpudEtyeGVoUnVFekFwa1kxTEdheXgySkd3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14R2ZNUU53TjgtVWcyR1J2Y0owdEVlbUQ5allUVnljRG1SbXFmbld4eEc5UGhwQUY2aHlYeTg2MEpUQ1Fpb3JQYmJpN0w1WFFnbmJTR3c2dGVGUklISm9RWGhISHZBel80bVNod0hXWHJJZ0lGcS14aG9qaw?oc=5"
    },
    {
-    "timeVN": "01/01 09:15",
-    "ts": 1798769701.0,
-    "title": "Gold Rate Today In Ahmedabad, January 1: Check 22K, 24K, 18K Gold Prices In Gujarat Cities - NDTV Profit",
-    "impact": 0,
+    "timeVN": "01/01 11:52",
+    "ts": 1798779153.0,
+    "title": "Gold and silver rates today, 01 Jan, 2027 surges in Bengaluru and Chennai, check gold prices of 18K, 22K, ... - The Hans India",
+    "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVF90OTFxWVo3VGRsRU1zb3ZMS09zOGlFdGtDcWJ4WGhlY2E0clhFNXYyQnE0aTVWNy1jNnpGMDc5a2tzRmtSbVNON0lBeUY5X2Nvem1fa2VsNFJFcEhTTGhReVBIYXEtWktDVHI1b2plM0JHYVc3azJhTFFqU1ROMUNuNThLZGZyLVJ1bW15aGpjQUhCSWktb1RwNmNuRTh5cG1RbUhsZE0wTEo5Mm5Jc0JwZWVzWGZVNHc0OXNoNlp0V1hjNEtBRlhn0gHSAUFVX3lxTE8wX2NXMVZJSG5CT3Z5enZ1Vm5mXy1Idklvak5JU0JxZ21XdE9tQjRsNXQ5Y1M3WnBoT1ZOdkNidUxmeFhYYTU4Z2pRR0Y1dXpXWnQza19TYWY2NktseE1VbHNoUWxOQjNCRzhpUVF5cDNqZllhREN5MHk2ZXhNSTFvdEtjdHVXNmdMRlRMVE9rR1k0SGllYTFfYzhualNrdUVNZmJXazNNaW42RHhrUmZrRFVIOGtHQXhjUGVWeXFIWVFWTGRrRENkVHdzWHp4R1NFZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN01PdVdIZzRzaXY2X05KdzlaM19qMGJ5R2V0Y1ZqV0RMTHBfZzczWWN1REo5VUNId0p1aEpfM3RIUjBMRm44TGlFOXNpUmdVNkkyTHFUbi1pcUsxcUlWMmQwNUlMd3F2WmctQVBKZDVpYjFaUzdqVllTNlpvUjVFbkRxa1VIN2k5Q3R2dFAteWd6LXhnVWN3NkpHVHNfYjRfaWZlaV9Zc3NNeHljLWp4R1NKYkJORnpMUmtTa3RWSHRaTHFDQjNoNVNoS1E1aXp2dTRJRm5tZUJlSGZGa2trOUpfOG3SAeoBQVVfeXFMT1N6d3dwXzg4cnN3aEEtZzYydUphd0ZsaVdON253elg5Z0VZQmZvdGhMdlhVWnZyMF8xR0hPb3N6TWhEYnBhQV91cm91TG5RZzdyRURnbkgtT0IwQ1JrV2JNTHpOX3J5a1lSLVFaUE9HTHZiSVRjaUphX01mZlkxYVNZeVpJZlJFNURhSUN6bGRCdzctNUdYRVpSTmhPN3FTNUdycXV3eFNiQm1seHFoTE90OU1Fc3VYbWVFYUFnaGxxdHBxSEdYdUFiQ2ZDNVBkeDJaN0x1VGRXSGFpQjN6S3NFTXpKaHBSbnJn?oc=5"
    }
   ],
   "trendInfo": {
@@ -1309,9 +1309,7 @@
   "changes": [],
   "pending": []
  },
- "log": [
-  "news('gold+price',): HTTP Error 429: Too Many Requests"
- ],
+ "log": [],
  "sources": [
   {
    "title": "Forex Factory – lịch tin tuần này",
