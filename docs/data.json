@@ -1,6 +1,6 @@
 {
- "asOf": "02/01/2027 10:49",
- "updatedMs": 1798861796487,
+ "asOf": "02/01/2027 11:50",
+ "updatedMs": 1798865403910,
  "context": [
   {
    "key": "fed",
@@ -347,20 +347,36 @@
  ],
  "news": [
   {
+   "timeVN": "02/01 11:30",
+   "ts": 1798864200.0,
+   "title": "Spire's Core Revenue Jumps 77% in Q3 - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WQ2ZHY3Q0a2tMSjJqR0d3bUFLSVFhOWdXZkJGOTRrZ3R6amw2ZlR4ZnhSUkZzUXhTUUdRSk0zUFd4N01ZRkRfaFJ4ZWw3T2p6am9UWFp6QU9FNTV6N2V1UWxNemdIMkR3NVB4LVlIZXA?oc=5"
+  },
+  {
+   "timeVN": "02/01 11:11",
+   "ts": 1798863060.0,
+   "title": "EquipmentShare's Q3 Revenue Jumps 55% - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tTzMydHRUSUoyalJGMWZRdVFQeGtRM3p6bGtKSGRhSTA5dFhrRWJzbzA1QXlHRzZSbWh2b01ZbGtzYkM5R3NNSWF5aC1uNUNvclpvMllGRXFiRnZBbmJ3Zl8xN09heWJxRWppOU9HUThYMHJYT3c?oc=5"
+  },
+  {
+   "timeVN": "02/01 10:54",
+   "ts": 1798862040.0,
+   "title": "Kaltura Raises Its Full-Year Guidance - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGOU5yMklwLXBaR1hfbWVXME1RUlBLVHJ6MFpldFh2RzhpZW1PcUNITTlLUmh2MlNfcWctRDFmVGhXdVNmc1JBZ2NUR210QlNyYWRwcDhMcFZWMGd3dE9yV3ZzdVc5cmp3MUlpczNvQ1RRQzlGOE1FMA?oc=5"
+  },
+  {
    "timeVN": "02/01 10:39",
    "ts": 1798861140.0,
    "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5"
-  },
-  {
-   "timeVN": "02/01 10:36",
-   "ts": 1798860960.0,
-   "title": "3 Things Investors Should Know About Nerdy's Q3 - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTdjYzg5VFZQejlUd3JvMmFPRVJqeDRNNzRVb3RxNWQybVh5TGlKUlpFMjMtb1RfQkFLNEdCMVZBSFRadF95RFpXX2txZ3ZYR29tX3JiR0czRmpjLTEwNW5wTXlyYUxqUzVacXR6Y2c1Rk0tOG5ScTUzRVY2c1ZrLXNRWXQ?oc=5"
   },
   {
    "timeVN": "02/01 09:43",
@@ -393,22 +409,6 @@
    "impact": 1,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjlFeS1SMW50UHB6aTI2eXlkNmM2TlZ0cjgxQllFLTRMUTloQzZyVV9ZWGVUZUUyaEFjMjZfV0NXZ3B6MGUtQkZsMEs1YnJyeGtPa1c4Y1AtUGphMFFzVFl1UGZuRzFNTE1oNERsejJnMFlSbTRqUDVMUldsWVU0WEhybnF5Wk0tcGFENEttWDVzdFZpNWxvV19lR2hDWVE?oc=5"
-  },
-  {
-   "timeVN": "02/01 07:56",
-   "ts": 1798851360.0,
-   "title": "Lithium Argentina Holds Costs Under $6,000 a Tonne - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVGZnc3lUQWJZeWcya242OGJ3T2NEbDFpT3lEcUg4aTdLYnhJbnk0bmxzdnBINU9MTnFnanJIbWY5OTJMQ2prY1l0QXd1am1FdVRrZ2luVGJVYjUtVl9aTEJlZlVxMGIwcHNTdWd1LTJJcFUyc3ByOFJwWkFrMExKT2dENUc?oc=5"
-  },
-  {
-   "timeVN": "02/01 07:50",
-   "ts": 1798851000.0,
-   "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYkVlMXVkSGFqY0tlSElHTWFQcERzb3hGbFA1TXA4WEdrMC1TVl9jYU55X3dOQWRUSW5wZW1ZMEFFMlNoUmNybjE0UXpyYjVWVlBqbkYyT1dfTGE3U2JQYWI0QzFHYWtvdV9VU0Q5TG9PeTJHc2FnSktrWkdaNm5zdVlPS3FMRFBXNTlwc0FybS1iX0EwM2JVYVJrRjkwUXdwSHdPNDAxNEpPb3pvSWw4c2w0bkY?oc=5"
   }
  ],
  "trendInfo": {
@@ -457,68 +457,68 @@
   ],
   "news": [
    {
-    "timeVN": "02/01 10:07",
-    "ts": 1798859223.0,
-    "title": "Gold Rate Today In Maharashtra: Check 22K, 24K, 18K Prices In Mumbai, Pune, Nagpur, Other Cities - NDTV Profit",
+    "timeVN": "02/01 11:36",
+    "ts": 1798864612.0,
+    "title": "Gold rate today (January 2, 2027): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Go - The Economic Times",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQjV6YWIxLVZpcjVKdmVpRl9fbUg0b2NBcllod0NSNGQyOVFNblU3blZsbmFtTngya0wzRThCZXlHeTlRcVZRaDNkN2ZwdVN6dUlqSVhXa0J5NVlIQWM1QVJ2d05tMzRpcVVTZE16VFFfVTdhT1RwaU8zOW4wdkdoTDNwZEh3TmFIVEppYlhiRWpDcnBxQm02Mms2NkE5ZE94ZXBQYUJKTG8xWThMOWNBdXVQcXljaDVpbmV0MjJIeXlsNWlEVTE4V2ZDOTJXbDhBRC1hMXkyMmtSMWxJ0gHkAUFVX3lxTE5abjVpODRMdWM4SkFuaWY0LTFZZXpDaGtscU1Rd00zWXU1MjA5Zk1vRXBBWEtMVzBfNy0yT29lM0J3bmRDM2Rqb3N3cFBoX0RhWm9GYkVRSHItNDF1VkJrbTByN0xBYkF0OGtNZXltNXo3bHRIYjJzWVF4UUlPRXRsOXJVT2xUMk81emV1a2N6dkxBSVZyX0RYNTVzTXZlcWNYbXpBZFBCNEhreTV5NFFOZTFScVRHMENFZ1l2OGdobTlzMlBoNEZYNWRRSnJfQWpsSUlmZDl6Wl9sNWRNbHBPOVFBUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOM2ZNekl6ekltTmJRYXByV2NmOGZvSkxpcDIzUGhuZE1SclFaOTBiMUswSDhUZjFobHVyeUt1dVdpTVFFSzN5M2RkSWlONWNVVnY3dHhLemFZUDNjZGctT3VHWDI0ZXRzTFRTdjRqenFfdlR4NGJHWk5zOTNSSHg4TmFiS1JKOF9pNEVGMnFPVDRMUnl0WlVYY3FUSTFHSFkzakdBcHJFNDE0WE1sZTZPTTZPVHdHY3V6amY2MzZraUdtVi1rSlp3OVpsNjVkLWRVWDhsUFNyVzNBRFpwU2xKZW5lYVBhaFlCb1lSeVU0aEh2QW5TZlBVWUpGbkFvZzZTT2poWnFqY0EyVC01NnpqS1J4VEQybnllNGJWTFVpODlMMHFNU3R3bDkyQTdSQ1Q3UFRJeWs1QzRUQ1BVMWR30gHEAkFVX3lxTE5vN3NPZVFtM19WVm1rQmdnUnllbF80MXlNRGRXUUFGZzNXWjNzRGgxSncya0RQM3NqblkzYW9BX2VobU5zS0xqUVZWVHAxQUZHU09qSDI5WmxaMEJrazU1NDJTSEpHakpCbHBzSVNWQktzQlpOaVo2T08wcEUwck16SXN1ME0xRkZhWlc4Zng1ak8zQ0Nydy03Y2tUUkF2b0MzbXJhWnVaVkN0SzZmYTdTWW9wX1ZzdWllQjZWanVEcGIzWW9KU3BpSzBfb0NSRnVhZTg0dG5VZ2lCZmQxOGw4b2p5RFF4MkUtcGZFTjREaTYzOWxJTXFvU2hyV01hOXcyb01VQjR3aGdZdmpHR1Y1T2R1SFRnUlhRWWlUVVYtWXZzRTl5TWpsa210aTk5Q1JSQUhvV1NDUWotRklyQzlXQVpOMg?oc=5"
    },
    {
-    "timeVN": "02/01 09:48",
-    "ts": 1798858092.0,
-    "title": "Gold Rate Today: Check City-Wise Prices In Telangana, Karnataka, Tamil Nadu, Andhra Pradesh, Kerala - NDTV Profit",
-    "impact": 0,
+    "timeVN": "02/01 11:27",
+    "ts": 1798864064.0,
+    "title": "Gold rate today, January 2, 2027: 24K gold rises by Rs 16 per gram; check 22K, 18K rates in your city - Mathrubhumi English",
+    "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQWthMXNBeTVZd2VVY1lxNU85eW10amZYWmtnNXZzZVRkVzJlTjQ5ZjFscEliMEZodWhraHJvRmNYREtuLUlxSFhLZzhKeTlUcmpNQmdXX19HamZZYWlBM2RxTUtQN2FpSVY3ZFdKdl9OVHpkLWpzRzRNVWY0bnc2TENIbnZqZ0o5SHl5OURiWUF1Qi1HcjJ2QTlpX1l0b1ZVV2dyVTJWS2c3ZXlOTUtUVjRnU0t1enNYU0FsZmw1Y2NvenUtNElHOUhCNFNLRDRXTC0tRlVnTnhDY1dQd0oyb2c2cnlwS2JQeFlPOWswYWFSYThEbWt1SzB6cnZFczA0MFlJdG5wTVVOZ01iVGdfWjRBNNIBmwJBVV95cUxOb0MxQ3V6cFFiYkpLUy1TTVRLejduUTZfbWZsLWMycjBnWmNIMC1XQ09kM292dGt6T25LblNDTnJzSXpJcWpoZ01Lc3U4eVhqZi1tM3JKa1JkMEc0NnFWcEt5WDJjWlprWkpPWDlSTGRwdV9DNk5PeGVNaHE1bm9sWW5SeHpfTGN6VVJBaEZyZGQxYUN5MkJVdnZBc0F2aDJZUU9jRDA4V0VRblVYX0ppckVtdTE4S2ZsdEZZcDh3QTg1TjNicWJNdTYybzBFenYteEJGeUg4N21kc1hrUUlVTnROb0Y3SDJWbE1fWTZ1dEtqUXBKaENSb1ZvZWNnSlR5czFEYS16S3U4Y3ItRHFQR056SjB6WENHY2lv?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2lUdlB2M05tLUI3OG5pY3JuVzVoOEp6alFqaDE4c2JlMXBPM3VRRkNXV25BVmxZTHhMMGhkYjF1MzZzdGpSbFRlUThRQTFYa3Z1ZHh1RUNVNE5HQW1ESFBZQWU2RXpWaUg3QUhGcFRWTk1CdUNaZ2hRMWlnMG9VMFZvOWdNUlljWk43WUNpSUpoXzhGZ2J2OXg0QmY3NzVZdlHSAacBQVVfeXFMTm4xcklGckRoSHZQTjRxbGtXMG1VUWlhNFg3VHJyN19ia1ZrSXlhczE5UW1HZjdfZmxnME51Uy1GcU1QcWVGQUFHYzdBdk95QXpEaW9DTnpSUm9LbVBfYnJWTFFFZ3F5Y0xRQ0RMaFU4QUw1VzQybzhVNWJPemN3M3ZlNENWQjdsOFBhQjducFBQZkVnNnQ2OWtGTDR2TnU1WjhmUkR4WlE?oc=5"
    },
    {
-    "timeVN": "02/01 09:42",
-    "ts": 1798857736.0,
-    "title": "Gold Rate Today in Kullu, 01 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
+    "timeVN": "02/01 11:26",
+    "ts": 1798864000.0,
+    "title": "Chennai gold price rises by Rs 120 per sovereign on January 2, 2027; check today's gold, silver rate - DT Next",
+    "impact": 1,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdEdiRThsTVN2aHJabkR0Y0RNeG1pY3FXZXVnS2hYbHpEbkpHLXBWZlFxTllUR0Jvd1dmYmxCSkRoR1NDaWoxYVA3dk5qYUkxVHNLWU9JSEdxR05xUUZZWXRnRENGU0hNdVlNZ1Rn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ0NURVJJUHBMeWx2NHczQUtKUExtTUloRTN4dnBkTWxObEw3VktJNExQRFppMVZPdkpkR3FhUFN1Q0g5cUFHZG1kMjlnUElSLWk0N1NxbFBNWEhIdEQyUkw5MUpaclRONmZEWXI1Y2xXOWNFai1kVjFrOENCdlFwNjV1NnZDNklDMDZpLVo5Tnc0TlZreVZfblo5MmpaaTd1eDI1N1VjdVk3aWExancyT2sxNlpxbVJKVjdvOWJweEhuZS14azNZdlcxZ9IB2AFBVV95cUxNTDNvYThfbFVNV0hfbXVrQ28yQzJhdncxSUhHcmNpbGp3ZldSaC1hS0twLVlkOWFNZzNRV2Z0eFBGdUlrYmo0VXdYb3ZiN1BuaHN3MkdLU0MzSlJtTnBoekJ5azUyWWtkTkVxLVVuM1N5MzZQWkdSOHViaUFKeXNLSlRXMFJINGt3MTVIVV9XZ1ZKV3Bod3VwM0dTZ19zTTBPZHE1M1gxUGFVM0lJb3M5S2tFLThFbk9ZMWYwdkFGT3RsTzZmR2lGVEx1ZnJsUW1DeVhEQTVfdkc?oc=5"
    },
    {
-    "timeVN": "02/01 09:35",
-    "ts": 1798857356.0,
-    "title": "Gold Rate Today: Check 22K, 24K, 18K Prices In Hyderabad, Bengaluru, Chennai, Mumbai, Kochi, Other Cities - NDTV Profit",
+    "timeVN": "02/01 11:18",
+    "ts": 1798863518.0,
+    "title": "ING projects gold price to average $4,200 per ounce in 2027 - NEPSE Trading",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRFpnNkxHV2d2RXpMdEZPYUpKT0VtWW16N1gyRjR5U3JDMTh0RUZQUVh1azItSE8xdW9LN1d4R3hfbUlJRzhBTlYzU0F3dG9oQTRCdWJYZkJPUHYwaEpHaF9odl9sR3N3cHJNODdOQ0d0c0RsbzR3X2VXRC1Qa1hkX1JVZ1ZwWU5ESXBZcVBsb01pX0Q0NEUybmUxWFVxREdHV1pnZlBmTS1Nd3JSejZjTmV2dUJHQnVpT2FHVkxhNUhJTk1WRGNuMUZkVXE3a2JOb0NpR1RLOWQ3Z1lyLXprM3Z4R21ZR25id3UyYWgzcndNN0dITlJkejFnTdIBgwJBVV95cUxOdWxPMGtWbm40YTBNcDJ3MHJjeXVUdGQwTXhZNm0zaU14VEJqQWJRWkl6c3VZRHpTM0R0STBJeEYzY0V4RzNkVEs4RDZFYzlGMHo0VVdRblJmUGR0OFZnS0NiNm9JY3VxT0s5VTA2WnZtWWJhb25DZnlzd0h1aGlqRTNVYjJ0NVBIdUVwWkk2S0d2ZnVya3NORjRROE0tX29XTzFVd194V0pMVnlaTVE0T1hJUDdLbVUwNTBwRkVhVHB2M0ZiSXlPMnJYQTVTR0ZpS3Bwc0stTk11bUpUUFdzc2h1c2twSGcwLTNnaTk4SHBtWERadW9pbVk5MXVVSUJUU0NR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQODRYRk9DWEsxRThESHNGTmtFZW9ZVXNoVUlNVUV4TTh3eTlmZWpsZzJUa3FtaGYyaW8wZ0QwZ1lXZjJyVjZ1eEpFUVkxT3kwdktoU1ExX1Nsc3lqbE1MajlIbGZGQzAyV1V3ZThJT2h4VGV2MjhjNDhIQWtjQ2R1cVJFbm80bzg2ZVppM1Q0SEY3SVhJ?oc=5"
    },
    {
-    "timeVN": "02/01 09:35",
-    "ts": 1798857320.0,
-    "title": "Gold Rate Today in Bijnor (02 Jan 2027) - Kotak Neo",
+    "timeVN": "02/01 11:15",
+    "ts": 1798863325.0,
+    "title": "Gold Price Update: 24K, 22K, 18K Rates You Should Know Before Shopping - Dynamite News",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YaUd0NTFLYjE4M1R3NHc5NXRZRmhjcTc5M2l0bVo4blJSMDdVM1I4VkxwOTdhWjJUWUdldjVFdkd0YjB5Y2kzUTJlenV0cVdfWjIxeDlfdnpQWHJUMUpPZWQ3UThJNVRKXzJVQVh6bw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbVg0T2VKX1ZxOWhXVmlGMzJzazM0VzJRQ0l3VFBnMHhGanRoZXVpOHFnNEVfZkMwWGJDNWlrNElaZ1AyblNicEZaWGJQY1dXeW5pOWxVWjU3YUdFWk1NLUdvYTNtUTFUYzNtbVd0X3NtaTllNGk4bzhkMkExUGh1eF95bGhfT2VjdUJsZ0hiMnhTZ9IBlwFBVV95cUxQY29QUTlMWUtQdDdFX3dCYnppRVZ0RF82OHZQZ3JhVVozeFhBMFpxN3dYUUpSdTNibWphLW5MSjVxejlWcU5YX2oyV0N0OGZoSGVqTHRWUFAxclJWVDZXS3JTU1o0WXNiVnRaREVQTlMzVjBoS3NacmRDckRyRVIydVlkcjJUVGFiaXdTbjc2OFVNVFhMeUEw?oc=5"
    },
    {
-    "timeVN": "02/01 09:31",
-    "ts": 1798857062.0,
-    "title": "Gold Rate Today in Yamuna Nagar (02 Jan 2027) - Kotak Neo",
+    "timeVN": "02/01 11:11",
+    "ts": 1798863112.0,
+    "title": "Gold Stocks Investors Are Buying as Middle East Risk Lifts Safe Haven Demand - Simply Wall St",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NbllhOGRBcllZZWZzNXI2RF9YcnNrTE5zdHhTaVdlazVaYk1wVDdXNFRwZ1loM2lKMkI2NFJrcVZfMzBvcGZYSFhOaDM1NlI5THowTHJHUWdPd2tGc1N3YUU2NlVpMFBDTFVWTWliQ0h3c3Vqdnlz?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjU5WXctdDVTQVJyRlEtR1JyUVY0djFSU2dvVGdLT1g5eUkwNkdxRHZYX2xxcWZyWU04eUJaU3R6LWloT1JTZHJGVE5tbXhqX3FxcUJrS1NZcDcyVVVDMTQ3SW5VM1poOVp1emUwNHdyU0cxcXAzTVFPQlFScVVUVENveGhlM1BLUDllSnJHMFM4WDNpUWRaUXNTOUdUTjBpbDVKRXh2RklJc2otSHJnR1Z1QlRPTzQtR3N1TzN1dm43Z9IBxwFBVV95cUxPcU5TMjZGVmR1RHJUX2dEcDg3SFRULTJPaGp0RTJVX21KY0RqLWdKZVRyV2JCenhnRUt4N2J5dG91V1hTWWE0dmVzWVBzMG84WTE2NnFJRWs3allNbmhYWFMtamlvU0tYbk9PN3p0REhlY3l2ci02cUZfeEgtVzFTdkhaN3JRV3JheGJZOXZHQkJTOUNHUldjTjk4QXQ1MFVHWEtFVHNaUHVWVF9ZU2owVVQ2anBLLW1oX1pKLWxVU2JZYlZ4aVpV?oc=5"
    },
    {
-    "timeVN": "02/01 09:30",
-    "ts": 1798857002.0,
-    "title": "Gold Rate Today in Buxar, 02 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "timeVN": "02/01 10:54",
+    "ts": 1798862054.0,
+    "title": "Planning to buy gold? Prices could face more pressure in first week of 2027 - The Sun Malaysia",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lRDNKSEJmNjRuZUtxbHZ1dUhpYlpNUldiVGJjcWFyOGw0RmtYTkxRMXZCTVVnMWMwdUNXclFXa3ZXWDRLUTN2WS1SdmU4LWRyOUVjUHI4R1padmlWa0dPSG9kZ0JseVJkblI1XzJB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSGU4bkNibk9qbGc0eklHZHVrQW9iMy1aSHdxMkk0NG5OTUlya3RmQ1ozUUZTWDhFVUVRM1FZXzhpbmplVUttLWZPbEp0VjdONEdXQXowcFhMcFhwVkVRUmRWVFdxWFlXZ0VqbUhEWVFENTljSHNrX3Y2cHg0MzBDXzlEN3NwZzNtcy1Xd0ZGcWZQdjJkVWFCME43T3VJZVk?oc=5"
    },
    {
-    "timeVN": "02/01 09:19",
-    "ts": 1798856357.0,
-    "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers vs Joyalukkas 2 January; check latest 24k, 22k, 18k gold prices - Livemint",
+    "timeVN": "02/01 10:20",
+    "ts": 1798860020.0,
+    "title": "Gold Rate Today in Kulgam (02 Jan 2027) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMzdGTkUzdE11Zi1lMUp5dlBXOTl0aEFiajJrb1hyWDcwYmx1SUlzTTRNLTNGUk56WUZ5VnhHb1Y1Nm5oU1VRMkdqMkVyckYyZWZSTlU0SDdMOWp6eGJBeGdXX3ZXX29kMHZjY2trRTRWNlU5YlRzUmUyNVZYWE41R3k0aTNiNU5MT19qWGZ6cGxmNUR1TnNvQjFrR0JtS1hjUE9vTUdLTFFpNmVmaDY2S3V2aTl1dUwwX1BXbHBrVDhQY1hnTHd1Q2hwYlZONlRIZFBpODV4Mm01UXVXeEhCbl9vbmN5RlY5cFFlcTd2d0pKVEVTNHY2QkhjOUlwSGplNDlvYmNwLUZWMXdYeThYMdIBlgJBVV95cUxQbkhtWWZZMGhrVmpkeHhqM1NON1RyeE93cmZ0dEVHbVZEb3RlX3J4Vkd0OGdaRC1vYW1GMmZCTE5aYjZNRkh0aDVaZXFQaHdOTjcxaDVCczhtc3hURm1nRk1vSEsyVWp6YVg2ck11TWVtWjFkUFltM3AzZTN4azdrNkg1U1V6VTRBVHQ0RFp2WXMwQ1p2dDN6U0RQOFN3dGRFZzAySVVVNjZ4cU9kSWZBUFFKaXE4clY2UTZrMTZTbm5qbVVWekFyUG4xU3YydTA3NUNZSXVMUEZZb1hsRVg0UVBGSDFSTHF3dGdpbm5yc2FKRE5mWVkzRE5XVUhnM1VHdk9nT0RrRUU0bExyOTlqS0RzWXBZQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dHg1VFBxR1YyenFFcDQxUlVEbmVkTzFvTWwxZEFja1Q1eEp1Mm90c3JRYk5MY1Qxd1lxcmpfVGQ4UmhQal9Mb3dEVmJHcmhQZXZfNFBHakc0QWpUc082VmI5TlJ1UG5FS1YtbVhSYw?oc=5"
    }
   ],
   "trendInfo": {
