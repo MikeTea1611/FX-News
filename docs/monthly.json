@@ -1,5 +1,5 @@
 {
- "generated": "01/01/2027 09:19",
+ "generated": "02/01/2027 09:08",
  "rows": [
   {
    "month": "2026-01",
@@ -1190,7 +1190,7 @@
      "trend": -1,
      "other": 0
     },
-    "ret": 0.74,
+    "ret": 0.73,
     "range": 8.84,
     "hit": false
    },
@@ -1214,7 +1214,7 @@
      "trend": -2,
      "other": 0
     },
-    "ret": -2.1,
+    "ret": -1.88,
     "range": 7.59,
     "hit": true
    },
@@ -1249,24 +1249,24 @@
      "A": {
       "score": -5,
       "side": -1,
-      "ret": -1.75,
-      "fav": 100.0,
+      "ret": -1.54,
+      "fav": 3.66,
       "adv": 6.25,
       "dirOK": true
      },
      "B": {
       "score": -5,
       "side": -1,
-      "ret": -1.75,
-      "fav": 100.0,
+      "ret": -1.54,
+      "fav": 3.66,
       "adv": 6.25,
       "dirOK": true
      },
      "C": {
       "score": -5,
       "side": -1,
-      "ret": -1.75,
-      "fav": 100.0,
+      "ret": -1.54,
+      "fav": 3.66,
       "adv": 6.25,
       "dirOK": true
      }
@@ -1290,7 +1290,7 @@
    "months": 12,
    "signals": 8,
    "hits": 5,
-   "avgRetBear": -3.31,
+   "avgRetBear": -3.26,
    "nBear": 4,
    "avgRetNeutral": -2.58,
    "nNeutral": 4,
