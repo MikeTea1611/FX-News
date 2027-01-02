@@ -1,6 +1,6 @@
 {
- "asOf": "02/01/2027 23:40",
- "updatedMs": 1798908028648,
+ "asOf": "03/01/2027 00:36",
+ "updatedMs": 1798911383962,
  "context": [
   {
    "key": "fed",
@@ -343,16 +343,59 @@
    "actual": null,
    "manual": null,
    "note": ""
+  },
+  {
+   "date": "2027-02-17",
+   "time": "20:30",
+   "key": "RETAIL",
+   "name": "Bán lẻ m/m (%)",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "manual": null,
+   "note": ""
   }
  ],
  "news": [
   {
-   "timeVN": "02/01 23:15",
-   "ts": 1798906501.0,
-   "title": "The Stock Market Had a Rough December. Here's What the Smartest Investors Are Doing Right Now. - The Motley Fool",
+   "timeVN": "03/01 00:20",
+   "ts": 1798910400.0,
+   "title": "Prediction: Don't Worry About an AI Bubble or Market Crash. Stocks Should Perform Well in 2027. - Nasdaq",
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2Y4YnY4VjhEcVhibDU5TjZaMV9WRFFVNXVBemJVZmpaUS1XYkVzYzY5MjFOQ0puWWFqV3ZkNW1mTm5vME9kaDhKUDdwSkZXWTZZelpWSE9sZ2N3SWZDdjMxc3BNdHZlLUVmWlM0UF9nNVdyaEVwdEVxbmVmVDdtTkhaQlVpU0tfb1lpTjMxYk00Nkt5NVMwSjlZNTZzUkVPa25DcVlrdGFtVG9nUldHQWdvcm9kX0xUQW15V3BDejh5MmdqZG1aNk10cTJka1U?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejZyQ3ZVc2JMR1RVT3FEU2FGRXBRLVpONFd6MTJOY0tMOENOR1dGYVBtb295Rnp2eXdKbC04YmRIR3lpTGJyZHdpQklpR0x4N2pFREd6bkpuMElJaUowMlNFdU1sUUM3VzRzQU1EZzBPdG5BdE1ycENoS3ZoQ1pXQzJMdFJuemIwSTBvdmdZZENLMmZhcHZidXNyNG9JSjBiZ2tUQ2FvZXZBZmdlaHhNTTVOSDVZd2Zy?oc=5"
+  },
+  {
+   "timeVN": "03/01 00:20",
+   "ts": 1798910400.0,
+   "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much by the End of 2028 in a Best-Case Scenario - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnVoRGJOdnB1N1RaN0NsN2kyZkJjcEUxeHo5M2tMS0N0bWotaGg4N2M1ZXc3WXNUbXVocnU0SkxrUDQ0N09YOHQxaWM2MURUaFNKcVBRWlhnWDNIeDBGLVBtUy1nRW9WR3lxWGltNkR2WEQwS0RJQXA2V0wtVV9rUUw1cFRMV3ItYkw2aXFvcXpwclpSVUM2bTBGYVJtdTlNZWdnTVhnOWJVUmNqdkpfdDJRNlI?oc=5"
+  },
+  {
+   "timeVN": "03/01 00:20",
+   "ts": 1798910400.0,
+   "title": "Rocket Lab's $3.57 Billion Backlog, Explained - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mbUZUMUdMd3daZVQ1NVZMYXFSY3hCSW1NSzZKOWNlMnRHdG13NVJvMVh3VFBMYXJJMC0tR2VzOEVfdUFVQWZrVm1BSDNINExuLUctamd2T3YwNkx6WWIydkpvTXNqbmF6WC1VcWJtdkZVZkVyenJzTFhneV9aUQ?oc=5"
+  },
+  {
+   "timeVN": "03/01 00:08",
+   "ts": 1798909680.0,
+   "title": "Where Broadcom Stock Could Be by the End of 2027 - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GQXNObHh5NlRScHhnVkZhMkdhY3FPMi1KMXZGdFBxOWZZYXBoQ3h3Qk53UVQ1WmZPZ250akJzVUxTUE9uYnNMVjRKNGtZVk1lMWdROS05ZmF2NUlWYUsyLW1iNDVzVkZfVmprbUJnY0FCOE9qM3Q4eTlB?oc=5"
+  },
+  {
+   "timeVN": "02/01 23:35",
+   "ts": 1798907700.0,
+   "title": "The Stock Market Had a Rough December. Here's What the Smartest Investors Are Doing Right Now. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmg2bE1jd2xKTmJVeWFwZ0loOG9HN1NYbG5raWk3cUVZREt1UXBGdEtyMkRtc3RSLXhHQ1JZaVN6Qjd5cFRHZzdwUHRPZmF6dk5DY0RHSmVUZm9KSzQzN0JWRm9pWGJ2U2lKTGVnZi00UGJ4YUFidlJRdjRjNG5hUWlrZEpwSjBGM19mdkhMQnZURWJNN1R4bmlhUy1vTjlVdTVxTHVUbTNFSmsxWUo2aHRyOA?oc=5"
   },
   {
    "timeVN": "02/01 22:56",
@@ -361,14 +404,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVVJZeEE0VEV6eXVNZ1NDdHVxTmhpS2ozU2xnWTdPMElfZHcycnJqT2Q1QktnQTNxOEpBa1NRWVVFVnc1bjhraGJuSjhnd1hCVE5EZkJFRmhNYmpOZ3M5bkZ0SVprMkNVc2ZnYU9VV2k4RzQxdUFvWXYwblZOWWJwZXhTWS1OVDJKS2tMa3lzdk54TWRPNUJzbXcyQWo5U2JZWkpFaXlGLWpCenJaenVua3RlQzVJTEZBWkJV?oc=5"
-  },
-  {
-   "timeVN": "02/01 22:50",
-   "ts": 1798905000.0,
-   "title": "Wall Street Expects Archer Aviation to Soar 247% in 2027. Here's Why the Analysts Could Be Right. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWU5JdWZrRUdKVTRMR0xMN0RPZzc5ZnBvVlFTUjVvYXR5aXFBVTkwTV9KS01zM3dCN2tmUHExdGVkUHg5c1ltX2NicFliOXk1eXlXT0xDTU9ncVNWc3BQaVFKWXVpWm9jeThlLXo2a3VtRE5aMVViOGw3Y0kycmRrcUU0dlNKb3dCVXVRSDJ6ZWs0Rl9ncENEZDMteHlxUWNtZ25aanFUcTlMeGdkWDNnN3JQNFFSZw?oc=5"
   },
   {
    "timeVN": "02/01 22:35",
@@ -385,30 +420,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLUJxaDU0Znk3cDA3SmxhdEEwUERVSGQ2OUxpQWxRNy1STzR4TGFMb2VWR05DbWdaeE5sbHc3R0lZajU1b1ZKeDA3VnlwS3BmNXZ3VXRaTElYTVZGZGdqWG15ME90aS1MN2hkUGZvX2dKOUFWQmJSZUZaNkEyWkZyS2FzS2VVeWNjMTB0eS0zWnV5djBlZ0pfcENLYV9kUzVsWllTWjFVNDJZbWJhYXdvOTJMem4yTUZ2NjIyVG1NdmJtVjFMdHdPaGJB?oc=5"
-  },
-  {
-   "timeVN": "02/01 21:42",
-   "ts": 1798900920.0,
-   "title": "3 Dividend Stocks That Could Be Big Winners From the AI Boom in 2027. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHN6UDJud21PdE95STNETG03N0RWVGVWQl82cnB6VTdhZ2JkckxNSFdDR1JuYkpsRWVOTlhQYjZ2UEJOaGMzRDhJb09ZSC1sQTctd1VSVk53azEtRWpKX2U4b1ZiVFpyRDQ5TU9KT0h3RlVtY1hPQnBmeTZvcVFfWHdJOVFYLW45OFcw?oc=5"
-  },
-  {
-   "timeVN": "02/01 21:05",
-   "ts": 1798898700.0,
-   "title": "How Will Markets React As Iran War Heats Up? - Investor's Business Daily",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5"
-  },
-  {
-   "timeVN": "02/01 20:51",
-   "ts": 1798897860.0,
-   "title": "Maxing Out Your Roth IRA in 2027? Here Are 3 Stocks I'd Buy With $7,500 and Hold for Decades. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0xlRDkyTEFfZWNCREk1QmgtNXY4QjZaV2ZocjFCdDNDLWxFZVdZUGY1Ykx1TzJ3bjRLV1VoemxrVElBeXBheUFhbXltNGw5R1FQdkhib2JyS0JzZENoVFJydjVYZVBuYXpkbUpraURvMkE5d0ZBM1NZT1dOTmF1VzZNZmNEMFJWV3RMcjVmMWZxMzh1aFR3dlB5NVNzc1hNRjg5cUJuUFNqc1R6?oc=5"
   }
  ],
  "trendInfo": {
@@ -465,12 +476,36 @@
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2hIVUcxZ1VBUGVKeEl5Y1FoaUVOeHJiMHNyUmhseXUzcXBDeUxwUFNYSzAwV20tVHZBT200Yzh0Q0ROeUxSWURkNE5ncWo3eXZwZFRGYTBpdXZIVXJOVHB5dXVoVEl0cmhxZG0xX29Vam1JVHdKUnQ3TUtQQkhoYndZUDNTZzB2VlhZU09DT2otX2N4TWFPX0U3Zm9SNWpjeU05djI3Zlp6X19DZjNqbWpfNUFvaGp2UXNuX3VxZ21vY2R5SXJLR3o1V0ExdDhpeXpqc3I4ONIB3AFBVV95cUxPSkhxRDVLRGp1M0NNVDF3NTh0d0xsclM4bFo4RnllV0p4QjdaU1NmQXQtSU9TUmxZSjdWbDNXeWd6Y01EQUE5dGlmRk9PTm56dklQM0FZTnRHT0lFQktLNHRoUFhCU0x2QThVZVhkZlh6dDY4MFhlTUN1aWhOWUxKUXJzSmlmNGFJaUgyUVVScW5PMkZJRnZyZ2NmNEduTDlqcEJCQUdUbXpmX2Q4YU1BVERLemdpQmZGbDBGRmc2S180OW9QMEltcW0ybjU2ZTBKeUl1MTdVYzctWnZU?oc=5"
    },
    {
+    "timeVN": "02/01 23:16",
+    "ts": 1798906608.0,
+    "title": "Gold Rate Today in Bankura (02 Jan 2027) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTUGtBWm9acy1IdWc4eFRnc0dxeElQMF9KRG13bHhibFVBVTJHejRmWWNKb01MdTF4YXNJX1lQdTRoYnJjTUJ4cl9wamtWR1JNeWFJWUF5Z3JMSUxGdXBVcXRESWpnNk1yMFdtMHVSZ3k?oc=5"
+   },
+   {
+    "timeVN": "02/01 22:55",
+    "ts": 1798905345.0,
+    "title": "Gold Rate Today in Sitamarhi (02 Jan 2027) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSEVoeTdEUGF0czk3SXpCU3JXbllmdWpGMFVLVTdpaF9nYW04ZDZsYWR1SnhxZWdaS2E5SXVEb2xsS0l5alFaOHR5TllKbUVraHVhZmVLSWo1VDFLSUFncHFtQUFBU3RZM2NGbDFIUHlCTGM?oc=5"
+   },
+   {
     "timeVN": "02/01 22:44",
     "ts": 1798904691.0,
     "title": "Gold Rate Today in Katni (02 Jan 2027) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CMG1RQWdGM1J1STZTYTg0dWFmdWF0VE9FUmo3QmNHYlQyU0hQR0FyMkVDUHN4dXMxMGpnSVdQLUwyMTIyQnZlOG5TZ00xdWt1SGJmU2NNZVZZMzNHS1R1LW5WcTN4MGxvYVh5czdR?oc=5"
+   },
+   {
+    "timeVN": "02/01 22:34",
+    "ts": 1798904087.0,
+    "title": "Gold Rate Today in Kullu, 02 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdEdiRThsTVN2aHJabkR0Y0RNeG1pY3FXZXVnS2hYbHpEbkpHLXBWZlFxTllUR0Jvd1dmYmxCSkRoR1NDaWoxYVA3dk5qYUkxVHNLWU9JSEdxR05xUUZZWXRnRENGU0hNdVlNZ1Rn?oc=5"
    },
    {
     "timeVN": "02/01 22:22",
@@ -481,44 +516,20 @@
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5SGRSZ083c2wwZXRXT0VjeGlJaW8tNGRURmtybTlaNUpmbjJuSFZsYmlVX2duX0I4a3BNVmo5aTh2bWR4dzVDMXdyRjBsbDZwNm1yRG50Y2otckZGUTlHSk9ON2ZwUDI5ZTh6Z2dvQnZSRExuZXc?oc=5"
    },
    {
+    "timeVN": "02/01 22:10",
+    "ts": 1798902633.0,
+    "title": "Gold Rate Today in Tirunelveli (02 Jan 2027) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqM0U4ZHN2T3daZXF2NnJ0Wjk5TWg2UEo2eDJRTV8tcG1aZGhkMzV2MXZJZU04TURKTHNZVi1NRmVHYTBQaHdWZk01bDNac3UycEtEb2ljM0VMMUhXOXYwYXBYd3NUb3Z5V3ItYXREVDdBNXpZWHc?oc=5"
+   },
+   {
     "timeVN": "02/01 22:08",
     "ts": 1798902530.0,
     "title": "Gold Rate Today in Kaimur (02 Jan 2027) - Kotak Neo",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zYkZjaFdVZWxkaDdDYzNMVmJsbUVKb2Njb2VQQnk3RFd5cXo2LW1xWEZ5U2Y1STZ4ZXhyOE5LOXdSaTJwSkJEYVdMS05uRThPeHpRamplUzFBTjhkcmV3VjZuT2EtNXJ1eVBNOV9yVQ?oc=5"
-   },
-   {
-    "timeVN": "02/01 21:56",
-    "ts": 1798901818.0,
-    "title": "Gold prices today, January 3, 2027, are in a state of hibernation, gold and silver have lost their luster, but will they shine again in 2027? - Vietnam.vn",
-    "impact": 1,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnVwdklrd19GUzQyYWFyNjN6cFVORmtoMkJPUG5SMm52TEFQcnlZV0tWc2lmeVFYZFROMDZWMF9SRUY3V0QzUTVyNWltd2czTk1peFpYZTBya216QV9wMzViNGJVSFhFamQ2VERrV2lUZkhTWDZRVUVYREpvbDQ4LXFXd0g3Z3FUV1JRa2p3VnFvaTF2ck9MNlk0WTF4Y0lxeFotSllPcXhPelRycWtIbG96bkpRQQ?oc=5"
-   },
-   {
-    "timeVN": "02/01 21:55",
-    "ts": 1798901700.0,
-    "title": "Gold Rate Today in Khordha, 02 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52cGctQ1U5dU1nTjlEZDlWYVBPZUhGbFlzUXU3VVFEYm43emVoZW15ZVQ4cWk4akRMR1hWQlp5aEUtbXpOV3JBeTF5X3Y3ZWRpSXlFR3lHTUtWdTJMUEV3TUZmWnhmb0tTZmppZjJzYm8?oc=5"
-   },
-   {
-    "timeVN": "02/01 21:51",
-    "ts": 1798901461.0,
-    "title": "Gold Rate Today in Buxar, 02 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lRDNKSEJmNjRuZUtxbHZ1dUhpYlpNUldiVGJjcWFyOGw0RmtYTkxRMXZCTVVnMWMwdUNXclFXa3ZXWDRLUTN2WS1SdmU4LWRyOUVjUHI4R1padmlWa0dPSG9kZ0JseVJkblI1XzJB?oc=5"
-   },
-   {
-    "timeVN": "02/01 21:50",
-    "ts": 1798901422.0,
-    "title": "When To Buy Gold: A Previous Bear Becomes Bullish - Real Investment Advice",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajVZVUdPakU4bElBcFJvSHNkV195Q0c4WWxnZEUzZFFFVTZSaE9OV3FiTWZzRzNOb2RFNG5ZRXJDeFJORTVONEwwc0paQlA5a2NoWi1vZjROek1zMzR4QzMwcTExc05XRmU4VURNaDV1aGRuQWx4TTdGcC1ZXzZNRm9yMmtUbFVMOHN2NDlUZXM3ZFZSdVBxZ1o5bmVvQQ?oc=5"
    }
   ],
   "trendInfo": {
@@ -1305,6 +1316,11 @@
   },
   {
    "date": "2027-01-02",
+   "ctx": -3,
+   "gold": -7
+  },
+  {
+   "date": "2027-01-03",
    "ctx": -3,
    "gold": -7
   }
