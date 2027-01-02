@@ -1,6 +1,6 @@
 {
- "asOf": "02/01/2027 08:57",
- "updatedMs": 1798855072636,
+ "asOf": "02/01/2027 09:50",
+ "updatedMs": 1798858220114,
  "context": [
   {
    "key": "fed",
@@ -347,6 +347,30 @@
  ],
  "news": [
   {
+   "timeVN": "02/01 09:24",
+   "ts": 1798856640.0,
+   "title": "TIM's Billing AI Cuts Call Handling Time by 86% - Nasdaq",
+   "impact": 1,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fVF8yS0tuQUM2UlE1Y1lnVTJGbFJhakhtb2ktTEQyRlhIeHVqcjlsY2lieGdkOEdFMXNKamRkSUpaUFRZZ1llR3lVTXF2c0RwNW5RZ3dLZVE2Yl8xRUZ3TDRnZ3ktcG9vTjVobUJHMVFva3dweWtRMkp5RGgwVXc?oc=5"
+  },
+  {
+   "timeVN": "02/01 09:07",
+   "ts": 1798855620.0,
+   "title": "American Integrity's Net Income More Than Doubles - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZF9BNUpMWE00aHVrOUt1RTUyR0FhUTFvek5WVUxVcUVLR2ZZWjM5dzR0UkdvNVJyWTNscFBuOXdHVV9vRGdrbXd0MFRyVmZHQ2cwSzVjTElDR0RvR2xSem5QUy0ydkxJMmR6YThrcGcwR0NadlNDdHlOa1hMSDdBdg?oc=5"
+  },
+  {
+   "timeVN": "02/01 08:41",
+   "ts": 1798854060.0,
+   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First. - Nasdaq",
+   "impact": 0,
+   "why": "Chấm tự động theo từ khóa",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWpLYjRsTU5oWm5zbmFDZUMyMUlFSVNyTXpJMTN6RjQySWg2elQ0cGNETkdKYWFxb3d1d0xWWlJnZjJnLUJ5Rm5xU0QtQy1CbzAxNW9aZjBpRWxVODBzektLMVp6bHVEWUlMTWF6RGxkR19PeXNJM2x6Ym9DN0F5VDZPUVIweGFubUF0QjUzWG82aW41NjRNT3BfU0JvRGJTM083azlfaDJRTDBQeWhobXlTTnhNd0FRXzNMZA?oc=5"
+  },
+  {
    "timeVN": "02/01 08:31",
    "ts": 1798853460.0,
    "title": "Amprius Raises 2026 Revenue Target to $145 Million - Nasdaq",
@@ -385,30 +409,6 @@
    "impact": 0,
    "why": "Chấm tự động theo từ khóa",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTm1EWDdaRElYVHRDMUloSGpRRHpCUm5WaGJ1MjFwMnhScWl2ZV9Qc3VpYWFVd2NyUU9FTjN4LUpheWwweXVkb3VZS3FpVDg4X2NHTUM5ZWRKOER1MGI4YzByOWtSbUppSDY0Z2VvLWtVUlhjeEZHeFFrZmJlRkRpaE9vbExwOUFScEl0RV9OM2dlaHU5Q2FBWWUtd0lTLUdQVHVnOQ?oc=5"
-  },
-  {
-   "timeVN": "02/01 07:05",
-   "ts": 1798848300.0,
-   "title": "Want to Make $10,000 in Passive Income in 2027? Here's How Much to Invest in These 4 Ultra-High-Yield Stocks. - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcFR2Zk1GTGpwUVNpUGdJb21CVjA0eFNSWkpKNUZKNVNDcG5feVlXTWU3LUhFZVVaa2hkVjR4MzUwMGo4NlFIU1JHMEp5OGItamFXbUJRbDhQcUhwcFFZNVBwWWk2SmNhbC1PV20xbzBFaWo2MVZhOWdGSk5mMGgtNFNva0tZdTJIWnQ3NjhQbF9TdGJZYkEtTnBpWG4wZGdvdDA5WVh5Z2VWTDBRSjhGWEthVzEyakhuaHRPQVpR?oc=5"
-  },
-  {
-   "timeVN": "02/01 06:40",
-   "ts": 1798846800.0,
-   "title": "Is Costco a Buy Below $1,100? - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13Qnk2bmRFSHpuemZzMVJhSHVwTzY1b0lMNnNLaWNMWHROQkNvTWo0LUh1YVBGNDZFXy1KVnJvSkIwOGRrUVFZZW5KTmEyM3NCTGlLRWVfTjRhNDVvX21mc2dYZw?oc=5"
-  },
-  {
-   "timeVN": "02/01 06:24",
-   "ts": 1798845840.0,
-   "title": "3 Key Takeaways Investors Should Know About Nexstar Stock - Nasdaq",
-   "impact": 0,
-   "why": "Chấm tự động theo từ khóa",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVmtfdk9ndFB6OTVJQ2pRS3ZYQkxUM2Vtb0VyYUtmQnRFNEJmV1JZcW5jX3dheFl4TG9rZXZLc2JUNU5FdGo1SC1yc2V0QnlxOU02QjROSXk4b1B0YVg5c01FcnNmc3RZbnVqSmJaWF9JVlQtZnNfMDlGWHlYbkRmTDQ2UUk3Y2lKZ2lNZ0luTk5ROTA?oc=5"
   }
  ],
  "trendInfo": {
@@ -457,6 +457,30 @@
   ],
   "news": [
    {
+    "timeVN": "02/01 09:35",
+    "ts": 1798857356.0,
+    "title": "Gold Rate Today: Check 22K, 24K, 18K Prices In Hyderabad, Bengaluru, Chennai, Mumbai, Kochi, Other Cities - NDTV Profit",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRFpnNkxHV2d2RXpMdEZPYUpKT0VtWW16N1gyRjR5U3JDMTh0RUZQUVh1azItSE8xdW9LN1d4R3hfbUlJRzhBTlYzU0F3dG9oQTRCdWJYZkJPUHYwaEpHaF9odl9sR3N3cHJNODdOQ0d0c0RsbzR3X2VXRC1Qa1hkX1JVZ1ZwWU5ESXBZcVBsb01pX0Q0NEUybmUxWFVxREdHV1pnZlBmTS1Nd3JSejZjTmV2dUJHQnVpT2FHVkxhNUhJTk1WRGNuMUZkVXE3a2JOb0NpR1RLOWQ3Z1lyLXprM3Z4R21ZR25id3UyYWgzcndNN0dITlJkejFnTdIBgwJBVV95cUxOdWxPMGtWbm40YTBNcDJ3MHJjeXVUdGQwTXhZNm0zaU14VEJqQWJRWkl6c3VZRHpTM0R0STBJeEYzY0V4RzNkVEs4RDZFYzlGMHo0VVdRblJmUGR0OFZnS0NiNm9JY3VxT0s5VTA2WnZtWWJhb25DZnlzd0h1aGlqRTNVYjJ0NVBIdUVwWkk2S0d2ZnVya3NORjRROE0tX29XTzFVd194V0pMVnlaTVE0T1hJUDdLbVUwNTBwRkVhVHB2M0ZiSXlPMnJYQTVTR0ZpS3Bwc0stTk11bUpUUFdzc2h1c2twSGcwLTNnaTk4SHBtWERadW9pbVk5MXVVSUJUU0NR?oc=5"
+   },
+   {
+    "timeVN": "02/01 09:19",
+    "ts": 1798856357.0,
+    "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers vs Joyalukkas 2 January; check latest 24k, 22k, 18k gold prices - Livemint",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMzdGTkUzdE11Zi1lMUp5dlBXOTl0aEFiajJrb1hyWDcwYmx1SUlzTTRNLTNGUk56WUZ5VnhHb1Y1Nm5oU1VRMkdqMkVyckYyZWZSTlU0SDdMOWp6eGJBeGdXX3ZXX29kMHZjY2trRTRWNlU5YlRzUmUyNVZYWE41R3k0aTNiNU5MT19qWGZ6cGxmNUR1TnNvQjFrR0JtS1hjUE9vTUdLTFFpNmVmaDY2S3V2aTl1dUwwX1BXbHBrVDhQY1hnTHd1Q2hwYlZONlRIZFBpODV4Mm01UXVXeEhCbl9vbmN5RlY5cFFlcTd2d0pKVEVTNHY2QkhjOUlwSGplNDlvYmNwLUZWMXdYeThYMdIBlgJBVV95cUxQbkhtWWZZMGhrVmpkeHhqM1NON1RyeE93cmZ0dEVHbVZEb3RlX3J4Vkd0OGdaRC1vYW1GMmZCTE5aYjZNRkh0aDVaZXFQaHdOTjcxaDVCczhtc3hURm1nRk1vSEsyVWp6YVg2ck11TWVtWjFkUFltM3AzZTN4azdrNkg1U1V6VTRBVHQ0RFp2WXMwQ1p2dDN6U0RQOFN3dGRFZzAySVVVNjZ4cU9kSWZBUFFKaXE4clY2UTZrMTZTbm5qbVVWekFyUG4xU3YydTA3NUNZSXVMUEZZb1hsRVg0UVBGSDFSTHF3dGdpbm5yc2FKRE5mWVkzRE5XVUhnM1VHdk9nT0RrRUU0bExyOTlqS0RzWXBZQQ?oc=5"
+   },
+   {
+    "timeVN": "02/01 08:41",
+    "ts": 1798854107.0,
+    "title": "Gold Rate Today in Raigarh (02 Jan 2027) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5"
+   },
+   {
     "timeVN": "02/01 08:37",
     "ts": 1798853820.0,
     "title": "Gold and silver lost their shine in 2026. Can 2027 bring it back? - The Financial Express",
@@ -473,52 +497,28 @@
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT1JRWnNBdDhpNXlxQjdQdzhacUZKWjMxVDJ5alpxTWpOSzRtM2p5WUZCNzNBT01DU0tTOXhDWWVXeWJNOXk2Q2R2TVJQejkzaFR5SXdCUzhyOXh1ZkxJZEwxcFhuY3A3SFNBaW50dGpYWE96ZWFyeHhRdm5CaG8xZU1KLWt5NGNkeS1NNy01MXgxZlh5Z0NpbXRLZHpmZHpuajJkV25pSUtYeG1TdUw3cE5XcjdjWUhsWi1fMlZoZV9xaTVQQ3R3X3hWYm95ZmFHRUYwcHh5dEZJS0Jzcnl5TVl2dHJ3OWxOUmVHWWZEQzA1dzNyall2dGtOakVfaEdSSHpTb2hZQdIBjAJBVV95cUxQQmhJUFZNOUtscVpHWEg1VmpLbklWNVdWZDdwZThPcFFBMHl3REJnSklxWmdPb0NXR0lVMGxYZmpoTjR2QkcxMnl3LVlERWVKU1Uxc2ZtcFBESl9kWXVUaVo2akVmbXZWQkUxMFBYRFQxNGwtNldhQWlmZ21Hb2tzWThieFJlT2E0dWNpcE13S2FRWFFMNWFocWxiUGVGMXA3SEZiZ0o3QjB2N2NqMTZoZHlHMzd4aFZKd1BEUGJDeWpIcjJ6emU1SUFNSXJnV3o4cnhzekxZTWlKMDVJN3hlcDFnXy1RUlJ1Zk5lTnVjX01rNW5hUlMyWkl1TDF0UzhnR2RxZDlRdy1xMG5G?oc=5"
    },
    {
+    "timeVN": "02/01 08:17",
+    "ts": 1798852670.0,
+    "title": "Gold Rate Today in Tirunelveli (02 Jan 2027) - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqM0U4ZHN2T3daZXF2NnJ0Wjk5TWg2UEo2eDJRTV8tcG1aZGhkMzV2MXZJZU04TURKTHNZVi1NRmVHYTBQaHdWZk01bDNac3UycEtEb2ljM0VMMUhXOXYwYXBYd3NUb3Z5V3ItYXREVDdBNXpZWHc?oc=5"
+   },
+   {
+    "timeVN": "02/01 08:13",
+    "ts": 1798852395.0,
+    "title": "Gold Rate Today in Khordha, 01 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "impact": 0,
+    "why": "Chấm tự động theo từ khóa",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52cGctQ1U5dU1nTjlEZDlWYVBPZUhGbFlzUXU3VVFEYm43emVoZW15ZVQ4cWk4akRMR1hWQlp5aEUtbXpOV3JBeTF5X3Y3ZWRpSXlFR3lHTUtWdTJMUEV3TUZmWnhmb0tTZmppZjJzYm8?oc=5"
+   },
+   {
     "timeVN": "02/01 07:33",
     "ts": 1798849980.0,
     "title": "Top bank resets gold price target for 2027 - TheStreet",
     "impact": 0,
     "why": "Chấm tự động theo từ khóa",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KX0J5TVcwRDVCSms2cm51ek5qWEF0QmVlWHpJeS11VGE3Mm1ubzRmdzBiV1hXVHJTME5nTHYtVU44M0NuQ25QRnZIQmJ0dk5ORnhJQjJ0d1ZFTS1mdTczbWI1eXV4eEtFYVBCZXNmRDFMNVlsVW1CLVZiaDN0VE0?oc=5"
-   },
-   {
-    "timeVN": "02/01 07:29",
-    "ts": 1798849784.0,
-    "title": "Gold Rate Today in Korba, 02 Jan 2027 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTXQ0SHVIRnRfMW1RbnlSbjZuX2VTdFY2REpTcEx6YUZKR2ZOODRscTJjUS1fTmpEaFJxQXhpYTdVNTIzYmNhZVBMb01ZZ1RnTXRGWHFUdVIxMG5JSDRCcGVOUmRQc1AtNlAweW1n?oc=5"
-   },
-   {
-    "timeVN": "02/01 07:09",
-    "ts": 1798848567.0,
-    "title": "Gold Rate Today in Mungeli (02 Jan 2027) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Qbzh4TDEwa1R2c05HVGMyc2JwVDZjdDc0RFFTQ1pkT0NqVmNsZU82MzhJd3BHVk9lV2FyMnk2VHc1SUZxbEN1RTFROG1TN1hHU001X2ZlcTc4VkNjb2hXbUFhZ3FEY0d5ODVQSkRZNWM?oc=5"
-   },
-   {
-    "timeVN": "02/01 07:00",
-    "ts": 1798848015.0,
-    "title": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem - South China Morning Post",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQek1JS0J3dGFHbDFMRU9raGpzM2JiblFRemFPMS01UThabkFkUGhtNlB1X3dqSlhCSE9nSHNGeTBpOVpQT1JnTkFqVkRkZ25fd0JZUzBBcG1WVGlRU1pGNkxFTEtMek5EREFKTEdRN3Q0al94U1hwMlRUQzYzQURuWGF5ZXVVeWVXa3ZfdXppcWF2VE9nOHE0eWttdU44TFZ5c0k3MGZseXJmZWVMMHctM0w0OEswNTltc0ctSXJiZkxySHY4Vi1tTUh1S1E5eWpkZG1lS24xa9IB1wFBVV95cUxPV1gwMnc3dUYxckllZlEtSFNPbjYxOGtiSi1NazBhUk9wOTYtN0R4N2IzMWVBY1B6eTIzQWZiTVFHbmgzODZEdnFuSndQdmdxTkRQdkpmVlBUYWUyUlU4SXR1VHNrZ3hDQVk4aXU4Y3ZDVFlqVnc0NENjdy1TX3ZxUk8yRHE2QTJaVnFNRFNWakh1Y3drdzh0Um02U2pkd3NQMU9aOWU5UHA3UWxkODk1ZHdCT2NqeV9JbTJlNUt2UE9ib1J5Q25uTXl5aDZMMC15S0Q1S0pDSQ?oc=5"
-   },
-   {
-    "timeVN": "02/01 06:55",
-    "ts": 1798847736.0,
-    "title": "Gold Rate Today in Bankura (02 Jan 2027) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTUGtBWm9acy1IdWc4eFRnc0dxeElQMF9KRG13bHhibFVBVTJHejRmWWNKb01MdTF4YXNJX1lQdTRoYnJjTUJ4cl9wamtWR1JNeWFJWUF5Z3JMSUxGdXBVcXRESWpnNk1yMFdtMHVSZ3k?oc=5"
-   },
-   {
-    "timeVN": "02/01 06:53",
-    "ts": 1798847618.0,
-    "title": "Gold Rate Today in Sitamarhi (01 Jan 2027) - Kotak Neo",
-    "impact": 0,
-    "why": "Chấm tự động theo từ khóa",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSEVoeTdEUGF0czk3SXpCU3JXbllmdWpGMFVLVTdpaF9nYW04ZDZsYWR1SnhxZWdaS2E5SXVEb2xsS0l5alFaOHR5TllKbUVraHVhZmVLSWo1VDFLSUFncHFtQUFBU3RZM2NGbDFIUHlCTGM?oc=5"
    }
   ],
   "trendInfo": {
